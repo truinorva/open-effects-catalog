@@ -1,0 +1,15 @@
+# Weekly updates for the GitHub Actions and the Python packages the build
+# uses; every update runs through the same workflow as any pull request.
+version: 2
+updates:
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+  - package-ecosystem: 'pip'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+    open-pull-requests-limit: 5

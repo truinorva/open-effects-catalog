@@ -109,6 +109,17 @@ vocabulary differs.
   Explain which effects need it. Object and parameter ids must never overlap;
   the build checks this.
 
+## Changing the tools
+
+`tools/build.py` is the last gate for every pull request, including those
+opened by the contribution portal's bot. Every rule it applies has a test in
+`tests/test_build.py`; change a rule and its test together.
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest
+```
+
 ## Branches and pull requests
 
 Work on a branch, open a pull request against `main`. A maintainer reviews the

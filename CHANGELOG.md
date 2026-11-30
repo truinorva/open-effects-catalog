@@ -36,3 +36,7 @@ changed or removed.
 - Renamed to **Open Effects Catalog** (repository `truinorva/open-effects-catalog`),
   in line with the established term "effects database". Links to the old name
   `open-effect-catalog` are redirected by GitHub.
+- Tests: `tests/test_build.py` covers every rule of `tools/build.py`
+  (vocabulary, cells, duplicates, names in NOTICE.md, release only with
+  `geprueft`); the workflow runs them before the build. Dependabot keeps
+  the GitHub Actions and the Python packages up to date.
