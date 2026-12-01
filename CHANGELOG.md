@@ -25,8 +25,9 @@ changed or removed.
   were merged.
 - Licence: the imported entries and the vocabulary are now used under MIT with
   the permission of Robert Adunka, TRIZ Consulting Group; the release licence
-  is plain MIT. TRIZ Consulting Group GmbH and Robert Adunka are named as
-  copyright holders in LICENSE and NOTICE.md.
+  is plain MIT. Copyright holders in LICENSE and NOTICE.md are Truinorva GmbH,
+  TRIZ Consulting Group GmbH and the contributors; NOTICE.md credits Robert
+  Adunka as the author of the TRIZ Effects Database.
 - Vocabulary: taken over once (version 2.1.1) and maintained in this
   repository from now on. `tools/import_tcg.py` no longer overwrites
   `vocabulary/vocabulary.yaml`; it reports upstream differences and warns
