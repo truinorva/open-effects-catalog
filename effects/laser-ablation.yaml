@@ -1,79 +1,90 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: laser-ablation
-kind: application
-home: remove|solid
+kind: effect
+home: disassemble|solid
 functions:
+  - change-phase|gas
+  - change-phase|particles
+  - change-phase|solid
+  - disassemble|solid
+  - produce|gas
   - remove|solid
-  - produce|particles
-  - produce|solid
-  - measure|solid
-parameters: []
-uses:
-  - laser
+parameters:
+  - change|shape
+  - change|state
+  - decrease|mass
+  - decrease|quantity
+  - decrease|size
+  - decrease|volume
+uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Laserablation
   - https://en.wikipedia.org/wiki/Laser_ablation
-authors: []
+  - https://doi.org/10.1126/science.279.5348.208
+authors:
+  - Jonathan Pfarherr
+origin: triz-consulting
 review:
-  status: ungeprueft
-  by: []
-  date: ''
+  status: geprueft
+  by:
+    - TRIZ Consulting Group
+  date: '2026-11-25'
 text:
   de:
     name: Laserablation
     description: >-
-      Bei der Laserablation trifft ein meist gepulster, stark fokussierter Laserstrahl auf
-      eine Oberfläche, deren oberste Schicht das Licht absorbiert und schlagartig verdampft
-      oder als Plasma abgesprengt wird. Je kürzer und intensiver die Pulse sind, desto weniger
-      Wärme dringt in das darunterliegende Material, so dass sich sehr fein und präzise abtragen
-      lässt. Der abgetragene Dampf lässt sich auch nutzen, etwa um dünne Schichten auf einem
-      Substrat abzuscheiden, Nanopartikel zu erzeugen oder die Zusammensetzung des Materials
-      zu analysieren.
+      Ein kurzer, hochenergetischer, fokussierter Laserpuls erhitzt eine Festkörperoberfläche
+      so schnell, dass eine dünne Schicht verdampft oder sublimiert, teils auch als Schmelze
+      oder Partikel ausgeworfen wird. Bei sehr hohen Leistungsdichten ionisiert der entstehende
+      Dampf zu einem Plasma. So wird das Material Puls für Puls in sehr kleinen, gut steuerbaren
+      Schritten abgetragen.
     example: >-
-      Laserreinigung von Formen und Denkmälern, Entfernen von Lack und Rost, refraktive Augenchirurgie
-      (LASIK), Strukturieren von Dünnschichtsolarzellen, gepulste Laserdeposition, Laserablation
-      mit ICP-Massenspektrometrie
-    conditions: >-
-      Ausreichende Absorption der Laserwellenlänge im Material und eine Pulsenergiedichte
-      oberhalb der Abtragsschwelle.
+      Laserbohren, Lasergravieren, Laserreinigen (Rost- und Lackentfernung), Laserzahnmedizin,
+      laserinduzierte Plasmaspektroskopie (LIBS), gepulste Laserabscheidung, Herstellung von
+      Kohlenstoffnanoröhren und Halbleiter-Nanodrähten
+    conditions: ''
     limits: >-
-      Die Abtragsrate pro Puls ist gering, so dass großflächiger Abtrag viel Zeit braucht;
-      stark reflektierende Werkstoffe sind schwer zu bearbeiten.
+      Unterhalb einer materialabhängigen Schwellfluenz findet kein Abtrag statt. Bei hoher
+      Intensität schirmt das dichte Plasma über der Oberfläche die Strahlung ab, der Abtrag
+      sinkt trotz mehr Energie. Stark reflektierende Metalle nehmen im Infraroten wenig Energie
+      auf, kürzere Wellenlängen (UV) oder ultrakurze Pulse verbessern das. Die Abtragsrate
+      pro Puls ist klein, große Volumina dauern entsprechend lange.
     sideEffects: >-
-      Abgetragenes Material schlägt sich in der Umgebung nieder und kann gesundheitsschädliche
-      Dämpfe und Feinstäube bilden; längere Pulse erzeugen eine Wärmeeinflusszone.
-    kind: maschinell
-    author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+      Das abgetragene Material kondensiert teilweise als feiner Staub oder Schmelzgrat auf
+      benachbarten Flächen. Bei Nanosekundenpulsen entsteht eine thermische Randzone, die
+      das umliegende Gefüge durch Wärmeleitung schädigt.
+    kind: geprueft
+    author: Jonathan Pfarherr
+    model: gemini-3.5-flash
+    updated: '2026-11-13'
   en:
-    name: Laser ablation
+    name: Laser Ablation
     description: >-
-      In laser ablation, a usually pulsed, tightly focused laser beam hits a surface whose
-      top layer absorbs the light and abruptly evaporates or is blasted off as plasma. The
-      shorter and more intense the pulses, the less heat penetrates into the material underneath,
-      so material can be removed very finely and precisely. The ablated vapour can also be
-      put to use, for example to deposit thin films on a substrate, to produce nanoparticles
-      or to analyse the composition of the material.
+      A short, high-energy, focused laser pulse heats a solid surface so rapidly that a thin
+      layer evaporates or sublimates, and some material is also ejected as melt or particles.
+      At very high power densities, the resulting vapor ionizes into a plasma. In this way,
+      material is removed pulse by pulse in very small, easily controlled steps.
     example: >-
-      Laser cleaning of moulds and monuments, removing paint and rust, refractive eye surgery
-      (LASIK), scribing of thin-film solar cells, pulsed laser deposition, laser ablation
-      ICP mass spectrometry
-    conditions: >-
-      Sufficient absorption of the laser wavelength in the material and a pulse fluence above
-      the ablation threshold.
+      Laser drilling, laser engraving, laser cleaning (rust and paint removal), laser dentistry,
+      laser-induced breakdown spectroscopy (LIBS), pulsed laser deposition, production of
+      carbon nanotubes and semiconductor nanowires
+    conditions: ''
     limits: >-
-      The removal rate per pulse is small, so removing material over large areas takes a long
-      time; highly reflective materials are hard to process.
+      Below a material-dependent threshold fluence, no removal takes place. At high intensity,
+      the dense plasma above the surface shields the incoming radiation, so removal drops
+      despite the added energy. Highly reflective metals absorb little energy in the infrared;
+      shorter wavelengths (UV) or ultrashort pulses improve this. The removal rate per pulse
+      is small, so large volumes take correspondingly long.
     sideEffects: >-
-      Ablated material deposits in the surroundings and can form harmful fumes and fine dust;
-      longer pulses create a heat-affected zone.
-    kind: maschinell
-    author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+      The removed material partially condenses as fine dust or melt burrs on adjacent surfaces.
+      With nanosecond pulses, a heat-affected zone forms, which damages the surrounding structure
+      through heat conduction.
+    kind: geprueft
+    author: Jonathan Pfarherr
+    model: gemini-3.6-flash
+    updated: '2026-11-13'

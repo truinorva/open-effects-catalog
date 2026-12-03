@@ -41,3 +41,9 @@ changed or removed.
   (vocabulary, cells, duplicates, names in NOTICE.md, release only with
   `geprueft`); the workflow runs them before the build. Dependabot keeps
   the GitHub Actions and the Python packages up to date.
+- Six effects from the TRIZ Effects Database, data version 2026-11-25 (MIT):
+  `combustion`, `cryogenic-grinding`, `hydro-abrasive-machining`,
+  `laser-ablation`, `plasma-incineration` and `wet-oxidation`. `combustion`
+  and `laser-ablation` replace the AI drafts with the same id (the curated
+  entry takes precedence); `laser-ablation` is now an effect, no longer an
+  application. This leaves 893 AI drafts (488 effects, 405 applications).

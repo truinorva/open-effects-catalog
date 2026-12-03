@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: cryogenic-grinding
+kind: effect
+home: disassemble|solid
+functions:
+  - change-phase|solid
+  - cool|solid
+  - deform|solid
+  - disassemble|particles
+  - disassemble|solid
+  - preserve|particles
+parameters:
+  - change|state
+  - decrease|rigidity
+  - decrease|size
+  - decrease|strength
+  - decrease|temperature
+  - increase|surface-area
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Kaltvermahlung
+  - https://en.wikipedia.org/wiki/Cryogenic_grinding
+  - https://doi.org/10.1016/j.minpro.2004.07.032
+authors:
+  - Jonathan Pfarherr
+origin: triz-consulting
+review:
+  status: geprueft
+  by:
+    - TRIZ Consulting Group
+  date: '2026-11-25'
+text:
+  de:
+    name: Kryogenes Mahlen
+    description: >-
+      Tiefes Abkühlen, meist mit flüssigem Stickstoff, versetzt zähe, elastische oder weiche
+      Stoffe unterhalb ihrer Glasübergangs- bzw. Sprödbruchtemperatur in einen spröden Zustand.
+      Beim anschließenden mechanischen Zerkleinern bricht das Gut ohne plastische Verformung
+      oder Verkleben zu feinem Pulver.
+    example: >-
+      Mahlen von Gewürzen, Zerkleinern von Gummi und Kunststoffen für das Recycling, Zerkleinern
+      von Bioproben, Aufbereiten von Zahn- und Knochenproben für DNA-Analysen
+    conditions: ''
+    limits: >-
+      Der Werkstoff muss bei erreichbaren Tiefsttemperaturen spröde brechen. Stoffe, die auch
+      bei der Siedetemperatur des Kühlmittels zäh bleiben (z. B. Kupfer oder Aluminium), lassen
+      sich so nicht zerkleinern. Feuchtigkeit aus der Umgebungsluft führt bei offenem Aufbau
+      zu Vereisen und Verklumpen des Mahlguts.
+    sideEffects: >-
+      Anlagenwerkstoffe verspröden und Schmierstoffe versagen bei tiefen Temperaturen, was
+      den Verschleiß der bewegten Teile erhöht. Der laufende Verbrauch an flüssigem Stickstoff
+      erhöht die Betriebskosten. Austretender Stickstoff kann in geschlossenen Räumen zu Erstickungsgefahr
+      führen.
+    kind: geprueft
+    author: Jonathan Pfarherr
+    model: gemini-3.6-flash
+    updated: '2026-11-13'
+  en:
+    name: Cryogenic Grinding
+    description: >-
+      Deep cooling, usually with liquid nitrogen, turns tough, elastic or soft materials brittle
+      below their glass transition or brittle-fracture temperature. During subsequent mechanical
+      comminution, the material then fractures into a fine powder without plastic deformation
+      or sticking.
+    example: >-
+      Grinding of spices, comminution of rubber and plastics for recycling, comminution of
+      biological samples, preparation of tooth and bone samples for DNA analysis
+    conditions: ''
+    limits: >-
+      The material must fracture in a brittle manner at the lowest temperatures attainable.
+      Materials that remain ductile even at the boiling point of the coolant (e.g., copper
+      or aluminum) cannot be comminuted this way. In open systems, moisture from the ambient
+      air causes icing and clumping of the ground material.
+    sideEffects: >-
+      Equipment materials become brittle and lubricants fail at low temperatures, which increases
+      wear on moving parts. The continuous consumption of liquid nitrogen raises operating
+      costs. Escaping nitrogen can create a risk of asphyxiation in enclosed spaces.
+    kind: geprueft
+    author: Jonathan Pfarherr
+    model: gemini-3.6-flash
+    updated: '2026-11-13'

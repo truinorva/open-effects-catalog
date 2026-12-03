@@ -14,8 +14,9 @@ been maintained in this repository since 2026-11-20 (vocabulary/vocabulary.yaml)
 The script only reports how the upstream vocabulary differs, and warns when an
 imported entry uses a cell that the repository's vocabulary does not know.
 
-Upstream publishes the data under CC BY 4.0; Robert Adunka, TRIZ Consulting Group,
-permitted its use in this repository under the MIT License.
+Upstream publishes the data under MIT (data version 2026-11-25). Version 2026-11-11 was
+under CC BY 4.0; Robert Adunka, TRIZ Consulting Group, permitted its use in this
+repository under the MIT License.
 After a re-sync, update the data version in dataset.yaml and NOTICE.md.
 """
 

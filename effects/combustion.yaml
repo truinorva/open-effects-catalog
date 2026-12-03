@@ -1,71 +1,77 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: combustion
 kind: effect
-home: heat|gas
+home: destroy|particles
 functions:
+  - destroy|particles
   - heat|gas
   - produce|gas
-  - destroy|solid
-  - move|solid
 parameters:
+  - change|state
+  - decrease|quantity
   - increase|temperature
-  - increase|pressure
 uses: []
 domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Verbrennung_(Chemie)
   - https://en.wikipedia.org/wiki/Combustion
-authors: []
+  - https://doi.org/10.1016/j.pecs.2004.02.003
+authors:
+  - Felix Voss
+origin: triz-consulting
 review:
-  status: ungeprueft
-  by: []
-  date: ''
+  status: geprueft
+  by:
+    - TRIZ Consulting Group
+  date: '2026-11-25'
 text:
   de:
     name: Verbrennung
     description: >-
-      Bei der Verbrennung reagiert ein Brennstoff rasch mit einem Oxidationsmittel, meist
-      dem Sauerstoff der Luft, und setzt dabei viel Wärme und häufig Licht als Flamme oder
-      Glut frei. Ist die Reaktion einmal gezündet, erhält die freigesetzte Wärme sie selbst
-      aufrecht, solange Brennstoff und Sauerstoff nachkommen. Die heißen, sich ausdehnenden
-      Verbrennungsgase lassen sich zum Heizen oder zum Antrieb von Motoren und Turbinen nutzen.
+      Bei der Verbrennung reagiert ein Brennstoff exotherm mit einem Oxidationsmittel unter
+      Freisetzung von Wärme sowie Licht. Die chemische Kettenreaktion benötigt zu Beginn eine
+      Aktivierungsenergie und unterhält sich anschließend durch die freiwerdende Energie selbst.
+      Ist die Zufuhr des Sauerstoffs unzureichend oder sinkt die Temperatur lokal unter den
+      Flammpunkt, entstehen unvollständig oxidierte Nebenprodukte.
     example: >-
-      Heizkessel, Verbrennungsmotor, Gasturbine, Raketentriebwerk, Müllverbrennung, Schweißbrenner,
-      Kerze
-    conditions: >-
-      Brennstoff, Oxidationsmittel und Zündtemperatur (Verbrennungsdreieck); das Gemisch muss
-      innerhalb der Zündgrenzen liegen.
-    limits: ''
+      Ottomotor, Dieselmotor, Gasturbine, Kohlekraftwerk, Müllverbrennungsanlage, Raketentriebwerk,
+      Gastherme
+    conditions: ''
+    limits: >-
+      Fehlender Sauerstoff oder zu geringe Brennstoffkonzentrationen unterbrechen die Kettenreaktion.
+      Starke Kühlung entzieht der Reaktionszone die notwendige Wärme und löscht die Flamme
+      aus.
     sideEffects: >-
-      Es entsteht Kohlendioxid und je nach Bedingungen auch Kohlenmonoxid, Stickoxide, Ruß
-      und weitere Schadstoffe.
-    kind: maschinell
-    author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+      Unvollständige Reaktionen erzeugen toxisches Kohlenmonoxid und Ruß. Hohe Verbrennungstemperaturen
+      führen an der Luft zur Bildung von Stickoxiden sowie zu starker thermischer Belastung
+      der Bauteile.
+    kind: geprueft
+    author: Felix Voss
+    model: gemini-3.6-flash
+    updated: '2026-11-22'
   en:
     name: Combustion
     description: >-
-      In combustion, a fuel reacts rapidly with an oxidant, usually the oxygen in air, releasing
-      a great deal of heat and often light as a flame or glow. Once ignited, the reaction
-      sustains itself through the heat it releases as long as fuel and oxygen are supplied.
-      The hot, expanding combustion gases can be used for heating or for driving engines and
-      turbines.
+      During combustion, a fuel reacts exothermically with an oxidant, releasing heat and
+      light. The chemical chain reaction requires initial activation energy and subsequently
+      sustains itself through the released energy. If the oxygen supply is insufficient or
+      the temperature drops below the flash point locally, incompletely oxidized byproducts
+      form.
     example: >-
-      Boilers, internal combustion engine, gas turbine, rocket engine, waste incineration,
-      welding torch, candle
-    conditions: >-
-      Fuel, oxidant and ignition temperature (fire triangle); the mixture must lie within
-      the flammability limits.
-    limits: ''
+      Spark-ignition engine, Diesel engine, Gas turbine, Coal-fired power plant, Waste incineration
+      plant, Rocket engine, Gas boiler
+    conditions: ''
+    limits: >-
+      A lack of oxygen or insufficient fuel concentrations interrupt the chain reaction. Intense
+      cooling removes the necessary heat from the reaction zone and extinguishes the flame.
     sideEffects: >-
-      Carbon dioxide is produced and, depending on conditions, also carbon monoxide, nitrogen
-      oxides, soot and other pollutants.
-    kind: maschinell
-    author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+      Incomplete reactions produce toxic carbon monoxide and soot. High combustion temperatures
+      in atmospheric air cause the formation of nitrogen oxides and subject components to
+      severe thermal stress.
+    kind: geprueft
+    author: Felix Voss
+    model: gemini-3.6-flash
+    updated: '2026-11-22'
