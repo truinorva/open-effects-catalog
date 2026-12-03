@@ -40,6 +40,13 @@ vocabulary version 2.1.1). There they are published under CC BY 4.0. Robert
 Adunka, TRIZ Consulting Group, permitted their use in this repository under
 the MIT License.
 
+Six more effects (`combustion`, `cryogenic-grinding`,
+`hydro-abrasive-machining`, `laser-ablation`, `plasma-incineration` and
+`wet-oxidation`) come from its data version 2026-11-25, which is published
+under the MIT License: Copyright (c) 2026 TRIZ Consulting Group GmbH, Robert
+Adunka and contributors. The entries taken over earlier are unchanged in that
+version.
+
 They were converted into one YAML file per entry and one vocabulary file;
 wording and cell allocations were not changed at import. The vocabulary was
 taken over once and has been maintained in this repository since 2026-11-20. Entries taken over
@@ -53,7 +60,9 @@ author named in an entry is missing here — add yourself with your first entry.
 
 - Adrian Fischer
 - Eric Dirk Pryputsch
+- Felix Voss
 - Finn-Ole Jensen
+- Jonathan Pfarherr
 - Obaidullah Sharifi
 - Philipp Mahncke
 - Robert Adunka (TRIZ Consulting Group) — author of the TRIZ Effects Database and its vocabulary

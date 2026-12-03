@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: wet-oxidation
+kind: effect
+home: destroy|particles
+functions:
+  - destroy|particles
+  - heat|liquid
+  - produce|gas
+parameters:
+  - decrease|purity
+  - decrease|quantity
+  - increase|temperature
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Wet_oxidation
+authors:
+  - Felix Voss
+origin: triz-consulting
+review:
+  status: geprueft
+  by:
+    - TRIZ Consulting Group
+  date: '2026-11-25'
+text:
+  de:
+    name: Nassoxidation
+    description: >-
+      Sauerstoff oxidiert in Wasser gelöste oder suspendierte Stoffe bei Temperaturen über
+      dem Siedepunkt und unter dem kritischen Punkt. Ein hoher Systemdruck verhindert das
+      Verdampfen des Wassers und hält es flüssig. Dadurch laufen Oxidationsprozesse ab, die
+      unter trockenen Bedingungen bei gleicher Temperatur ausbleiben.
+    example: >-
+      Zimpro-Prozess, Nassluftoxidation von Klärschlamm, VerTech-Verfahren, LOPROX-Verfahren,
+      ATHOS-Verfahren, Nassoxidation sulfidischer Waschlaugen, Regeneration von Pulveraktivkohle
+    conditions: ''
+    limits: >-
+      Die Reaktion erfordert Temperaturen zwischen 150 und 320 Grad Celsius sowie Drücke von
+      10 bis 220 Bar. Unterhalb dieser Bereiche bricht der Prozess zusammen oder verläuft
+      unvollständig.
+    sideEffects: >-
+      Der Reaktionsaustrag enthält kurzkettige organische Säuren und erfordert eine biologische
+      Nachreinigung. Aggressive Medien und hohe Drücke führen zu starkem Verschleiß und Korrosion
+      an Reaktoren und Ventilen.
+    kind: geprueft
+    author: Felix Voss
+    model: gemini-3.5-flash
+    updated: '2026-11-22'
+  en:
+    name: Wet Oxidation
+    description: >-
+      Oxygen oxidizes dissolved or suspended substances in water at temperatures above the
+      boiling point and below the critical point. High system pressure prevents the water
+      from evaporating and keeps it liquid. This enables oxidation processes that do not occur
+      under dry conditions at the same temperature.
+    example: >-
+      Zimpro process, wet air oxidation of sewage sludge, VerTech process, LOPROX process,
+      ATHOS process, wet oxidation of sulfidic spent caustics, regeneration of powdered activated
+      carbon
+    conditions: ''
+    limits: >-
+      The reaction requires temperatures between 150 and 320 degrees Celsius and pressures
+      from 10 to 220 bar. Below these ranges, the process fails or remains incomplete.
+    sideEffects: >-
+      The effluent contains short-chain organic acids and requires biological post-treatment.
+      Aggressive media and high pressures cause severe wear and corrosion on reactors and
+      valves.
+    kind: geprueft
+    author: Felix Voss
+    model: gemini-3.5-flash
+    updated: '2026-11-22'

@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: plasma-incineration
+kind: effect
+home: destroy|particles
+functions:
+  - change-phase|solid
+  - destroy|gas
+  - destroy|particles
+  - produce|gas
+parameters:
+  - change|state
+  - decrease|quantity
+  - increase|temperature
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Plasmaveraschung
+authors:
+  - Felix Voss
+origin: triz-consulting
+review:
+  status: geprueft
+  by:
+    - TRIZ Consulting Group
+  date: '2026-11-25'
+text:
+  de:
+    name: Plasmaveraschung
+    description: >-
+      Hochenergetische Radikale in einem Niederdruckplasma reagieren mit organischem Substratmaterial
+      und wandeln es in leicht flüchtige Gase um. Das Verfahren zersetzt Oberflächenkontaminationen
+      oder Polymerschichten chemisch bei geringen Proben- beziehungsweise Substrattemperaturen.
+      Ein ständiger Gasstrom transportiert die entstehenden Reaktionsprodukte aus der Prozesskammer
+      ab.
+    example: >-
+      Strippen von Fotolack, Veraschung biologischer Proben zur Spurenelementanalyse, Entfettung
+      von Halbleiter-Wafern, Reinigung von Proben für die Rasterelektronenmikroskopie
+    conditions: ''
+    limits: >-
+      Anorganische Rückstände verbleiben auf der Oberfläche und werden nicht gasförmig abgebaut.
+      Bei zu hoher Plasmadichte droht eine thermische oder elektrostatische Schädigung empfindlicher
+      Halbleiterstrukturen.
+    sideEffects: >-
+      Durch den chemischen Angriff der Radikale werden Kammerauskleidungen und Dichtungen
+      sukzessive abgetragen. Die notwendigen Vakuumpumpen müssen gegen aggressive und korrosive
+      Abgase geschützt werden.
+    kind: geprueft
+    author: Felix Voss
+    model: gemini-3.6-flash
+    updated: '2026-11-22'
+  en:
+    name: Plasma Incineration
+    description: >-
+      High-energy radicals in a low-pressure plasma react with organic substrate material
+      and convert it into highly volatile gases. The process chemically decomposes surface
+      contamination or polymer layers at low sample or substrate temperatures. A continuous
+      gas flow removes the resulting reaction products from the process chamber.
+    example: >-
+      Photoresist stripping, Ashing of biological samples for trace element analysis, Degreasing
+      of semiconductor wafers, Cleaning of samples for scanning electron microscopy
+    conditions: ''
+    limits: >-
+      Inorganic residues remain on the surface and are not degraded into gaseous form. Excessive
+      plasma density risks thermal or electrostatic damage to sensitive semiconductor structures.
+    sideEffects: >-
+      Chemical attack by radicals gradually erodes chamber linings and seals. The required
+      vacuum pumps must be protected against aggressive and corrosive exhaust gases.
+    kind: geprueft
+    author: Felix Voss
+    model: gemini-3.6-flash
+    updated: '2026-11-22'

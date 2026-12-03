@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: hydro-abrasive-machining
+kind: effect
+home: disassemble|solid
+functions:
+  - deform|solid
+  - disassemble|solid
+parameters:
+  - change|shape
+  - decrease|mass
+  - decrease|size
+  - increase|surface-area
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Wasserstrahlschneiden
+  - https://en.wikipedia.org/wiki/Water_jet_cutter
+authors:
+  - Jonathan Pfarherr
+origin: triz-consulting
+review:
+  status: geprueft
+  by:
+    - TRIZ Consulting Group
+  date: '2026-11-25'
+text:
+  de:
+    name: Abrasivwasserstrahlen
+    description: >-
+      Ein Hochdruckwasserstrahl beschleunigt beigemischte abrasive Feststoffpartikel auf hohe
+      Geschwindigkeit. Beim Aufprall auf das Werkstück trennen die Partikel bei duktilen Werkstoffen
+      durch Mikrozerspanung, bei spröden durch Rissbildung und Ausbrüche feine Materialteilchen
+      ab.
+    example: >-
+      Abrasivwasserstrahlschneiden von Metall, Stein, Glas, Keramik und Faserverbundwerkstoffen,
+      Konturschneiden dicker Bleche, Schneiden hitzeempfindlicher Werkstoffe ohne Wärmeeinflusszone
+    conditions: ''
+    limits: >-
+      Die Energie des Strahls nimmt mit der Tiefe ab, daher werden Schnittfugen keilförmig
+      und der Strahl läuft nach. Die erreichbare Schnitttiefe ist begrenzt. Bei Faserverbundwerkstoffen
+      und spröden Werkstoffen wie Glas können beim Anschneiden Delaminationen und Ausbrüche
+      entstehen.
+    sideEffects: >-
+      Abrasivmittel, Wasser und Abtragpartikel fallen als Schlamm an, der entsorgt oder aufbereitet
+      werden muss. Das Mischrohr verschleißt durch den Partikelkontakt stark. Der Prozess
+      ist laut, und Abrasivkörner können sich in der Schnittfläche einbetten.
+    kind: geprueft
+    author: Jonathan Pfarherr
+    model: gemini-3.6-flash
+    updated: '2026-11-13'
+  en:
+    name: Abrasive Water Jet Machining
+    description: >-
+      A high-pressure water jet accelerates admixed abrasive solid particles to high velocity.
+      On impact with the workpiece, the particles detach fine material fragments by micro-cutting
+      in ductile materials and by crack formation and chipping in brittle ones.
+    example: >-
+      Abrasive water jet cutting of metal, stone, glass, ceramics and fiber composites, contour
+      cutting of thick plates, cutting of heat-sensitive materials without a heat-affected
+      zone
+    conditions: ''
+    limits: >-
+      The energy of the jet decreases with depth, so kerfs become tapered and the jet lags
+      behind. The achievable cutting depth is limited. In fiber composites and brittle materials
+      such as glass, piercing can cause delamination and chipping.
+    sideEffects: >-
+      Abrasive, water and removed particles accumulate as slurry that must be disposed of
+      or reprocessed. The mixing tube wears heavily due to particle contact. The process is
+      loud, and abrasive grains can become embedded in the cut surface.
+    kind: geprueft
+    author: Jonathan Pfarherr
+    model: gemini-3.6-flash
+    updated: '2026-11-13'

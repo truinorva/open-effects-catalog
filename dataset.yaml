@@ -24,11 +24,12 @@ origins:
     title: TRIZ Effects Database
     attribution: Robert Adunka, TRIZ Consulting Group
     url: https://www.triz-consulting.de/EffectsDatabase/
-    version: '2026-11-11'
-    # Published upstream under CC BY 4.0; used here under MIT with the
-    # permission of Robert Adunka, TRIZ Consulting Group.
+    version: '2026-11-25'
+    # Published upstream under MIT since data version 2026-11-25. The first 54
+    # entries came from version 2026-11-11 (CC BY 4.0) and are used here under
+    # MIT with the permission of Robert Adunka, TRIZ Consulting Group.
     license: MIT
-    upstreamLicense: CC-BY-4.0
+    upstreamLicense: MIT
     permission: Used under the MIT License with the permission of Robert Adunka, TRIZ Consulting Group.
     changes: >-
       Converted from effects.json and functions.json into one YAML file per
