@@ -5,6 +5,14 @@ changed or removed.
 
 ## Unreleased
 
+Nothing yet.
+
+## 2026.12.0 (2026-12-03)
+
+First release: 60 reviewed entries (57 effects and 3 applications), all from
+the TRIZ Effects Database. The 893 AI drafts stay in the repository and are not
+part of it. The test prerelease v0.0 is superseded.
+
 - Repository set up: one YAML file per entry, JSON Schema, vocabulary,
   validation and build (`tools/build.py`), release workflow.
 - Imported 51 effects and 3 applications from the TRIZ Effects Database by
