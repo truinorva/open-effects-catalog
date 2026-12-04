@@ -69,8 +69,18 @@ each entry's page at openeffectscatalog.org opens such an issue for you. A
 maintainer corrects the entry. If it is a draft, you can also improve it
 yourself in the portal.
 
-Issues are for error reports. Contributions themselves (new effects, improved
-drafts) go through the portal.
+## A cell is missing
+
+The cells come from the vocabulary in
+[`vocabulary/vocabulary.yaml`](vocabulary/vocabulary.yaml): actions, objects,
+operations and parameters. If an effect needs one that is not there, the
+preferred way is the portal: add the effect with the cells that fit best and
+name the missing action, object, operation or parameter under "Message to the
+reviewers", with the reason. An issue here works too; say which effects need
+it.
+
+Apart from these two cases, please do not use issues for contributions: new
+effects and improved drafts go through the portal.
 
 ## Pull requests on GitHub
 
@@ -219,8 +229,9 @@ vocabulary differs.
 - Labels, hints and synonyms may be reworded at any time.
 - Ids never change: every cell in `effects/` refers to them.
 - A new action, object, operation or parameter is added by pull request.
-  Explain which effects need it. Object and parameter ids must never overlap;
-  the build checks this.
+  Explain which effects need it. Suggestions come from the portal (in the
+  message to the reviewers) or from an issue. Object and parameter ids must
+  never overlap; the build checks this.
 
 ### Changing the tools
 
