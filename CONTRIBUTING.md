@@ -29,6 +29,7 @@ You need no account and no GitHub account for either.
 3. **A second person reviews it.** A reviewer checks the facts against the
    sources, the wording (with the help of a plagiarism check), the cells and
    every language version, then approves it, asks for changes or rejects it.
+   After a request for changes you submit a revised version in the portal.
    Nobody reviews their own contribution.
 4. **The portal's bot writes it into this repository.** After the approval,
    the GitHub App `OEC Portal` opens a pull request as `oec-portal[bot]`: one
