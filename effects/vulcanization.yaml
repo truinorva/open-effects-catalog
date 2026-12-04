@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: vulcanization
+kind: effect
+home: join|solid
+functions:
+  - join|solid
+  - preserve|solid
+parameters:
+  - increase|hardness
+  - increase|rigidity
+  - increase|strength
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Vulkanisation
+  - https://en.wikipedia.org/wiki/Vulcanization
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Vulkanisation
+    description: >-
+      Einbringung chemischer Brücken zwischen den Kettenmolekülen ungarter Kautschuke wandelt
+      plastische Rohmasse in elastischen Gummi um. Die Quervernetzung erfolgt durch Reaktion
+      mit Schwefel, Peroxiden oder Metalloxiden unter Einwirkung von Temperatur oder Strahlung.
+      Dadurch verringert sich die Verschiebbarkeit der Ketten gegeneinander dauerhaft.
+    example: >-
+      Reifenrunderneuerung, Fördergurtinstandsetzung, Kautschuk-Kaltvulkanisation, RTV-1-Silikondichtung,
+      RTV-2-Silikonabformung
+    conditions: ''
+    limits: >-
+      Zu hohe Prozesstemperaturen führen zum thermischen Abbau des Werkstoffs. Kautschuktypen
+      ohne Doppelbindungen erfordern spezielle Vernetzer und lassen sich mit elementarem Schwefel
+      nicht umsetzen.
+    sideEffects: >-
+      Die gebildeten Netzwerke sind irreversibel, was ein erneutes Aufschmelzen verhindert
+      und das Recycling erschwert. Unter Umwelteinflüssen wie Ozon oder Sauerstoff sprödet
+      das Material nach längerer Zeit ab.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Vulcanization
+    description: >-
+      Introduction of chemical bridges between the chain molecules of uncured rubbers converts
+      plastic raw material into elastic rubber. Cross-linking takes place via reaction with
+      sulfur, peroxides, or metal oxides under the influence of temperature or radiation.
+      This permanently reduces the ability of the chains to slide against each other.
+    example: >-
+      Tire retreading, Conveyor belt repair, Cold rubber vulcanization, RTV-1 silicone sealing,
+      RTV-2 silicone molding
+    conditions: ''
+    limits: >-
+      Excessive process temperatures lead to thermal degradation of the material. Rubber types
+      lacking double bonds require special crosslinkers and cannot react with elemental sulfur.
+    sideEffects: >-
+      The formed networks are irreversible, which prevents remelting and complicates recycling.
+      Environmental exposure to ozone or oxygen causes the material to become brittle over
+      extended periods.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

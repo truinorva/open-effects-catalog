@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: convection-suppression
+kind: effect
+home: keep-temp|gas
+functions:
+  - keep-temp|gas
+parameters:
+  - decrease|heat-conduction
+  - stabilise|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Konvektion
+  - >-
+    https://en.wikipedia.org/wiki/Convention_for_the_Suppression_of_Unlawful_Acts_against_the_Safety_of_Civil_Aviation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Konvektionsunterdrückung
+    description: >-
+      Dichteunterschiede in Flüssigkeiten oder Gasen führen im Schwerefeld zu Auftriebskräften
+      und damit zur Eigenzirkulation. Mechanische Hindernisse, enge Kapillarstrukturen, eine
+      Erhöhung der Zähigkeit oder Schwerelosigkeit unterbinden diese substratgebundene Verwirbelung.
+      Dadurch verbleibt vorrangig die reine Wärmeleitung im Medium.
+    example: >-
+      Aerogel-Dämmstoff, Vakuumisolationspaneel, Kapillardämmschicht, Mehrscheiben-Isolierglas
+      mit Argonfüllung, zellulares Metallschaumelement, Halbleiterkristallzüchtung unter Mikrogravitation
+    conditions: ''
+    limits: >-
+      Bei extremen Temperaturdifferenzen steigt der thermische Druck so stark an, dass selbst
+      in engsten Hohlräumen wieder Mikrozirkulationen einsetzen. Zudem verliert die Unterdrückung
+      ihre schützende Isolationswirkung, sobald Wärmestrahlung oder Festkörperleitung als
+      dominierende Transportwege hervortreten.
+    sideEffects: >-
+      Fehlende Durchmischung erzeugt starke punktuelle Überhitzungen oder Konzentrationsgefälle
+      im Material. Zudem erfordern feste Barrieren oder Hochviskositätzusätze mehr Bauraum
+      und erhöhen das Gesamtgewicht.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Convection Suppression
+    description: >-
+      Density differences in liquids or gases cause buoyancy forces under gravity, leading
+      to self-circulation. Mechanical barriers, narrow capillary structures, increased viscosity,
+      or microgravity prevent this fluid-bound fluid movement. Consequently, heat transport
+      relies almost entirely on pure thermal conduction.
+    example: >-
+      Aerogel insulation, Vacuum insulation panel, Capillary insulation layer, Double-pane
+      insulated glass with argon filling, Cellular metal foam element, Semiconductor crystal
+      growth in microgravity
+    conditions: ''
+    limits: >-
+      Under extreme temperature gradients, thermal pressure increases to a point where micro-circulation
+      restarts even within narrow cavities. Furthermore, suppression loses its insulating
+      effect once thermal radiation or solid-state conduction becomes the dominant transport
+      mechanism.
+    sideEffects: >-
+      The absence of fluid mixing creates severe localized overheating or concentration gradients
+      within the material. Additionally, solid barriers or high-viscosity additives require
+      more space and increase overall weight.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

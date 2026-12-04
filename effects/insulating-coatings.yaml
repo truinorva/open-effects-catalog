@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: insulating-coatings
+kind: effect
+home: keep-temp|solid
+functions:
+  - deform|solid
+  - keep-temp|particles
+  - keep-temp|solid
+parameters:
+  - decrease|heat-conduction
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/W%C3%A4rmed%C3%A4mmschicht
+  - https://en.wikipedia.org/wiki/Thermal_barrier_coating
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Isolierende Beschichtungen
+    description: >-
+      Materialschichten mit geringer Wärmeleitfähigkeit verringern den Wärmestrom zwischen
+      heißen Medien und tragenden Bauteilen. Keramische Stoffe erzeugen dabei einen steilen
+      Temperaturabfall über Bruchteile eines Millimeters Schichtdicke. Dadurch bleibt das
+      unterliegende Metall unterhalb seiner kritischen Erweichungstemperatur.
+    example: >-
+      Gasturbinenschaufel, Brennkammersegment, Hitzeschild, Abgaskrümmer, Turbocharger-Gehäuse,
+      Raketendüse
+    conditions: ''
+    limits: >-
+      Oberhalb von 1200 °C treten Phasenumwandlungen im Zirkonoxid auf, die Risse erzeugen.
+      Stark schwankende Temperaturen führen wegen unterschiedlicher Ausdehnungskoeffizienten
+      zum Abplatzen der Beschichtung.
+    sideEffects: >-
+      Sprödes Materialverhalten erschwert die Montage und macht Bauteile anfällig für mechanische
+      Beschädigungen. Zudem bildet sich an der Grenzfläche ein Oxidationssaum, der die Verbindung
+      schwächt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Insulating Coatings
+    description: >-
+      Material layers with low thermal conductivity reduce heat flow between hot media and
+      structural components. Ceramic substances generate a steep temperature drop across fractions
+      of a millimeter of coating thickness. This keeps the underlying metal below its critical
+      softening temperature.
+    example: >-
+      Gas turbine blade, combustion chamber segment, heat shield, exhaust manifold, turbocharger
+      housing, rocket nozzle
+    conditions: ''
+    limits: >-
+      Above 1200 °C, phase transformations occur in zirconia, creating cracks. Strongly fluctuating
+      temperatures cause the coating to spall off due to differing expansion coefficients.
+    sideEffects: >-
+      Brittle material behavior complicates assembly and leaves components vulnerable to mechanical
+      damage. Additionally, an oxidation layer forms at the interface, weakening the bond.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrohydrodynamic-atomization
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - separate|solid
+parameters:
+  - change|state
+  - increase|surface-area
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Elektrostatik
+  - 'Wikipedia: Elektrohydrodynamische Zerstäubung'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrohydrodynamische Zerstäubung
+    description: >-
+      Hochspannung an einer feinen Düse lädt die austretende Flüssigkeit auf und zieht ihre
+      Oberfläche zu einem spitzen Kegel aus. Aus der Kegelspitze löst sich ein dünner Strahl,
+      der in sehr feine, nahezu gleich große, geladene Tröpfchen zerfällt. Ihre große Oberfläche
+      lässt das Lösemittel rasch verdunsten. Zurück bleiben feste Partikel oder, bei zähen
+      Polymerlösungen, feine Fasern.
+    example: >-
+      Elektrospray-Ionisation in der Massenspektrometrie, Elektrospinnen von Nanofasern für
+      Filtermedien, Sprühbeschichtung mit sehr dünnen Schichten, Kolloid-Triebwerke für Kleinsatelliten,
+      Herstellung von Wirkstoff-Mikropartikeln
+    conditions: >-
+      Nötig sind Hochspannung im Kilovoltbereich, eine kleine, gleichmäßige Fördermenge und
+      eine Flüssigkeit mit passender Leitfähigkeit und Oberflächenspannung.
+    limits: >-
+      Eine einzelne Düse fördert nur winzige Mengen, für größere Durchsätze braucht man viele
+      Düsen parallel. Nahezu nichtleitende Flüssigkeiten oder solche mit hoher Oberflächenspannung
+      wie reines Wasser lassen sich schwer stabil zerstäuben.
+    sideEffects: >-
+      An der Düse können Koronaentladungen auftreten, die Ozon bilden und den Sprühvorgang
+      stören. Brennbare Lösemitteldämpfe in der Nähe der Hochspannung sind eine Zündgefahr.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Electrohydrodynamic Atomization
+    description: >-
+      A high voltage at a fine nozzle charges the emerging liquid and pulls its surface into
+      a sharp cone. A thin jet leaves the cone tip and breaks up into very fine, nearly equal-sized,
+      charged droplets. Their large surface area makes the solvent evaporate quickly. What
+      remains are solid particles or, with viscous polymer solutions, fine fibres.
+    example: >-
+      Electrospray ionisation in mass spectrometry, electrospinning of nanofibres for filter
+      media, spray coating of very thin layers, colloid thrusters for small satellites, production
+      of drug microparticles
+    conditions: >-
+      It needs a kilovolt-range voltage, a small steady flow rate and a liquid with suitable
+      conductivity and surface tension.
+    limits: >-
+      A single nozzle delivers only tiny amounts, so larger throughputs need many nozzles
+      in parallel. Almost non-conducting liquids, or those with high surface tension such
+      as pure water, are hard to spray stably.
+    sideEffects: >-
+      Corona discharges can occur at the nozzle, forming ozone and disturbing the spray. Flammable
+      solvent vapours near the high voltage pose an ignition risk.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

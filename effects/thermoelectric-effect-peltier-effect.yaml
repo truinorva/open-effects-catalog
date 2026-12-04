@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermoelectric-effect-peltier-effect
+kind: effect
+home: heat|solid
+functions:
+  - cool|liquid
+  - cool|solid
+  - heat|liquid
+  - heat|solid
+parameters:
+  - decrease|temperature
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Thermoelektrizit%C3%A4t
+  - https://en.wikipedia.org/wiki/Thermoelectric_effect
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Thermoelektrischer Effekt (Peltier-Effekt)
+    description: >-
+      Fließt ein elektrischer Strom durch zwei miteinander verbundene, unterschiedliche Leiterwerkstoffe,
+      entsteht an der Verbindungsstelle je nach Stromrichtung Wärme oder Kälte. Ursache ist
+      die Verschiebung des Energieniveaus der Ladungsträger beim Übertritt von einem Material
+      in das andere. Dieser thermoelektrische Prozess ermöglicht eine direkte Temperaturänderung
+      ohne bewegliche Teile.
+    example: >-
+      Peltier-Kühler, Halbleiter-Kühlelement, CCD-Sensor-Kühlung, Miniatur-Klimaschrank, Laser-Temperierung,
+      thermoelektrischer Weinkühler
+    conditions: ''
+    limits: >-
+      Der Wirkungsgrad sinkt bei großen Temperaturdifferenzen zwischen Warm- und Kaltseite
+      drastisch ab. Zudem begrenzen die thermische Leitfähigkeit der Materialien und der elektrische
+      Eigenwiderstand die minimale erreichbare Temperatur.
+    sideEffects: >-
+      Die entstehende Abwärme auf der heißen Seite muss kontinuierlich abgeführt werden, um
+      eine Überhitzung und den Rückfluss der Wärme zur kalten Seite zu verhindern. Dies erfordert
+      oft zusätzliche Kühlkörper oder Lüfter.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Thermoelectric Effect (Peltier Effect)
+    description: >-
+      When an electric current flows through a junction of two different conductive materials,
+      heat is either absorbed or released depending on the direction of the current. This
+      occurs because the energy level of the charge carriers shifts when crossing from one
+      material into the other. This thermoelectric process allows for direct temperature control
+      without any moving parts.
+    example: >-
+      Peltier cooler, thermoelectric cooling module, CCD sensor cooling, miniature incubator,
+      laser diode temperature stabilizer, thermoelectric wine cooler
+    conditions: ''
+    limits: >-
+      The efficiency drops drastically when there is a large temperature difference between
+      the hot and cold sides. Additionally, the thermal conductivity of the materials and
+      their internal electrical resistance limit the minimum achievable temperature.
+    sideEffects: >-
+      The waste heat generated on the hot side must be continuously dissipated to prevent
+      overheating and the backflow of heat to the cold side. This often necessitates additional
+      heatsinks or fans.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

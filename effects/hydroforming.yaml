@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: hydroforming
+kind: effect
+home: deform|solid
+functions:
+  - compress|liquid
+  - deform|particles
+  - deform|solid
+parameters:
+  - change|shape
+  - increase|strength
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Innenhochdruckumformen
+  - https://en.wikipedia.org/wiki/Hydroforming
+  - https://doi.org/10.1016/j.jmatprotec.2004.04.032
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Innenhochdruckumformung
+    description: >-
+      Ein flüssiges Wirkmedium erzeugt im Inneren eines geschlossenen Metallkörpers hohen
+      Druck, der die Außenwände an die Geometrie eines umgebenden Werkzeugs presst. Axial
+      nachrückende Stempel unterstützen die Verformung, indem sie Werkstoff von den Enden
+      her nachschieben. Dadurch entstehen komplexe Hohlkörperstrukturen aus Rohren oder verschweißten
+      Blechen ohne zusätzliche Fügenähte.
+    example: >-
+      Kupfer-T-Stück, Fahrradrahmenrohr, PKW-Fahrwerkslenker, Motorrad-Auspuffkrümmer, Längsträger
+      für Automobilkarosserien
+    conditions: ''
+    limits: >-
+      Der maximal erreichbare Innendruck begrenzt die Ausformung scharfer Radien. Werkstoffe
+      mit geringer Bruchdehnung neigen bei zu starker Vergrößerung des Durchmessers zum Riß.
+    sideEffects: >-
+      Lange Prozesszeiten verringern den Ausstoß im Vergleich zum mechanischen Stanzen. Werkzeuge
+      und Hydraulikpressen verursachen hohe Anschaffungskosten.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Hydroforming
+    description: >-
+      A liquid working medium generates high pressure inside a closed metal body, pressing
+      its outer walls against the geometry of a surrounding die. Axially advancing punches
+      support the deformation by feeding material from the ends. This creates complex hollow
+      structures from tubes or welded sheets without additional joining seams.
+    example: >-
+      Copper T-fitting, bicycle frame tube, automotive suspension control arm, motorcycle
+      exhaust manifold, side rail for vehicle chassises
+    conditions: ''
+    limits: >-
+      The maximum attainable internal pressure limits the shaping of sharp radii. Materials
+      with low elongation at break tend to crack if the diameter expansion is too large.
+    sideEffects: >-
+      Long cycle times reduce output compared to mechanical stamping. Tooling and hydraulic
+      presses require high initial capital investments.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

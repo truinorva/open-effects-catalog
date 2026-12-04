@@ -1,63 +1,79 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: froth-flotation
-kind: application
-home: separate|particles
+kind: effect
+home: separate|liquid
 functions:
-  - separate|particles
   - concentrate|particles
+  - concentrate|solid
   - remove|liquid
+  - separate|liquid
+  - separate|particles
+  - separate|solid
 parameters:
+  - change|position
+  - decrease|concentration
   - increase|concentration
   - increase|purity
-uses:
-  - hydrophobicity
+  - increase|surface-area
+uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Flotation
   - https://en.wikipedia.org/wiki/Froth_flotation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Flotation (Schaumflotation)
+    name: Schaumflotation
     description: >-
-      Fein gemahlene Feststoffe werden in Wasser aufgeschlämmt und mit Sammlerchemikalien
-      behandelt, die nur bestimmte Partikel wasserabweisend machen. Eingeblasene Luftblasen
-      haften an diesen hydrophoben Partikeln und tragen sie in einen Schaum an der Oberfläche,
-      der abgeschöpft wird, während die benetzbaren Partikel in der Trübe bleiben.
+      Feststoffpartikel in einer Suspension werden anhand ihrer unterschiedlichen Benetzbarkeit
+      getrennt. Gasblasen lagern sich selektiv an hydrophobe Oberflächen an und transportieren
+      diese Teilchen durch den Auftrieb an die Flüssigkeitsoberfläche, wo sie als Schaum abgeschöpft
+      werden. Hydrophile Bestandteile verbleiben in der Trübe und sinken ab.
     example: >-
-      Erzaufbereitung (Kupfer, Blei, Zink), Kohleaufbereitung, Deinking beim Altpapierrecycling
-    conditions: >-
-      Die Partikel müssen fein genug sein, damit Blasen sie tragen können, und sich in ihrer
-      Benetzbarkeit unterscheiden oder gezielt unterscheiden lassen.
-    limits: Sehr feine und sehr grobe Partikel werden schlecht ausgebracht.
-    sideEffects: Die Flotationsreagenzien gelangen in Abwasser und Rückstände.
+      Erzaufbereitung, Kohleflotation, Altpapier-Deinking, Druckentspannungsflotation, Abwasserreinigung,
+      Mikroplastikabscheidung
+    conditions: ''
+    limits: >-
+      Sehr feine Partikel unter zwei Mikrometern oder sehr grobe Partikel über einem halben
+      Millimeter lassen sich nicht zuverlässig trennen. Zudem stören starke Turbulenzen und
+      hohe Viskositäten den Anlagerungsprozess der Gasblasen.
+    sideEffects: >-
+      Es entstehen große Mengen an kontaminiertem Schlamm und Abwasser, die aufwendig deponiert
+      oder nachbehandelt werden müssen. Zudem verbleiben chemische Hilfsstoffe wie Sammler
+      und Schäumer im Kreislauf.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Froth flotation
+    name: Froth Flotation
     description: >-
-      Finely ground solids are slurried in water and treated with collector chemicals that
-      make only certain particles water-repellent. Air bubbles blown in attach to these hydrophobic
-      particles and carry them into a froth on the surface, which is skimmed off, while the
-      wettable particles stay in the slurry.
+      Solid particles in a suspension are separated based on their differing wettability.
+      Gas bubbles selectively attach to hydrophobic surfaces and transport these particles
+      to the liquid surface via buoyancy, where they are skimmed off as froth. Hydrophilic
+      components remain in the slurry and settle.
     example: >-
-      Ore processing (copper, lead, zinc), coal preparation, de-inking in paper recycling
-    conditions: >-
-      Particles must be fine enough for bubbles to carry them and must differ in wettability
-      or be made to differ.
-    limits: Very fine and very coarse particles are recovered poorly.
-    sideEffects: The flotation reagents end up in wastewater and tailings.
+      Mineral processing, coal flotation, waste paper deinking, dissolved air flotation, wastewater
+      treatment, microplastics removal
+    conditions: ''
+    limits: >-
+      Very fine particles below two micrometers or very coarse particles above half a millimeter
+      cannot be reliably separated. Additionally, strong turbulence and high viscosities disrupt
+      the bubble attachment process.
+    sideEffects: >-
+      Large quantities of contaminated sludge and wastewater are generated, requiring costly
+      disposal or post-treatment. Furthermore, chemical additives such as collectors and frothers
+      remain in the water cycle.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

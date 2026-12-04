@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: x-ray-diffraction
+kind: effect
+home: measure|particles
+functions:
+  - measure|particles
+parameters:
+  - measure|size
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/R%C3%B6ntgenbeugung
+  - https://en.wikipedia.org/wiki/X-ray_diffraction
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Roentgenbeugung
+    description: >-
+      Elektromagnetische Strahlung im Röntgenbereich erfährt beim Durchqueren geordneter Materie
+      eine Streuung an den Elektronen der Atome. Aufgrund der Übereinstimmung von Strahlungswellenlänge
+      und Gitterabständen überlagern sich die reflektierten Teilwellen je nach Winkel konstruktiv
+      oder destruktiv. Aus den entstehenden Interferenzpattern lassen sich die räumlichen
+      Anordnungen der Atome sowie deren Abstände exakt berechnen.
+    example: >-
+      Röntgendiffraktometer, Einkristalldiffraktometer, Pulverdiffraktometer, Röntgenanalysator
+      für röntgenographische Spannungsermittlung, Texturmessplatz, Dünnschichtdiffraktometer,
+      SAXS-Messgerät
+    conditions: ''
+    limits: >-
+      Amorphe oder stark fehlgeordnete Festkörper erzeugen keine scharfen Beugungsreflexe,
+      was eine Auswertung erschwert oder unmöglich macht. Zudem sind ausreichend große und
+      intakte Einkristalle für viele Substanzen schwer synthetisierbar.
+    sideEffects: >-
+      Die hochenergetische Strahlung kann organische oder biologische Proben während der Messung
+      strukturell schädigen. Der Betrieb erfordert aufwendige Abschirmungen zum Schutz vor
+      ionisierender Strahlung.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: X-ray Diffraction
+    description: >-
+      X-ray radiation passing through ordered matter is scattered by the electrons of the
+      constituent atoms. Because the wavelength of the radiation matches the interatomic spacings,
+      the scattered waves interfere constructively or destructively depending on the angle.
+      The resulting interference patterns allow the precise calculation of atomic positions
+      and lattice dimensions.
+    example: >-
+      X-ray diffractometer, single-crystal diffractometer, powder diffractometer, residual
+      stress X-ray analyzer, texture diffractometer, thin-film diffractometer, SAXS instrument
+    conditions: ''
+    limits: >-
+      Amorphous or highly disordered solids do not produce sharp diffraction spots, preventing
+      detailed structural analysis. Furthermore, suitable high-quality single crystals can
+      be extremely difficult to synthesize for certain materials.
+    sideEffects: >-
+      High-energy radiation can induce structural damage in organic or biological samples
+      during exposure. Operating the equipment requires extensive shielding to protect against
+      ionizing radiation.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

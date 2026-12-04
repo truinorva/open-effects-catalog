@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrochemical-gas-sensing
+kind: effect
+home: measure|gas
+functions:
+  - detect|gas
+  - measure|gas
+parameters:
+  - measure|concentration
+  - measure|conductivity
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: ''
+sources:
+  - Elektrochemischer Sensor
+  - Brennstoffzelle
+  - 'Wikipedia: Electrochemical sensor'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrochemische Gassensorik
+    description: >-
+      Ein elektrochemischer Gassensor ist eine kleine Zelle aus Elektroden und Elektrolyt.
+      Das Gas gelangt durch eine poröse Membran zur Messelektrode und wird dort oxidiert oder
+      reduziert. Der dabei fließende Strom steigt mit der Gaskonzentration; bei Bauarten wie
+      der Lambdasonde dient die Zellspannung als Signal. Elektrodenmaterial, Elektrolyt und
+      angelegte Spannung bestimmen, auf welches Gas die Zelle anspricht.
+    example: >-
+      Kohlenmonoxidwarner in Wohnungen, tragbare Mehrgaswarngeräte im Bergbau und in Kläranlagen,
+      Sauerstoffmessung in Narkose- und Beatmungsgeräten, Lambdasonde im Abgasstrang, Atemalkoholtester
+    conditions: >-
+      Das Gas muss ungehindert zur Elektrode gelangen, und der Elektrolyt muss leitfähig bleiben,
+      was bei Festelektrolyten hohe Temperatur erfordert.
+    limits: >-
+      Andere Gase können Querempfindlichkeiten verursachen und falsche Werte liefern. Elektrolyt
+      und Elektroden altern, sodass die Sensoren nur wenige Jahre halten und regelmäßig kalibriert
+      werden müssen.
+    sideEffects: >-
+      Die Zelle setzt das Messgas um und verbraucht es dabei; in sehr kleinen abgeschlossenen
+      Volumen kann das den Messwert senken. Austretender Elektrolyt, oft eine Säure, kann
+      umliegende Bauteile angreifen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Electrochemical Gas Sensing
+    description: >-
+      An electrochemical gas sensor is a small cell made of electrodes and an electrolyte.
+      The gas passes through a porous membrane to the sensing electrode, where it is oxidised
+      or reduced. The resulting current rises with the gas concentration; in designs such
+      as the lambda probe, the cell voltage serves as the signal. Electrode material, electrolyte
+      and applied voltage determine which gas the cell responds to.
+    example: >-
+      Carbon monoxide alarms in homes, portable multi-gas detectors in mining and sewage plants,
+      oxygen monitoring in anaesthesia machines and ventilators, lambda probe in the exhaust
+      system, breath alcohol testers
+    conditions: >-
+      The gas must reach the electrode freely, and the electrolyte must stay conductive, which
+      for solid electrolytes requires a high temperature.
+    limits: >-
+      Other gases can cause cross-sensitivity and give false readings. Electrolyte and electrodes
+      age, so the sensors last only a few years and need regular calibration.
+    sideEffects: >-
+      The cell converts the target gas and thus consumes it; in very small closed volumes
+      this can lower the reading. Leaking electrolyte, often an acid, can attack nearby components.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

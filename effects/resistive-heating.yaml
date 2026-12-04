@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: resistive-heating
+kind: effect
+home: heat|particles
+functions:
+  - heat|particles
+  - heat|solid
+parameters:
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Heizwiderstand
+  - https://en.wikipedia.org/wiki/Joule_heating
+  - https://doi.org/10.1109/84.825789
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Widerstandserwärmung
+    description: >-
+      Ein elektrischer Strom erzeugt beim Durchfließen eines Leiters Wärme durch Stoßprozesse
+      der Ladungsträger mit dem Kristallgitter. Die dabei freigesetzte Wärmeleistung entspricht
+      dem Produkt aus dem Quadrat der Stromstärke und dem elektrischen Widerstand des Materials.
+      Im Gegensatz zum Peltier-Effekt tritt diese thermische Energiewandlung im gesamten durchströmten
+      Volumenelement auf.
+    example: >-
+      Elektrische Durchlauferhitzer, Lötkolben, Tauchsieder, Elektro-Schmelzofen, Schmelzsicherung,
+      Heizlüfter, Scheibenheizung, Widerstandsschweißen
+    conditions: ''
+    limits: >-
+      Der Stromfluss muss unterhalb des Schmelzpunkts des Leiters sowie unterhalb der thermischen
+      Zersetzungsgrenze angrenzender Isolierstoffe bleiben. Bei Supraleitern tritt der Effekt
+      nicht auf, da deren elektrischer Widerstand null ist.
+    sideEffects: >-
+      Unerwünschter Energieverlust in Übertragungsleitungen und Transformatoren sowie Entstehung
+      von elektrischem Rauschen (Johnson-Nyquist-Rauschen). Überhitzung kann zu Materialoxidation,
+      Drahtbruch oder Brandschäden führen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Resistive Heating
+    description: >-
+      An electric current passing through a conductor generates heat via collisions between
+      charge carriers and the crystal lattice. The released thermal power equals the product
+      of the squared current and the electrical resistance of the material. Unlike the Peltier
+      effect, this thermal energy conversion occurs throughout the entire volume carrying
+      the current.
+    example: >-
+      Electric instant water heater, Soldering iron, Immersion heater, Resistance furnace,
+      Electric fuse, Fan heater, Heated windshield, Resistance welding
+    conditions: ''
+    limits: >-
+      The current flow must remain below the melting point of the conductor and below the
+      thermal degradation threshold of adjacent insulating materials. The effect does not
+      occur in superconductors due to their zero electrical resistance.
+    sideEffects: >-
+      Unwanted energy losses in transmission lines and transformers, alongside the generation
+      of thermal Johnson-Nyquist noise. Overheating causes material oxidation, wire breakage,
+      or fire hazards.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

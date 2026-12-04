@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: interlocking-joint
+kind: effect
+home: hold|solid
+functions:
+  - hold|solid
+  - join|solid
+parameters:
+  - change|position
+  - change|shape
+uses: []
+domain:
+  id: Geometrie
+  de: Geometrie
+  en: Geometry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Verbindungstechnik
+  - https://en.wikipedia.org/wiki/Interlocking_interval_topology
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Formschlussverbindung
+    description: >-
+      Zwei oder mehr Bauteile blockieren sich durch ihre geometrische Gestaltung gegenseitig
+      in mindestens einer Bewegungsrichtung. Die Kraftübertragung erfolgt dabei senkrecht
+      zu den sich berührenden Oberflächen als Normalkraft. Ein Lösen der Verbindung ist ohne
+      Zerstörung nur entgegen der Sperrrichtung oder durch das Entfernen eines zusätzlichen
+      Sicherungselements möglich.
+    example: >-
+      Nut-Feder-Verbindung, Passfeder, Reißverschluss, Klettverschluss, Schwalbenschwanzverbindung,
+      Zahnkupplung, Zahnrad, Durchsetzfügen
+    conditions: ''
+    limits: >-
+      Bei sehr hohen mechanischen Belastungen oder geringen Materialstärken kommt es zu plastischen
+      Verformungen an den Kontaktflächen oder zum Abscheren der blockierenden Elemente. Zudem
+      erfordert die Geometrie fertigungsbedingt stets ein minimales Spiel, wodurch spielfreie
+      Positionierungen erschwert werden.
+    sideEffects: >-
+      Wechselnde Belastungen führen an den Kontaktstellen zu Verschleiß, Oberflächenzerrüttung
+      und Materialermüdung durch lokale Spannungskonzentrationen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Interlocking Joint
+    description: >-
+      Two or more components block each other's movement in at least one direction due to
+      their geometric shape. Force transmission occurs perpendicular to the contacting surfaces
+      as a normal force. Disassembly without destruction is only possible opposite to the
+      blocking direction or by removing an additional securing element.
+    example: >-
+      Tongue and groove, parallel key, zipper, hook-and-loop fastener, dovetail joint, dental
+      clutch, gear wheel, clinching
+    conditions: ''
+    limits: >-
+      Under very high mechanical loads or with thin material thicknesses, plastic deformation
+      occurs at the contact surfaces, or the blocking elements shear off. Additionally, the
+      geometry always requires a minimal clearance due to manufacturing tolerances, which
+      complicates backlash-free positioning.
+    sideEffects: >-
+      Alternating loads cause wear, surface degradation, and material fatigue at the contact
+      points due to localized stress concentrations.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

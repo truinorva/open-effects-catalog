@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: cryopumping
+kind: effect
+home: hold|gas
+functions:
+  - change-phase|gas
+  - hold|gas
+  - remove|gas
+parameters:
+  - change|state
+  - decrease|pressure
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Vakuumpumpe
+  - https://en.wikipedia.org/wiki/Cryopump
+  - https://doi.org/10.1116/1.1318045
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Kryopumpen
+    description: >-
+      Gasförmige Stoffe lagern sich an sehr stark gekühlten Flächen an und wechseln durch
+      Entzug von thermischer Energie in den festen oder flüssigen Zustand. Dieser Phasenübergang
+      verringert den Teilchendruck im umschlossenen Raum und erzeugt ein Vakuum. Leichtflüchtige
+      Gase werden durch ergänzende Adsorptionsmittel auf den Kälteflächen gebunden.
+    example: Kryopumpe, Kühlfalle, Sorptionspumpe
+    conditions: ''
+    limits: >-
+      Extrem leichte Gase wie Helium oder Wasserstoff verbleiben ohne Adsorber selbst bei
+      tiefsten Temperaturen teilweise in der Gasphase. Bei Erreichen der maximalen Schichtdicke
+      gefrorener Gase bricht die Saugleistung ein.
+    sideEffects: >-
+      Das Auftauen der gesammelten Substanzen bei der Regeneration setzt schlagartig große
+      Gasmengen frei, was zu Überdruck führen kann. Der kontinuierliche Kühlbedarf erfordert
+      erhebliche Energie für die Kältemaschinen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Cryopumping
+    description: >-
+      Gaseous substances deposit onto heavily cooled surfaces and transition into a solid
+      or liquid state through the removal of thermal energy. This phase change reduces the
+      particle pressure inside the enclosed volume and creates a vacuum. Highly volatile gases
+      are bound to the cold surfaces using additional adsorbents.
+    example: Cryopump, Cold trap, Sorption pump
+    conditions: ''
+    limits: >-
+      Extremely light gases such as helium or hydrogen partially remain in the gas phase without
+      adsorbents even at the lowest temperatures. The pumping speed drops to zero once the
+      maximum layer thickness of frozen gases is reached.
+    sideEffects: >-
+      Thawing the collected substances during regeneration rapidly releases large volumes
+      of gas, which can cause overpressure. The continuous cooling requirement demands substantial
+      energy for the refrigeration units.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

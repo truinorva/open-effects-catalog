@@ -1,25 +1,29 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: filtration
-kind: application
+kind: effect
 home: separate|liquid
 functions:
-  - separate|liquid
-  - separate|gas
+  - concentrate|solid
   - remove|liquid
-  - remove|gas
+  - remove|particles
+  - separate|liquid
+  - separate|particles
 parameters:
+  - change|position
+  - decrease|homogeneity
+  - decrease|quantity
   - increase|purity
-uses:
-  - mechanical-sieving
+uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Filtration_(Trennverfahren)
+  - https://de.wikipedia.org/wiki/Filtrierung
   - https://en.wikipedia.org/wiki/Filtration
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -28,42 +32,45 @@ text:
   de:
     name: Filtration
     description: >-
-      Ein Fluid strömt durch ein poröses Filtermittel wie Gewebe, Vlies, Papier, eine Membran
-      oder eine Schüttschicht, das die darin enthaltenen Feststoffteilchen zurückhält. Größere
-      Teilchen werden an der Oberfläche wie in einem Sieb abgefangen und bilden dort einen
-      Filterkuchen, kleinere bleiben in der Tiefe des Filtermittels durch Trägheit, Sperreffekt,
-      Diffusion oder Anhaften hängen.
+      Ein poröses Medium hält feste Partikel aus einer strömenden Suspension zurück, während
+      die fluide Phase die Poren passiert. Die Trennung beruht auf dem Zurückhalten von Teilchen,
+      die größer als die Kanäle des Filters sind oder in diesen hängen bleiben. Das abgetrennte
+      Fluid tritt als Filtrat aus.
     example: >-
-      Kaffeefilter, Luftfilter in Lüftungsanlagen und Motoren, Sandfilter in der Wasseraufbereitung,
-      Filterpressen, Staubsaugerbeutel
-    conditions: >-
-      Druckunterschied über dem Filtermittel; Teilchen, die größer als die Poren sind oder
-      sich in ihnen abfangen lassen.
+      Büchner-Trichter, Sandfilter, Ölfilter, Biofilter, Dialysator, Schwebstofffilter, Kammerfilterpresse,
+      Drehfilter
+    conditions: ''
     limits: >-
-      Mit wachsender Beladung steigt der Druckverlust, so dass das Filter gereinigt oder gewechselt
-      werden muss.
-    sideEffects: ''
+      Sehr feine Partikel passieren das Medium ungehindert, wenn die Porenweite zu groß gewählt
+      ist. Zähflüssige Medien verlangsamen den Durchfluss extrem oder blockieren den Prozess
+      vollständig.
+    sideEffects: >-
+      Abgelagerte Feststoffe verstopfen die Poren und bilden einen Filterkuchen, was den Strömungswiderstand
+      erhöht und den Durchfluss mindert. Der notwendige Druckaufbau führt zu erhöhtem Energiebedarf
+      und mechanischem Verschleiß der Anlage.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Filtration
     description: >-
-      A fluid flows through a porous filter medium such as fabric, nonwoven, paper, a membrane
-      or a packed bed, which retains the solid particles it contains. Larger particles are
-      caught at the surface as in a sieve and build up a filter cake there; smaller ones are
-      trapped deep within the medium by inertia, interception, diffusion or adhesion.
+      A porous medium retains solid particles from a flowing suspension while the fluid phase
+      passes through the pores. The separation relies on trapping particles that are larger
+      than the filter channels or become lodged within them. The separated fluid emerges as
+      filtrate.
     example: >-
-      Coffee filter, air filters in ventilation systems and engines, sand filters in water
-      treatment, filter presses, vacuum cleaner bags
-    conditions: >-
-      Pressure difference across the filter medium; particles larger than the pores or capable
-      of being trapped within them.
+      Buchner funnel, sand filter, oil filter, biofilter, dialyzer, HEPA filter, chamber filter
+      press, rotary drum filter
+    conditions: ''
     limits: >-
-      As loading increases, pressure drop rises, so the filter must be cleaned or replaced.
-    sideEffects: ''
+      Very fine particles pass through the medium unobstructed if the pore size is too large.
+      Highly viscous fluids extremely slow down the flow or block the process entirely.
+    sideEffects: >-
+      Deposited solids clog the pores and form a filter cake, which increases flow resistance
+      and reduces throughput. The required pressure buildup leads to increased energy consumption
+      and mechanical wear on the equipment.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

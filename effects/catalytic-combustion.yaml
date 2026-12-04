@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: catalytic-combustion
+kind: effect
+home: heat|gas
+functions:
+  - detect|gas
+  - heat|gas
+parameters:
+  - increase|temperature
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Catalytic_combustion
+  - https://doi.org/10.1016/j.apcatb.2010.05.027
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Katalytische Verbrennung
+    description: >-
+      Ein Katalysator senkt die Aktivierungsenergie für die Oxidation von Brennstoffen. Dadurch
+      läuft die exotherme Reaktion bereits bei deutlich niedrigeren Temperaturen ab als bei
+      einer freien Flamme. Die verringerte Verbrennungstemperatur unterbindet die thermische
+      Entstehung von Stickoxiden.
+    example: >-
+      Katalytofen, Katalytische Nachverbrennung, Abgaskatalysator, Flammenloser Rekuperatorbrenner,
+      Wasserstoff-Katalysatorheizung
+    conditions: ''
+    limits: >-
+      Aktivierungssperren bei zu geringer Anspringtemperatur blockieren die Reaktion. Überhitzung
+      zerstört die Porenstruktur des Katalysatorträgers oder führt zum Sintern des Edelmetalls.
+      Kontaktgifte wie Schwefel, Blei oder Silizium desaktivieren die aktive Oberfläche dauerhaft.
+    sideEffects: >-
+      Durch unvollständigen Umsatz bei schwankenden Betriebsbedingungen können Kohlenmonoxid
+      oder unverbrannte Kohlenwasserstoffe entweichen. Die Alterung des Katalysatormaterials
+      verlangt regelmäßige Überwachung und Austausch.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Catalytic Combustion
+    description: >-
+      A catalyst lowers the activation energy for fuel oxidation. As a result, the exothermic
+      reaction takes place at significantly lower temperatures than in a free flame. The reduced
+      combustion temperature prevents the thermal formation of nitrogen oxides.
+    example: >-
+      Catalytic heater, Catalytic oxidizer, Catalytic converter, Flameless recuperative burner,
+      Hydrogen catalytic heater
+    conditions: ''
+    limits: >-
+      Activation barriers at excessively low light-off temperatures block the reaction. Overheating
+      destroys the pore structure of the catalyst support or leads to sintering of the noble
+      metal. Contact poisons such as sulfur, lead, or silicon permanently deactivate the active
+      surface.
+    sideEffects: >-
+      Incomplete conversion under fluctuating operating conditions can lead to the escape
+      of carbon monoxide or unburned hydrocarbons. Degradation of the catalyst material requires
+      regular monitoring and replacement.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

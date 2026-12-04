@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ultrasonic-vibration
+kind: effect
+home: vibrate|particles
+functions:
+  - disassemble|particles
+  - mix|particles
+  - vibrate|particles
+parameters:
+  - decrease|size
+  - increase|vibration
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Ultraschallreinigungsger%C3%A4t
+  - https://doi.org/10.1016/j.ijmachtools.2020.103594
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Ultraschallschwingung
+    description: >-
+      Mechanische Schwingungen mit Frequenzen oberhalb der menschlichen Hörgrenze breiten
+      sich durch elastische Medien aus. Die Wechseldruckwellen erzeugen in Flüssigkeiten Kavitationsblasen,
+      deren Implosion hohe lokale Kräfte freisetzt, oder vermindern an Festkörpergrenzflächen
+      die Haft- und Reibkräfte.
+    example: >-
+      Ultraschallreinigungsgerät, Ultraschallschweißgerät, Ultraschallvernebler, Ultraschall-Zellaufschlosser,
+      Ultraschallbohrer, Sonotroden-Entgratungssystem, Ultraschall-Dispergiereinheit
+    conditions: ''
+    limits: >-
+      Gelöste Gase in Flüssigkeiten dämpfen die Schwingungen und verhindern eine starke Kavitation.
+      Zu hohe Viskositäten des Mediums oder extrem dicke Bauteilwandungen absorbieren die
+      mechanische Energie vollständig.
+    sideEffects: >-
+      Kavitation führt zur Erosion an Werkstückoberflächen sowie Wandlerkomponenten. Die Absorption
+      der Schwingungsenergie erwärmt das Medium und den Koppelkörper.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Ultrasonic Vibration
+    description: >-
+      Mechanical vibrations at frequencies above the limit of human hearing propagate through
+      elastic media. The alternating pressure waves generate cavitation bubbles in liquids,
+      whose implosion releases high local forces, or reduce adhesive and frictional forces
+      at solid interfaces.
+    example: >-
+      Ultrasonic cleaning tank, Ultrasonic welding machine, Ultrasonic nebulizer, Ultrasonic
+      cell disruptor, Ultrasonic drill, Sonotrode deburring system, Ultrasonic dispersing
+      unit
+    conditions: ''
+    limits: >-
+      Dissolved gases in liquids dampen the vibrations and prevent strong cavitation. Excessively
+      high medium viscosities or extremely thick component walls absorb the mechanical energy
+      completely.
+    sideEffects: >-
+      Cavitation leads to erosion on workpiece surfaces and transducer components. Absorption
+      of the vibrational energy heats the medium and the coupling body.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

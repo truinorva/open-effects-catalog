@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: vapor-deposition
+kind: effect
+home: produce|solid
+functions:
+  - preserve|solid
+  - produce|solid
+  - stabilise|solid
+parameters:
+  - increase|hardness
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Vacuum_deposition
+  - https://doi.org/10.1021/ar300203n
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Gasphasenabscheidung
+    description: >-
+      Gasförmiges Material schlägt sich Atom für Atom oder Molekül für Molekül direkt als
+      Feststoff auf einer Substratoberfläche nieder. Der Übergang aus der Gasphase erfolgt
+      entweder durch physikalisches Kondensieren eines verdampften Quellmaterials oder durch
+      chemische Reaktion von Vorläufergasen. Ein abgesenkter Prozessdruck verhindert Kollisionen
+      mit Luftmolekülen und minimiert Verunreinigungen in der aufwachsenden Schicht.
+    example: >-
+      Anti-Reflex-Beschichtung, CVD-Diamantbeschichtung, Niederdruck-CVD, Plasmanitrieren,
+      Sputter-Deposition, Wafer-Metallisierung
+    conditions: ''
+    limits: >-
+      Ausreichend freie Weglängen der Teilchen erfordern ein starkes Vakuum, was die Abscheidung
+      im Vakuum auf geschlossene Prozesskammern beschränkt. Hohe Substrattemperaturen oder
+      aggressive Reaktionsgase schließen thermisch instabile Trägermaterialien wie einfache
+      Kunststoffe aus.
+    sideEffects: >-
+      Verbleibende Partikel oder ungleichmäßige Reaktivgasverteilungen führen zu Schichtdefekten
+      wie Pinholes und schwankenden Schichtdicken. Beim Abkühlen erzeugen unterschiedliche
+      Wärmeausdehnungskoeffizienten von Substrat und Beschichtung interne Spannungen, die
+      zum Abplatzen der Schicht führen können.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Vapor deposition
+    description: >-
+      Gaseous material deposits directly as a solid onto a substrate surface, atom by atom
+      or molecule by molecule. The transition from the gas phase occurs either through physical
+      condensation of a vaporized source material or via chemical reactions of precursor gases.
+      Reduced process pressure prevents collisions with air molecules and minimizes contamination
+      within the growing layer.
+    example: >-
+      Anti-reflective coating, CVD diamond coating, Low-pressure CVD, Plasma nitriding, Sputter
+      deposition, Wafer metallization
+    conditions: ''
+    limits: >-
+      Sufficient particle mean free paths demand a strong vacuum, restricting vacuum-based
+      deposition to enclosed process chambers. High substrate temperatures or aggressive reactive
+      gases rule out thermally unstable target materials such as basic polymers.
+    sideEffects: >-
+      Residual particles or non-uniform reactive gas distributions cause film defects like
+      pinholes and thickness variations. Upon cooling, mismatching thermal expansion coefficients
+      between substrate and coating generate internal stresses that can cause delamination.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: passivation
+kind: effect
+home: stabilise|solid
+functions:
+  - preserve|solid
+  - stabilise|solid
+parameters:
+  - increase|tightness
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Passivierung
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Passivierung
+    description: >-
+      Oxidationsprozesse erzeugen auf einer Metall- oder Halbleiteroberfläche eine dichte,
+      Reaktionsmedien blockierende Deckschicht. Diese Schicht unterbindet den Stofftransport
+      zwischen der Umwelt und dem darunterliegenden Substrat, wodurch weitere chemische Abtragungen
+      oder elektrochemische Reaktionen stoppen. Der Vorgang läuft entweder selbstständig ab
+      oder wird durch Säurebäder, chemische Umwandlung oder Aufdampfen künstlich eingeleitet.
+    example: >-
+      Eloxieren von Aluminium, Beizen von Edelstahl, Chromatierung von Zinkschichten, Dickschichtpassivierung,
+      Siliciumnitrid-Passivierung, Titanfluorid-Behandlung
+    conditions: ''
+    limits: >-
+      Halogenhaltige Medien wie Chloridlösungen durchbrechen die Schutzschicht lokal und lösen
+      Lochfraß aus. Hohe Temperaturen oder mechanische Beschädigungen ohne vorhandenes oxidierendes
+      Medium verhindern die Regeneration der Schicht.
+    sideEffects: >-
+      Künstliche Passivierungsbäder erzeugen giftige Abwässer oder erfordern energieintensive
+      Vakuumsysteme. Die gebildeten Schutzschichten verändern zudem die elektrische Leitfähigkeit
+      der Bauteiloberfläche.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Passivation
+    description: >-
+      Oxidation processes produce a dense protective layer on a metal or semiconductor surface
+      that blocks reactive media. This layer stops material transport between the environment
+      and the underlying substrate, causing further chemical degradation or electrochemical
+      reactions to cease. The process occurs either spontaneously or is induced artificially
+      via acid baths, chemical conversion, or vapor deposition.
+    example: >-
+      Anodizing of aluminum, Stainless steel pickling, Chromating of zinc coatings, Thick-film
+      passivation, Silicon nitride passivation, Titanium fluoride treatment
+    conditions: ''
+    limits: >-
+      Halogen-containing media such as chloride solutions locally break through the protective
+      layer, triggering pitting corrosion. High temperatures or mechanical damage in the absence
+      of an oxidizing medium prevent the layer from regenerating.
+    sideEffects: >-
+      Artificial passivation baths generate toxic wastewater or require energy-intensive vacuum
+      systems. The formed protective layers also alter the electrical conductivity of the
+      component surface.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

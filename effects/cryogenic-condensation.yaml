@@ -1,0 +1,85 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: cryogenic-condensation
+kind: effect
+home: change-phase|gas
+functions:
+  - change-phase|gas
+  - concentrate|gas
+  - destroy|gas
+  - join|gas
+  - keep-temp|solid
+  - preserve|gas
+  - produce|liquid
+  - remove|gas
+parameters:
+  - change|state
+  - decrease|concentration
+  - decrease|pressure
+  - decrease|quantity
+  - decrease|temperature
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Tiefkühltechnik
+  - 'Wikipedia: Kryokondensation'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Kryokondensation
+    description: >-
+      Ein Gasstrom wird an sehr kalten Flächen abgekühlt, meist mit flüssigem Stickstoff als
+      Kältemittel. Sinkt die Temperatur unter den Taupunkt eines Bestandteils, wird dieser
+      flüssig oder friert als Feststoff aus. So wechseln gezielt einzelne Komponenten wie
+      Lösemitteldämpfe oder Wasserdampf die Phase. Das Trägergas bleibt dabei gasförmig. Je
+      tiefer die Temperatur, desto weniger von den Dämpfen bleibt im Gas zurück.
+    example: >-
+      Lösemittelrückgewinnung aus Abluft, Abscheiden von Dämpfen beim Befüllen von Tanks,
+      Gastrocknung, Kühlfallen vor Vakuumpumpen, Kryopumpen in der Vakuumtechnik
+    conditions: >-
+      Die Kühlfläche muss deutlich kälter sein als der Taupunkt der abzuscheidenden Komponente
+      bei ihrem Partialdruck.
+    limits: >-
+      Gase mit sehr tiefem Siedepunkt wie Wasserstoff oder Helium bleiben gasförmig. Ausgefrorene
+      Schichten wachsen auf den Kühlflächen und verschlechtern den Wärmeübergang, sodass regelmäßig
+      abgetaut werden muss.
+    sideEffects: >-
+      Bei zu schneller Abkühlung bildet sich ein feiner Nebel, der mit dem Gas entweicht.
+      Verdampfender Stickstoff kann in geschlossenen Räumen den Sauerstoff verdrängen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Cryogenic Condensation
+    description: >-
+      A gas stream is cooled on very cold surfaces, usually with liquid nitrogen as the coolant.
+      When the temperature falls below the dew point of a component, that component turns
+      liquid or freezes out as a solid. In this way selected components such as solvent vapours
+      or water vapour change phase. The carrier gas stays gaseous. The lower the temperature,
+      the less of the vapours remains in the gas.
+    example: >-
+      Solvent recovery from exhaust air, capturing vapours when filling tanks, gas drying,
+      cold traps upstream of vacuum pumps, cryopumps in vacuum technology
+    conditions: >-
+      The cooling surface must be clearly colder than the dew point of the component to be
+      removed at its partial pressure.
+    limits: >-
+      Gases with a very low boiling point such as hydrogen or helium stay gaseous. Frozen
+      layers grow on the cooling surfaces and impair heat transfer, so the unit must be defrosted
+      regularly.
+    sideEffects: >-
+      If cooling is too fast, a fine mist forms and escapes with the gas. Evaporating nitrogen
+      can displace oxygen in enclosed rooms.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

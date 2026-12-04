@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: osmotic-pressure
+kind: effect
+home: compress|liquid
+functions:
+  - compress|liquid
+  - expand|liquid
+  - separate|liquid
+parameters:
+  - decrease|concentration
+  - decrease|volume
+  - increase|density
+  - increase|pressure
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Osmose
+  - https://en.wikipedia.org/wiki/Osmotic_pressure
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Osmotischer Druck
+    description: >-
+      Trennen zwei Bereiche mit unterschiedlicher Stoffkonzentration eine halbdurchlässige
+      Wand, wandert das reine Lösungsmittel zum Ort der höheren Konzentration. Dadurch baut
+      sich auf dieser Seite ein hydrostatischer Druck auf, der den weiteren Einstrom stoppt.
+      Dieser Gleichgewichtsdruck steigt mit der Menge der gelösten Teilchen und der Temperatur.
+    example: >-
+      Umkehrosmoseanlage, Osmosekraftwerk, Dialysegerät, Pfeffersche Zelle, plasmolytische
+      Holzkonservierung
+    conditions: ''
+    limits: >-
+      Die Trennwand muss extremen mechanischen Belastungen standhalten, da der Druck bei hohen
+      Konzentrationsunterschieden viele Megapascal erreichen kann. Zudem blockieren zu große
+      gelöste Moleküle oder Schwebstoffe die Poren der Membran.
+    sideEffects: >-
+      Die Membranen verstopfen im Betrieb, was den Durchfluss stark verringert und eine regelmäßige
+      chemische Reinigung erfordert. Zudem beschädigen zu hohe Drücke die empfindlichen Trennschichten
+      mechanisch.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Osmotic Pressure
+    description: >-
+      When a semipermeable barrier separates two areas with different solute concentrations,
+      the pure solvent migrates to the side of higher concentration. This builds up a hydrostatic
+      pressure on that side which stops further inflow. This equilibrium pressure increases
+      with the number of dissolved particles and the temperature.
+    example: >-
+      Reverse osmosis plant, osmotic power plant, dialysis machine, Pfeffer cell, plasmolytic
+      wood preservation
+    conditions: ''
+    limits: >-
+      The barrier must withstand extreme mechanical stress, as the pressure can reach several
+      megapascals at high concentration differences. Additionally, excessively large dissolved
+      molecules or suspended solids block the pores of the membrane.
+    sideEffects: >-
+      The membranes clog during operation, which greatly reduces the flow rate and requires
+      regular chemical cleaning. In addition, excessively high pressures mechanically damage
+      the sensitive separation layers.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

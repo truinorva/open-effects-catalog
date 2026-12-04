@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electromagnetic-forming
+kind: effect
+home: deform|solid
+functions:
+  - deform|solid
+  - join|solid
+parameters:
+  - change|shape
+  - increase|hardness
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Magnetumformung
+  - https://en.wikipedia.org/wiki/Electromagnetic_forming
+  - https://doi.org/10.1016/j.jmatprotec.2010.12.012
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektromagnetische Umformung
+    description: >-
+      Ein schlagartiger Entladestrom in einer Spule baut ein starkes, transientes Magnetfeld
+      auf, das im benachbarten Metall Wirbelströme induziert. Gemäß der Lorenzschen Regel
+      wirken abgestoßene Magnetfelder zwischen Spule und Bauteil, wodurch berührungslos Drücke
+      im Gigapascal-Bereich entstehen. Die auftretenden Kräfte beschleunigen das Material
+      extrem schnell gegen eine Form oder ein Fügepartner-Werkstück, sodass plastisches Fließen
+      oder Kaltverschweißen eintritt.
+    example: >-
+      Elektromagnetisches Pulsschweißen, Rohraufweitung, Rohreinziehung, Magnetimpuls-Crimpen,
+      Impulsblechumformung
+    conditions: ''
+    limits: >-
+      Werkstoffe mit geringer elektrischer Leitfähigkeit wie Edelstahl benötigen zusätzliche
+      leitfähige Hilfselemente für die Kraftübertragung. Sehr dicke Bauteile lassen sich wegen
+      der unzureichenden Penetrationstiefe der Magnetfelder nicht durchgreifend verformen.
+    sideEffects: >-
+      Extrem hohe mechanische Wechselbelastungen führen zu raschem Verschleiß und eventuellem
+      Bersten der Feldspulen. Die abrupten Entladevorgänge erzeugen starke elektromagnetische
+      Störimpulse sowie erhebliche Lärmemissionen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Electromagnetic Forming
+    description: >-
+      A sudden discharge current in a coil builds up a strong, transient magnetic field that
+      induces eddy currents in the adjacent metal. According to Faraday's and Lenz's laws,
+      repulsive magnetic fields act between the coil and the component, generating contactless
+      pressures in the gigapascal range. The resulting forces accelerate the material at extreme
+      speeds against a die or joining partner, causing plastic flow or cold welding.
+    example: >-
+      Electromagnetic pulse welding, tube expansion, tube compression, electromagnetic pulse
+      crimping, pulsed sheet metal forming
+    conditions: ''
+    limits: >-
+      Materials with low electrical conductivity such as stainless steel require additional
+      conductive driver elements for force transmission. Very thick components cannot be fully
+      deformed due to insufficient field penetration depth.
+    sideEffects: >-
+      Extremely high mechanical stress cycles lead to rapid wear and potential bursting of
+      the field coils. The abrupt discharge processes generate strong electromagnetic interference
+      pulses and significant noise.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

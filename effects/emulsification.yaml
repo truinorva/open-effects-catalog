@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: emulsification
+kind: effect
+home: disassemble|liquid
+functions:
+  - disassemble|liquid
+  - mix|liquid
+  - stabilise|liquid
+parameters:
+  - decrease|size
+  - increase|homogeneity
+  - stabilise|state
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Emulsion
+  - https://en.wikipedia.org/wiki/Emulsion
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Emulgierung
+    description: >-
+      Zwei nicht ineinander lösliche Flüssigkeiten werden durch Zufuhr von mechanischer oder
+      chemischer Energie so vermengt, dass eine Phase feinste Tröpfchen innerhalb der anderen
+      bildet. Grenzflächenaktive Hilfsstoffe setzen dabei die Oberflächenspannung herab und
+      verhindern das sofortige Zusammenfließen der getrennten Phasen. Das Ergebnis ist ein
+      makroskopisch homogenes, thermodynamisch meist instabiles Gemisch.
+    example: >-
+      Bohrmilch, Homogenisierte Milch, Vinaigrette, Salbengrundlage, Fotofilm, Bitumenemulsion
+    conditions: ''
+    limits: >-
+      Extreme Temperaturen zerstören die stabilisierende Wirkung der Hilfsstoffe und führen
+      zur Phasentrennung. Ein zu hoher Volumenanteil der inneren Phase erzwingt das Umschlagen
+      des Systems in den umgekehrten Emulsionstyp.
+    sideEffects: >-
+      Die Zugabe von Tensiden kann chemische Verunreinigungen verursachen oder unerwünschte
+      Reaktionen in biologischen Systemen hervorrufen. Durch das Zusammenfließen der Tröpfchen
+      altert das Gemisch und entmischt sich im Laufe der Zeit selbstständig.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Emulsification
+    description: >-
+      Two immiscible liquids are mixed by applying mechanical or chemical energy so that one
+      phase forms tiny droplets within the other. Surfactants lower the interfacial tension
+      and prevent the immediate merging of the separated phases. The result is a macroscopically
+      homogeneous, usually thermodynamically unstable mixture.
+    example: >-
+      Cutting fluid, Homogenized milk, Vinaigrette, Ointment base, Photographic film, Bitumen
+      emulsion
+    conditions: ''
+    limits: >-
+      Extreme temperatures destroy the stabilizing effect of the additives and lead to phase
+      separation. An excessively high volume fraction of the internal phase forces the system
+      to invert into the opposite emulsion type.
+    sideEffects: >-
+      The addition of surfactants can cause chemical contamination or trigger unwanted reactions
+      in biological systems. Due to the coalescence of the droplets, the mixture ages and
+      separates spontaneously over time.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

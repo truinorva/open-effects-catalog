@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: impact-absorption-material-damping
+kind: effect
+home: stop|solid
+functions:
+  - deform|solid
+  - stop|solid
+parameters:
+  - change|shape
+  - decrease|speed
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Impact_attenuator
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Aufprallabsorption (Materialdämpfung)
+    description: >-
+      Kinetische Energie wandelt sich bei mechanischer Belastung durch innere Reibung oder
+      plastische Verformung des Materials in Wärme um. Die viskoelastischen oder zellulären
+      Strukturen bremsen stoßartige Kräfte ab und verringern die auftretenden Spitzenbeschleunigungen.
+    example: >-
+      Anpralldämpfer, Lkw-Aufprallschutz, Sandtonne, Elastomerschwingungsdämpfer, Protektorenweste
+    conditions: ''
+    limits: >-
+      Bei extremen Minustemperaturen verspröden viele Dämpfungswerkstoffe und verlieren ihre
+      Verformbarkeit. Nach einer plastischen Deformation ist das Material dauerhaft geschädigt
+      und absorbiert keine weiteren Stöße.
+    sideEffects: >-
+      Die umgewandelte Bewegungsenergie führt zur Erwärmung der Bauteile. Einmalig verformte
+      Strukturen müssen nach dem Kontakt vollständig ausgetauscht werden.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Impact Absorption (Material Damping)
+    description: >-
+      Kinetic energy converts into heat during mechanical load through internal friction or
+      plastic deformation of the material. Viscoelastic or cellular structures decelerate
+      impact forces and reduce peak accelerations.
+    example: >-
+      Impact attenuator, Truck mounted attenuator, Sand barrel crash cushion, Elastomeric
+      vibration damper, Body armor protector
+    conditions: ''
+    limits: >-
+      At extreme sub-zero temperatures, many damping materials become brittle and lose their
+      deformability. After plastic deformation, the material suffers permanent damage and
+      absorbs no further impacts.
+    sideEffects: >-
+      The converted kinetic energy leads to component heating. Permanently deformed structures
+      require complete replacement after contact.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

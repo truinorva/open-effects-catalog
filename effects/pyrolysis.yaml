@@ -1,13 +1,21 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: pyrolysis
 kind: effect
-home: destroy|solid
+home: change-phase|solid
 functions:
+  - change-phase|particles
+  - change-phase|solid
+  - destroy|liquid
   - destroy|solid
-  - produce|solid
-  - produce|liquid
   - produce|gas
-parameters: []
+  - produce|liquid
+  - produce|solid
+  - remove|solid
+parameters:
+  - change|state
+  - decrease|mass
+  - decrease|quantity
+  - increase|porosity
 uses: []
 domain:
   id: Chemie
@@ -18,6 +26,7 @@ sources:
   - https://de.wikipedia.org/wiki/Pyrolyse
   - https://en.wikipedia.org/wiki/Pyrolysis
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,47 +35,47 @@ text:
   de:
     name: Pyrolyse
     description: >-
-      Bei der Pyrolyse werden organische Stoffe unter Ausschluss von Sauerstoff stark erhitzt,
-      sodass ihre großen Moleküle thermisch in kleinere zerbrechen, ohne zu verbrennen. Es
-      entstehen ein brennbares Gasgemisch, flüssige Öle und Teere sowie ein kohlenstoffreicher
-      fester Rückstand; Temperatur, Aufheizgeschwindigkeit und Verweilzeit bestimmen die Anteile
-      der Produkte.
+      Hohe Temperaturen spalten chemische Bindungen in organischen Stoffen ohne die Zufuhr
+      von Sauerstoff. Dieser endotherme Prozess zerlegt komplexe Makromoleküle in kleinere
+      gasförmige, flüssige und feste Verbindungen, ohne dass eine Verbrennung stattfindet.
+      Die Ausbeute der entstehenden Phasen wird über die Prozesstemperatur und die Verweilzeit
+      gesteuert.
     example: >-
-      Herstellung von Holzkohle und Pflanzenkohle, Verkokung von Steinkohle, Steamcracken
-      von Naphtha zu Ethen, Pyrolyseöl aus Altreifen und Kunststoffabfällen, Herstellung von
-      Kohlenstofffasern
-    conditions: >-
-      Temperaturen von typischerweise einigen hundert bis über tausend Grad Celsius in weitgehend
-      sauerstofffreier Atmosphäre.
+      Pyrolysebackofen, Steinkohleverkokung, Birkenpechherstellung, Methanpyrolyse, Flash-Vakuum-Pyrolyse,
+      Altreifenpyrolyse, Biomasseverkohlung, Dampfcracken
+    conditions: ''
     limits: >-
-      Anorganische Bestandteile werden nicht zersetzt und bleiben im Rückstand oder in der
-      Asche.
+      Der Prozess erfordert je nach Ausgangsstoff Mindesttemperaturen von meist über 150 bis
+      700 Grad Celsius. Feuchtigkeit im Ausgangsmaterial verzögert die Erwärmung und verbraucht
+      erhebliche Energiemengen für die Verdampfung.
     sideEffects: >-
-      Die Produkte können giftige Stoffe wie polyzyklische aromatische Kohlenwasserstoffe
-      enthalten, und die Gase sind brennbar und teils explosionsfähig.
+      Es entstehen hochviskose, korrosive Teere und komplexe Stoffgemische, die aufwendig
+      kondensiert und gereinigt werden müssen. Zudem lagert sich fester Kohlenstoff an Reaktorwänden
+      ab und verschlechtert den Wärmeübergang.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Pyrolysis
     description: >-
-      In pyrolysis, organic materials are heated strongly in the absence of oxygen, so that
-      their large molecules break thermally into smaller ones without burning. The result
-      is a combustible gas mixture, liquid oils and tars, and a carbon-rich solid residue;
-      temperature, heating rate and residence time determine the proportions of the products.
+      High temperatures cleave chemical bonds in organic materials without the presence of
+      oxygen. This endothermic process breaks down complex macromolecules into smaller gaseous,
+      liquid, and solid compounds without combustion occurring. The yield of the resulting
+      phases is controlled by the process temperature and residence time.
     example: >-
-      Charcoal and biochar production, coking of hard coal, steam cracking of naphtha to ethylene,
-      pyrolysis oil from waste tyres and plastics, production of carbon fibres
-    conditions: >-
-      Temperatures typically from a few hundred to over a thousand degrees Celsius, in a largely
-      oxygen-free atmosphere.
+      Pyrolytic oven, Coal coking, Birch tar production, Methane pyrolysis, Flash vacuum pyrolysis,
+      Waste tire pyrolysis, Biomass carbonization, Steam cracking
+    conditions: ''
     limits: >-
-      Inorganic components are not decomposed and remain in the residue or ash.
+      The process requires minimum temperatures usually exceeding 150 to 700 degrees Celsius
+      depending on the feedstock. Moisture in the raw material delays heating and consumes
+      significant amounts of energy for vaporization.
     sideEffects: >-
-      The products may contain toxic substances such as polycyclic aromatic hydrocarbons,
-      and the gases are flammable and can be explosive.
+      Highly viscous, corrosive tars and complex mixtures are formed, requiring expensive
+      condensation and purification. Additionally, solid carbon deposits on reactor walls
+      and degrades heat transfer.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: optical-coherence-tomography
+kind: effect
+home: measure|solid
+functions:
+  - measure|solid
+parameters:
+  - measure|surface-finish
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Optische_Koh%C3%A4renztomographie
+  - https://en.wikipedia.org/wiki/Optical_coherence_tomography
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Optische Kohärenztomographie
+    description: >-
+      Licht kurzer zeitlicher Kohärenz wird über einen Strahlteiler in einen Messarm und einen
+      Referenzarm aufgeteilt. Die vom Objekt reflektierten Wellen überlagern sich mit dem
+      Referenzstrahl und erzeugen nur dann Interferenzmuster, wenn der Laufzeitunterschied
+      kleiner als die Kohärenzlänge ist. Durch Verschieben der Weglänge oder Spektralanalyse
+      entsteht ein räumliches Tiefenprofil optischer Dichteunterschiede.
+    example: >-
+      OCT-Ophthalmoskop, Intravaskuläres OCT-Kathetersystem, OCT-Dermatoscop, OCT-Mikroskop
+      zur Gemäldeuntersuchung
+    conditions: ''
+    limits: >-
+      Starke Streuung in undurchsichtigen Medien begrenzt die Erfassungs tiefe auf wenige
+      Millimeter. Bewegungen des Untersuchungsobjekts während des Vorgangs führen zu Bildfehlern.
+    sideEffects: >-
+      Extrem hohe Datenmengen bei dreidimensionalen Scans erfordern erhebliche Rechenkapazität
+      zur Echtzeitdarstellung. Spezielle, breitbandige Lichtquellen verteuern den Messaufbau.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Optical coherence tomography
+    description: >-
+      Light of short temporal coherence is divided into a sample arm and a reference arm via
+      a beam splitter. Waves reflected from the object overlap with the reference beam and
+      create interference patterns only when the path length difference is smaller than the
+      coherence length. Shifting the path length or analyzing the spectrum yields a spatial
+      depth profile of optical density variations.
+    example: >-
+      OCT ophthalmoscope, Intravascular OCT catheter system, OCT dermatoscope, OCT microscope
+      for painting examination
+    conditions: ''
+    limits: >-
+      Strong scattering in opaque media limits the probing depth to a few millimeters. Movement
+      of the target object during the process causes image artifacts.
+    sideEffects: >-
+      Extremely large data volumes from three-dimensional scans require substantial computing
+      power for real-time visualization. Specialized broadband light sources increase system
+      costs.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

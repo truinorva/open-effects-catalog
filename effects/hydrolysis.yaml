@@ -1,23 +1,25 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: hydrolysis
 kind: effect
-home: destroy|solid
+home: disassemble|liquid
 functions:
-  - destroy|solid
   - destroy|liquid
+  - disassemble|liquid
   - produce|liquid
 parameters:
-  - decrease|strength
+  - change|state
+  - decrease|quantity
 uses: []
 domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Hydrolyse
   - https://en.wikipedia.org/wiki/Hydrolysis
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,38 +28,39 @@ text:
   de:
     name: Hydrolyse
     description: >-
-      Bei der Hydrolyse spaltet Wasser eine chemische Bindung: Ein Molekül zerfällt in zwei
-      Teile, von denen einer das H und der andere das OH des Wassers aufnimmt. Säuren, Basen
-      oder Enzyme beschleunigen die Reaktion; auf diese Weise werden Ester, Amide, Polysaccharide,
-      Proteine und viele Kunststoffe abgebaut.
+      Wasser spaltet eine chemische Bindung innerhalb eines Moleküls auf. Dabei lagert sich
+      ein Wasserstoffatom an das eine Spaltprodukt an, während die verbleibende Hydroxygruppe
+      an das andere Fragment bindet.
     example: >-
-      Verseifung von Fetten zu Seife, Herstellung von Glucosesirup aus Stärke, Verdauung,
-      resorbierbares chirurgisches Nahtmaterial, chemisches Recycling von PET
-    conditions: >-
-      Wasser sowie meist ein Katalysator (Säure, Base oder Enzym) und erhöhte Temperatur.
-    limits: ''
+      Seifenherstellung durch Fettverseifung, enzymatische Stärkeverzuckerung, Peptidspaltung
+      mittels Proteasen, Gewinnung von L-Methionin durch Acylasen, Acetylengewinnung aus Calciumcarbid
+    conditions: ''
+    limits: >-
+      Die Reaktion verläuft bei neutralem pH-Wert oft extrem langsam und erfordert saure oder
+      basische Katalysatoren oder spezifische Enzyme.
     sideEffects: >-
-      Polyester und Polyamide altern in feuchter Wärme durch Hydrolyse und verlieren an Festigkeit.
+      Unerwünschte Zersetzung von Kunststoffen wie Nylon oder Polyester führt zu Materialversagen
+      durch Spannungsrisskorrosion.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Hydrolysis
     description: >-
-      In hydrolysis, water splits a chemical bond: a molecule breaks into two parts, one of
-      which takes up the H and the other the OH of the water. Acids, bases or enzymes speed
-      up the reaction; this is how esters, amides, polysaccharides, proteins and many plastics
-      are broken down.
+      Water cleaves a chemical bond within a molecule. During this reaction, a hydrogen atom
+      attaches to one fragment, while the remaining hydroxyl group binds to the other fragment.
     example: >-
-      Saponification of fats into soap, production of glucose syrup from starch, digestion,
-      absorbable surgical sutures, chemical recycling of PET
-    conditions: >-
-      Water and usually a catalyst (acid, base or enzyme) and elevated temperature.
-    limits: ''
+      Saponification of fats, enzymatic saccharification of starch, peptide cleavage via proteases,
+      production of L-methionine using acylases, acetylene generation from calcium carbide
+    conditions: ''
+    limits: >-
+      The reaction often proceeds extremely slowly at neutral pH values and requires acidic
+      or basic catalysts or specific enzymes.
     sideEffects: >-
-      Polyesters and polyamides age by hydrolysis in humid heat and lose strength.
+      Unwanted degradation of polymers like nylon or polyester leads to material failure through
+      environmental stress cracking.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

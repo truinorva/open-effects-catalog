@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: chemical-reaction-with-gas-formation
+kind: effect
+home: expand|liquid
+functions:
+  - expand|gas
+  - expand|liquid
+  - expand|particles
+  - mix|liquid
+  - produce|liquid
+parameters:
+  - increase|quantity
+  - increase|volume
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: ''
+sources:
+  - Gasentwicklung
+  - 'Wikipedia: Gasentwicklung'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Chemische Reaktion mit Gasbildung
+    description: >-
+      Reagieren Stoffe in einer Flüssigkeit miteinander und entsteht dabei ein Gas, bilden
+      sich überall in der Flüssigkeit Blasen. Das Gas vergrößert ihr Volumen, lässt sie aufschäumen
+      oder drückt sie aus einem Behälter heraus. Häufige Fälle sind Kohlendioxid aus Säure
+      und Carbonat oder Wasserstoff aus Aluminium und Lauge. Die aufsteigenden Blasen durchmischen
+      die Flüssigkeit zusätzlich.
+    example: >-
+      Backpulver im Teig, Brausetabletten, Porenbeton mit Aluminiumpulver als Treibmittel,
+      chemisch getriebener Polyurethanschaum, Rohrreiniger mit Aluminiumgranulat
+    conditions: >-
+      Die Ausgangsstoffe müssen in der Flüssigkeit zusammentreffen, und das Gas muss schneller
+      entstehen, als es sich in ihr lösen kann.
+    limits: >-
+      Die Reaktion endet, sobald ein Ausgangsstoff verbraucht ist, und lässt sich nur mit
+      frischem Material wiederholen. Der Schaum fällt wieder zusammen, wenn die Flüssigkeit
+      nicht erstarrt oder stabilisiert wird.
+    sideEffects: >-
+      In geschlossenen Behältern steigt der Druck und kann sie zum Bersten bringen. Das Gas
+      kann brennbar oder giftig sein, und manche dieser Reaktionen setzen viel Wärme frei.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Chemical Reaction with Gas Formation
+    description: >-
+      When substances react with one another in a liquid and one product is a gas, bubbles
+      form throughout the liquid. The gas increases its volume, makes it foam or pushes it
+      out of a container. Common cases are carbon dioxide from acid and carbonate, or hydrogen
+      from aluminium and caustic solution. The rising bubbles also stir the liquid.
+    example: >-
+      Baking powder in dough, effervescent tablets, aerated concrete blown with aluminium
+      powder, chemically blown polyurethane foam, drain cleaner with aluminium granules
+    conditions: >-
+      The reactants must meet in the liquid, and the gas must form faster than it can dissolve
+      in it.
+    limits: >-
+      The reaction stops once one reactant is used up and can only be repeated with fresh
+      material. The foam collapses again unless the liquid solidifies or is stabilised.
+    sideEffects: >-
+      In closed containers the pressure rises and can burst them. The gas may be flammable
+      or toxic, and some of these reactions release a lot of heat.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

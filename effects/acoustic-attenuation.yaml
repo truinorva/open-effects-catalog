@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: acoustic-attenuation
+kind: effect
+home: detect|liquid
+functions:
+  - detect|gas
+  - detect|liquid
+  - detect|particles
+  - measure|liquid
+parameters:
+  - decrease|sound
+  - measure|quantity
+  - measure|sound
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Schalld%C3%A4mpfung
+  - https://en.wikipedia.org/wiki/Acoustic_attenuation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schalldämpfung
+    description: >-
+      Schalldämpfung mindert die Energie von Schallwellen beim Durchqueren eines Mediums durch
+      Umwandlung in Wärme. Dies geschieht vor allem durch viskose Reibung in Grenzschichten,
+      Wärmeleitung sowie Streuung an Grenzflächen. Offenporige Strukturen verstärken diesen
+      Effekt durch ihre große innere Oberfläche.
+    example: >-
+      Breitbandabsorber, Kulissenschalldämpfer, Absorptionsschalldämpfer, Akustiksegel, Poröser
+      Absorber, Keilschaumstoff
+    conditions: ''
+    limits: >-
+      Bei tiefen Frequenzen sinkt die Wirksamkeit poröser Absorber drastisch, da hierfür sehr
+      dicke Materialschichten nötig wären. Extrem hohe Temperaturen oder aggressive Medien
+      zerstören zudem die empfindlichen Faser- und Porenstrukturen.
+    sideEffects: >-
+      Die absorbierte Energie erwärmt das Dämpfungsmedium, was bei hoher Schallleistung zu
+      thermischer Belastung führt. Zudem können sich poröse Dämpfstoffe mit Feuchtigkeit oder
+      Schmutz zusetzen und dadurch ihre Wirkung verlieren.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Acoustic Attenuation
+    description: >-
+      Acoustic attenuation reduces the energy of propagating sound waves by converting it
+      into heat. This dissipation occurs primarily through viscous friction in boundary layers,
+      thermal conductivity, and scattering at interfaces. Porous materials with open structures
+      enhance this effect due to their large internal surface area.
+    example: >-
+      Broadband absorber, Splitter silencer, Absorptive silencer, Acoustic baffle, Porous
+      absorber, Acoustic foam wedge
+    conditions: ''
+    limits: >-
+      At low frequencies, the effectiveness of porous absorbers drops significantly unless
+      extremely thick material layers are used. High temperatures or corrosive environments
+      also degrade the delicate fiber and pore structures.
+    sideEffects: >-
+      The absorbed energy is converted into heat, which can cause thermal stress under high
+      acoustic power. Additionally, porous damping materials can clog with moisture or dirt,
+      leading to a loss of performance.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

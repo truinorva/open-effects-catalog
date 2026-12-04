@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: coagulation-flocculation
+kind: effect
+home: separate|liquid
+functions:
+  - concentrate|particles
+  - remove|liquid
+  - separate|liquid
+  - separate|particles
+parameters:
+  - decrease|quantity
+  - increase|size
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: ''
+sources:
+  - Koagulation
+  - Chemische Verfahrenstechnik
+  - 'Wikipedia: Koagulation und Flockung'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Koagulation-Flockung
+    description: >-
+      Feine Schwebstoffe in Wasser sind meist gleichartig geladen, stoßen einander ab und
+      sinken deshalb kaum. Ein Koagulationsmittel wie ein Eisen- oder Aluminiumsalz hebt diese
+      Ladung auf. Bei langsamem Rühren wachsen die Teilchen dann zu großen Flocken zusammen,
+      oft mit Hilfe polymerer Flockungshilfsmittel. Die Flocken setzen sich ab oder werden
+      abfiltriert, sodass die Flüssigkeit klar wird.
+    example: >-
+      Trinkwasseraufbereitung, kommunale Abwasserreinigung, Klärung von Prozesswasser in Papierfabriken,
+      Phosphatfällung in Kläranlagen, Aufbereitung von Schwimmbadwasser
+    conditions: >-
+      Das Koagulationsmittel muss passend dosiert und rasch eingemischt werden, danach braucht
+      es eine ruhige Rührphase im geeigneten pH-Bereich.
+    limits: >-
+      Gelöste Stoffe wie Salze werden kaum erfasst. Bei Überdosierung kehrt sich die Ladung
+      der Teilchen um, und sie bleiben wieder in Schwebe.
+    sideEffects: >-
+      Es entsteht Schlamm, der entwässert und entsorgt werden muss. Rückstände von Aluminium
+      oder Eisen und ein gesunkener pH-Wert können eine Nachbehandlung erfordern.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Coagulation-Flocculation
+    description: >-
+      Fine suspended matter in water usually carries like charges, so the particles repel
+      each other and hardly settle. A coagulant such as an iron or aluminium salt neutralises
+      this charge. With gentle stirring the particles then grow into large flocs, often helped
+      by polymer flocculants. The flocs settle or are filtered off, so that the liquid becomes
+      clear.
+    example: >-
+      Drinking water treatment, municipal wastewater treatment, clarifying process water in
+      paper mills, phosphate precipitation in sewage plants, swimming pool water treatment
+    conditions: >-
+      The coagulant must be dosed correctly and mixed in quickly, followed by a gentle stirring
+      phase in a suitable pH range.
+    limits: >-
+      Dissolved substances such as salts are hardly removed. If too much coagulant is added,
+      the particle charge reverses and they stay suspended again.
+    sideEffects: >-
+      The process creates sludge that has to be dewatered and disposed of. Residual aluminium
+      or iron and a lowered pH may require further treatment.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

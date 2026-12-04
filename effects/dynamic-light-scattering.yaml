@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: dynamic-light-scattering
+kind: effect
+home: measure|particles
+functions:
+  - measure|particles
+parameters:
+  - measure|size
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Dynamische_Lichtstreuung
+  - https://en.wikipedia.org/wiki/Dynamic_light_scattering
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Dynamische Lichtstreuung
+    description: >-
+      In Flüssigkeiten schwebende Nanopartikel oder Makromoleküle bewegen sich unregelmäßig
+      durch die Wärmebewegung. Trifft monochromatisches Laserlicht auf diese Teilchen, führt
+      deren ständige Positionsänderung zu zeitlichen Intensitätsschwankungen des gestreuten
+      Lichts. Aus dem zeitlichen Verlauf dieser Fluktuationen berechnet eine Korrelationsanalyse
+      die Bewegungsgeschwindigkeit und damit die Abmessungen der Partikel.
+    example: >-
+      Photonenkorrelationsspektrometer, Partikelgrößenanalysator für Kolloide, Zeta-Potenzial-Messgerät
+    conditions: ''
+    limits: >-
+      Bei hoher Partikelkonzentration trüben mehrfache Streuprozesse das Signal und verfälschen
+      die Korrelationskurve. Staubpartikel oder stark vom Kugelmodell abweichende Geometrien
+      verzerren das Messergebnis erheblich.
+    sideEffects: >-
+      Hochkonzentrierte Proben erfordern extrem starke Verdünnungen, was das ursprüngliche
+      Aggregationsverhalten oder die Systemstruktur verändern kann.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Dynamic Light Scattering
+    description: >-
+      Nanoparticles or macromolecules suspended in liquids move randomly due to thermal motion.
+      When monochromatic laser light hits these particles, their constant change in position
+      causes temporal fluctuations in the scattered light intensity. A correlation analysis
+      of these intensity variations determines the velocity of movement and subsequently the
+      size of the particles.
+    example: >-
+      Photon correlation spectrometer, colloid particle size analyzer, zeta potential analyzer
+    conditions: ''
+    limits: >-
+      High particle concentrations lead to multiple scattering events that obscure the signal
+      and invalidate the correlation curve. Dust contamination or highly non-spherical particle
+      shapes cause severe measurement errors.
+    sideEffects: >-
+      Highly concentrated suspensions necessitate extensive sample dilution, which can alter
+      the original aggregation state or structural integrity of the system.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

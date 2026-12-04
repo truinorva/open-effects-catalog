@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: hydrothermal-carbonization-htc
+kind: effect
+home: destroy|particles
+functions:
+  - change-phase|solid
+  - destroy|particles
+  - produce|solid
+parameters:
+  - decrease|quantity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: nische
+sources:
+  - https://de.wikipedia.org/wiki/Hydrothermale_Karbonisierung
+  - https://en.wikipedia.org/wiki/Hydrothermal_carbonization
+  - https://doi.org/10.1021/ef101745n
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Hydrothermale Karbonisierung (HTC)
+    description: >-
+      Nasse Biomasse wandelt sich unter Luftabschluss in wässriger Lösung bei erhöhter Temperatur
+      und Druck exotherm in Kohle und Wasser um. Säurekatalysierte Depolymerisations-, Dehydratisierungs-
+      und Polymerisationsreaktionen spalten Sauerstoff und Wasserstoff als H2O ab und erhöhen
+      dadurch den spezifischen Kohlenstoffgehalt des Feststoffs.
+    example: >-
+      Klärschlamm-Karbonisierungsanlage, Humus-Synthesereaktor, Bio-Braunkohleraktor, Synthesegas-Pyrolysevorstufe
+    conditions: ''
+    limits: >-
+      Der Prozess stagniert ohne ausreichende Flüssigkeitsabdeckung der Biomasse. Zu geringe
+      Prozesstemperaturen unter 180 °C verhindern die vollständige Spaltung der Biopolymere.
+    sideEffects: >-
+      Das saure Prozesswasser enthält gelöste organische Nebenprodukte und verlangt korrosionsbeständige
+      Werkstoffe sowie eine aufwendige Nachbehandlung. Bei unvollständiger Reaktion entstehen
+      hochreaktive, klebrige Zwischenprodukte, die Anlagenteile verstopfen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Hydrothermal Carbonization (HTC)
+    description: >-
+      Wet biomass undergoes an exothermic conversion into carbonaceous material and water
+      in an aqueous solution under exclusion of air at elevated temperatures and pressures.
+      Acid-catalyzed depolymerization, dehydration, and polymerization reactions eliminate
+      oxygen and hydrogen as H2O, thereby increasing the specific carbon content of the solid.
+    example: >-
+      Sewage sludge carbonization plant, Humus synthesis reactor, Bio-lignite reactor, Synthesis
+      gas pyrolysis precursor
+    conditions: ''
+    limits: >-
+      The process stalls without adequate liquid coverage of the biomass. Process temperatures
+      below 180 °C prevent complete breakdown of the biopolymers.
+    sideEffects: >-
+      The acidic process water contains dissolved organic byproducts, requiring corrosion-resistant
+      materials and complex post-treatment. Incomplete reactions produce highly reactive,
+      sticky intermediates that clog plant components.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

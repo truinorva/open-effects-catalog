@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ultracentrifugation
+kind: effect
+home: separate|particles
+functions:
+  - compress|liquid
+  - concentrate|particles
+  - separate|particles
+parameters:
+  - decrease|volume
+  - increase|density
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Ultrazentrifuge
+  - https://en.wikipedia.org/wiki/Ultracentrifuge
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Ultrazentrifugation
+    description: >-
+      Extrem hohe Rotationsgeschwindigkeiten erzeugen Fliehkräfte von über 100.000-facher
+      Erdbeschleunigung, wodurch sich selbst kleinste gelöste Partikel oder Makromoleküle
+      entlang eines Dichte- oder Größenunterschieds entmischen. Die Trennung erfolgt in einem
+      evakuierten Kessel, um die Reibung an der Umgebungsluft auszuschalten. Infrarot- oder
+      Photometersysteme erfassen während des Vorgangs die Wanderung der Feststoffe im Probengefäß.
+    example: >-
+      Gasultrazentrifuge, Analytische Ultrazentrifuge, Präparative Ultrazentrifuge, Tischultrazentrifuge,
+      Airfuge, Zonalrotorzentrifuge
+    conditions: ''
+    limits: >-
+      Lösungsmittel mit hohem Dampfdruck verkochen im Unterdruck, falls Probenbehälter undicht
+      sind. Sehr kleine Moleküle unterhalb weniger Kilodalton verbleiben trotz der Fliehkraft
+      durch die Eigendiffusion in Schwebe.
+    sideEffects: >-
+      Mechanische Überlastung des Rotors kann zum zersplitternden Gehäusebruch führen. Das
+      erforderliche Hochvakuum sowie die ständige Rotorkühlung erhöhen den technischen Wartungsaufwand.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Ultracentrifugation
+    description: >-
+      Extremely high rotational speeds generate centrifugal forces exceeding 100,000 times
+      gravity, causing even the smallest dissolved particles or macromolecules to separate
+      based on differences in density or size. The separation takes place inside an evacuated
+      chamber to eliminate friction against surrounding air. Optical or infrared systems monitor
+      the movement of substances within the sample vessel during operation.
+    example: >-
+      Gas ultracentrifuge, Analytical ultracentrifuge, Preparative ultracentrifuge, Benchtop
+      ultracentrifuge, Airfuge, Zonal rotor centrifuge
+    conditions: ''
+    limits: >-
+      Solvents possessing high vapor pressure boil away under low pressure if sample containers
+      leak. Very small molecules below a few kilodaltons remain suspended due to molecular
+      diffusion despite the centrifugal force.
+    sideEffects: >-
+      Mechanical overload of the rotor can trigger catastrophic structural disruption of the
+      housing. Maintaining the necessary high vacuum together with continuous rotor cooling
+      demands significant technical upkeep.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

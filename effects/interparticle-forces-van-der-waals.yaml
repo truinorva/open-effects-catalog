@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: interparticle-forces-van-der-waals
+kind: effect
+home: join|particles
+functions:
+  - compress|particles
+  - join|particles
+  - stabilise|particles
+parameters:
+  - decrease|homogeneity
+  - increase|strength
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Van_der_Waals_force
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Interpartikuläre Kräfte (van der Waals)
+    description: >-
+      Fluktuierende Elektronenverteilungen in Atomen oder Molekülen erzeugen temporäre Dipole,
+      die in benachbarten Partikeln entgegengesetzte Dipole induzieren. Die daraus resultierenden
+      elektrostatischen Wechselwirkungen wirken über kurze Distanzen anziehend, schlagen jedoch
+      bei sehr geringen Abständen aufgrund der Überlappung der Elektronenhüllen in Abstoßung
+      um. Da diese Kräfte mit der siebten Potenz des Abstandes abnehmen, sind sie im Fernfeld
+      vernachlässigbar.
+    example: >-
+      Gecko-Haftband, Trockenklebeband, Partikelagglomerator, Feinstoff-Flusseinstellmittel,
+      Pulverlack-Additiv, Trockenschmiermittel-Feststoff
+    conditions: ''
+    limits: >-
+      Thermische Molekularbewegung hebt die Anziehungskräfte bei höheren Temperaturen leicht
+      auf. Bei Abständen von mehr als wenigen Nanometern bricht die Kraftwirkung vollständig
+      ein.
+    sideEffects: >-
+      Unerwünschtes Verklumpen feiner Pulver erschwert deren Dosierung und Förderung. Staubpartikel
+      haften hartnäckig an Oberflächen und kontaminieren optische oder Halbleiter-Bauteile.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Interparticle Forces (van der Waals)
+    description: >-
+      Fluctuating electron distributions within atoms or molecules create temporary dipoles
+      that induce opposite dipoles in adjacent particles. The resulting electrostatic interactions
+      are attractive across short distances, but turn repulsive at extremely close range due
+      to electron cloud overlap. Because these forces decay with the seventh power of distance,
+      their effect becomes negligible in the far field.
+    example: >-
+      Gecko tape, dry adhesive tape, particle agglomerator, powder flow conditioner, powder
+      coating additive, solid dry lubricant
+    conditions: ''
+    limits: >-
+      Thermal molecular motion easily overrides the attractive forces at elevated temperatures.
+      The force drops off completely when distances exceed a few nanometers.
+    sideEffects: >-
+      Unwanted clumping of fine powders complicates their metering and conveying. Dust particles
+      adhere stubbornly to surfaces, contaminating optical or semiconductor components.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

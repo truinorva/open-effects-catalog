@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: foaming
+kind: effect
+home: stabilise|liquid
+functions:
+  - change-phase|liquid
+  - compress|liquid
+  - expand|liquid
+  - expand|particles
+  - expand|solid
+  - mix|gas
+  - produce|gas
+  - stabilise|liquid
+  - stop|liquid
+parameters:
+  - change|shape
+  - decrease|density
+  - increase|porosity
+  - increase|surface-area
+  - increase|volume
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Foam
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schäumen
+    description: >-
+      Gaseinschlüsse werden in einer flüssigen oder festen Matrix verteilt, wodurch eine zelluläre
+      Struktur mit hoher Volumenkonzentration der Gasphase entsteht. Grenzflächenaktive Substanzen
+      stabilisieren die dünnen Trennwände zwischen den Blasen gegen das Zusammenfließen. Die
+      mechanischen, thermischen und akustischen Eigenschaften des Materials ändern sich dadurch
+      drastisch gegenüber dem kompakten Ausgangsstoff.
+    example: >-
+      Schaumstoffmatratze, Metallschaumbauteil, Schaumlöschanlage, Flotationszelle, Polyurethan-Hartschaumplatte,
+      Porenbetonstein
+    conditions: ''
+    limits: >-
+      Ohne stabilisierende Tenside oder eine schnelle Erstarrung der Matrix bricht die Struktur
+      durch Drainage und Koaleszenz sofort wieder zusammen. Extreme Scherkräfte oder sehr
+      hohe Temperaturen zerstören die dünnen Lamellen vorzeitig.
+    sideEffects: >-
+      Die mechanische Festigkeit und Tragfähigkeit des Materials sinken drastisch. Zudem erschwert
+      die geringe Wärmeleitfähigkeit den gezielten Wärmetransport aus dem Inneren des Mediums.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Foaming
+    description: >-
+      Gas inclusions are dispersed within a liquid or solid matrix, creating a cellular structure
+      with a high volume concentration of the gaseous phase. Surfactants stabilize the thin
+      films between the bubbles to prevent them from coalescing. This drastically alters the
+      mechanical, thermal, and acoustic properties compared to the solid bulk material.
+    example: >-
+      Foam mattress, metal foam component, foam extinguishing system, froth flotation cell,
+      rigid polyurethane foam board, aerated concrete block
+    conditions: ''
+    limits: >-
+      Without stabilizing surfactants or rapid solidification of the matrix, the structure
+      collapses immediately due to drainage and coalescence. Extreme shear forces or very
+      high temperatures destroy the thin lamellae prematurely.
+    sideEffects: >-
+      The mechanical strength and load-bearing capacity of the material decrease drastically.
+      Additionally, the low thermal conductivity hinders targeted heat transfer from within
+      the medium.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

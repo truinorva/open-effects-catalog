@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: hydrophobic-effect
+kind: effect
+home: hold|liquid
+functions:
+  - hold|liquid
+  - separate|liquid
+parameters:
+  - decrease|surface-area
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Hydrophobie
+  - https://en.wikipedia.org/wiki/Hydrophobic_effect
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Hydrophober Effekt
+    description: >-
+      Unpolare Stoffe lagern sich in Wasser zusammen, um die gemeinsame Kontaktfläche zu minimieren.
+      Da Wassermoleküle untereinander starke Wasserstoffbrücken ausbilden, drängen sie die
+      unpolaren Teilchen aus ihrem Netzwerk heraus. Dieser Vorgang erhöht die Entropie des
+      umgebenden Wassers, weil weniger Wassermoleküle in starren, käfigartigen Strukturen
+      um die Fremdstoffe fixiert bleiben.
+    example: >-
+      Säulenchromatographie mit hydrophober stationärer Phase, Abwasserreinigung durch Flotation,
+      Tensidreinigung, Imprägnierung von Funktionstextilien, Selbstreinigende Oberflächenbeschichtung
+    conditions: ''
+    limits: >-
+      Der Effekt verliert bei sehr hohen Temperaturen an Wirkung, da die thermische Eigenbewegung
+      der Wassermoleküle die geordneten Hydrathüllen ohnehin aufbricht. Zudem verhindern starke
+      Scherkräfte oder der Zusatz von Tensiden die spontane Zusammenlagerung.
+    sideEffects: >-
+      Die Ansammlung von unpolaren Substanzen an Grenzflächen kann zu unerwünschten Ablagerungen
+      und Verstopfungen in Rohrleitungen führen. Bei biologischen Systemen oder Proteinen
+      droht bei extremen Temperaturen eine Denaturierung durch den Verlust der stabilisierenden
+      Faltungskräfte.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Hydrophobic Effect
+    description: >-
+      Nonpolar substances aggregate in water to minimize their shared contact area. Because
+      water molecules form strong hydrogen bonds among themselves, they exclude nonpolar particles
+      from their network. This process increases the entropy of the surrounding water, as
+      fewer water molecules remain fixed in rigid, cage-like structures around the foreign
+      substances.
+    example: >-
+      Hydrophobic interaction chromatography, Wastewater treatment by flotation, Surfactant
+      cleaning, Impregnation of functional textiles, Self-cleaning surface coating
+    conditions: ''
+    limits: >-
+      The effect loses strength at very high temperatures because the thermal motion of the
+      water molecules disrupts the ordered hydration shells anyway. Additionally, strong shear
+      forces or the addition of surfactants prevent spontaneous aggregation.
+    sideEffects: >-
+      The accumulation of nonpolar substances at interfaces can lead to unwanted deposits
+      and clogging in pipelines. In biological systems or proteins, extreme temperatures risk
+      denaturation due to the loss of stabilizing folding forces.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

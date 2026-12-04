@@ -1,72 +1,70 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: refraction
 kind: effect
-home: orient|field
+home: move|field
 functions:
-  - orient|field
-  - separate|field
-  - measure|liquid
+  - move|field
 parameters:
-  - measure|refraction
-  - measure|concentration
+  - change|position
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Brechung_(Physik)
   - https://en.wikipedia.org/wiki/Refraction
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Brechung (Refraktion)
+    name: Lichtbrechung
     description: >-
-      Tritt eine Welle schräg von einem Medium in ein anderes über, in dem sie sich mit anderer
-      Geschwindigkeit ausbreitet, ändert sie an der Grenzfläche ihre Richtung. Nach dem Snelliusschen
-      Brechungsgesetz wird Licht beim Übergang ins optisch dichtere Medium zum Lot hin und
-      beim Übergang ins dünnere vom Lot weg gebrochen; weil die Brechzahl von der Wellenlänge
-      abhängt, werden die Farben dabei unterschiedlich stark abgelenkt.
+      Lichtwellen ändern an der Schnittstelle zweier transparenter Stoffe mit unterschiedlicher
+      optischer Dichte ihre Ausbreitungsrichtung, sofern sie nicht senkrecht auftreffen. Ursache
+      ist der Sprung der Phasengeschwindigkeit beim Wechsel des Ausbreitungsmediums. Das Ausmaß
+      der Ablenkung hängt vom Einfallswinkel sowie dem Verhältnis der beiden Brechungsindizes
+      ab.
     example: >-
-      Linsen in Brillen, Kameras und Mikroskopen, Refraktometer zur Bestimmung des Zuckergehalts,
-      Prismen, Lichtleitung in Glasfasern zusammen mit Totalreflexion, Luftspiegelungen, Regenbogen
-    conditions: >-
-      Schräger Einfall auf eine Grenzfläche zwischen Medien mit unterschiedlicher Ausbreitungsgeschwindigkeit.
+      Sammellinse, Zerstreuungslinse, Optisches Prisma, Mikroskopobjektiv, Teleskopobjektiv,
+      Achromat, Lichtwellenleiter, Korrekturglas
+    conditions: ''
     limits: >-
-      Beim Übergang ins optisch dünnere Medium tritt oberhalb des Grenzwinkels keine Brechung
-      mehr auf, sondern Totalreflexion.
+      Bei zu flachen Einfallswinkeln vom optisch dichteren zum dünneren Medium geht die Brechung
+      in Totalreflexion über. Wellenlängen im Bereich der Opazität des Mediums werden absorbiert
+      statt gebrochen.
     sideEffects: >-
-      Die Wellenlängenabhängigkeit verursacht Farbfehler (chromatische Aberration) in Linsen,
-      und an jeder Grenzfläche geht ein Teil des Lichts durch Reflexion verloren.
+      Wellenspezifische Geschwindigkeitsunterschiede bewirken Farbabweichungen. Grenzflächen
+      erzeugen unerwünschte Reflexionsverluste.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Refraction
     description: >-
-      When a wave passes obliquely from one medium into another in which it travels at a different
-      speed, it changes direction at the interface. According to Snell's law, light entering
-      an optically denser medium is bent towards the normal, and away from it when entering
-      a less dense one; because the refractive index depends on wavelength, the colours are
-      deflected to different degrees.
+      Light waves alter their direction of propagation at the interface between two transparent
+      substances of differing optical densities, provided they do not strike perpendicularly.
+      This behavior stems from the step change in phase velocity upon transitioning into the
+      new medium. The magnitude of deflection depends on the angle of incidence and the ratio
+      of the refractive indices.
     example: >-
-      Lenses in spectacles, cameras and microscopes, refractometers for sugar content, prisms,
-      light guiding in optical fibres together with total internal reflection, mirages, rainbows
-    conditions: >-
-      Oblique incidence on an interface between media with different propagation speeds.
+      Converging lens, Diverging lens, Optical prism, Microscope objective, Telescope objective,
+      Achromatic lens, Optical fiber, Eyeglass lens
+    conditions: ''
     limits: >-
-      When passing into an optically less dense medium, beyond the critical angle there is
-      no refraction but total internal reflection.
+      If the angle of incidence from an optically denser to a less dense medium becomes too
+      shallow, refraction ceases and total internal reflection occurs. Wavelengths matching
+      the material opacity are absorbed rather than refracted.
     sideEffects: >-
-      The wavelength dependence causes colour errors (chromatic aberration) in lenses, and
-      at every interface part of the light is lost by reflection.
+      Wavelength-dependent speed variations induce chromatic aberrations. Interfaces cause
+      unwanted reflection losses.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: cathodic-protection
+kind: effect
+home: stabilise|solid
+functions:
+  - preserve|solid
+  - stabilise|solid
+parameters: []
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Korrosionsschutz
+  - https://en.wikipedia.org/wiki/Cathodic_protection
+  - https://doi.org/10.1049/sqj.1956.0063
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Kathodischer Korrosionsschutz
+    description: >-
+      Ein elektrisches Gleichstromfeld verschiebt das elektrochemische Potenzial eines gefährdeten
+      Metallbauteils in den immunen Bereich. Dadurch gibt der zu schützende Werkstoff keine
+      Elektronen mehr an das umgebende Elektrolytmedium ab, womit der oxidatierende Materialabtrag
+      zum Erliegen kommt. Die nötigen Elektronen liefert entweder eine unedlere Opferanode
+      durch eigene Auflösung oder eine externe Gleichspannungsquelle über eine inerte Elektrode.
+    example: >-
+      Opferanode aus Zink an Schiffsrümpfen, Fremdstromanode für Erdgasleitungen, Kathodischer
+      Innenschutz in Warmwasserspeichern, Korrosionsschutzsystem für Stahlbetonbrücken, Unterwasser-Anodensystem
+      für Bohrplattformen
+    conditions: ''
+    limits: >-
+      Fehlender Kontakt zu einem flüssigen oder feuchten Elektrolyten unterbricht den Ionenstrom
+      vollständig. Zudem schirmen eng anliegende Spalte oder Hohlräume das elektrische Feld
+      ab, wodurch der Schutzstrom die Metalloberfläche dort nicht erreicht.
+    sideEffects: >-
+      Umfangreiche Wasserstoffentwicklung bei zu hoher negativer Spannung führt zur Versprödung
+      von hochfesten Stählen. Durch den veränderten pH-Wert an der Bauteiloberfläche lagern
+      sich Zudem kalkhaltige Beläge ab oder das marine Bewuchsverhalten verstärkt sich.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Cathodic protection
+    description: >-
+      An electrical direct current field shifts the electrochemical potential of a vulnerable
+      metal component into the immune range. Consequently, the protected material stops releasing
+      electrons to the surrounding electrolyte medium, halting oxidative material loss. The
+      required electrons are supplied either by a less noble sacrificial anode through its
+      own dissolution or by an external DC power source via an inert electrode.
+    example: >-
+      Zinc sacrificial anode on ship hulls, Impressed current cathodic protection for natural
+      gas pipelines, Internal cathodic protection system for hot water tanks, Cathodic protection
+      system for reinforced concrete bridges, Subsea anode system for offshore drilling platforms
+    conditions: ''
+    limits: >-
+      Lack of contact with a liquid or moist electrolyte completely interrupts the ionic current
+      flow. Furthermore, narrow crevices or shielded cavities block the electrical field,
+      preventing the protective current from reaching the metal surface inside.
+    sideEffects: >-
+      Excessive hydrogen evolution caused by overly negative polarization leads to hydrogen
+      embrittlement in high-strength steels. Additionally, localized pH changes at the component
+      surface cause calcareous deposit formation or increased marine biofouling.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

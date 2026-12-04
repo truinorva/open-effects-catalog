@@ -1,68 +1,72 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: thermal-insulation
-kind: application
+kind: effect
 home: keep-temp|gas
 functions:
   - keep-temp|gas
-  - keep-temp|liquid
-  - keep-temp|solid
 parameters:
   - decrease|heat-conduction
   - stabilise|temperature
 uses: []
 domain:
-  id: ''
-  de: ''
-  en: ''
-maturity: reife
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmed%C3%A4mmung
   - https://en.wikipedia.org/wiki/Thermal_insulation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Wärmedämmung
+    name: Wärmedämmung (Geringe Leitfähigkeit)
     description: >-
-      Wärmedämmung verringert den Wärmestrom zwischen warmen und kalten Bereichen. Die meisten
-      Dämmstoffe schließen ruhende Luft oder andere Gase in feinen Poren oder zwischen Fasern
-      ein, die selbst schlecht leiten und keine Konvektion zulassen; Vakuumdämmungen unterbinden
-      zusätzlich die Leitung durch das Gas, und reflektierende Schichten mindern die Wärmestrahlung.
-      So bleiben Räume, Leitungen oder Behälter länger auf ihrer Temperatur, und es wird weniger
-      Energie zum Heizen oder Kühlen gebraucht.
+      Materialien mit geringer Wärmeleitfähigkeit reduzieren den Durchgang von Wärmeenergie
+      durch Unterbrechung der molekularen Stoßkaskaden. Eingeschlossene kleine Gasvolumina
+      verhindern zusätzlich den Wärmetransport durch Konvektion. Hochreflektierende Oberflächen
+      verringern ergänzend die Übertragung durch Wärmestrahlung.
     example: >-
-      Gebäudedämmung mit Mineralwolle und Schaumstoffen, Thermoskanne, Rohrisolierung, Kühlboxen,
-      Mehrlagenisolation an Raumfahrzeugen
-    conditions: Durchgehende Dämmschicht ohne Wärmebrücken; trockenes Dämmmaterial.
-    limits: Feuchtigkeit im Dämmstoff verschlechtert die Dämmwirkung erheblich.
+      Vakuumdämmplatte, Glaswolle-Dämmstoff, Steinwolle-Dämmung, EPS-Hartschaumplatte, Aerogel-Dämmstoff,
+      Mehrscheiben-Isolierglas, Perlitt-Dämmstoff, Polyurethan-Rohrdämmung
+    conditions: ''
+    limits: >-
+      Feuchtigkeitsanreicherungen in porösen Stoffen steigern die Leitfähigkeit erheblich
+      und heben die Isolierwirkung teilweise auf. Bei zylindrischen Bauteilen steigt der Wärmeverlust
+      unterhalb eines kritischen Außendurchmessers trotz aufgebrachter Dämmschicht durch die
+      vergrößerte konvektive Oberfläche an.
     sideEffects: >-
-      An Wärmebrücken und kalten Oberflächen kann sich Tauwasser bilden; manche Dämmstoffe
-      sind brennbar.
+      Verlagerungen des Taupunkts an die Innenseite gedämmter Außenwände führen ohne geeignete
+      Dampfsperren zu Schimmelbildung und Bauteilschäden. Hohe Schichtdicken verringern die
+      nutzbare Innenraumfläche von Gebäuden.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Thermal insulation
+    name: Thermal Insulation (Low Conductivity)
     description: >-
-      Thermal insulation reduces the flow of heat between warm and cold regions. Most insulating
-      materials trap still air or other gases in fine pores or between fibres, which conduct
-      poorly and suppress convection; vacuum insulation also eliminates conduction through
-      the gas, and reflective layers reduce thermal radiation. Rooms, pipes or containers
-      thus stay at their temperature longer, and less energy is needed for heating or cooling.
+      Materials with low thermal conductivity reduce the passage of thermal energy by interrupting
+      molecular collision cascades. Trapped small gas volumes additionally prevent heat transport
+      via convection. Highly reflective surfaces further diminish heat transfer through radiation.
     example: >-
-      Building insulation with mineral wool and foams, vacuum flask, pipe lagging, cool boxes,
-      multi-layer insulation on spacecraft
-    conditions: >-
-      A continuous insulating layer without thermal bridges; dry insulation material.
-    limits: Moisture in the insulation markedly reduces its effectiveness.
+      Vakuumdämmplatte, Glaswolle-Dämmstoff, Steinwolle-Dämmung, EPS-Hartschaumplatte, Aerogel-Dämmstoff,
+      Mehrscheiben-Isolierglas, Perlitt-Dämmstoff, Polyurethan-Rohrdämmung
+    conditions: ''
+    limits: >-
+      Moisture accumulation within porous materials significantly increases thermal conductivity
+      and partially cancels the insulating effect. For cylindrical components, heat loss increases
+      below a critical outer radius despite added insulation due to the expanded convective
+      surface area.
     sideEffects: >-
-      Condensation can form at thermal bridges and cold surfaces; some insulation materials
-      are combustible.
+      Shifts of the dew point to the inner side of insulated exterior walls lead to mold growth
+      and structural damage if vapor barriers are omitted. Large insulation thicknesses diminish
+      the usable interior floor space of buildings.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: clathrate-hydrate-formation
+kind: effect
+home: hold|gas
+functions:
+  - absorb|gas
+  - change-phase|gas
+  - change-phase|liquid
+  - compress|gas
+  - expand|particles
+  - expand|solid
+  - hold|gas
+  - hold|particles
+  - join|gas
+  - orient|gas
+  - preserve|gas
+  - produce|solid
+  - separate|gas
+parameters:
+  - change|state
+  - decrease|concentration
+  - decrease|quantity
+  - decrease|temperature
+  - decrease|volume
+  - increase|density
+  - increase|pressure
+  - increase|volume
+  - stabilise|state
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: ''
+sources:
+  - Physikalische Chemie
+  - 'Wikipedia: Gashydrate'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Gashydratbildung
+    description: >-
+      Bei niedriger Temperatur und hohem Druck ordnen sich Wassermoleküle über Wasserstoffbrücken
+      zu einem Gitter aus Käfigen. In diese Käfige werden kleine Gasmoleküle wie Methan oder
+      Kohlendioxid eingeschlossen, die das Gitter erst stabil machen. Es entsteht ein eisähnlicher
+      Feststoff, der bei Methan mehr als das Hundertfache seines eigenen Volumens an Gas festhält.
+      Sinkt der Druck oder steigt die Temperatur, zerfällt das Hydrat und gibt das Gas wieder
+      frei.
+    example: >-
+      Speicherung und Transport von Erdgas als Hydrat, Abscheidung und Lagerung von Kohlendioxid,
+      Trennung von Gasgemischen, Meerwasserentsalzung über Hydratkristalle
+    conditions: >-
+      Wasser und ein passend kleines Gasmolekül müssen bei hohem Druck und niedriger Temperatur
+      zusammentreffen, bei Methan etwa einige Megapascal knapp über dem Gefrierpunkt.
+    limits: >-
+      Ohne Rühren oder Zusätze bildet sich das Hydrat nur langsam, weil Gas und Wasser sich
+      bloß an der Grenzfläche begegnen. Außerhalb seines Druck- und Temperaturbereichs zerfällt
+      es, und große Moleküle passen nicht in die Käfige.
+    sideEffects: >-
+      Hydrate verstopfen Gas- und Ölleitungen sowie Ventile. Zerfallen sie unkontrolliert,
+      wird schlagartig viel Gas frei, und Methan ist ein starkes Treibhausgas.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Clathrate Hydrate Formation
+    description: >-
+      At low temperature and high pressure, water molecules arrange themselves via hydrogen
+      bonds into a lattice of cages. Small gas molecules such as methane or carbon dioxide
+      are trapped in these cages and are what makes the lattice stable. The result is an ice-like
+      solid that, for methane, holds more than a hundred times its own volume of gas. If the
+      pressure falls or the temperature rises, the hydrate breaks down and releases the gas
+      again.
+    example: >-
+      Storage and transport of natural gas as hydrate, capture and storage of carbon dioxide,
+      separation of gas mixtures, seawater desalination via hydrate crystals
+    conditions: >-
+      Water and a suitably small gas molecule must meet at high pressure and low temperature,
+      for methane roughly several megapascals just above freezing point.
+    limits: >-
+      Without stirring or additives the hydrate forms only slowly, because gas and water meet
+      only at the interface. Outside its pressure and temperature range it decomposes, and
+      large molecules do not fit into the cages.
+    sideEffects: >-
+      Hydrates plug gas and oil pipelines as well as valves. If they decompose uncontrolled,
+      a lot of gas is released suddenly, and methane is a strong greenhouse gas.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

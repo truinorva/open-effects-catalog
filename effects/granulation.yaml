@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: granulation
+kind: effect
+home: join|particles
+functions:
+  - change-phase|solid
+  - dilute|solid
+  - join|particles
+parameters:
+  - decrease|surface-area
+  - increase|size
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Granulation
+  - https://doi.org/10.1016/j.ces.2005.02.028
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Granulierung
+    description: >-
+      Feine Pulverpartikel werden durch mechanische Pressung oder flüssige Bindemittel zu
+      größeren Stoffaggregaten zusammengefügt. Die vergrößerte Partikelform verbessert das
+      Fließverhalten von Feststoffen und verhindert die Entmischung unterschiedlich schwerer
+      Pulverkomponenten.
+    example: >-
+      Feuchtgranulation im Wirbelschichtgranulator, Trockengranulation durch Walzenkompaktierung,
+      Schmelzgranulation im Extruder, Tabletpressung, Düngergranulierung in der Drehflockentrommel
+    conditions: ''
+    limits: >-
+      Feuchtigkeitsempfindliche Stoffe zersetzen sich bei nassen Verfahren. Hohe Druckkräfte
+      bei der Trockenkompaktierung beschädigen thermolabile oder scherempfindliche Wirkstoffe.
+    sideEffects: >-
+      Feuchtgranulate erfordern energieintensive Trocknungsschritte. Bei Trockengranulaten
+      entsteht feiner Abrieb, der erneut verarbeitet werden muss.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Granulation
+    description: >-
+      Fine powder particles assemble into larger aggregates through mechanical compression
+      or liquid binders. The increased particle size improves solid flowability and prevents
+      the segregation of powder components with differing densities.
+    example: >-
+      Fluidized bed wet granulation, Roller compaction dry granulation, Extruder melt granulation,
+      Tablet compression, Rotary drum fertilizer granulation
+    conditions: ''
+    limits: >-
+      Moisture-sensitive substances degrade during wet processes. High compressive forces
+      during dry compaction damage heat-sensitive or shear-sensitive active ingredients.
+    sideEffects: >-
+      Wet granules require energy-intensive drying steps. Dry granules generate fine dust
+      abrasion that requires reprocessing.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

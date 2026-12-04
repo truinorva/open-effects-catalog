@@ -1,25 +1,23 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: bernoulli-effect
 kind: effect
-home: measure|gas
+home: move|gas
 functions:
-  - measure|gas
-  - measure|liquid
-  - move|solid
-  - hold|solid
+  - move|gas
 parameters:
   - decrease|pressure
-  - measure|speed
+  - increase|speed
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Bernoulli-Gleichung
-  - https://en.wikipedia.org/wiki/Bernoulli%27s_principle
+  - https://en.wikipedia.org/wiki/Bernoulli's_principle
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -28,46 +26,47 @@ text:
   de:
     name: Bernoulli-Effekt
     description: >-
-      Entlang einer reibungsfreien Stromlinie bleibt die Summe aus statischem Druck, Staudruck
-      und Schweredruck konstant. Wo ein Fluid schneller strömt, ist sein statischer Druck
-      daher niedriger, und wird es abgebremst, steigt der Druck an; aus solchen Druckunterschieden
-      lassen sich Geschwindigkeiten messen oder Kräfte auf Körper erzeugen.
+      In einer strömenden Flüssigkeit oder einem strömenden Gas sinkt der statische Druck,
+      sobald sich die Strömungsgeschwindigkeit erhöht. Dieser Effekt beruht auf der Energieerhaltung,
+      bei der ein Anstieg der kinetischen Energie zu Lasten der Druckenergie geht. Der Druckunterschied
+      erzeugt senkrecht zur Strömungsrichtung eine Kraft, die Objekte in Richtung der höheren
+      Geschwindigkeit zieht.
     example: >-
-      Prandtlsches Staurohr zur Fahrtmessung bei Flugzeugen, Bernoulli-Greifer zum berührungsarmen
-      Greifen von Wafern, abgehobene Dächer bei Sturm, Ausflussgeschwindigkeit aus Behältern
-      nach Torricelli
-    conditions: >-
-      Streng gilt der Zusammenhang für stationäre, reibungsfreie und inkompressible Strömung
-      entlang einer Stromlinie, für Gase näherungsweise bei kleinen Machzahlen.
+      Prandtlsonde, Pitotrohr, Venturi-Düse, Wasserstrahlpumpe, Vergaser, Schornstein, Tragflächenprofil,
+      Segel
+    conditions: ''
     limits: >-
-      Reibungsverluste, Wirbel und bei hohen Geschwindigkeiten die Kompressibilität erfordern
-      Korrekturen.
+      Die laminare Strömung muss erhalten bleiben, da starke Turbulenzen die Energiebilanz
+      stören. Zudem gilt der Zusammenhang nur für inkompressible Fluide oder Gase bei niedrigen
+      Mach-Zahlen weit unterhalb der Schallgeschwindigkeit.
     sideEffects: >-
-      Der Unterdruck an schnell überströmten Flächen kann Bauteile ansaugen und in Flüssigkeiten
-      Kavitation auslösen.
+      Bei sehr hohen Geschwindigkeiten in Flüssigkeiten droht Kavitation durch das Unterschreiten
+      des Dampfdrucks. Zudem können unerwünschte Saugkräfte zu mechanischen Schwingungen oder
+      zum Instabilwerden von Bauteilen führen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Bernoulli's principle
+    name: Bernoulli Effect
     description: >-
-      Along a frictionless streamline, the sum of static pressure, dynamic pressure and hydrostatic
-      pressure stays constant. Where a fluid flows faster, its static pressure is therefore
-      lower, and where it is slowed down, the pressure rises; such pressure differences can
-      be used to measure velocities or to generate forces on bodies.
+      In a flowing liquid or gas, the static pressure decreases as the flow velocity increases.
+      This effect is based on the conservation of energy, where an increase in kinetic energy
+      occurs at the expense of pressure energy. The resulting pressure difference generates
+      a force perpendicular to the flow direction, pulling objects toward the higher velocity.
     example: >-
-      Pitot-static tube for aircraft airspeed, Bernoulli grippers for near-contactless wafer
-      handling, roofs lifted off in storms, outflow velocity from tanks according to Torricelli
-    conditions: >-
-      Strictly valid for steady, frictionless, incompressible flow along a streamline, and
-      approximately for gases at low Mach numbers.
+      Prandtl tube, Pitot tube, Venturi nozzle, Water aspirator, Carburetor, Chimney, Airfoil,
+      Sail
+    conditions: ''
     limits: >-
-      Friction losses, vortices and, at high speeds, compressibility require corrections.
+      Laminar flow must be maintained, as strong turbulence disrupts the energy balance. Additionally,
+      the relation only applies to incompressible fluids or gases at low Mach numbers well
+      below the speed of sound.
     sideEffects: >-
-      The low pressure on surfaces with fast flow over them can suck in components and trigger
-      cavitation in liquids.
+      At very high velocities in liquids, cavitation can occur if the pressure drops below
+      the vapor pressure. Furthermore, unwanted suction forces can lead to mechanical vibrations
+      or structural instability.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

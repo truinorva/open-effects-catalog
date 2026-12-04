@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: film-evaporation
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - concentrate|liquid
+parameters:
+  - change|state
+  - increase|concentration
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Fallfilmverdampfer
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Filmverdampfung
+    description: >-
+      Flüssigkeit strömt als dünne Schicht über eine beheizte Wandung und verdampft direkt
+      an der Filmoberfläche. Da kein Sieden im Inneren der Flüssigkeit stattfindet und der
+      thermische Widerstand der dünnen Schicht gering ist, genügt ein minimales Temperaturgefälle
+      für den Phasenübergang.
+    example: >-
+      Fallfilmverdampfer, Dünnschichtverdampfer, Meerwasserentsalzungsanlage, Fruchtsaftkonzentrierungsanlage,
+      Brüdenkompressor
+    conditions: ''
+    limits: >-
+      Eine zu geringe Flüssigkeitsmenge führt zum Aufreißen des Flüssigkeitsfilms auf der
+      Heizfläche. Zu große Durchflussmengen erzeugen eine dicke Schicht, wodurch der Wärmedurchgang
+      sinkt und der Vorteil der geringen Temperaturdifferenz verloren geht.
+    sideEffects: >-
+      Lokale Überhitzungen an trockenen Stellen der Heizwand beschädigen empfindliche Medien
+      und begünstigen dort Ablagerungen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Film Evaporation
+    description: >-
+      Liquid flows as a thin layer over a heated wall and evaporates directly at the film
+      surface. Since no boiling occurs inside the liquid and the thermal resistance of the
+      thin layer is low, a minimal temperature difference is sufficient for the phase transition.
+    example: >-
+      Falling film evaporator, thin film evaporator, seawater desalination plant, fruit juice
+      concentration plant, vapor compressor
+    conditions: ''
+    limits: >-
+      An insufficient liquid flow rate causes the liquid film to rupture on the heating surface.
+      Excessive flow rates create a thick layer, which reduces heat transfer and eliminates
+      the advantage of the low temperature difference.
+    sideEffects: >-
+      Local overheating at dry spots on the heating wall damages sensitive media and promotes
+      deposit formation in those areas.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

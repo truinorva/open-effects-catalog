@@ -1,70 +1,74 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: evaporation
 kind: effect
-home: change-phase|liquid
+home: remove|liquid
 functions:
   - change-phase|liquid
   - cool|liquid
-  - concentrate|liquid
+  - remove|liquid
   - remove|solid
 parameters:
+  - change|state
+  - decrease|quantity
   - decrease|temperature
-  - increase|concentration
-  - decrease|humidity
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Verdunstung
+  - https://de.wikipedia.org/wiki/Verdampfen
   - https://en.wikipedia.org/wiki/Evaporation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Verdunstung
+    name: Verdampfung
     description: >-
-      An der Oberfläche einer Flüssigkeit gehen ständig die energiereichsten Moleküle in die
-      Gasphase über, auch weit unterhalb des Siedepunkts, solange die angrenzende Luft nicht
-      gesättigt ist. Weil gerade die schnellsten Moleküle entweichen, entzieht die Verdunstung
-      der Flüssigkeit Verdampfungswärme und kühlt sie ab; gelöste Stoffe bleiben zurück und
-      reichern sich an.
+      Flüssige Teilchen wechseln an der Grenzfläche in den gasförmigen Zustand, sobald ihre
+      kinetische Energie die Bindungskräfte der Flüssigkeit überwindet. Dieser Phasenübergang
+      entzieht der verbleibenden Flüssigkeit Wärmeenergie und kühlt sie ab. Der Vorgang läuft
+      unterhalb der Siedetemperatur ab und hängt vom Sättigungsgrad des angrenzenden Gases
+      ab.
     example: >-
-      Schwitzen, Verdunstungskühlung in Tonkrügen und Kühltürmen, Salzgewinnung in Salzgärten,
-      Trocknen von Wäsche und Lacken
-    conditions: >-
-      Umgebende Gasphase nicht mit dem Dampf gesättigt; Wärmenachschub für anhaltende Verdunstung.
+      Kühlturm, Verdunstungskühler, Tintenstrahldrucker, Salzgarten, Wäschetrockner, Schweißkühlung
+    conditions: ''
     limits: >-
-      Bei hoher Luftfeuchte und ruhender Luft kommt die Verdunstung fast zum Erliegen.
+      Der Prozess stoppt, sobald das angrenzende Gas vollständig mit dem Dampf gesättigt ist.
+      Niedrige Temperaturen oder starke intermolekulare Bindungskräfte verlangsamen den Phasenübergang
+      nahezu bis zum Stillstand.
     sideEffects: >-
-      Wasserverlust aus offenen Becken und Kühlkreisläufen; Ablagerungen der zurückbleibenden
-      Salze.
+      Durch den Entzug der Verdampfungsenthalpie kühlt das System stark ab, was zu unerwünschtem
+      Frost führen kann. Zudem bleiben gelöste Feststoffe zurück und bilden Krusten oder Ablagerungen
+      auf den Oberflächen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Evaporation
     description: >-
-      At the surface of a liquid, the most energetic molecules continually escape into the
-      gas phase, even well below the boiling point, as long as the adjacent air is not saturated.
-      Since it is precisely the fastest molecules that leave, evaporation draws heat of vaporisation
-      from the liquid and cools it; dissolved substances stay behind and become more concentrated.
+      Liquid particles transition into the gaseous state at the interface as soon as their
+      kinetic energy overcomes the binding forces of the liquid. This phase transition extracts
+      thermal energy from the remaining liquid and cools it down. The process occurs below
+      the boiling point and depends on the saturation level of the adjacent gas.
     example: >-
-      Sweating, evaporative cooling in clay jars and cooling towers, salt production in salt
-      pans, drying of laundry and paints
-    conditions: >-
-      Surrounding gas not saturated with the vapour; heat supply for sustained evaporation.
+      Cooling tower, evaporative cooler, inkjet printer, salt pan, clothes dryer, sweat cooling
+    conditions: ''
     limits: >-
-      With high humidity and still air, evaporation almost comes to a standstill.
+      The process stops as soon as the surrounding gas is fully saturated with the vapor.
+      Low temperatures or strong intermolecular forces slow the phase transition down almost
+      to a complete standstill.
     sideEffects: >-
-      Water loss from open basins and cooling circuits; deposits of the salts left behind.
+      The extraction of the enthalpy of vaporization causes severe cooling of the system,
+      which can lead to unwanted freezing. Additionally, dissolved solids remain behind and
+      form crusts or deposits on the surfaces.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

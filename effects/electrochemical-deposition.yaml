@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrochemical-deposition
+kind: effect
+home: produce|solid
+functions:
+  - produce|liquid
+  - produce|solid
+  - remove|liquid
+parameters:
+  - change|state
+  - increase|mass
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Electroplating
+  - https://doi.org/10.1002/adma.200305160
+authors:
+  - Caroline Schildt
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrochemische Abscheidung
+    description: >-
+      Ein elektrischer Gleichstrom fließt durch ein elektrolytisches Bad und reduziert gelöste
+      Metallkationen an der Kathode. Dadurch scheidet sich eine feste, gleichmäßige Metallschicht
+      auf dem als Anode geschalteten Werkstück ab. Das Anodenmaterial löst sich dabei entweder
+      selbst auf oder dient als indifferenter Leiter zur Aufrechterhaltung des Stromkreises.
+    example: >-
+      Kupferleiterplattenherstellung, Hartverchromung, Versilberung von Bestecken, Verzinkung
+      von Stahlblechen, Galvanoformung von Hohlkörpern, Kupferraffination
+    conditions: ''
+    limits: >-
+      Die Abscheidung erfordert eine elektrische Mindestleitfähigkeit des Substrats und bricht
+      zusammen, wenn die Stromdichte zu niedrig ist oder die Badtemperatur stark abweicht.
+      Komplexe Geometrien mit tiefen Bohrungen oder Hinterschneidungen verhindern aufgrund
+      ungleicher Feldlinienverteilung eine gleichmäßige Schichtdicke.
+    sideEffects: >-
+      Es entstehen giftige, schwermetallhaltige Abwässer und Schlämme, die aufwendig entsorgt
+      werden müssen. Zudem kann Wasserstoff in das Trägermaterial eindringen und zu spröden
+      Brüchen führen.
+    kind: geprueft
+    author: Caroline Schildt
+    model: gemini-3.5-flash
+    updated: '2026-11-23'
+  en:
+    name: Electrochemical Deposition
+    description: >-
+      A direct electric current passes through an electrolytic bath, reducing dissolved metal
+      cations at the cathode. This deposits a solid, uniform metal layer onto the workpiece,
+      which acts as the anode. The anode material either dissolves to replenish the ions or
+      serves as an inert conductor to maintain the electrical circuit.
+    example: >-
+      Printed circuit board copper plating, hard chromium plating, silver plating of cutlery,
+      zinc plating of steel sheets, electroforming of hollow bodies, copper refining
+    conditions: ''
+    limits: >-
+      The deposition requires a minimum electrical conductivity of the substrate and fails
+      if the current density is too low or the bath temperature deviates significantly. Complex
+      geometries with deep holes or recesses prevent a uniform layer thickness due to uneven
+      electric field line distribution.
+    sideEffects: >-
+      Toxic wastewater and sludge containing heavy metals are generated, requiring costly
+      disposal. Additionally, hydrogen can penetrate the substrate material, leading to hydrogen
+      embrittlement.
+    kind: geprueft
+    author: Caroline Schildt
+    model: gemini-3.5-flash
+    updated: '2026-11-23'

@@ -1,12 +1,9 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: corona-discharge
 kind: effect
-home: remove|gas
+home: disassemble|gas
 functions:
-  - remove|gas
-  - move|particles
-  - produce|gas
-  - move|gas
+  - disassemble|gas
 parameters:
   - increase|charge
 uses: []
@@ -18,7 +15,9 @@ maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Koronaentladung
   - https://en.wikipedia.org/wiki/Corona_discharge
+  - https://doi.org/10.1016/j.elstat.2004.01.021
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,46 +26,47 @@ text:
   de:
     name: Koronaentladung
     description: >-
-      An Spitzen oder dünnen Drähten unter Hochspannung ist das elektrische Feld so stark,
-      dass die umgebende Luft in einem schmalen Saum ionisiert wird, ohne dass ein Funke zur
-      Gegenelektrode überspringt. Die entstehenden Ionen wandern im Feld nach außen, laden
-      Staubteilchen und Oberflächen auf und erzeugen dabei einen schwachen Luftstrom. Gleichzeitig
-      bilden sich in der Entladung reaktive Stoffe wie Ozon.
+      Hohe elektrische Feldstärken an stark gekrümmten Leitern oder Spitzen ionisieren das
+      umgebende Fluid teilsweise, ohne dass ein vollständiger Lichtbogen entsteht. Die gebildeten
+      Ladungsträger fließen als kontinuierlicher Kriechstrom in das umgebende Gas oder den
+      Isolator ab. Meist geht der Vorgang mit einer charakteristischen Leuchterscheinung im
+      Nahbereich der Elektrode einher.
     example: >-
-      Elektrofilter in Kraftwerken, Aufladen der Bildtrommel in Laserdruckern und Kopierern,
-      Koronavorbehandlung von Kunststofffolien vor dem Bedrucken, Ozonerzeuger, Ionisatoren
-    conditions: >-
-      Ein stark inhomogenes Feld an kleinen Krümmungsradien und eine Spannung oberhalb der
-      Einsatz-, aber unterhalb der Durchschlagspannung.
+      Elektrofilter, Koronabehandlung von Kunststoffen, Photokopierer, Laserdrucker, Ozonisator
+      zur Wasseraufbereitung, Luftionisator, Nitrogenlaser, Plasmahochtöner
+    conditions: ''
     limits: >-
-      Wird die Spannung zu hoch, geht die Korona in eine Funken- oder Bogenentladung über.
+      Sobald die Feldstärke zu stark ansteigt oder der Abstand zur Gegenelektrode zu gering
+      wird, schlägt die Entladung schlagartig in einen Lichtbogen über. Höhere Umgebungsdrücke
+      oder Medien mit sehr hoher Durchschlagsfestigkeit unterdrücken die Ionisation vollkommen.
     sideEffects: >-
-      Ozon- und Stickoxidbildung, Energieverluste und Funkstörungen an Hochspannungsleitungen
-      sowie Knistergeräusche.
+      Entstehung von korrosivem Ozon und Stickoxiden, die nahe gelegene Kunststoffe und Metalle
+      angreifen. Verlust von elektrischer Energie sowie hochfrequente Funkstörungen und akustisches
+      Knistern.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Corona discharge
+    name: Corona Discharge
     description: >-
-      At sharp points or thin wires at high voltage the electric field is so strong that the
-      surrounding air is ionised in a thin sheath, without a spark jumping to the counter-electrode.
-      The ions drift outwards in the field, charge dust particles and surfaces and create
-      a weak air flow in the process. At the same time reactive species such as ozone form
-      in the discharge.
+      High electric field strengths at sharply curved conductors or points partially ionize
+      the surrounding fluid without creating a full electric arc. The resulting charge carriers
+      flow into the surrounding gas or insulator as a continuous leakage current. The process
+      is usually accompanied by a characteristic visual glow near the electrode.
     example: >-
-      Electrostatic precipitators in power plants, charging the drum in laser printers and
-      copiers, corona treatment of plastic films before printing, ozone generators, ionisers
-    conditions: >-
-      A strongly non-uniform field at small radii of curvature and a voltage above the inception
-      voltage but below the breakdown voltage.
+      Electrostatic precipitator, Corona treatment of plastics, Photocopier, Laser printer,
+      Ozone generator for water treatment, Air ionizer, Nitrogen laser, Plasma tweeter
+    conditions: ''
     limits: >-
-      If the voltage is too high, the corona turns into a spark or arc discharge.
+      If the field strength increases too much or the distance to the opposite electrode becomes
+      too small, the discharge suddenly transitions into an electric arc. Higher ambient pressures
+      or media with very high dielectric strength completely suppress the ionization.
     sideEffects: >-
-      Formation of ozone and nitrogen oxides, energy losses and radio interference on high-voltage
-      lines, and crackling noise.
+      Formation of corrosive ozone and nitrogen oxides that degrade nearby plastics and metals.
+      Loss of electrical energy as well as high-frequency radio interference and acoustic
+      noise.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

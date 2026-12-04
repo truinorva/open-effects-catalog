@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: nucleation-and-growth
+kind: effect
+home: produce|particles
+functions:
+  - change-phase|liquid
+  - produce|particles
+parameters:
+  - change|state
+  - decrease|solubility
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Nucleation
+  - https://doi.org/10.1038/nmat3558
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Keimbildung und Wachstum
+    description: >-
+      Thermische Schwankungen oder Fremdpartikel erzeugen in übersättigten beziehungsweise
+      unterkühlten Phasen mikroskopische Keime eines neuen Aggregatzustands. Überschreitet
+      ein solcher Keim einen kritischen Radius, sinkt die freie Enthalpie des Systems bei
+      weiterem Anwachsen, sodass die neue Phase spontan vergrößert wird. Unterhalb dieses
+      Schwellenwerts zerfallen gebildete Keimzellen wieder.
+    example: >-
+      Regentropfenbildung in Wolken, Kristallisation von Siliziumingots, Gefriertrocknen,
+      Schokoladentemperierung, Synthese von Nanopartikeln, Impfkristall züchten
+    conditions: ''
+    limits: >-
+      Bei zu geringer Übersättigung oder fehlenden Benetzungsflächen bleibt die energetische
+      Barriere unüberwindbar, wodurch der Phasenübergang ausbleibt. Extrem hohe Abkühlraten
+      verhindern das Wachstum vollständig und führen stattdessen zum Einfrieren amorpher Strukturen.
+    sideEffects: >-
+      Unkontrolliertes Breitenwachstum erzeugt unerwünschte Korngrößenverteilungen oder Gefügefehler
+      im Material. Spontane Keimbildung an Reaktorwänden führt zu Verkrustungen und blockiert
+      den Wärmeverlauf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Nucleation and Growth
+    description: >-
+      Thermal fluctuations or foreign particles create microscopic nuclei of a new state of
+      matter within supersaturated or supercooled phases. Once such a nucleus exceeds a critical
+      radius, the free enthalpy of the system decreases with further expansion, causing the
+      new phase to grow spontaneously. Below this threshold, formed nuclei decay again.
+    example: >-
+      Cloud droplet formation, Silicon ingot crystallization, Freeze-drying, Chocolate tempering,
+      Nanoparticle synthesis, Seed crystal growth
+    conditions: ''
+    limits: >-
+      If supersaturation is too low or wetting surfaces are absent, the energy barrier remains
+      insurmountable, preventing the phase transition. Extremely high cooling rates stop growth
+      entirely, resulting in frozen amorphous structures instead.
+    sideEffects: >-
+      Uncontrolled growth leads to undesirable grain size distributions or structural defects
+      within the material. Spontaneous nucleation on reactor walls causes scaling and obstructs
+      heat transfer.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

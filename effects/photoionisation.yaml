@@ -1,23 +1,25 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: photoionisation
 kind: effect
-home: detect|gas
+home: change-phase|gas
 functions:
+  - change-phase|gas
   - detect|gas
-  - measure|gas
 parameters:
-  - increase|charge
-  - measure|concentration
+  - change|state
+  - increase|conductivity
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Photoelektrochemischer_Prozess
-  - https://en.wikipedia.org/wiki/Photoelectrochemical_process
+  - https://de.wikipedia.org/wiki/Photoelektrischer_Effekt
+  - https://en.wikipedia.org/wiki/Photoionization
+  - https://doi.org/10.1086/319184
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,46 +28,45 @@ text:
   de:
     name: Photoionisation
     description: >-
-      Absorbiert ein Atom oder Molekül ein Photon, dessen Energie größer ist als seine Ionisierungsenergie,
-      löst sich ein Elektron, und ein positives Ion bleibt zurück. Für die meisten Gase braucht
-      es dazu UV-Strahlung, für Edelgase und die Hauptbestandteile der Luft sogar Vakuum-UV.
-      Weil jeder Stoff eine eigene Ionisierungsenergie hat, lässt sich über die Photonenenergie
-      steuern, welche Moleküle ionisiert werden, und die entstandenen Ionen lassen sich als
-      Strom messen.
+      Ein ausreichend energiereiches Lichtquant hebt beim Zusammentreffen mit einem neutralen
+      Atom oder Molekül ein gebundenes Elektron aus dessen Verband. Durch das vollständige
+      Herauslösen des Ladungsträgers verbleibt ein positiv geladenes Ion. Unterschreitet die
+      Frequenz der Strahlung die geforderte Ionisationsenergie des Zielteilchens, unterbleibt
+      die Umwandlung.
     example: >-
-      Photoionisationsdetektoren (PID) für flüchtige organische Verbindungen, Ionenquellen
-      in der Massenspektrometrie, Ionosphäre der Erde
-    conditions: >-
-      Eine Photonenenergie oberhalb der Ionisierungsenergie des Zielstoffs, typischerweise
-      im UV- oder Vakuum-UV-Bereich.
+      Resonanzverstärkte Multiphotonenionisations-Spektroskopie, Photoionisationsdetektor,
+      Photoionisations-Massenspektrometrie, Laser-Ionisations-Molekülspektroskopie
+    conditions: ''
     limits: >-
-      Stoffe mit hoher Ionisierungsenergie wie Methan, Stickstoff oder Sauerstoff werden mit
-      den üblichen UV-Lampen nicht erfasst.
+      Lichtquanten mit einer Energie unterhalb der produktspezifischen Schwellenenergie bewirken
+      bei geringer Feldstärke keine Ladungstrennung. In dichten Medien verringert die hohe
+      Absorptionsrate der Strahlung die Durchdringungstiefe signifikant.
     sideEffects: >-
-      Die entstehenden Ionen und Radikale können weitere chemische Reaktionen auslösen.
+      Freigesetzte Elektronen und hochreaktive Ionen lösen unerwünschte Folgereaktionen sowie
+      Zersetzungsprozesse im verbleibenden Gasgemisch aus.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Photoionisation
+    name: Photoionization
     description: >-
-      When an atom or molecule absorbs a photon with more energy than its ionisation energy,
-      an electron is released and a positive ion remains. Most gases require UV radiation
-      for this, and noble gases and the main constituents of air even need vacuum UV. Because
-      every substance has its own ionisation energy, the photon energy controls which molecules
-      are ionised, and the resulting ions can be measured as a current.
+      An incoming photon with sufficient energy ejects a bound electron from a neutral atom
+      or molecule. Removing the charge carrier leaves a positively charged ion behind. If
+      the radiation frequency falls below the specific ionization threshold of the target
+      species, no conversion occurs.
     example: >-
-      Photoionisation detectors (PIDs) for volatile organic compounds, ion sources in mass
-      spectrometry, the Earth's ionosphere
-    conditions: >-
-      A photon energy above the ionisation energy of the target substance, typically in the
-      UV or vacuum UV range.
+      Resonance-enhanced multiphoton ionization spectroscopy, Photoionization detector, Photoionization
+      mass spectrometry, Laser ionization mass spectrometry
+    conditions: ''
     limits: >-
-      Substances with high ionisation energy such as methane, nitrogen or oxygen are not detected
-      with the usual UV lamps.
-    sideEffects: The ions and radicals formed can trigger further chemical reactions.
+      Photons carrying energy below the specific threshold fail to induce charge separation
+      under low field strengths. High absorption rates in dense media greatly restrict radiation
+      penetration depth.
+    sideEffects: >-
+      Liberated electrons and highly reactive ions initiate unwanted secondary chemical reactions
+      and degradation processes within the surrounding gas matrix.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: inverse-emulsification
+kind: effect
+home: mix|liquid
+functions:
+  - compress|liquid
+  - mix|liquid
+  - stabilise|liquid
+parameters:
+  - increase|viscosity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Emulsion
+  - https://en.wikipedia.org/wiki/Emulsion
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Inverse Emulgierung
+    description: >-
+      Änderungen von Temperatur, Phasenvolumen oder Tensidstruktur kehren das Größenverhältnis
+      der Grenzflächenspannungen um und erzwingen einen Wechsel der kontinuierlichen Phase.
+      Die zuvor dispergierte Flüssigkeit schließt sich zusammen und nimmt die Tröpfchen der
+      bisherigen Außenphase in sich auf. Dieser Vorgang verändert die mechanischen Fließeigenschaften
+      sowie die Mischbarkeit des Gesamtsystems schlagartig.
+    example: >-
+      Inverse Emulsionspolymerisation, Phaseninversions-Temperatur-Methode, Butterung, Mikrokapselherstellung
+      durch Phaseninversion, Membranherstellung durch Phaseninversion
+    conditions: ''
+    limits: >-
+      Bei zu geringer Scherkraft oder fehlendem thermischen Impuls bleibt das System in einem
+      entmischten Zustand stecken. Hohe Konzentrationen an Elektrolyten oder Verunreinigungen
+      können die notwendige Wechselwirkung der Tenside mit den Flüssigkeiten blockieren.
+    sideEffects: >-
+      Während des Umschlagpunkts steigt die Viskosität extrem an, was den Durchmischungsaufwand
+      und den Energiebedarf des Rührwerks stark erhöht. Unvollständige Umwandlungen führen
+      zu unerwünschten Mehrfach-Emulsionen mit schwankenden Produkteigenschaften.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Inverse Emulsification
+    description: >-
+      Changes in temperature, phase volume, or surfactant structure reverse the ratio of interfacial
+      tensions, forcing a switch of the continuous phase. The previously dispersed liquid
+      coalesces and incorporates the droplets of the former outer phase. This process abruptly
+      alters the mechanical flow behavior and miscibility of the overall system.
+    example: >-
+      Inverse emulsion polymerization, phase inversion temperature method, churning, microencapsulation
+      by phase inversion, membrane preparation by phase inversion
+    conditions: ''
+    limits: >-
+      Insufficient shear forces or a lack of thermal input cause the system to remain in a
+      separated state. High concentrations of electrolytes or impurities can block the required
+      interaction between surfactants and the liquids.
+    sideEffects: >-
+      The viscosity spikes sharply at the inversion point, substantially increasing the stirring
+      effort and power demand. Incomplete transitions result in unwanted multiple emulsions
+      with inconsistent product properties.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

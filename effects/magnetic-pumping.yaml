@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: magnetic-pumping
+kind: effect
+home: move|gas
+functions:
+  - compress|gas
+  - hold|gas
+  - move|gas
+parameters:
+  - change|position
+  - increase|pressure
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Magnetic_damping
+  - https://doi.org/10.1086/158926
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Magnetisches Pumpen
+    description: >-
+      Ein zeitlich veränderliches oder bewegtes Magnetfeld induziert in einer elektrisch leitfähigen
+      Flüssigkeit Wirbelströme. Die Wechselwirkung zwischen diesen Induktionsströmen und dem
+      Magnetfeld erzeugt eine Lorentz-Kraft, die das Fluid ohne mechanischen Kontakt antreibt.
+    example: >-
+      Induktionspumpe für Flüssigmetalle, MHD-Pumpe, Elektroperistaltische Mikropumpe, Magnetofluidischer
+      Flüssigkeitsantrieb
+    conditions: ''
+    limits: >-
+      Das zu fördernde Medium muss eine ausreichende elektrische Leitfähigkeit besitzen, weshalb
+      isolierende Flüssigkeiten wie Öle nicht bewegt werden können. Bei sehr hohen Temperaturen
+      schwindet die Magnetisierung der Permanentmagneten oder Spulenkernmaterialien durch
+      das Erreichen der Curie-Temperatur.
+    sideEffects: >-
+      Die induzierten Wirbelströme erwärmen das Medium durch Ohmsche Verluste stark. Stark
+      schwankende Magnetfelder können elektromagnetische Störungen in benachbarten Elektronikkomponenten
+      verursachen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Magnetic Pumping
+    description: >-
+      A time-varying or moving magnetic field induces eddy currents within an electrically
+      conductive liquid. The interaction between these induced currents and the magnetic field
+      generates a Lorentz force that drives the fluid without mechanical contact.
+    example: >-
+      Induction pump for liquid metals, MHD pump, Electroperistaltic micropump, Magnetofluidic
+      liquid drive
+    conditions: ''
+    limits: >-
+      The pumped medium requires sufficient electrical conductivity, which prevents the transport
+      of insulating fluids like oils. At very high temperatures, permanent magnets or coil
+      core materials lose their magnetization upon reaching the Curie temperature.
+    sideEffects: >-
+      The induced eddy currents cause substantial heating of the medium due to Ohmic losses.
+      Strongly fluctuating magnetic fields can induce electromagnetic interference in nearby
+      electronic components.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

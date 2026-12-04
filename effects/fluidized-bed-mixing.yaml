@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: fluidized-bed-mixing
+kind: effect
+home: mix|particles
+functions:
+  - heat|particles
+  - mix|particles
+  - mix|solid
+  - remove|liquid
+parameters:
+  - increase|surface-area
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Wirbelschicht
+  - Mischen von Feststoffen
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Wirbelschichtmischen
+    description: >-
+      Ein Gas strömt von unten durch eine Schüttung aus Pulver oder Granulat. Oberhalb einer
+      Mindestgeschwindigkeit trägt die Strömung das Gewicht der Partikel, die Schüttung lockert
+      sich und verhält sich wie eine Flüssigkeit. Aufsteigende Gasblasen reißen Partikel mit
+      und wälzen das ganze Bett um, sodass sich verschiedene Pulver rasch vermischen. Durch
+      den engen Gaskontakt lassen sich die Partikel zugleich trocknen, erwärmen oder umsetzen.
+    example: >-
+      Wirbelschichttrocknung und -granulierung in der Pharmaindustrie, Coating von Pellets
+      in der Wirbelschicht, Wirbelschichtfeuerung von Kohle und Biomasse, katalytisches Cracken
+      (FCC) in Raffinerien, Rösten sulfidischer Erze
+    conditions: >-
+      Die Gasgeschwindigkeit muss zwischen Lockerungs- und Austragsgeschwindigkeit liegen,
+      und die Partikel dürfen weder sehr fein und klebrig noch sehr grob sein.
+    limits: >-
+      Sehr feine, haftende Pulver bilden Kanäle, statt zu fluidisieren. Partikel mit stark
+      unterschiedlicher Größe oder Dichte entmischen sich wieder, die groben oder schweren
+      sinken nach unten.
+    sideEffects: >-
+      Abrieb erzeugt Feinanteil, den das Gas austrägt und der abgefiltert werden muss. Brennbare
+      Pulver können sich elektrostatisch aufladen und bergen Staubexplosionsgefahr.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Fluidized Bed Mixing
+    description: >-
+      A gas flows upward through a bed of powder or granules. Above a minimum velocity the
+      flow carries the weight of the particles, and the bed loosens and behaves like a liquid.
+      Rising gas bubbles drag particles along and turn over the whole bed, so different powders
+      mix quickly. The close contact with the gas also lets the particles be dried, heated
+      or reacted at the same time.
+    example: >-
+      Fluid bed drying and granulation in the pharmaceutical industry, coating of pellets
+      in a fluidised bed, fluidised bed combustion of coal and biomass, fluid catalytic cracking
+      (FCC) in refineries, roasting of sulfide ores
+    conditions: >-
+      The gas velocity must lie between minimum fluidisation and carry-over velocity, and
+      the particles must be neither very fine and cohesive nor very coarse.
+    limits: >-
+      Very fine, cohesive powders form channels instead of fluidising. Particles with very
+      different size or density segregate again, with the coarse or heavy ones sinking to
+      the bottom.
+    sideEffects: >-
+      Attrition creates fines that the gas carries out and that must be filtered off. Combustible
+      powders can become electrostatically charged and pose a dust explosion risk.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

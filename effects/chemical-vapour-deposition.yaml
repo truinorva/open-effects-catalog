@@ -1,21 +1,31 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: chemical-vapour-deposition
-kind: application
+kind: effect
 home: produce|solid
 functions:
+  - change-phase|gas
+  - change-phase|particles
+  - change-phase|solid
+  - disassemble|gas
   - produce|solid
-  - preserve|solid
-parameters: []
+  - remove|gas
+parameters:
+  - change|shape
+  - change|state
+  - increase|mass
+  - increase|purity
 uses: []
 domain:
-  id: Materialwissenschaft
-  de: Materialwissenschaft
-  en: Materials science
-maturity: reife
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Chemische_Gasphasenabscheidung
   - https://en.wikipedia.org/wiki/Chemical_vapor_deposition
+  - https://doi.org/10.1016/s0040-6090(01)01544-9
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -24,51 +34,44 @@ text:
   de:
     name: Chemische Gasphasenabscheidung (CVD)
     description: >-
-      Gasförmige Ausgangsstoffe werden über ein Substrat geleitet und reagieren an seiner
-      Oberfläche oder knapp darüber zu einem Feststoff, der sich als dünne Schicht abscheidet;
-      die gasförmigen Nebenprodukte werden abgeführt. Die nötige Energie liefert meist Wärme,
-      sie kann aber auch aus einem Plasma oder – bei der photochemischen Abscheidung – aus
-      Licht stammen, etwa von einem Laser oder einer UV-Lampe. Lichtgestützte Varianten erlauben
-      niedrigere Substrattemperaturen und das Abscheiden nur an belichteten Stellen.
+      Gasförmige Ausgangsstoffe reagieren oder zerfallen an einer temperierten Oberfläche,
+      wobei sich ein fester Stoff als gleichmäßige Schicht niederschlägt. Flüchtige Nebenprodukte
+      strömen zusammen mit den Restgasen ab. Über den Druck, die Temperatur oder eine Aktivierung
+      mittels Plasma lässt sich das Wachstum des Feststoffs steuern.
     example: >-
-      Silizium- und Isolierschichten in der Halbleiterfertigung, Hartstoffschichten (TiN,
-      TiC) auf Wendeschneidplatten, synthetischer Diamant, Graphen, Laser-Direktschreiben
-      zur Reparatur von Fotomasken
-    conditions: >-
-      Flüchtige Ausgangsverbindungen, eine kontrollierte Atmosphäre oder Vakuum und eine Energiequelle,
-      die die Reaktion am Substrat auslöst.
+      Halbleiterwafer-Beschichtung, Glasfaser-Preform-Herstellung, Kantenbeschichtung von
+      Wendeschneidplatten, Zinnoxid-Schutzschicht auf Behälterglas, Synthetischer Diamant,
+      Kohlenstoffnanoröhre
+    conditions: ''
     limits: >-
-      Thermische CVD erfordert oft hohe Substrattemperaturen, die empfindliche Werkstoffe
-      nicht vertragen.
+      Ausgangssubstrate nehmen bei zu hohen Reaktionstemperaturen thermischen Schaden oder
+      verziehen sich. Es lassen sich zudem nur Stoffe abscheiden, für die gasförmige Vorstufen
+      existieren.
     sideEffects: >-
-      Viele Ausgangsstoffe und Nebenprodukte sind giftig, brennbar oder korrosiv und müssen
-      aufwendig entsorgt werden.
+      Aus den gasförmigen Edukten entstehen teils korrosive oder giftige Abgase. Unbeabsichtigte
+      Reaktionen direkt im Gasraum führen zur Bildung unerwünschter Partikel.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Chemical vapour deposition (CVD)
+    name: Chemical Vapor Deposition (CVD)
     description: >-
-      Gaseous precursors are passed over a substrate and react on or just above its surface
-      to form a solid that deposits as a thin film; the gaseous by-products are carried away.
-      The energy required usually comes from heat, but can also come from a plasma or – in
-      photochemical deposition – from light, such as a laser or a UV lamp. Light-assisted
-      variants allow lower substrate temperatures and deposition only at illuminated spots.
+      Gaseous precursors react or decompose on a heated surface, depositing a solid material
+      as a uniform layer. Volatile by-products are evacuated along with the remaining carrier
+      gases. Solid growth is controlled by adjusting pressure, temperature, or plasma activation.
     example: >-
-      Silicon and insulating layers in semiconductor manufacturing, hard coatings (TiN, TiC)
-      on indexable inserts, synthetic diamond, graphene, laser direct writing for photomask
-      repair
-    conditions: >-
-      Volatile precursor compounds, a controlled atmosphere or vacuum, and an energy source
-      that triggers the reaction at the substrate.
+      Semiconductor wafer coating, Optical fiber preform manufacturing, Indexable insert edge
+      coating, Tin oxide glass container coating, Synthetic diamond, Carbon nanotube
+    conditions: ''
     limits: >-
-      Thermal CVD often requires high substrate temperatures that sensitive materials cannot
-      tolerate.
+      Excessive reaction temperatures can cause thermal damage or warping in the underlying
+      substrate. Deposition is limited to compounds that have suitable gaseous precursors
+      available.
     sideEffects: >-
-      Many precursors and by-products are toxic, flammable or corrosive and require elaborate
-      disposal.
+      Process exhaust often contains corrosive or toxic gaseous by-products. Unintended chemical
+      reactions within the gas phase can generate unwanted particles.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

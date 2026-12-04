@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermal-bimetal-bending
+kind: effect
+home: deform|solid
+functions:
+  - deform|solid
+  - rotate|solid
+parameters:
+  - change|orientation
+  - change|shape
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Bimetall
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Bimetall-Biegung
+    description: >-
+      Zwei fest zusammengefügte Metalle mit unterschiedlichen Wärmeausdehnungskoeffizienten
+      erwärmen sich und dehnen sich dabei ungleich stark aus. Durch diesen Längenunterschied
+      krümmt sich der Verbund in Richtung der Komponente mit der geringeren Ausdehnung. Die
+      Umwandlung von Thermik in mechanische Verformung verläuft reversibel beim anschließenden
+      Abkühlen.
+    example: >-
+      Bimetallthermometer, Motorschutzschalter, Leitungsschutzschalter, Bimetall-Blinkerrelais,
+      Bügeleisen-Thermostat, Zuluftregelung für Kachelofen, Sprengschweiß-Koppelelement
+    conditions: ''
+    limits: >-
+      Bei zu hohen Temperaturen oder extremen Biegebeanspruchungen verformen sich die Materialschichten
+      plastisch, wodurch das Element seine Ursprungsform verliert. Große Querschnitte sowie
+      komplexe Profile verhindern eine gleichmäßige Auslenkung und führen zu inneren Spannungen.
+    sideEffects: >-
+      Wiederholte thermische Wechselbelastungen führen zu Materialermüdung und einer Verschiebung
+      des Schaltpunktes. Durch die Trägheit der Wärmeübertragung reagiert die Auslenkung zeitverzögert
+      auf Temperaturänderungen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Thermal Bimetal Bending
+    description: >-
+      Two permanently joined metals with different thermal expansion coefficients heat up
+      and expand to varying degrees. Due to this difference in length, the composite bends
+      toward the component with the lower expansion rate. The conversion of thermal energy
+      into mechanical deformation reverses upon subsequent cooling.
+    example: >-
+      Bimetallic thermometer, motor protection switch, circuit breaker, bimetallic flasher
+      relay, clothes iron thermostat, combustion air damper, explosion-welded transition joint
+    conditions: ''
+    limits: >-
+      Excessive temperatures or extreme bending loads cause plastic deformation of the material
+      layers, causing the component to lose its original shape. Large cross-sections and complex
+      profiles prevent uniform deflection and induce internal stresses.
+    sideEffects: >-
+      Repeated cyclic thermal loading leads to material fatigue and a shift in the switching
+      threshold. Due to the thermal inertia of heat transfer, the mechanical deflection reacts
+      with a time delay to temperature changes.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

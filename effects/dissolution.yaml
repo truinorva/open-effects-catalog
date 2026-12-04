@@ -1,77 +1,74 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: dissolution
 kind: effect
-home: mix|liquid
+home: change-phase|solid
 functions:
-  - mix|liquid
-  - remove|solid
-  - separate|particles
-  - cool|liquid
+  - change-phase|solid
+  - destroy|solid
+  - produce|liquid
 parameters:
-  - increase|concentration
+  - change|state
+  - decrease|mass
+  - increase|solubility
 uses: []
 domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Solvatisierung
-  - https://de.wikipedia.org/wiki/L%C3%B6slichkeit
-  - https://en.wikipedia.org/wiki/Solvation
-  - https://en.wikipedia.org/wiki/Solubility
+  - https://de.wikipedia.org/wiki/L%C3%B6sungsmittel
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Lösen (Auflösung und Solvatation)
+    name: Lösen
     description: >-
-      Beim Lösen verlassen Moleküle oder Ionen eines Feststoffs, einer Flüssigkeit oder eines
-      Gases ihren Verband und verteilen sich einzeln im Lösungsmittel. Möglich macht das die
-      Solvatation: Lösungsmittelmoleküle lagern sich an die Teilchen an – in Wasser als Hydrathülle
-      – und gleichen die Bindungsenergie aus. Je nach Bilanz aus aufzubrechender Gitterenergie
-      und freiwerdender Solvatationsenergie kühlt sich die Lösung ab oder erwärmt sich.
+      Ein fester, flüssiger oder gasförmiger Stoff verteilt sich auf molekularer oder ionischer
+      Ebene homogen in einer flüssigen Phase. Die Wechselwirkungen zwischen den Molekülen
+      des Lösungsmittels und den Gelösten überwinden die Kohäsionskräfte des gelösten Stoffes.
+      Dadurch vergrößert sich die zugängliche Reaktionsfläche, was den Stoff- und Wärmetransport
+      vereinfacht.
     example: >-
-      Zucker und Salz in Wasser, Kältekompressen mit Ammoniumnitrat, Laugung von Erzen, Entfernen
-      von Lacken mit Lösemitteln, wasserlösliche Stützstrukturen im 3D-Druck, Kohlensäure
-      in Getränken
-    conditions: >-
-      Ein Lösungsmittel, in dem der Stoff löslich ist (Ähnliches löst Ähnliches), wobei große
-      Kontaktfläche und Bewegung den Vorgang beschleunigen.
+      Extraktion, Umkristallisation, Dünnschichtchromatographie, Degreasing, Nassreinigung,
+      Nassätzung
+    conditions: ''
     limits: >-
-      Ist die Sättigung erreicht, löst sich nichts mehr, und die Löslichkeit hängt stark von
-      der Temperatur und bei Gasen vom Druck ab.
+      Sättigungsgrenzen begrenzen die maximal aufnehmbare Menge eines Stoffes bei einer spezifischen
+      Temperatur. Zudem erfordern stark unterschiedliche Polaritäten von Gelöstem und Lösungsmittel
+      oft zusätzliche chemische Korrekturen.
     sideEffects: >-
-      Wärmetönung (Erwärmen oder Abkühlen), Volumenänderung sowie Korrosion und Auswaschung
-      von Werkstoffen.
+      Entstehung giftiger oder brennbarer Dämpfe erfordert aufwendige Belüftungs- und Absauganlagen.
+      Die anschließende Trennung des Gemisches erfordert hohen thermischen oder mechanischen
+      Energieaufwand.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Dissolution (solvation)
+    name: Dissolution
     description: >-
-      In dissolution, molecules or ions of a solid, liquid or gas leave their bonded structure
-      and spread individually through the solvent. This is made possible by solvation: solvent
-      molecules attach to the particles – in water as a hydration shell – and compensate the
-      binding energy. Depending on the balance between the lattice energy to be overcome and
-      the solvation energy released, the solution cools down or warms up.
+      A solid, liquid, or gaseous substance distributes homogeneously at a molecular or ionic
+      level within a liquid phase. Intermolecular interactions between the solvent and the
+      solute overcome the cohesive forces of the dissolved material. This expands the accessible
+      reaction area, facilitating mass and heat transfer.
     example: >-
-      Sugar and salt in water, cold packs with ammonium nitrate, leaching of ores, removing
-      paint with solvents, water-soluble support structures in 3D printing, carbon dioxide
-      in drinks
-    conditions: >-
-      A solvent in which the substance is soluble (like dissolves like), with a large contact
-      area and agitation speeding up the process.
+      Extraction, Recrystallization, Thin-layer chromatography, Solvent degreasing, Wet cleaning,
+      Wet etching
+    conditions: ''
     limits: >-
-      Once saturation is reached nothing more dissolves, and solubility depends strongly on
-      temperature and, for gases, on pressure.
+      Saturation thresholds limit the maximum amount of material that can be dissolved at
+      a given temperature. Furthermore, large differences in polarity between solute and solvent
+      frequently prevent dissolution without additional chemical modifications.
     sideEffects: >-
-      Heat effects (warming or cooling), volume change, and corrosion and leaching of materials.
+      Formation of toxic or flammable vapors necessitates complex ventilation and extraction
+      infrastructure. Subsequent separation of the mixture consumes significant thermal or
+      mechanical energy.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: flow-focusing
+kind: effect
+home: orient|particles
+functions:
+  - move|particles
+  - orient|particles
+  - separate|particles
+parameters:
+  - change|orientation
+  - change|position
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: nische
+sources:
+  - https://en.wikipedia.org/wiki/Flow_focusing
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Strömungsfokussierung
+    description: >-
+      Ein umhüllendes Trägerfluid schnürt einen inneren Fluidstrahl beim gemeinsamen Durchtritt
+      durch eine Verengung hydraulisch ein. Der tangentiale Schub sowie der Druckabfall verjüngen
+      den Kernstrahl zu einem feinen Faden, der außerhalb der Öffnung durch Kapillarinstabilitäten
+      in gleichmäßige Tropfen oder Bläschen zerfällt. Das innere Medium berührt dabei die
+      Düsenwand nicht.
+    example: >-
+      Gasdynamische virtuelle Düse, Durchflusszytometer, Mikrofluidik-Partikelgenerator, Kern-Schale-Mikrokapselreaktor,
+      SFX-Probeninjektor
+    conditions: ''
+    limits: >-
+      Bei zu geringer Strömungsgeschwindigkeit des Mantelmediums bricht der stabile Strahl
+      zusammen, wodurch das Innere spuckend und ungleichmäßig austritt. Hochviskose Phasen
+      verhindern die Ausbildung des feinen Flüssigkeitsfadens.
+    sideEffects: >-
+      Hohe Pumpleistungen und präzise Drucksteuerungen sind erforderlich, um Verunreinigungen
+      der Auslassöffnung durch Verstopfen oder Abreißen der Strömung zu vermeiden.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Flow Focusing
+    description: >-
+      A surrounding sheath fluid hydraulically focuses an inner fluid jet as both pass together
+      through a constriction. Tangential shear and pressure drop taper the core stream into
+      a fine filament, which breaks up into uniform droplets or bubbles outside the orifice
+      via capillary instability. The inner medium does not contact the nozzle wall.
+    example: >-
+      Gas dynamic virtual nozzle, flow cytometer, microfluidic particle generator, core-shell
+      microcapsule reactor, SFX sample injector
+    conditions: ''
+    limits: >-
+      If the flow velocity of the sheath medium is too low, the stable jet collapses, causing
+      intermittent spitting of the inner liquid. Highly viscous phases prevent the formation
+      of the thin fluid filament.
+    sideEffects: >-
+      High pumping capacities and precise pressure controls are required to prevent clogging
+      of the exit orifice or disruption of the flow regime.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

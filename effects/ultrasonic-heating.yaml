@@ -1,13 +1,14 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: ultrasonic-heating
 kind: effect
-home: heat|solid
+home: heat|liquid
 functions:
-  - heat|solid
   - heat|liquid
-  - join|solid
+  - mix|liquid
+  - vibrate|liquid
 parameters:
   - increase|temperature
+  - increase|vibration
 uses: []
 domain:
   id: Physik
@@ -15,9 +16,9 @@ domain:
   en: Physics
 maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Ultraschall
-  - https://en.wikipedia.org/wiki/Ultrasound
+  - https://de.wikipedia.org/wiki/Sonochemie
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,43 +27,45 @@ text:
   de:
     name: Ultraschallerwärmung
     description: >-
-      Ein Material, das Ultraschall durchläuft, wandelt einen Teil der Schallenergie durch
-      innere Reibung, Relaxationsvorgänge und Reibung an Grenzflächen in Wärme um. Gebündelter
-      Ultraschall erwärmt so gezielt ein kleines Volumen tief im Inneren, ohne die Oberfläche
-      stark zu belasten; an der Kontaktfläche zweier Kunststoffteile schmilzt er das Material
-      in Sekundenbruchteilen auf.
+      Hochfrequente Schallwellen erzeugen in flüssigen Medien winzige Dampfblasen, die unter
+      extremem Druck kollabieren. Beim Zusammenfall dieser Kavitationsblasen entstehen lokal
+      begrenzte Temperaturen von mehreren tausend Kelvin sowie starke Schockwellen. In Festkörpern
+      führt die Absorption der akustischen Energie durch innere Reibung zur Erwärmung.
     example: >-
-      Ultraschallschweißen von Thermoplasten, Siegeln von Verpackungen, hochintensiver fokussierter
-      Ultraschall (HIFU) zur Tumorbehandlung, Ultraschall-Tiefenwärme in der Physiotherapie
-    conditions: >-
-      Material mit merklicher Schallabsorption; beim Schweißen Anpressdruck und Kontakt zur
-      Sonotrode.
+      Ultraschallschweißen von Kunststoffen, Ultraschall-Drahtbonden, Sonochemischer Reaktor,
+      Ultraschall-Physiotherapiegerät, Ultraschall-Reinigungsschwingwanne
+    conditions: ''
     limits: >-
-      Mit steigender Frequenz nimmt die Absorption zu und die Eindringtiefe ab.
+      Zähe Flüssigkeiten dämpfen die Schallausbreitung zu stark, wodurch die Kavitationsschwelle
+      drastisch ansteigt. Bei sehr hohen Temperaturen gast die Flüssigkeit vorzeitig aus,
+      was den kollabierenden Druckaufbau verhindert.
     sideEffects: >-
-      In Flüssigkeiten und Gewebe kann zusätzlich Kavitation auftreten und Schäden verursachen.
+      Die mechanischen Schockwellen erodieren angrenzende Bauteiloberflächen und zerstören
+      empfindliche Gefüge. Zudem entsteht hochfrequenter Lärm, der Gehörschäden verursachen
+      kann.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Ultrasonic heating
+    name: Ultrasound heating
     description: >-
-      A material through which ultrasound passes converts part of the sound energy into heat
-      through internal friction, relaxation processes and friction at interfaces. Focused
-      ultrasound can thus heat a small volume deep inside without placing much load on the
-      surface; at the contact face of two plastic parts it melts the material within fractions
-      of a second.
+      High-frequency sound waves generate tiny vapor bubbles in liquid media, which collapse
+      under extreme pressure. The implosion of these cavitation bubbles produces localized
+      temperatures of several thousand Kelvin and strong shock waves. In solids, the absorption
+      of acoustic energy through internal friction causes heating.
     example: >-
-      Ultrasonic welding of thermoplastics, sealing of packaging, high-intensity focused ultrasound
-      (HIFU) for tumour treatment, ultrasound deep heating in physiotherapy
-    conditions: >-
-      Material with appreciable sound absorption; for welding, contact pressure and contact
-      with the sonotrode.
+      Ultrasonic plastic welding, Ultrasonic wire bonding, Sonochemical reactor, Ultrasonic
+      physiotherapy device, Ultrasonic cleaning bath
+    conditions: ''
     limits: >-
-      As frequency rises, absorption increases and penetration depth decreases.
-    sideEffects: In liquids and tissue, cavitation can also occur and cause damage.
+      Viscous liquids dampen sound propagation too much, which drastically increases the cavitation
+      threshold. At very high temperatures, the liquid degasses prematurely, preventing the
+      collapsing pressure buildup.
+    sideEffects: >-
+      The mechanical shock waves erode adjacent component surfaces and destroy sensitive structures.
+      Additionally, high-frequency noise is generated, which can cause hearing damage.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

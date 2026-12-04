@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: aerodynamic-orientation
+kind: effect
+home: orient|solid
+functions:
+  - move|solid
+  - orient|solid
+parameters:
+  - change|orientation
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Str%C3%B6mungswiderstand
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Aerodynamische Ausrichtung
+    description: >-
+      Ein asymmetrischer oder länglicher Körper richtet sich in einer strömenden Gas- oder
+      Flüssigkeitsumgebung selbsttätig entlang der Strömungslinien aus. Die wirkenden Strömungskräfte
+      erzeugen bei einer Abweichung ein Drehmoment, das den Körper in die Position des geringsten
+      Widerstands oder des stabilen Auftriebs dreht. Dieser physikalische Effekt nutzt die
+      kinetische Energie des umgebenden Mediums zur passiven Stabilisierung ohne aktive Steuerung.
+    example: >-
+      Windfahne, Schleppantenne, Pfeilbefiederung, Strömungsanzeiger, Flatterband, Tiefenruder,
+      Schleppsonde
+    conditions: ''
+    limits: >-
+      Die Ausrichtung versagt bei extrem geringen Strömungsgeschwindigkeiten, da die viskosen
+      Kräfte gegenüber den Trägheitskräften dominieren. Ebenso verhindern turbulente Wirbelstrukturen
+      oder eine zu hohe Dichte des Körpers im Vergleich zum Medium eine stabile Orientierung.
+    sideEffects: >-
+      Es können anhaltende Pendelbewegungen oder Flattern auftreten, die zu Materialermüdung
+      führen. Zudem steigt der mechanische Platzbedarf durch den benötigten Schwenkbereich
+      des Körpers.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Aerodynamic Orientation
+    description: >-
+      An asymmetric or elongated body automatically aligns itself along the streamlines in
+      a flowing gas or liquid environment. When deviated, the acting fluid forces generate
+      a torque that rotates the body into the position of lowest drag or stable lift. This
+      physical effect utilizes the kinetic energy of the surrounding medium for passive stabilization
+      without active control.
+    example: >-
+      Wind vane, towed array antenna, arrow fletching, flow indicator, flutter tape, dive
+      plane, towed sonar sonar
+    conditions: ''
+    limits: >-
+      The alignment fails at extremely low flow velocities because viscous forces dominate
+      over inertial forces. Likewise, turbulent vortex structures or an excessively high density
+      of the body compared to the medium prevent stable orientation.
+    sideEffects: >-
+      Persistent oscillations or fluttering can occur, leading to material fatigue. Additionally,
+      the mechanical space requirement increases due to the necessary swivel range of the
+      body.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: molecular-distillation
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - separate|liquid
+parameters:
+  - change|state
+  - decrease|pressure
+  - decrease|temperature
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Molecular_distillation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Molekulardestillation
+    description: >-
+      Die Molekulardestillation trennt Stoffgemische im Hochvakuum bei Drücken unter 0,01
+      Torr, indem die mittlere freie Weglänge der Gasmoleküle größer als der Abstand zwischen
+      Verdampfer und Kondensator ist. Die verdampften Moleküle bewegen sich kollisionsfrei
+      auf direktem Weg zur gekühlten Oberfläche, wodurch die Verdampfungsgeschwindigkeit unabhängig
+      vom Dampfdruck wird. Dies erlaubt eine materialschonende Trennung thermisch instabiler
+      Substanzen weit unterhalb ihres normalen Siedepunkts.
+    example: >-
+      Vakuumentgasung von Transformatorenölen, Tocopherolgewinnung aus Sojaöl-Desodorierungsdestillaten,
+      Gamma-Linolensäure-Anreicherung in Borretschöl, Molekular-Kurzwegverdampfer zur Vitamin-Aufreinigung,
+      Reaktionswasser-Entfernung bei der Polyestersynthese
+    conditions: ''
+    limits: >-
+      Der Prozess erfordert Drücke von weniger als 0,001 Millibar, die sich in großen Industrieanlagen
+      nur mit extrem hohem apparativen Aufwand aufrechterhalten lassen. Zudem darf der Abstand
+      zwischen der Verdampfer- und Kondensationsfläche wenige Zentimeter nicht überschreiten,
+      was den Durchsatz limitiert.
+    sideEffects: >-
+      Der Betrieb im Hochvakuumbereich erfordert aufwendige Dichtungssysteme und leistungsstarke
+      Diffusions- oder Turbomolekularpumpen, die den Energiebedarf und die Wartungsintervalle
+      der Anlage vergrößern.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Molecular Distillation
+    description: >-
+      Molecular distillation separates mixtures under high vacuum at pressures below 0.01
+      Torr, where the mean free path of the gas molecules exceeds the distance between the
+      evaporator and the condenser. The evaporated molecules travel collision-free on a direct
+      path to the cooled surface, making the evaporation rate independent of vapor pressure.
+      This enables the gentle separation of thermally unstable substances far below their
+      normal boiling point.
+    example: >-
+      Vacuum degassing of transformer oils, tocopherol recovery from soybean oil deodorizer
+      distillates, gamma-linolenic acid enrichment in borage oil, molecular short-path evaporators
+      for vitamin purification, reaction water removal during polyester synthesis
+    conditions: ''
+    limits: >-
+      The process requires pressures of less than 0.001 millibar, which can only be maintained
+      in large industrial plants with extremely high equipment complexity. Additionally, the
+      distance between the evaporator and condensation surfaces must not exceed a few centimeters,
+      which limits throughput.
+    sideEffects: >-
+      Operation in the high vacuum range requires complex sealing systems and powerful diffusion
+      or turbomolecular pumps, which increase the energy consumption and maintenance intervals
+      of the system.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

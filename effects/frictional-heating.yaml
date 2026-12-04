@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: frictional-heating
+kind: effect
+home: heat|liquid
+functions:
+  - heat|liquid
+  - mix|liquid
+parameters:
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Reibung
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Reibungserwärmung
+    description: >-
+      Mechanische Arbeit wandelt sich bei der Relativbewegung sich berührender Körper durch
+      Dissipation in thermische Energie um. Diese Energiefreisetzung führt zu einer lokalen
+      oder großflächigen Temperaturerhöhung an den Kontaktflächen. Die Intensität der Erwärmung
+      hängt von der Normalkraft, der Gleitgeschwindigkeit und dem Reibungskoeffizienten der
+      Reibungspartner ab.
+    example: >-
+      Reibschweißen, Streichholz, Scheibenbremse, Reibungskupplung, Bohrungsdrücken, Wirbelstrombremse
+    conditions: ''
+    limits: >-
+      Bei extrem hohen Geschwindigkeiten oder unzureichender Wärmeableitung schmelzen oder
+      zersetzen sich die Kontaktpartner unkontrolliert. Zu geringe Normalkräfte oder extrem
+      glatte Oberflächen verhindern eine ausreichende Wärmeentwicklung.
+    sideEffects: >-
+      Thermischer Verschleiß und Materialdegradation mindern die Lebensdauer der Bauteile.
+      Ungleichmäßige Erwärmung verursacht thermische Spannungen und Verzug im Gefüge.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Frictional heating
+    description: >-
+      Mechanical work is converted into thermal energy through dissipation during the relative
+      movement of contacting bodies. This release of energy leads to a local or widespread
+      temperature increase at the contact interfaces. The intensity of the heating depends
+      on the normal force, the sliding velocity, and the friction coefficient of the friction
+      partners.
+    example: >-
+      Friction welding, Match, Disc brake, Friction clutch, Friction drilling, Eddy current
+      brake
+    conditions: ''
+    limits: >-
+      At extremely high speeds or with insufficient heat dissipation, the contact partners
+      melt or decompose uncontrollably. Insufficient normal forces or extremely smooth surfaces
+      prevent adequate heat generation.
+    sideEffects: >-
+      Thermal wear and material degradation reduce the service life of the components. Uneven
+      heating causes thermal stress and distortion in the microstructure.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

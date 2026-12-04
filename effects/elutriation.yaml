@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: elutriation
+kind: effect
+home: remove|particles
+functions:
+  - dilute|particles
+  - remove|particles
+  - separate|particles
+parameters:
+  - decrease|quantity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Schl%C3%A4mmen
+  - https://en.wikipedia.org/wiki/Elutriation
+  - https://doi.org/10.1002/aic.690280117
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schlämmen
+    description: >-
+      Ein entgegenströmendes Fluid trennt Feststoffpartikel nach Dichte, Form und Masse. Übersteigt
+      die Strömungsgeschwindigkeit des Mediums die Absinkgeschwindigkeit eines Partikels,
+      wird dieser mitgerissen, während schwerere oder größere Teilchen entgegen der Strömung
+      absinken.
+    example: >-
+      Zentrifugal-Gegenstrom-Elutriation, Nass-Schlämmanalyse, Windsichter, Meiofauna-Extraktor
+    conditions: ''
+    limits: >-
+      Feine Partikel agglomerieren leicht und verfälschen das Ergebnis. Bei turbulenten Strömungen
+      oder Reynolds-Zahlen über 0,2 bricht die laminare Trennung zusammen.
+    sideEffects: >-
+      Das Fluid verdünnt die getrennten Feststoffe stark und erfordert nachgelagerte Entwässerungs-
+      oder Trocknungsschritte. Feststoffpartikel können durch Abrasion die Anlagenkanäle verschleißen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Elutriation
+    description: >-
+      A counter-flowing fluid separates solid particles based on density, shape, and mass.
+      If the flow velocity of the medium exceeds the settling velocity of a particle, it gets
+      carried along, while heavier or larger particles sink against the current.
+    example: >-
+      Counterflow centrifugal elutriation, wet elutriation analysis, air classifier, meiofauna
+      extractor
+    conditions: ''
+    limits: >-
+      Fine particles tend to agglomerate, distorting the output. Under turbulent flow conditions
+      or at Reynolds numbers exceeding 0.2, laminar separation breaks down.
+    sideEffects: >-
+      The fluid heavily dilutes the separated solids, requiring downstream dewatering or drying
+      procedures. Solid particles can cause abrasive wear in processing channels.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

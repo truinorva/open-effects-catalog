@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: flame-spray-pyrolysis
+kind: effect
+home: produce|particles
+functions:
+  - heat|liquid
+  - produce|gas
+  - produce|particles
+parameters:
+  - change|state
+  - increase|temperature
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: ''
+sources:
+  - Pyrolyse
+  - Flammentechnologie
+  - 'Wikipedia: Flame spray pyrolysis'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Flammensprühpyrolyse
+    description: >-
+      Eine Lösung metallhaltiger Ausgangsstoffe in einem brennbaren Lösemittel wird mit Sauerstoff
+      fein zerstäubt und von einer Stützflamme gezündet. Das brennende Lösemittel liefert
+      die Hitze, in der die Ausgangsstoffe verdampfen und sich zersetzen. Aus der Gasphase
+      bilden sich Oxidkeime, die durch Zusammenstoßen und Versintern zu Nanopartikeln wachsen.
+      Hinter der Flamme kühlt das Gas rasch ab und friert die Partikelgröße ein.
+    example: >-
+      Metalloxid-Nanopulver wie Titan-, Silizium- oder Zinkoxid, Katalysatoren mit fein verteilten
+      Edelmetallpartikeln, sensitive Schichten für Gassensoren, Elektrodenmaterialien für
+      Lithium-Ionen-Batterien, Calciumphosphat-Nanopulver für Biomaterialien
+    conditions: >-
+      Die Ausgangsstoffe müssen sich in einem brennbaren Lösemittel lösen, und die Flamme
+      muss heiß genug sein, damit sie vollständig verdampfen.
+    limits: >-
+      Die oxidierende Flamme liefert vor allem Oxide; Metalle oder Nichtoxide erfordern Sonderaufbauten
+      mit Schutzgas. Verdampft ein Ausgangsstoff nicht vollständig, entstehen große, hohle
+      oder ungleichmäßige Partikel.
+    sideEffects: >-
+      Die Partikel sind oft zu festen Aggregaten versintert. Nanopartikel im Abgas erfordern
+      wirksame Filter und Atemschutz, und brennbare Lösemittel erhöhen die Brandgefahr.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Flame Spray Pyrolysis
+    description: >-
+      A solution of metal-containing precursors in a combustible solvent is finely atomised
+      with oxygen and ignited by a pilot flame. The burning solvent supplies the heat in which
+      the precursors evaporate and decompose. Oxide nuclei form from the gas phase and grow
+      into nanoparticles by collision and sintering. Behind the flame the gas cools quickly
+      and freezes the particle size.
+    example: >-
+      Metal oxide nanopowders such as titanium, silicon or zinc oxide, catalysts with finely
+      dispersed noble metal particles, sensing layers for gas sensors, electrode materials
+      for lithium-ion batteries, calcium phosphate nanopowders for biomaterials
+    conditions: >-
+      The precursors must dissolve in a combustible solvent, and the flame must be hot enough
+      for them to evaporate completely.
+    limits: >-
+      The oxidising flame mainly yields oxides; metals or non-oxides need special set-ups
+      with inert gas. If a precursor does not evaporate fully, large, hollow or uneven particles
+      form.
+    sideEffects: >-
+      The particles are often sintered into firm aggregates. Nanoparticles in the exhaust
+      gas require effective filters and respiratory protection, and flammable solvents raise
+      the fire risk.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

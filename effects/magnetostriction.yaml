@@ -1,14 +1,19 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: magnetostriction
 kind: effect
-home: deform|solid
+home: produce|field
 functions:
+  - absorb|field
   - deform|solid
+  - detect|field
+  - measure|field
+  - produce|field
+  - vibrate|gas
   - vibrate|solid
-  - move|solid
 parameters:
+  - change|orientation
   - change|shape
-  - change|size
+  - increase|vibration
 uses: []
 domain:
   id: Physik
@@ -18,7 +23,9 @@ maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Magnetostriktion
   - https://en.wikipedia.org/wiki/Magnetostriction
+  - https://doi.org/10.1103/physrev.139.a455
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,33 +34,44 @@ text:
   de:
     name: Magnetostriktion
     description: >-
-      Ein ferromagnetischer Werkstoff ändert im Magnetfeld seine Abmessungen. Die magnetischen
-      Bereiche im Inneren drehen sich in Feldrichtung und verschieben dabei das Kristallgitter
-      ein wenig; ein Wechselfeld lässt das Bauteil im Takt des Feldes schwingen.
+      Ein äußeres Magnetfeld richtet die weißschen Bezirke in ferromagnetischen Stoffen aus
+      und verändert dadurch die äußere Form oder die Abmessungen des Körpers. Die Verschiebung
+      und Drehung der magnetischen Domänen erzeugt mechanische Spannungen im Kristallgitter,
+      die bei gleichbleibendem oder leicht schwankendem Volumen zu einer Längenänderung führen.
+      Wird ein solcher Werkstoff mechanisch verformt, ändert sich im Gegenzug seine Magnetisierung.
     example: >-
-      Brummen von Transformatoren, Ultraschallgeber, Sonar, Stellantriebe aus Terfenol-D
-    conditions: Ferromagnetischer Werkstoff; starkes oder veränderliches Magnetfeld.
+      Ultraschallwandler, Magnetostriktiver Wegaufnehmer, Wurmmotor, Warensicherungsetikett,
+      Sonarschwinger, Druckkraftsensor, Magnetblasenspeicher
+    conditions: ''
     limits: >-
-      Die Längenänderung ist klein (meist millionstel bis wenige tausendstel der Länge). Oberhalb
-      der Curie-Temperatur verschwindet der Effekt.
-    sideEffects: Geräusche und Wärmeverluste im magnetischen Kern.
+      Die Dehnung läuft bei Erreichen der Erregerfeldsättigung in einen festen Maximalwert
+      und nimmt bei sehr hohen Temperaturen oberhalb des Curie-Punkts ab.
+    sideEffects: >-
+      Mechanische Wechselspannungen im Wechselfeld erzeugen hörbaren Luftschall wie etwa Netzbrummen
+      sowie Verlustwärme durch innere Reibung.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Magnetostriction
     description: >-
-      A ferromagnetic material changes its dimensions in a magnetic field. The magnetic domains
-      inside turn towards the field and slightly shift the crystal lattice; an alternating
-      field makes the part vibrate at the field frequency.
-    example: Transformer hum, ultrasonic transducers, sonar, Terfenol-D actuators
-    conditions: Ferromagnetic material; strong or changing magnetic field.
+      An external magnetic field aligns the magnetic domains within ferromagnetic materials,
+      causing a change in the physical shape or dimensions of the body. The movement and rotation
+      of these domains introduce mechanical stress into the crystal lattice, leading to elongation
+      or contraction while maintaining nearly constant volume. Conversely, applying mechanical
+      stress to the material alters its magnetization.
+    example: >-
+      Ultrasonic transducer, Magnetostrictive position sensor, Inchworm motor, Electronic
+      article surveillance tag, Sonar transducer, Force sensor, Bubble memory
+    conditions: ''
     limits: >-
-      The change in length is small (typically parts per million up to a few parts per thousand).
-      Above the Curie temperature the effect disappears.
-    sideEffects: Noise and heat losses in the magnetic core.
+      The mechanical strain levels off once the magnetic saturation field is reached and vanishes
+      at temperatures exceeding the Curie point.
+    sideEffects: >-
+      Alternating magnetic forces generate audible acoustic noise such as mains hum alongside
+      thermal energy losses from internal friction.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

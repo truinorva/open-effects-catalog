@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: viscous-drag
+kind: effect
+home: hold|solid
+functions:
+  - hold|solid
+  - stop|solid
+parameters:
+  - decrease|speed
+  - increase|drag
+uses: []
+domain:
+  id: Rheologie
+  de: Rheologie
+  en: Rheology
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Gesetz_von_Stokes
+  - https://en.wikipedia.org/wiki/Drag_(physics)
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Viskoser Widerstand
+    description: >-
+      Ein Fluid übt bei einer Relativbewegung eine Scherkraft auf die angrenzende Oberfläche
+      eines Festkörpers aus. Diese Reibungskraft entsteht durch die innere Viskosität des
+      Mediums und wirkt der Bewegungsrichtung entgegen. Bei langsamen Strömungen wächst diese
+      Kraft proportional zur Geschwindigkeit, während sie bei hohen Geschwindigkeiten quadratisch
+      ansteigt.
+    example: >-
+      Kugelfallviskosimeter, Rotationsviskosimeter, Strömungswiderstand im Rohrnetz, Schiffsrumpfoptimierung,
+      Sinkgeschwindigkeitsbestimmung in der Sedimentationsanalyse, Millikan-Versuch, Tragflächenprofilierung
+    conditions: ''
+    limits: >-
+      Bei extrem kleinen Partikeln im Gasbereich, die sich der mittleren freien Weglänge der
+      Gasmoleküle annähern, verliert die klassische Kontinuumsmechanik ihre Gültigkeit. Sehr
+      hohe Temperaturen verändern zudem die Viskosität des Fluids drastisch, was die Vorhersagbarkeit
+      erschwert.
+    sideEffects: >-
+      Die Reibungsarbeit wandelt kinetische Energie in Wärme um, was zu einer unerwünschten
+      Erwärmung des Fluids führt. Zudem sinkt der Gesamtwirkungsgrad von bewegten Systemen
+      durch den permanenten Energieverlust.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Viscous Drag
+    description: >-
+      A fluid exerts a shear force on the adjacent surface of a solid body during relative
+      motion. This resistive force arises from the internal viscosity of the medium and acts
+      opposite to the direction of movement. At low velocities, this force increases proportionally
+      to the speed, whereas it rises quadratically at high speeds.
+    example: >-
+      Falling ball viscometer, rotational viscometer, flow resistance in pipe networks, ship
+      hull optimization, settling velocity determination in sedimentation analysis, Millikan
+      experiment, airfoil profiling
+    conditions: ''
+    limits: >-
+      For extremely small particles in gases that approach the mean free path of the gas molecules,
+      classical continuum mechanics loses its validity. Very high temperatures also drastically
+      alter the fluid viscosity, complicating predictability.
+    sideEffects: >-
+      The frictional work converts kinetic energy into heat, leading to unwanted warming of
+      the fluid. Additionally, the overall efficiency of moving systems decreases due to continuous
+      energy loss.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

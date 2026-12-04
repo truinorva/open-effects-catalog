@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: adhesion
+kind: effect
+home: hold|solid
+functions:
+  - hold|gas
+  - hold|liquid
+  - hold|solid
+  - join|liquid
+  - join|solid
+  - stop|solid
+parameters:
+  - change|shape
+  - decrease|friction
+  - decrease|speed
+  - increase|force
+  - increase|friction
+  - increase|strength
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Adh%C3%A4sion
+  - https://en.wikipedia.org/wiki/Adhesion
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Adhäsion
+    description: >-
+      Anziehungskräfte an den Kontaktflächen unterschiedlicher Stoffe bewirken das Aneinanderhaften
+      zweier Phasen. Diese Verbindung beruht auf molekularen Wechselwirkungen, elektrostatischen
+      Kräften, atomaren Bindungen oder dem mechanischen Verkrallen in mikroskopischen Oberflächenporen.
+      Voraussetzung ist ein extrem geringer Abstand der beteiligten Grenzflächen zueinander.
+    example: >-
+      Adhäsionsbahn, Adhäsionsfolie, Reifenhaftung, Geckofuß-Haftsystem, Silikon-Glas-Verbindung,
+      Epoxidharz-Aluminium-Verbindung, Polyurethan-Holz-Verbindung
+    conditions: ''
+    limits: >-
+      Rauheit der Kontaktflächen verhindert den atomaren Kontakt und mindert die Haftung,
+      sofern kein flüssiges Medium die Unebenheiten ausgleicht. Hohe Temperaturen zerstören
+      die molekularen Bindungen oder verändern den Aggregatzustand der beteiligten Phasen.
+    sideEffects: >-
+      Unerwünschtes Anhaften von Bauteilen erfordert mechanische Abstreifer oder spezielle
+      Trennmittel. Beim Lösen der Verbindung können Oberflächenbeschädigungen durch Materialausrisse
+      entstehen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Adhesion
+    description: >-
+      Attractive forces at the contact interfaces of different substances cause two phases
+      to cling to each other. This bond relies on molecular interactions, electrostatic forces,
+      atomic bonds, or mechanical interlocking in microscopic surface pores. An extremely
+      small distance between the participating interfaces is required.
+    example: >-
+      Adhesion railway, adhesion film, tyre grip, gecko foot adhesion system, silicone-glass
+      bond, epoxy-aluminium bond, polyurethane-wood bond
+    conditions: ''
+    limits: >-
+      Surface roughness prevents atomic contact and reduces adhesion unless a liquid medium
+      compensates for the unevenness. High temperatures destroy molecular bonds or change
+      the physical state of the involved phases.
+    sideEffects: >-
+      Unwanted sticking of components requires mechanical scrapers or special release agents.
+      Detaching the bond can cause surface damage due to material tearing.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

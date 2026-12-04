@@ -1,24 +1,24 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: liquid-liquid-extraction
-kind: application
+kind: effect
 home: separate|liquid
 functions:
+  - dilute|liquid
   - separate|liquid
-  - concentrate|liquid
-  - remove|liquid
 parameters:
+  - decrease|concentration
   - increase|purity
-  - increase|concentration
 uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Fl%C3%BCssig-Fl%C3%BCssig-Extraktion
   - https://en.wikipedia.org/wiki/Liquid%E2%80%93liquid_extraction
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,51 +27,44 @@ text:
   de:
     name: Flüssig-Flüssig-Extraktion
     description: >-
-      Bei der Flüssig-Flüssig-Extraktion wird eine Lösung mit einem zweiten Lösungsmittel,
-      das sich mit ihr nicht mischt, in innigen Kontakt gebracht. Gelöste Stoffe verteilen
-      sich dabei nach ihrer unterschiedlichen Löslichkeit auf beide Phasen und reichern sich
-      in derjenigen an, in der sie sich besser lösen. Anschließend trennen sich die Phasen
-      wegen ihres Dichteunterschieds wieder, und mehrstufige Gegenstromanordnungen verstärken
-      die Trennwirkung.
+      Zwei nicht mischbare Flüssigkeiten werden in direkten Kontakt gebracht, um gelöste Stoffe
+      aufgrund ihrer unterschiedlichen Löslichkeiten von einer Phase in die andere zu übertragen.
+      Durch mechanisches Durchmischen vergrößert sich die Kontaktfläche, was den Stoffübergang
+      beschleunigt, woraufhin sich die Phasen durch Dichteunterschiede wieder entmischen.
     example: >-
-      Gewinnung und Trennung von Metallen wie Kupfer und Seltenen Erden, Aufarbeitung von
-      Kernbrennstoff (PUREX-Verfahren), Entkoffeinierung, Gewinnung von Aromen und Wirkstoffen,
-      Aromatenextraktion in Raffinerien
-    conditions: >-
-      Zwei nicht oder nur begrenzt mischbare Flüssigkeiten und ein Stoff, dessen Löslichkeit
-      in beiden deutlich verschieden ist.
+      Scheidetrichter, Mixer-Settler, Zentrifugalextraktor, Pulskolonne, Kutscher-Steudel-Apparat,
+      Flüssigmembran-Permeation
+    conditions: ''
     limits: >-
-      Bildet sich eine stabile Emulsion, trennen sich die Phasen nur langsam; das Lösungsmittel
-      muss anschließend zurückgewonnen werden.
+      Ähnliche Dichten der beiden Flüssigkeiten verhindern eine saubere physikalische Trennung
+      nach dem Mischvorgang. Eine zu geringe Differenz in den Löslichkeiten der Zielkomponente
+      blockiert den Stoffübergang.
     sideEffects: >-
-      Viele Extraktionsmittel sind brennbar oder giftig, und Lösungsmittelreste können im
-      Produkt verbleiben.
+      Es bilden sich schwer trennbare Emulsionen, die zusätzliche Trennhilfen erfordern. Zudem
+      fallen große Mengen an verunreinigten Lösungsmitteln an, die aufbereitet werden müssen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Liquid-liquid extraction
     description: >-
-      In liquid-liquid extraction, a solution is brought into intimate contact with a second
-      solvent that does not mix with it. Dissolved substances distribute between the two phases
-      according to their different solubilities and accumulate in the one in which they dissolve
-      better. The phases then separate again because of their density difference, and multistage
-      countercurrent arrangements increase the separation effect.
+      Two immiscible liquids are brought into direct contact to transfer solutes from one
+      phase to the other based on their differing solubilities. Mechanical mixing increases
+      the interfacial area to accelerate mass transfer, after which the phases separate again
+      due to density differences.
     example: >-
-      Recovery and separation of metals such as copper and rare earths, reprocessing of nuclear
-      fuel (PUREX process), decaffeination, extraction of flavours and active ingredients,
-      aromatics extraction in refineries
-    conditions: >-
-      Two immiscible or only partially miscible liquids and a substance whose solubility in
-      them differs markedly.
+      Separatory funnel, Mixer-settler, Centrifugal extractor, Pulsed column, Kutscher-Steudel
+      apparatus, Liquid membrane permeation
+    conditions: ''
     limits: >-
-      If a stable emulsion forms, the phases separate only slowly; the solvent subsequently
-      has to be recovered.
+      Similar densities of the two liquids prevent a clean physical separation after the mixing
+      process. An insufficient difference in the solubilities of the target component blocks
+      the mass transfer.
     sideEffects: >-
-      Many extraction solvents are flammable or toxic, and solvent residues can remain in
-      the product.
+      Stable emulsions can form that require additional separation aids. Furthermore, large
+      volumes of contaminated solvents are generated, requiring subsequent purification.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

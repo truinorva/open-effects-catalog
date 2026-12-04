@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermal-gradient-force
+kind: effect
+home: move|particles
+functions:
+  - hold|gas
+  - move|particles
+  - orient|gas
+  - remove|particles
+  - separate|particles
+parameters:
+  - change|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Thermophoresis
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Thermophoretische Kraft
+    description: >-
+      Ein Temperaturgradient in einem Fluid oder Gas übt eine Kraft auf suspendierte Partikel
+      oder gelöste Moleküle aus. Durch unterschiedliche Impul Übertragungen bei Molekülkollisionen
+      wandern größere oder schwerere Teilchen meist zur kälteren Seite, während leichteste
+      Komponenten sich oft zur warmen Seite bewegen.
+    example: >-
+      Thermophoretische Rußabscheidung, Modified Chemical Vapor Deposition, Mikroskalige Thermophorese,
+      Thermophoretische Feld-Fluss-Fraktionierung
+    conditions: ''
+    limits: >-
+      Der Effekt setzt einen aufrechterhaltenen Temperaturgradienten auf engem Raum voraus
+      und verliert bei starker turbulenter Durchmischung seine gerichtete Wirkung. Zudem bricht
+      das Verhalten in festen Mehrphasenlegierungen durch blockierte Diffusionspfade weitgehend
+      zusammen.
+    sideEffects: >-
+      Die dauerhafte Aufrechterhaltung hoher Temperaturunterschiede verbraucht ständig Energie
+      und führt zu unerwünschten thermischen Spannungen im Material. Zudem verendert die lokale
+      Erwärmung empfindliche biologische Proben oder zersetzt chemische Verbindungen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Thermal Gradient Force
+    description: >-
+      A temperature gradient within a fluid or gas exerts a force on suspended particles or
+      dissolved molecules. Due to asymmetrical momentum transfer during molecular collisions,
+      larger or heavier components typically migrate toward the colder region, whereas lighter
+      species often move toward the warmer side.
+    example: >-
+      Thermophoretic soot deposition, Modified chemical vapor deposition, Microscale thermophoresis,
+      Thermal field flow fractionation
+    conditions: ''
+    limits: >-
+      The effect requires a sustained temperature gradient over short distances and loses
+      its directional impact under strong turbulent mixing. Additionally, the mechanism fails
+      in solid multiphase alloys due to blocked diffusion paths.
+    sideEffects: >-
+      Maintaining continuous steep temperature gradients consumes energy and induces unwanted
+      thermal stress in surrounding materials. Furthermore, local heating can damage sensitive
+      biological samples or decompose chemical compounds.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

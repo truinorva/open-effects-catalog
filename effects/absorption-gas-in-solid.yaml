@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: absorption-gas-in-solid
+kind: effect
+home: absorb|particles
+functions:
+  - absorb|particles
+  - change-phase|gas
+parameters:
+  - decrease|concentration
+  - increase|mass
+  - increase|volume
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Gasabsorption
+  - Physikalische Chemie
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Absorption (Gas in Feststoff)
+    description: >-
+      Gasmoleküle dringen in das Innere eines Feststoffs ein und verteilen sich in seinem
+      ganzen Volumen, nicht nur an der Oberfläche. Sie lösen sich im Kristallgitter oder zwischen
+      den Ketten eines Polymers. Manche reagieren auch mit dem Feststoff zu einer neuen Verbindung.
+      Der Feststoff hält das Gas fest, seine Masse und oft auch sein Volumen nehmen zu. Wie
+      viel er aufnimmt, hängt von Druck und Temperatur ab. Bei umkehrbaren Systemen setzt
+      Erwärmen oder Druckabsenkung das Gas wieder frei.
+    example: >-
+      Wasserstoffspeicher aus Metallhydrid, Palladiummembranen zur Wasserstoffreinigung, Getter
+      in Vakuumröhren, Atemkalk in Narkose- und Kreislauftauchgeräten, Sauerstoffabsorber
+      in Lebensmittelverpackungen
+    conditions: >-
+      Das Gas muss sich im Feststoff lösen oder mit ihm reagieren können, und seine Moleküle
+      müssen klein genug zum Eindringen sein.
+    limits: >-
+      Die Aufnahme ist langsam, weil das Gas durch den Feststoff diffundieren muss; feine
+      Körner verkürzen die Wege. Ist der Feststoff gesättigt, nimmt er nichts mehr auf, und
+      Verunreinigungen im Gas können seine Oberfläche blockieren.
+    sideEffects: >-
+      Die Aufnahme setzt meist Wärme frei. Der Feststoff kann aufquellen, spröde werden oder
+      zu feinem Pulver zerfallen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Absorption (Gas in Solid)
+    description: >-
+      Gas molecules penetrate into the interior of a solid and spread through its whole volume,
+      not just its surface. They dissolve in the crystal lattice or between the chains of
+      a polymer. Some also react with the solid to form a new compound. The solid holds the
+      gas, and its mass and often its volume increase. How much it takes up depends on pressure
+      and temperature. In reversible systems, heating or lowering the pressure releases the
+      gas again.
+    example: >-
+      Metal hydride hydrogen storage, palladium membranes for hydrogen purification, getters
+      in vacuum tubes, soda lime in anaesthesia machines and rebreathers, oxygen absorbers
+      in food packaging
+    conditions: >-
+      The gas must be able to dissolve in or react with the solid, and its molecules must
+      be small enough to get in.
+    limits: >-
+      Uptake is slow because the gas has to diffuse through the solid; fine grains shorten
+      the paths. Once the solid is saturated it takes up nothing more, and impurities in the
+      gas can block its surface.
+    sideEffects: >-
+      Uptake usually releases heat. The solid may swell, become brittle or crumble into fine
+      powder.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

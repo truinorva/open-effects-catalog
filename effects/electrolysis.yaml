@@ -1,23 +1,26 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: electrolysis
 kind: effect
-home: produce|gas
+home: destroy|liquid
 functions:
+  - destroy|liquid
   - produce|gas
   - produce|solid
-  - separate|liquid
 parameters:
-  - increase|purity
+  - change|state
+  - decrease|quantity
 uses: []
 domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Elektrolyse
   - https://en.wikipedia.org/wiki/Electrolysis
+  - https://doi.org/10.1016/j.jelechem.2006.11.008
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,43 +29,46 @@ text:
   de:
     name: Elektrolyse
     description: >-
-      Gleichstrom, der über zwei Elektroden durch eine ionenleitende Lösung oder Schmelze
-      fließt, erzwingt dort Redoxreaktionen, die von selbst nicht ablaufen würden: An der
-      Kathode werden Stoffe reduziert, an der Anode oxidiert. So werden Verbindungen in ihre
-      Bestandteile zerlegt, etwa Wasser in Wasserstoff und Sauerstoff; nach den Faradayschen
-      Gesetzen ist die umgesetzte Stoffmenge proportional zur geflossenen Ladung.
+      Ein von außen angelegter Gleichstrom erzwingt chemische Redoxreaktionen in einem ionenleitenden
+      Medium. Positiv geladene Teilchen wandern zur Kathode und nehmen dort Elektronen auf,
+      während an der Anode eine Elektronenabgabe stattfindet. Dadurch entstehen an den Kontaktflächen
+      zwischen Elektroden und Elektrolyt neue chemische Verbindungen oder elementare Stoffe.
     example: >-
-      Wasserelektrolyse zur Wasserstofferzeugung, Chloralkali-Elektrolyse, Aluminiumgewinnung
-      aus der Tonerdeschmelze, Kupferraffination
-    conditions: >-
-      Elektrolyt mit beweglichen Ionen; Spannung oberhalb der Zersetzungsspannung.
+      Hall-Héroult-Prozess, Chloralkali-Elektrolyse, Alkalische Wasserelektrolyse, PEM-Elektrolyse,
+      Elektrolytische Kupferraffination, Galvanisches Verchromen, Blei-Akkumulator beim Ladevorgang
+    conditions: ''
     limits: >-
-      Überspannungen an den Elektroden erhöhen den Energiebedarf über den theoretischen Wert.
+      Der Vorgang setzt eine Mindestspannung voraus, die Zersetzungsspannung, unterhalb derer
+      kein Strom durch das System fließt. Zudem blockieren erstarrte Salze ohne freie Ladungsträger
+      den Ladungstransport vollständig.
     sideEffects: >-
-      Joulesche Wärme im Elektrolyten; je nach Elektrolyt entstehen Nebenprodukte wie Chlor
-      oder Knallgas.
+      Kinetische Hemmungen an den Oberflächen erfordern zusätzliche Energie in Form einer
+      Überspannung, was den energetischen Wirkungsgrad senkt. Parasitäre Nebenreaktionen verringern
+      die Stromausbeute und verunreinigen die Zielprodukte.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Electrolysis
     description: >-
-      Direct current passed through an ion-conducting solution or melt via two electrodes
-      drives redox reactions that would not occur spontaneously: substances are reduced at
-      the cathode and oxidised at the anode. Compounds are thus split into their components,
-      such as water into hydrogen and oxygen; according to Faraday's laws, the amount converted
-      is proportional to the charge passed.
+      An externally applied direct current forces chemical redox reactions within an ion-conducting
+      medium. Positively charged species migrate to the cathode to accept electrons, while
+      oxidation occurs at the anode through electron release. Consequently, elemental substances
+      or new chemical compounds form at the interfaces between electrodes and electrolyte.
     example: >-
-      Water electrolysis for hydrogen production, chlor-alkali process, aluminium smelting
-      from alumina melt, copper refining
-    conditions: Electrolyte with mobile ions; voltage above the decomposition voltage.
+      Hall–Héroult process, Chloralkali process, Alkaline water electrolysis, PEM electrolysis,
+      Copper electrorefining, Decorative chrome electroplating, Lead-acid battery charging
+    conditions: ''
     limits: >-
-      Overpotentials at the electrodes raise the energy demand above the theoretical value.
+      The process requires a threshold potential known as the decomposition voltage, below
+      which no current passes through the cell. Furthermore, solidified salts lacking mobile
+      charge carriers stop the transport of electric charge entirely.
     sideEffects: >-
-      Joule heating in the electrolyte; depending on the electrolyte, by-products such as
-      chlorine or oxyhydrogen form.
+      Kinetic hindrances at the surfaces demand additional potential in the form of overpotential,
+      which degrades overall energy efficiency. Parasitic side reactions lower current efficiency
+      and contaminate the desired reaction products.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

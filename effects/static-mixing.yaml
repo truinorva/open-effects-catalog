@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: static-mixing
+kind: effect
+home: mix|liquid
+functions:
+  - mix|liquid
+parameters:
+  - change|shape
+  - increase|homogeneity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Statischer_Mischer
+  - https://en.wikipedia.org/wiki/Static_mixer
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Statisches Mischen
+    description: >-
+      Feste Leitelemente in einer Rohrleitung spalten strömende Medien kontinuierlich auf,
+      verdrehen die Teilströme und führen sie wieder zusammen. Die benötigte Mischenergie
+      stammt ausschließlich aus dem Druckverlust der durchfließenden Flüssigkeiten oder Gase.
+      Auf diese Weise entstehen bei laminarer Strömung feine Schichtstrukturen und bei turbulenter
+      Strömung eine radiale Durchmischung ohne bewegliche Bauteile.
+    example: >-
+      Kenics-Mischer, Sulzer-SMV-Mischer, Sulzer-SMX-Mischer, Zweikomponenten-Klebstoff-Mischdüse,
+      Rohrbündel-Mischwärmetauscher, Erdöl-Entsalzungsanlage
+    conditions: ''
+    limits: >-
+      Bei zähen Medien steigt der erforderliche Förderdruck exponentiell an. Aushärtende Substanzen
+      verstopfen den Strömungskanal bei Stillstand rasch.
+    sideEffects: >-
+      Der Druckverlust entlang der Mischerstrecke erfordert eine höhere Pumpenleistung. Das
+      verbleibende Totvolumen führt bei Produktwechseln zu Verunreinigungen oder Verlusten.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Static Mixing
+    description: >-
+      Fixed guide elements inside a pipe continuously split flowing media, rotate the partial
+      streams, and merge them back together. The energy required for blending originates entirely
+      from the pressure drop of the passing liquids or gases. This generates fine layer structures
+      in laminar flow and radial intermixing in turbulent flow without any moving components.
+    example: >-
+      Kenics mixer, Sulzer SMV mixer, Sulzer SMX mixer, two-component adhesive mixing nozzle,
+      shell-and-tube mixing heat exchanger, crude oil desalting unit
+    conditions: ''
+    limits: >-
+      Viscous fluids cause an exponential rise in required delivery pressure. Fast-curing
+      substances quickly block the flow channel during operational halts.
+    sideEffects: >-
+      Pressure loss along the mixer section demands increased pumping power. The remaining
+      dead volume leads to contamination or material loss during product changes.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

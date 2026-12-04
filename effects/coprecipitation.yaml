@@ -1,70 +1,65 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: coprecipitation
 kind: effect
-home: separate|liquid
+home: produce|solid
 functions:
-  - separate|liquid
+  - dilute|solid
+  - produce|solid
   - remove|liquid
-  - produce|particles
-parameters:
-  - increase|purity
-  - decrease|concentration
+parameters: []
 uses: []
 domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://en.wikipedia.org/wiki/Coprecipitation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Mitfällung (Kopräzipitation)
+    name: Mitfällung
     description: >-
-      Fällt in einer Lösung ein Niederschlag aus, reißt er auch Stoffe mit, die für sich allein
-      gelöst bleiben würden. Sie werden an der Oberfläche der wachsenden Teilchen adsorbiert,
-      ins Kristallgitter eingebaut oder in Hohlräumen eingeschlossen. So lassen sich Spurenstoffe
-      aus großen Flüssigkeitsmengen abtrennen oder Mischoxide gezielt herstellen.
+      Beim Ausfällen eines gelösten Stoffes lagern sich andere, eigentlich lösliche Substanzen
+      an den entstehenden Feststoff an und scheiden sich mit diesem gemeinsam ab. Dies geschieht
+      durch den Einbau in das Kristallgitter, den physikalischen Einschluss beim Kristallwachstum
+      oder durch Anlagerung an der Oberfläche.
     example: >-
-      Arsen- und Schwermetallentfernung mit Eisenhydroxid in der Wasseraufbereitung, Anreicherung
-      von Radionukliden in der Radiochemie, Herstellung von Magnetit-Nanopartikeln und Mischoxid-Katalysatoren
-    conditions: >-
-      Ein Trägerniederschlag, meist ein voluminöses Hydroxid oder Sulfat, und ein passender
-      pH-Wert.
+      Trägerfällung von Radionukliden, Immunpräzipitation, Magnetit-Nanopartikelsynthese,
+      Schwermetallabscheidung in der Abwasserreinigung
+    conditions: ''
     limits: >-
-      Die Trennung ist nicht scharf, und in der gravimetrischen Analyse verfälscht unerwünschte
-      Mitfällung das Ergebnis.
+      Das Verfahren versagt, wenn die Ionenradien und Ladungen der Fremdstoffe zu stark von
+      denen des Trägermaterials abweichen, da dann kein Gittereinbau stattfindet.
     sideEffects: >-
-      Es fällt Schlamm an, der die abgetrennten Schadstoffe enthält und entsorgt werden muss.
+      In der analytischen Chemie führt der Effekt zu verfälschten Messergebnissen durch verunreinigte
+      Niederschläge mit zu hoher Masse.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Coprecipitation
+    name: Co-precipitation
     description: >-
-      When a precipitate forms in a solution, it also carries down substances that would remain
-      dissolved on their own. They are adsorbed on the surface of the growing particles, built
-      into the crystal lattice or trapped in cavities. This allows trace substances to be
-      removed from large volumes of liquid or mixed oxides to be produced in a controlled
-      way.
+      During the precipitation of a dissolved substance, other normally soluble compounds
+      attach to the forming solid and separate along with it. This occurs through incorporation
+      into the crystal lattice, physical entrapment during crystal growth, or surface adsorption.
     example: >-
-      Removal of arsenic and heavy metals with iron hydroxide in water treatment, concentration
-      of radionuclides in radiochemistry, production of magnetite nanoparticles and mixed-oxide
-      catalysts
-    conditions: >-
-      A carrier precipitate, usually a voluminous hydroxide or sulphate, and a suitable pH.
+      Carrier coprecipitation of radionuclides, immunoprecipitation, magnetite nanoparticle
+      synthesis, heavy metal removal in wastewater treatment
+    conditions: ''
     limits: >-
-      The separation is not sharp, and in gravimetric analysis unwanted coprecipitation falsifies
-      the result.
+      The process fails if the ionic radii and charges of the impurities differ too much from
+      those of the carrier material, preventing incorporation into the lattice.
     sideEffects: >-
-      It produces sludge containing the removed pollutants, which has to be disposed of.
+      In analytical chemistry, this effect leads to distorted measurement results due to contaminated
+      precipitates with excess mass.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

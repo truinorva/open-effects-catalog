@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: solidification
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - join|liquid
+  - produce|solid
+  - stabilise|liquid
+  - stop|liquid
+parameters:
+  - change|state
+  - decrease|speed
+  - decrease|temperature
+  - increase|rigidity
+  - increase|strength
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Erstarren
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Erstarrung
+    description: >-
+      Der Entzug von thermischer Energie oder eine Erhöhung des Drucks zwingt eine Flüssigkeit
+      in den festen Aggregatzustand. Während dieses Phasenübergangs ordnen sich die Moleküle
+      meist in einer Kristallgitterstruktur an, wobei die latente Kristallisationsenthalpie
+      als Wärme freigesetzt wird. Bei Reinstoffen bleibt die Temperatur während dieses Prozesses
+      konstant, während Gemische ein Erstarrungsintervall durchlaufen.
+    example: >-
+      Stranggussverfahren, Gefriertrocknung, Spritzgießen, Zonenschmelzverfahren, Metallguss,
+      Schokoladentemperierung, Eisherstellung
+    conditions: ''
+    limits: >-
+      Das Ausbleiben von Kristallisationskeimen verzögert den Prozess und führt zu einer metastabilen
+      Unterkühlung weit unterhalb der eigentlichen Erstarrungstemperatur. Extrem hohe Drücke
+      können den Phasenübergang blockieren oder verändern.
+    sideEffects: >-
+      Die Volumenänderung beim Phasenübergang verursacht mechanische Spannungen, Risse oder
+      Hohlräume im Material. Zudem sinkt die Löslichkeit für Gase und Fremdstoffe abrupt,
+      was zu unerwünschten Einschlüssen und Poren führt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Solidification
+    description: >-
+      The removal of thermal energy or an increase in pressure forces a liquid into the solid
+      state of matter. During this phase transition, the molecules usually arrange themselves
+      into a crystal lattice structure, releasing latent enthalpy of crystallization as heat.
+      For pure substances, the temperature remains constant during this process, whereas mixtures
+      pass through a solidification interval.
+    example: >-
+      Continuous casting, freeze-drying, injection molding, zone melting, metal casting, chocolate
+      tempering, ice making
+    conditions: ''
+    limits: >-
+      The absence of crystallization nuclei delays the process and leads to metastable supercooling
+      far below the actual solidification temperature. Extremely high pressures can block
+      or alter the phase transition.
+    sideEffects: >-
+      The volume change during the phase transition causes mechanical stress, cracks, or voids
+      in the material. Additionally, the solubility for gases and impurities drops abruptly,
+      leading to undesirable inclusions and pores.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

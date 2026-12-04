@@ -47,6 +47,7 @@ dataset.yaml            release metadata and upstream collections
 tools/build.py          validate everything and bundle dist/effects.json
 tools/new_effect.py     create an empty entry to fill in
 tools/import_tcg.py     re-sync entries from the TRIZ Effects Database (not the vocabulary)
+tools/import_tcg_curation.py  take over unreleased drafts from its curation page
 NOTICE.md               licences, attribution, contributors
 ```
 

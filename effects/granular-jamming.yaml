@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: granular-jamming
+kind: effect
+home: stop|solid
+functions:
+  - hold|solid
+  - stabilise|solid
+  - stop|solid
+parameters:
+  - decrease|speed
+  - increase|rigidity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Granular_material
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Granulare Verklemmung
+    description: >-
+      Das Anlegen eines Unterdrucks komprimiert eine Ansammlung loser Feststoffpartikel in
+      einem flexiblen Behälter. Die Körnchen verhaken sich untereinander und bilden steife
+      Kraftketten, wodurch das zuvor verformbare Haufwerk schlagartig in einen festen Zustand
+      übergeht.
+    example: >-
+      Universal-Robotergreifer, Vakuum-Matratze, Vakuum-Fixationskissen, Adaptiver Werkstückhalter,
+      Granularer Stoßdämpfer
+    conditions: ''
+    limits: >-
+      Feine Pulver unter einem Mikrometer neigen durch Kohäsionskräfte zur Agglomeration und
+      blockieren die Verfestigung. Stark abgerundete oder glatte Partikel reduzieren die Reibung,
+      was den maximal erreichbaren Steifigkeitsgewinn begrenzt.
+    sideEffects: >-
+      Wiederholtes Verklemen führt zu abrasivem Verschleiß der Partikel und des Hüllmaterials.
+      Durch das Verdichten und Entspannen entstehen Hohlräume, die die Kraftübertragung ungleichmäßig
+      machen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Granular Jamming
+    description: >-
+      Applying a vacuum compresses a collection of loose solid particles within a flexible
+      container. The grains interlock to form rigid force chains, instantly transitioning
+      the previously deformable bulk material into a solid state.
+    example: >-
+      Universal robotic jammer gripper, Vacuum mattress, Vacuum immobilization cushion, Adaptive
+      workpiece holder, Granular shock absorber
+    conditions: ''
+    limits: >-
+      Fine powders below one micrometer tend to agglomerate due to cohesive forces, preventing
+      proper consolidation. Highly rounded or smooth particles reduce friction, which limits
+      the maximum achievable stiffness gain.
+    sideEffects: >-
+      Repeated jamming causes abrasive wear on both particles and enclosing membrane. The
+      consolidation and relaxation cycles form internal voids that lead to non-uniform force
+      distribution.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

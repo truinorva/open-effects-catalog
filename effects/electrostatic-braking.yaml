@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrostatic-braking
+kind: effect
+home: hold|solid
+functions:
+  - hold|solid
+  - stop|solid
+parameters:
+  - decrease|speed
+  - increase|force
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Elektrostatik
+  - 'Wikipedia: Elektrostatische Haftung'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrostatische Bremsung
+    description: >-
+      Zwischen zwei Flächen, die nur eine dünne Isolierschicht trennt, liegt eine hohe Spannung
+      an. Die entgegengesetzten Ladungen ziehen sich an und pressen die Flächen aufeinander.
+      Die so erzeugte Reibung hält ein Bauteil fest oder bremst ein bewegtes ab. Schaltet
+      man die Spannung ab, löst sich die Verbindung fast sofort. Da kaum Strom fließt, braucht
+      das Halten nur sehr wenig Leistung.
+    example: >-
+      Elektroadhäsive Kupplungen und Bremsen in Robotergelenken, Bremsen in haptischen Handschuhen,
+      elektrostatische Spannvorrichtungen für Halbleiterwafer, Fixieren von Mikrobauteilen,
+      Greifer für Textilien und Folien
+    conditions: >-
+      Die Flächen müssen glatt sein und eng aneinanderliegen, getrennt nur durch eine dünne
+      Isolierschicht, mit hoher Spannung dazwischen.
+    limits: >-
+      Die Kraft pro Fläche ist klein im Vergleich zu magnetischen oder mechanischen Bremsen.
+      Sie fällt bei Luftspalten, Staub, rauen Oberflächen oder Feuchte stark ab.
+    sideEffects: >-
+      Die hohe Spannung kann die Isolierschicht durchschlagen oder Überschläge auslösen. Restladungen
+      lassen Teile nach dem Abschalten weiter haften, und die Flächen ziehen Staub an.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Electrostatic Braking
+    description: >-
+      A high voltage is applied between two surfaces separated only by a thin insulating layer.
+      The opposite charges attract each other and press the surfaces together. The resulting
+      friction holds a part in place or brakes a moving one. When the voltage is switched
+      off, the bond releases almost at once. Since hardly any current flows, holding needs
+      very little power.
+    example: >-
+      Electroadhesive clutches and brakes in robot joints, brakes in haptic gloves, electrostatic
+      chucks for semiconductor wafers, fixing micro components, grippers for textiles and
+      films
+    conditions: >-
+      The surfaces must be smooth and close together, separated only by a thin insulating
+      layer, with a high voltage between them.
+    limits: >-
+      The force per area is small compared with magnetic or mechanical brakes. It drops sharply
+      with air gaps, dust, rough surfaces or moisture.
+    sideEffects: >-
+      The high voltage can break down the insulating layer or cause flashovers. Residual charge
+      keeps parts stuck after switch-off, and the surfaces attract dust.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

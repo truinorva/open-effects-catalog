@@ -1,12 +1,11 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: electrorheological-effect
 kind: effect
-home: stop|solid
+home: stabilise|liquid
 functions:
-  - stop|solid
-  - join|solid
   - stabilise|liquid
 parameters:
+  - change|state
   - increase|viscosity
 uses: []
 domain:
@@ -16,8 +15,8 @@ domain:
 maturity: nische
 sources:
   - https://de.wikipedia.org/wiki/Elektrorheologische_Fl%C3%BCssigkeit
-  - https://en.wikipedia.org/wiki/Electrorheological_fluid
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,43 +25,45 @@ text:
   de:
     name: Elektrorheologischer Effekt
     description: >-
-      Elektrorheologische Flüssigkeiten sind Suspensionen feiner, polarisierbarer Partikel
-      in einem isolierenden Öl. In einem elektrischen Feld werden die Partikel polarisiert,
-      ziehen einander an und bilden Ketten zwischen den Elektroden; innerhalb von Millisekunden
-      steigt dadurch die scheinbare Viskosität stark an, bis sich die Flüssigkeit wie ein
-      weicher Feststoff mit Fließgrenze verhält. Nach dem Abschalten wird sie ebenso schnell
-      wieder flüssig.
+      Ein elektrisches Feld richtet mikroskopische Partikel in einer nichtleitenden Trägerflüssigkeit
+      entlang der Feldlinien aus. Diese Ausrichtung blockiert den Teilchenstrom und steigert
+      die Viskosität des Mediums innerhalb von Millisekunden. Nach dem Abschalten des Feldes
+      nimmt die Suspension sofort wieder ihren ursprünglichen flüssigen Zustand ein.
     example: >-
-      Stellbare Dämpfer, Kupplungen und Bremsen, haptische Bedienelemente, Ventile ohne bewegliche
-      Teile in Forschungsanwendungen
-    conditions: Feldstärken von einigen Kilovolt pro Millimeter.
+      Elektrorheologisches Motorlager, Elektrorheologischer Stoßdämpfer, Haptisches Braille-Display,
+      Elektrorheologische Flüssigkeitskupplung, Elektrorheologisches Hydraulikventil
+    conditions: ''
     limits: >-
-      Die erreichbare Fließspannung ist meist geringer als bei magnetorheologischen Flüssigkeiten,
-      und die Partikel neigen zur Sedimentation.
+      Hohe elektrische Spannungen im Kilovoltbereich sind erforderlich. Extrem hohe Temperaturen
+      oder starke Scherkräfte zerstören die Partikelketten und heben den Erstarrungseffekt
+      auf.
     sideEffects: >-
-      Hohe Spannungen erfordern sorgfältige Isolation; Leckströme erwärmen die Flüssigkeit.
+      Dauerhafte Hochspannung erhöht das Risiko von elektrischen Durchschlägen in der Steuerhydraulik.
+      Bei unzureichender Oberflächenmodifikation entmischen sich Partikel und Trägeröl während
+      längerer Stillstandszeiten.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Electrorheological effect
+    name: Electrorheological Effect
     description: >-
-      Electrorheological fluids are suspensions of fine, polarisable particles in an insulating
-      oil. In an electric field the particles become polarised, attract each other and form
-      chains between the electrodes; within milliseconds the apparent viscosity rises sharply
-      until the fluid behaves like a soft solid with a yield stress. When the field is switched
-      off, it becomes fluid again just as quickly.
+      An electric field aligns microscopic particles in a non-conductive carrier fluid along
+      the field lines. This alignment blocks the particle flow and increases the viscosity
+      of the medium within milliseconds. Once the field is switched off, the suspension immediately
+      returns to its original liquid state.
     example: >-
-      Adjustable dampers, clutches and brakes, haptic controls, valves without moving parts
-      in research applications
-    conditions: Field strengths of a few kilovolts per millimetre.
+      Electrorheological engine mount, Electrorheological shock absorber, Haptic Braille display,
+      Electrorheological fluid clutch, Electrorheological hydraulic valve
+    conditions: ''
     limits: >-
-      The achievable yield stress is usually lower than with magnetorheological fluids, and
-      the particles tend to settle.
+      High electrical voltages in the kilovolt range are required. Extremely high temperatures
+      or strong shear forces break the particle chains and eliminate the solidification effect.
     sideEffects: >-
-      High voltages require careful insulation; leakage currents heat the fluid.
+      Continuous high voltage increases the risk of electrical breakdown within the control
+      hydraulics. Without proper surface modification, particles and carrier oil separate
+      during extended periods of inactivity.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

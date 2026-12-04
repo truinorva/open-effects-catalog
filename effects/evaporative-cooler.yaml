@@ -9,7 +9,7 @@ parameters:
   - decrease|temperature
   - increase|humidity
 uses:
-  - vaporization
+  - evaporation
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik

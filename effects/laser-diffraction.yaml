@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: laser-diffraction
+kind: effect
+home: measure|particles
+functions:
+  - measure|particles
+parameters:
+  - measure|size
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Partikelz%C3%A4hler
+  - https://en.wikipedia.org/wiki/Laser_diffraction_analysis
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Laserbeugung
+    description: >-
+      Lichtwellen ändern an Hindernissen ihre Ausbreitungsrichtung und überlagern sich zu
+      beugungsbedingten Intensitätsmustern. Die räumliche Winkelverteilung und Stärke des
+      abgelenkten Lichts hängen dabei direkt von den Dimensionen der bestrahlten Objekte ab.
+      Große Strukturen erzeugen enge Streuwinkel, während kleinere Objekte das Licht in weiter
+      gefächerte Winkel ablenken.
+    example: >-
+      Laser-Beugungsspektrometer, Beugungsinterferometer, Laser-Partikelgrößenanalysator,
+      Aerosolmessgerät, Beugungs-Strukturanalysator
+    conditions: ''
+    limits: >-
+      Unterhalb etwa zehn Nanometern Wellenlängenbereich bricht die mathematische Auswertbarkeit
+      ab. Transparente oder stark asphärische Ausprägungen verfälschen die optische Erfassung,
+      wenn die Brechungsindizes des Materials nicht exakt bekannt sind.
+    sideEffects: >-
+      Verrutschte Aggregationszustände oder unvollständige Dispergierung führen zu systematischen
+      Messfehlern. Extrem hohe Partikeldichten verursachen Mehrfachstreuung, was die Auswertealgorithmen
+      verfälscht.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Laser Diffraction
+    description: >-
+      Light waves change their direction of propagation at obstacles and superimpose to form
+      diffraction-induced intensity patterns. The spatial angular distribution and intensity
+      of the deflected light depend directly on the dimensions of the irradiated objects.
+      Large structures produce narrow scattering angles, whereas smaller objects deflect the
+      light into wider angles.
+    example: >-
+      Laser diffraction spectrometer, Diffraction interferometer, Laser particle size analyzer,
+      Aerosol measuring device, Diffraction structure analyzer
+    conditions: ''
+    limits: >-
+      Below approximately ten nanometers in the wavelength range, mathematical evaluability
+      collapses. Transparent or highly aspherical shapes distort the optical detection if
+      the refractive indices of the material are not precisely known.
+    sideEffects: >-
+      Shifted aggregation states or incomplete dispersion lead to systematic measurement errors.
+      Extremely high particle densities cause multiple scattering, which distorts the evaluation
+      algorithms.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

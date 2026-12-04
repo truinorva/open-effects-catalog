@@ -1,70 +1,87 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: fluidized-bed
-kind: application
-home: heat|particles
+kind: effect
+home: vibrate|particles
 functions:
+  - dilute|solid
   - heat|particles
-  - remove|particles
-  - join|particles
+  - hold|particles
   - mix|particles
+  - separate|particles
+  - stabilise|particles
+  - stop|particles
+  - vibrate|particles
 parameters:
-  - stabilise|temperature
-  - increase|homogeneity
-uses:
-  - fluidisation
+  - change|state
+  - decrease|density
+  - decrease|speed
+  - increase|surface-area
+  - stabilise|position
+uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Wirbelschicht
   - https://en.wikipedia.org/wiki/Fluidized_bed
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Wirbelschicht (Wirbelschichtverfahren)
+    name: Wirbelschicht
     description: >-
-      In einem Wirbelschichtapparat hält ein Gas, das von unten durch einen Anströmboden zugeführt
-      wird, eine Partikelschüttung im fluidisierten Zustand. Die ständig bewegten Teilchen
-      bieten eine große Oberfläche und kommen intensiv mit dem Gas in Kontakt, so dass Wärme-
-      und Stoffaustausch sehr schnell ablaufen und die Temperatur im ganzen Bett nahezu gleich
-      ist; das nutzt man zum Trocknen, Granulieren, Beschichten, Verbrennen und für katalytische
-      Reaktionen.
+      Ein von unten aufströmendes Gas oder eine Flüssigkeit versetzt ein Haufwerk loser Feststoffpartikel
+      ab einer kritischen Strömungsgeschwindigkeit in Schwebe. Die Partikelschüttung nimmt
+      dabei mechanische und physikalische Eigenschaften einer Flüssigkeit an, etwa das Ausbilden
+      einer waagerechten Oberfläche oder Auftriebsverhalten. Durch die ständige Durchmischung
+      entsteht ein intensiver Kontakt zwischen Feststoff und Fluid mit hoher Wärmeleitfähigkeit
+      und gleichmäßiger Temperaturverteilung.
     example: >-
-      Wirbelschichttrockner und -granulatoren in der Pharma- und Lebensmittelindustrie, Wirbelschichtfeuerung,
-      katalytisches Cracken in Raffinerien, Röstöfen
-    conditions: >-
-      Fluidisierbare Partikel geeigneter Größe und Dichte; gleichmäßige Gasverteilung.
+      Wirbelschichttrockner, Wirbelnschichtfeuerung, Winkler-Generator, Wirbelschichtkarburierung,
+      Wirbelschichttunnelfroster, Fluid-Catalytic-Cracking-Anlage, Wirbelschicht-Beschichtungsanlage,
+      Wirbelschicht-Kalzinierreaktor
+    conditions: ''
     limits: >-
-      Teilchen sehr unterschiedlicher Größe oder Dichte können sich entmischen.
+      Zu hohe Strömungsgeschwindigkeiten tragen die Feststoffe unkontrolliert nach oben aus,
+      während zu geringe Geschwindigkeiten zum Zusammenbruch des Schwebezustands führen. Sehr
+      kohäsive, klebrige oder stark unregelmäßig geformte Partikel neigen zum Verklumpen und
+      verhindern eine gleichmäßige Durchströmung.
     sideEffects: >-
-      Partikelabrieb und Staubaustrag erfordern Abscheider wie Zyklone oder Filter.
+      Die permanente Reibung der suspendierten Partikel führt zu starkem mechanischem Verschleiß
+      an Behälterwänden, Leitungen und eingebauten Wärmetauschern. Zudem verlangen ausgetragene
+      Feinstäube aufwendige Filteranlagen zur Gasreinigung.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Fluidized bed
+    name: Fluidized Bed
     description: >-
-      In a fluidized bed unit, gas supplied from below through a distributor plate keeps a
-      bed of particles in a fluidized state. The constantly moving particles offer a large
-      surface area and come into intensive contact with the gas, so heat and mass transfer
-      are very fast and the temperature is nearly uniform throughout the bed; this is used
-      for drying, granulating, coating, combustion and catalytic reactions.
+      A fluid flowing upward through a bed of loose solid particles suspends them once a critical
+      flow velocity is reached. The particle bed adopts physical and mechanical characteristics
+      of a liquid, such as forming a horizontal surface or exhibiting buoyant behavior. This
+      continuous intermixing creates intense contact between the solid phase and the fluid,
+      resulting in high heat transfer rates and a uniform temperature profile.
     example: >-
-      Fluid bed dryers and granulators in the pharmaceutical and food industries, fluidized
-      bed combustion, fluid catalytic cracking in refineries, roasting furnaces
-    conditions: >-
-      Fluidizable particles of suitable size and density; even gas distribution.
-    limits: Particles differing widely in size or density can segregate.
+      Fluidized bed dryer, Fluidized bed combustor, Winkler gasifier, Fluidized bed carburizing
+      furnace, Fluidized bed tunnel freezer, Fluid catalytic cracking unit, Fluidized bed
+      coater, Fluidized bed calciner
+    conditions: ''
+    limits: >-
+      Excessive flow velocities cause uncontrolled elutriation of the solids, whereas insufficient
+      velocities lead to a collapse of the suspended state. Highly cohesive, sticky, or strongly
+      irregular particles tend to agglomerate, preventing uniform fluidization.
     sideEffects: >-
-      Particle attrition and dust carry-over require separators such as cyclones or filters.
+      Continuous friction from suspended solids causes severe mechanical erosion on vessel
+      walls, piping, and internal heat exchangers. Additionally, fine dust carried out with
+      the fluid stream necessitates complex gas separation equipment.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

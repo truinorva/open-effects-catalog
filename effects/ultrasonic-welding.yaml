@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ultrasonic-welding
+kind: effect
+home: join|solid
+functions:
+  - change-phase|solid
+  - heat|solid
+  - join|solid
+parameters:
+  - change|state
+  - increase|strength
+  - increase|temperature
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Schwei%C3%9Fen
+  - https://en.wikipedia.org/wiki/Ultrasonic_welding
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Ultraschallschweißen
+    description: >-
+      Hochfrequente mechanische Schwingungen erzeugen an den Kontaktflächen aufeinandergepresster
+      Werkstücke durch Reibung Scherkräfte und lokale Erwärmung. Bei Kunststoffen schmilzt
+      die Kontaktzone kurzzeitig auf, während bei Metallen die Oberflächenoxidschichten aufgebrochen
+      werden und eine Kaltverschweißung unterhalb der Schmelztemperatur entsteht. Die Verbindung
+      bildet sich nach dem Erkalten beziehungsweise Nachlassen des Anpressdrucks aus.
+    example: >-
+      Ultraschall-Handschweißgerät, Ultraschall-Sonderschweißmaschine, Kabelknoten-Schweißanlage,
+      Beutelversiegelungsanlage, Batterielaschen-Schweißautomat
+    conditions: ''
+    limits: >-
+      Dicke Bauteile oder massive Metallstrukturen dämpfen die Schwingung stark ab, sodass
+      die Energie nicht mehr ausreichend an die Fügezone gelangt.
+    sideEffects: >-
+      Die Einkopplung starker Schwingungen kann empfindliche interne Bauteile beschädigen
+      oder zu Rissbildung in spröden Materialien führen. Zudem entsteht hochfrequenter Lärm,
+      der Lärmschutzmaßnahmen erfordert.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Ultrasonic Welding
+    description: >-
+      High-frequency mechanical vibrations combined with clamping force generate shear stress
+      and localized heating via friction at the contact surfaces. This causes rapid melting
+      in thermoplastics, whereas in metals it disrupts surface oxide layers to form a solid-state
+      bond well below the melting point. Solidification occurs immediately after the acoustic
+      energy and pressure cease.
+    example: >-
+      Ultrasonic hand welder, custom ultrasonic welding machine, wire harness welder, pouch
+      sealing machine, battery tab welder
+    conditions: ''
+    limits: >-
+      Thick components or heavy metal structures damp the vibrational energy, preventing sufficient
+      power from reaching the joint interface.
+    sideEffects: >-
+      Intense mechanical vibrations can damage sensitive internal components or cause cracking
+      in brittle substrates. Acoustic emissions may also necessitate soundproofing enclosures.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

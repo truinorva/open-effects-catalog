@@ -1,28 +1,23 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: venturi-effect
 kind: effect
-home: move|liquid
+home: move|gas
 functions:
-  - move|liquid
   - move|gas
-  - mix|gas
-  - mix|liquid
-  - measure|liquid
-  - measure|gas
 parameters:
-  - increase|speed
   - decrease|pressure
-  - measure|speed
+  - increase|speed
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Venturi-Durchflussmessung
+  - https://de.wikipedia.org/wiki/Venturi-D%C3%BCse
   - https://en.wikipedia.org/wiki/Venturi_effect
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -31,35 +26,39 @@ text:
   de:
     name: Venturi-Effekt
     description: >-
-      Strömt ein Fluid durch eine Verengung, wird es dort schneller und sein statischer Druck
-      sinkt. Den Unterdruck an der engsten Stelle kann man nutzen, um ein zweites Fluid anzusaugen
-      und beizumischen oder um aus dem Druckunterschied die Durchflussmenge zu bestimmen.
-    example: Wasserstrahlpumpe, Vergaser, Venturi-Durchflussmesser, Zerstäuber
-    conditions: Strömendes Gas oder Flüssigkeit; Verengung mit stetigem Übergang.
+      Fließt ein Fluid durch eine Rohrverengung, erhöht sich an dieser Stelle seine Strömungsgeschwindigkeit.
+      Gleichzeitig sinkt der statische Druck im verengten Bereich ab, wodurch ein Unterdruck
+      gegenüber der Umgebung entsteht.
+    example: >-
+      Venturi-Durchflussmesser, Vergaser, Venturiwäscher, Dekantierausguss, Venturi-Injektor,
+      Wasserstrahlpumpe
+    conditions: ''
     limits: >-
-      Bei Flüssigkeiten kann der Druck an der Engstelle unter den Dampfdruck fallen; dann
-      setzt Kavitation ein.
+      Bei Gasen begrenzt das Erreichen der Schallgeschwindigkeit im engsten Querschnitt eine
+      weitere Steigerung der Durchflussgeschwindigkeit.
     sideEffects: >-
-      Druckverlust in der Leitung, wenn sich die Strömung hinter der Engstelle nicht verlustarm
-      wieder erweitert.
+      Die starke Abkühlung des beschleunigten Gases im Engpass begünstigt Vereisung, und unregelmäßige
+      Querschnittsänderungen erzeugen turbulente Strömungsverluste.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Venturi effect
+    name: Venturi Effect
     description: >-
-      When a fluid flows through a constriction, it speeds up there and its static pressure
-      drops. The low pressure at the narrowest point can be used to draw in and mix a second
-      fluid, or to determine the flow rate from the pressure difference.
-    example: Water jet pump, carburettor, Venturi flow meter, atomiser
-    conditions: Flowing gas or liquid; constriction with a smooth transition.
+      When a fluid flows through a pipe constriction, its flow velocity increases at that
+      point. Concurrently, the static pressure drops in the narrowed section, creating a negative
+      pressure relative to the surroundings.
+    example: >-
+      Venturi meter, Carburetor, Venturi scrubber, Wine aerator, Venturi injector, Water aspirator
+    conditions: ''
     limits: >-
-      In liquids the pressure at the constriction can fall below the vapour pressure; cavitation
-      then sets in.
+      For gases, reaching the local speed of sound in the narrowest cross-section limits any
+      further increase in flow velocity.
     sideEffects: >-
-      Pressure loss in the line if the flow does not expand again smoothly behind the constriction.
+      The severe cooling of the accelerated gas in the constriction promotes icing, and irregular
+      changes in cross-section generate turbulent flow losses.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

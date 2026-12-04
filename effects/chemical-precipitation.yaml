@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: chemical-precipitation
+kind: effect
+home: produce|particles
+functions:
+  - concentrate|solid
+  - produce|particles
+  - remove|liquid
+parameters:
+  - decrease|solubility
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Precipitation_(chemistry)
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Chemische Fällung
+    description: >-
+      Bei der chemischen Fällung scheidet sich ein gelöster Stoff als unlöslicher Feststoff
+      aus einer flüssigen Phase ab. Dies geschieht, sobald die Sättigungsgrenze durch chemische
+      Reaktionen, Temperaturänderungen oder den Zusatz von Fällungsmitteln überschritten wird.
+      Der entstehende Feststoff setzt sich als Niederschlag ab oder bleibt als Kolloid in
+      der Schwebe.
+    example: >-
+      Abwasserreinigung durch Phosphatfällung, Hydroxidfällung zur Schwermetallabscheidung,
+      Gravimetrie in der analytischen Chemie, Proteinfällung mittels Ammoniumsulfat, Ethanol-Präzipitation
+      von Nukleinsäuren, Ausscheidungshärtung von Aluminiumlegierungen
+    conditions: ''
+    limits: >-
+      Der Prozess erfordert eine Überschreitung des Löslichkeitsprodukts, weshalb extrem geringe
+      Restkonzentrationen gelöster Stoffe oft in der Lösung verbleiben. Zudem verhindern starke
+      Scherkräfte oder elektrostatische Abstoßung bei kolloidalen Suspensionen das Zusammenballen
+      und Absinken der Partikel.
+    sideEffects: >-
+      Es entstehen große Mengen an feuchtem Schlamm, die entwässert und deponiert werden müssen.
+      Zudem verunreinigen überschüssige Fällungsmittel oder lösliche Reaktionsnebenprodukte
+      die verbleibende Flüssigkeit.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Chemical Precipitation
+    description: >-
+      Chemical precipitation involves the separation of a dissolved substance as an insoluble
+      solid from a liquid phase. This occurs as soon as the solubility limit is exceeded due
+      to chemical reactions, temperature changes, or the addition of precipitants. The resulting
+      solid settles as a precipitate or remains suspended as a colloid.
+    example: >-
+      Wastewater treatment via phosphate precipitation, Hydroxide precipitation for heavy
+      metal removal, Gravimetric analysis in analytical chemistry, Protein precipitation using
+      ammonium sulfate, Ethanol precipitation of nucleic acids, Precipitation hardening of
+      aluminum alloys
+    conditions: ''
+    limits: >-
+      The process requires exceeding the solubility product, which often leaves extremely
+      low residual concentrations of dissolved substances in the solution. Additionally, strong
+      shear forces or electrostatic repulsion in colloidal suspensions prevent the particles
+      from aggregating and settling.
+    sideEffects: >-
+      Large quantities of wet sludge are generated, requiring dewatering and disposal. Furthermore,
+      excess precipitants or soluble reaction byproducts contaminate the remaining liquid.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

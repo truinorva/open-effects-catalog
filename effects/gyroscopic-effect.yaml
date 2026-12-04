@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: gyroscopic-effect
+kind: effect
+home: hold|field
+functions:
+  - hold|field
+  - stabilise|solid
+parameters:
+  - stabilise|orientation
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Gyroskopischer_Effekt
+  - https://en.wikipedia.org/wiki/Gyroscope
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Gyroskopischer Effekt
+    description: >-
+      Ein rotiender Körper setzt Kräften entgegen, die seine Drehachse im Raum kippen wollen.
+      Aus einer angelegten Querkraft resultiert eine Ausweichbewegung rechtwinklig zur Ursprungsrichtung.
+    example: >-
+      Kreiselkompass, Drallrad, Steuerkugelkreisel, Gyrotheodolit, Schiffskreisel, Einschienenbahn
+      nach Brennan, Wendezeiger
+    conditions: ''
+    limits: >-
+      Sinkt die Rotationsgeschwindigkeit unter einen kritischen Schwellenwert, bricht die
+      stabilisierende Wirkung zusammen. Extrem hohe Winkelgeschwindigkeiten führen zum Bersten
+      des Rotors durch die Fliehkraft.
+    sideEffects: >-
+      Die permanente Lagerreibung erzeugt kontinuierlichen Verschleiß und Wärme. Bei erzwungenen
+      Orientierungsänderungen treten hohe dynamische Lagerkräfte auf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Gyroscopic Effect
+    description: >-
+      A rotating body resists forces attempting to tilt its axis of rotation in space. An
+      applied lateral force results in a deflective movement perpendicular to the original
+      direction.
+    example: >-
+      Gyrocompass, momentum wheel, control moment gyroscope, gyrotheodolite, anti-roll gyro,
+      Brennan monorail, turn coordinator
+    conditions: ''
+    limits: >-
+      If the rotational speed drops below a critical threshold, the stabilizing effect collapses.
+      Extremely high angular velocities cause the rotor to burst due to centrifugal force.
+    sideEffects: >-
+      Permanent bearing friction causes continuous wear and heat generation. Forced changes
+      in orientation create high dynamic loads on the bearings.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

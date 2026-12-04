@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: plasma-heating
+kind: effect
+home: heat|gas
+functions:
+  - heat|gas
+parameters:
+  - change|state
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Plasma (Physik)
+  - Plasmaphysik
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Plasmaerwärmung
+    description: >-
+      Ein starkes elektrisches oder elektromagnetisches Feld beschleunigt die wenigen freien
+      Elektronen in einem Gas. Bei Stößen geben sie Energie an Atome und Moleküle ab und schlagen
+      weitere Elektronen heraus. So wird das Gas zum leitfähigen Plasma und nimmt immer mehr
+      Energie aus dem Feld auf. Es erreicht Temperaturen weit über denen jeder Flamme. Eingekoppelt
+      wird die Energie durch Stromfluss, Hochfrequenz, Mikrowellen oder eingeschossene schnelle
+      Teilchen.
+    example: >-
+      Kernfusionsexperimente in Tokamak und Stellarator, Plasmabrenner zum Schneiden und Schweißen,
+      induktiv gekoppeltes Plasma in der Spektrometrie, Mikrowellenplasma zur Diamantabscheidung,
+      Plasmavergasung von Abfällen
+    conditions: >-
+      Im Gas müssen freie Ladungsträger vorhanden sein oder durch eine Zündung erzeugt werden,
+      und das Feld muss genug Leistung in das Gas einkoppeln.
+    limits: >-
+      Bei niedrigem Druck werden fast nur die Elektronen heiß, das übrige Gas bleibt vergleichsweise
+      kühl. Sehr heißes Plasma muss von den Wänden ferngehalten werden, etwa durch Magnetfelder,
+      sonst kühlt es ab und beschädigt das Gefäß.
+    sideEffects: >-
+      Das Plasma sendet starke UV-Strahlung aus und erzeugt in Luft Ozon und Stickoxide. Elektroden
+      und Wände tragen sich ab, und es entstehen elektromagnetische Störungen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Plasma heating
+    description: >-
+      A strong electric or electromagnetic field accelerates the few free electrons in a gas.
+      In collisions they pass energy to atoms and molecules and knock out further electrons.
+      The gas thus becomes a conducting plasma and absorbs more and more energy from the field.
+      It reaches temperatures far above those of any flame. The energy is coupled in by electric
+      current, radio frequency, microwaves or injected fast particles.
+    example: >-
+      Nuclear fusion experiments in tokamaks and stellarators, plasma torches for cutting
+      and welding, inductively coupled plasma in spectrometry, microwave plasma for diamond
+      deposition, plasma gasification of waste
+    conditions: >-
+      The gas must contain free charge carriers or have them created by ignition, and the
+      field must couple enough power into the gas.
+    limits: >-
+      At low pressure almost only the electrons get hot, while the rest of the gas stays relatively
+      cool. Very hot plasma must be kept away from the walls, for example by magnetic fields,
+      or it cools down and damages the vessel.
+    sideEffects: >-
+      The plasma emits strong UV radiation and produces ozone and nitrogen oxides in air.
+      Electrodes and walls erode, and electromagnetic interference arises.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

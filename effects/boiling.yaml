@@ -1,74 +1,78 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: boiling
 kind: effect
-home: change-phase|liquid
+home: expand|liquid
 functions:
   - change-phase|liquid
-  - cool|solid
-  - keep-temp|liquid
-  - separate|liquid
+  - expand|liquid
+  - heat|liquid
+  - produce|liquid
 parameters:
   - change|state
-  - stabilise|temperature
+  - increase|temperature
+  - increase|volume
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Sieden
+  - https://de.wikipedia.org/wiki/Siedepunkt
   - https://en.wikipedia.org/wiki/Boiling
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Sieden
+    name: Sieden (Phasenübergang)
     description: >-
-      Beim Sieden verdampft eine Flüssigkeit nicht nur an ihrer Oberfläche, sondern im ganzen
-      Volumen: Sobald ihr Dampfdruck den Umgebungsdruck erreicht, bilden sich im Inneren und
-      an heißen Wänden Dampfblasen. Solange die Flüssigkeit siedet, bleibt ihre Temperatur
-      bei gegebenem Druck auf der Siedetemperatur stehen, weil die zugeführte Wärme als Verdampfungswärme
-      verbraucht wird.
+      Beim Sieden geht eine Flüssigkeit durch Wärmezufuhr rasch in den gasförmigen Zustand
+      über, sobald ihr Dampfdruck den umgebenden Druck erreicht. Während dieses Phasenübergangs
+      bleibt die Temperatur des Mediums bei gleichbleibendem Druck stabil, da die gesamte
+      Energie für das Aufbrechen der molekularen Bindungen aufgewendet wird. Der Prozess läuft
+      entweder als Blasenverdampfung an heißen Grenzflächen oder als volumetrisches Sieden
+      ab.
     example: >-
-      Kochen von Speisen, Dampfkessel, Destillation, Siedekühlung von Leistungselektronik
-      und Reaktoren, Schnellkochtopf, Siedepunkt als Reinheitsprüfung
-    conditions: >-
-      Der Dampfdruck der Flüssigkeit muss den Umgebungsdruck erreichen; die Siedetemperatur
-      steigt mit dem Druck.
+      Dampfkochtopf, Autoklav, Destillationskolonne, Siedewasserreaktor, Heatpipe, Thermosiphonkühlung,
+      Absorptionskältemaschine
+    conditions: ''
     limits: >-
-      Oberhalb einer kritischen Wärmestromdichte bildet sich an der Heizfläche ein isolierender
-      Dampffilm (Filmsieden), und der Wärmeübergang bricht ein.
+      Der Übergang blockiert sich selbst, wenn die Heizfläche zu heiß wird und sich ein isolierender
+      Dampffilm bildet. Ohne Keime oder Unebenheiten in der Oberfläche bleibt das Sieden aus,
+      was zu plötzlichen, explosionsartigen Phasenübergängen führt.
     sideEffects: >-
-      In sehr reinen Flüssigkeiten und glatten Gefäßen kann ein Siedeverzug auftreten, auf
-      den ein plötzliches, heftiges Aufsieden folgt.
+      Die Entstehung von Dampfblasen erzeugt Druckschwankungen und akustische Schwingungen,
+      die zu Materialermüdung führen können. Zudem sinkt beim Übergang in die Filmverdampfung
+      die Wärmeübertragung drastisch ab, was lokale Überhitzungen verursacht.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Boiling
+    name: Boiling (Phase Transition)
     description: >-
-      When a liquid boils, it vaporises not only at its surface but throughout its volume:
-      as soon as its vapour pressure reaches the ambient pressure, vapour bubbles form inside
-      it and on hot walls. As long as the liquid boils, its temperature stays at the boiling
-      point for the given pressure, because the heat supplied is consumed as heat of vaporisation.
+      During boiling, a liquid undergoes a rapid phase transition to gas as soon as its vapor
+      pressure matches the ambient pressure. Throughout this phase change, the temperature
+      of the medium remains constant under stable pressure because the thermal energy is entirely
+      consumed by breaking molecular bonds. The process manifests either as nucleate boiling
+      at heated boundaries or as volumetric boiling.
     example: >-
-      Cooking, steam boilers, distillation, boiling cooling of power electronics and reactors,
-      pressure cooker, boiling point as a purity check
-    conditions: >-
-      The vapour pressure of the liquid must reach the ambient pressure; the boiling point
-      rises with pressure.
+      Autoclave, pressure cooker, distillation column, boiling water reactor, heat pipe, thermosyphon
+      cooling, absorption refrigerator
+    conditions: ''
     limits: >-
-      Above a critical heat flux, an insulating vapour film forms on the heating surface (film
-      boiling) and heat transfer collapses.
+      The process limits itself if the heating surface temperature becomes too high, causing
+      an insulating vapor film to form. In the absence of nucleation sites, boiling is delayed,
+      which can trigger sudden, explosive phase transitions.
     sideEffects: >-
-      In very pure liquids and smooth vessels, superheating can occur, followed by sudden
-      violent boiling (bumping).
+      The formation of vapor bubbles induces pressure fluctuations and acoustic vibrations,
+      potentially causing material fatigue. Additionally, transitioning into film boiling
+      severely reduces heat transfer, leading to localized overheating.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

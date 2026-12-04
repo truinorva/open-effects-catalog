@@ -1,16 +1,19 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: convection
 kind: effect
-home: cool|solid
+home: move|gas
 functions:
-  - cool|solid
+  - cool|gas
   - heat|gas
-  - heat|liquid
-  - cool|liquid
   - mix|liquid
+  - mix|solid
+  - move|gas
+  - remove|gas
 parameters:
-  - increase|temperature
-  - decrease|temperature
+  - change|position
+  - decrease|concentration
+  - increase|homogeneity
+  - increase|speed
 uses: []
 domain:
   id: Physik
@@ -21,6 +24,7 @@ sources:
   - https://de.wikipedia.org/wiki/Konvektion
   - https://en.wikipedia.org/wiki/Convection
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -29,44 +33,45 @@ text:
   de:
     name: Konvektion
     description: >-
-      Bei der Konvektion wird Wärme mit einem strömenden Gas oder einer Flüssigkeit mitgetragen.
-      Bei freier Konvektion treibt der Auftrieb des erwärmten, leichteren Fluids die Strömung
-      an, bei erzwungener Konvektion sorgen Pumpe oder Lüfter dafür, und bei Mischkonvektion
-      wirken beide Antriebe vergleichbar stark. Je schneller und turbulenter das Fluid an
-      einer Oberfläche entlangströmt, desto mehr Wärme nimmt es auf oder gibt es ab.
+      Strömende Gase oder Flüssigkeiten transportieren physikalische Größen wie Wärme, Masse
+      oder Impuls durch ihre eigene Bewegung. Dieser Transport entsteht entweder von selbst
+      durch Dichteunterschiede im Schwerefeld oder wird durch äußere Kräfte wie Pumpen und
+      Gebläse erzwungen.
     example: >-
-      Heizkörper, Lüfterkühlung von Elektronik, Kühlkreislauf im Motor, Warmwasserkreislauf,
-      Thermik über erwärmtem Boden
-    conditions: >-
-      Ein bewegliches Fluid in Kontakt mit Flächen anderer Temperatur, für freie Konvektion
-      zusätzlich die Schwerkraft.
+      Thermosiphonanlage, Schwerkraftheizung, Solarthermiekollektor mit Naturumlauf, Rohrbündelwärmetauscher,
+      CPU-Kühler mit Lüfter, Warmwasserheizung mit Umwälzpumpe
+    conditions: ''
     limits: >-
-      Freie Konvektion ist schwach und kommt in Schwerelosigkeit oder sehr engen Spalten zum
-      Erliegen, erzwungene Konvektion braucht Antriebsleistung.
-    sideEffects: Aufgewirbelter Staub, Zugluft und Lüftergeräusche.
+      Der Transport bricht in Schwerelosigkeit ohne äußeren Antrieb zusammen, da der thermische
+      Auftrieb entfällt. Zähe Medien verlangsamen die Strömung stark, was den Wärmeübergang
+      verringert.
+    sideEffects: >-
+      Erzwungene Strömungen verursachen Strömungsgeräusche und benötigen zusätzliche Antriebsenergie.
+      Ungleichmäßige Temperaturverteilungen im Fluid können lokale Spannungen im umschließenden
+      Material erzeugen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Convection
     description: >-
-      In convection, heat is carried along by a flowing gas or liquid. In free convection
-      the buoyancy of the heated, lighter fluid drives the flow, in forced convection a pump
-      or fan does so, and in mixed convection both drives are of comparable strength. The
-      faster and more turbulent the fluid flows along a surface, the more heat it takes up
-      or gives off.
+      Flowing gases or liquids transport physical quantities such as heat, mass, or momentum
+      through their own movement. This transport occurs either spontaneously due to density
+      differences in a gravitational field or is forced by external forces such as pumps and
+      blowers.
     example: >-
-      Radiators, fan cooling of electronics, engine cooling circuit, hot-water circulation,
-      thermals over heated ground
-    conditions: >-
-      A mobile fluid in contact with surfaces at a different temperature; for free convection,
-      gravity as well.
+      Thermosiphon system, Gravity heating system, Solar thermal collector with natural circulation,
+      Shell and tube heat exchanger, CPU cooler with fan, Hot water heating system with circulation
+      pump
+    conditions: ''
     limits: >-
-      Free convection is weak and stops in weightlessness or very narrow gaps, while forced
-      convection needs driving power.
-    sideEffects: Stirred-up dust, draughts and fan noise.
+      The transport collapses in microgravity without external drive because thermal buoyancy
+      is absent. Viscous media severely slow down the flow, which reduces heat transfer.
+    sideEffects: >-
+      Forced flows cause flow noise and require additional driving energy. Uneven temperature
+      distributions in the fluid can generate local stresses in the enclosing material.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

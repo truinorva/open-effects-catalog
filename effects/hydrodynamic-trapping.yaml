@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: hydrodynamic-trapping
+kind: effect
+home: hold|gas
+functions:
+  - deform|gas
+  - hold|gas
+  - hold|particles
+  - move|particles
+  - orient|gas
+  - orient|particles
+  - stabilise|gas
+parameters:
+  - change|position
+  - change|shape
+  - stabilise|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: nische
+sources:
+  - https://en.wikipedia.org/wiki/Hydrodynamic_trapping
+  - https://doi.org/10.1103/physrevlett.114.258104
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Hydrodynamische Abscheidung
+    description: >-
+      Gezielt gesteuerte Mikroströmungen erzeugen Staupunkte oder Wirbel in Kanalstrukturen,
+      an denen sich die Strömungsgeschwindigkeit lokal auf Null reduziert. In diesen Bereichen
+      verbleiben Schwebstoffe oder Zellen ohne mechanischen Kontakt gefangen, da die hydrodynamischen
+      Schleppkräfte der umgebenden Fluidströme sie in ihrer Position halten.
+    example: >-
+      Kreuzstrom-Mikrofluidikchip zur Einzelzellanalyse, Wirbel-Zellsortierer für zirkulierende
+      Tumorzellen, Deformations-Zellseparator, Lipiddoppelschicht-Nanopipetten-Falle, CO2-Speicherungsanlage
+      in geothermischen Aquiferen
+    conditions: ''
+    limits: >-
+      Bei zu hohen Flussraten reißen die Viskositäts- und Schleppkräfte die Objekte aus dem
+      Staupunkt. Sehr geringe Reynolds-Zahlen begrenzen die Wirbelbildung, während turbulente
+      Strömungen das stabile Festhalten verhindern.
+    sideEffects: >-
+      Starke Scherkräfte an den Staupunkten können empfindliche Zellstrukturen schädigen oder
+      verformen. Die kontinuierliche Fluidzufuhr erfordert eine präzise Druckregelung im Gesamtsystem.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Hydrodynamic Trapping
+    description: >-
+      Precisely controlled microflows generate stagnation points or vortices within channel
+      geometries where the local flow velocity drops to zero. Suspended particles or cells
+      remain trapped in these zones without physical contact, held in place by the hydrodynamic
+      drag forces of surrounding fluid streams.
+    example: >-
+      Cross-slot microfluidic chip for single-cell analysis, vortex cell sorter for circulating
+      tumor cells, deformability-based cell separator, lipid bilayer nanopipette trap, geological
+      CO2 storage facility in geothermal aquifers
+    conditions: ''
+    limits: >-
+      Excessive flow rates cause drag forces to wash objects out of the stagnation zone. Very
+      low Reynolds numbers restrict vortex formation, whereas turbulent flow prevents stable
+      trapping.
+    sideEffects: >-
+      High shear stress at the stagnation points can damage or deform delicate cellular structures.
+      Maintaining a constant fluid supply requires precise pressure regulation across the
+      entire system.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

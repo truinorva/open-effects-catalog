@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ejector-pump
+kind: effect
+home: move|gas
+functions:
+  - compress|gas
+  - dilute|gas
+  - mix|gas
+  - move|gas
+  - remove|gas
+parameters:
+  - decrease|pressure
+  - increase|speed
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Injector
+  - https://doi.org/10.1007/s10556-005-0063-0
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Ejektorpumpe
+    description: >-
+      Ein unter hohem Druck stehendes Treibmedium strömt durch eine Verengung und beschleunigt,
+      wodurch im Mischbereich ein Unterdruck entsteht. Dieser Druckabfall saugt ein zweites
+      Medium an, reißt es mit und überträgt Bewegungsenergie auf das Gemisch. Beim anschließenden
+      Durchströmen eines sich erweiternden Rohres verlangsamt sich die Strömung wieder, was
+      den statischen Druck des Gemisches über den Umgebungsdruck anhebt.
+    example: >-
+      Dampfstrahlspeisepumpe, Wasserstrahlpumpe, Venturi-Düse, Rasensprenger-Ansaugventil,
+      Lackierpistole, Ejektor-Vakuumanlage
+    conditions: ''
+    limits: >-
+      Bei stark schwankenden Betriebsdrücken bricht die Saugwirkung rasch ein. Feststoffe
+      im Treib- oder Saugmedium führen zu schnellem Abrieb an den Düsenkonturen.
+    sideEffects: >-
+      Die Durchmischung von Treib- und Saugfluid erfordert bei Trennwunsch einen hohen Aufwand.
+      Die Umwandlung von Geschwindigkeits- in Druckenergie erzeugt hohe Schallpegel.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Ejector Pump
+    description: >-
+      A high-pressure motive fluid accelerates through a nozzle, generating a low-pressure
+      zone inside a mixing chamber. This pressure drop draws in a secondary fluid, entraining
+      it and transferring kinetic energy to the mixture. As the combined flow enters a diverging
+      diffuser, it decelerates, raising the static pressure above the ambient level.
+    example: >-
+      steam injector, water aspirator, Venturi nozzle, fertilizer eductor, paint spray gun,
+      ejector vacuum system
+    conditions: ''
+    limits: >-
+      Fluctuations in supply pressure lead to a rapid collapse of the suction effect. Solid
+      particles in either fluid cause fast abrasive wear on the nozzle geometries.
+    sideEffects: >-
+      Mixing the motive and suction fluids necessitates complex separation processes if the
+      components must be recovered pure. Converting velocity energy back into static pressure
+      generates high noise levels.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

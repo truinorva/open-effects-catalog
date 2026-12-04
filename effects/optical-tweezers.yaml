@@ -1,24 +1,26 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: optical-tweezers
-kind: application
-home: hold|particles
+kind: effect
+home: hold|field
 functions:
+  - hold|field
   - hold|particles
   - move|particles
-  - measure|particles
+  - orient|particles
 parameters:
-  - measure|force
+  - change|orientation
   - change|position
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Optische_Pinzette
   - https://en.wikipedia.org/wiki/Optical_tweezers
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,46 +29,47 @@ text:
   de:
     name: Optische Pinzette
     description: >-
-      Ein Laserstrahl wird durch ein Mikroskopobjektiv mit hoher numerischer Apertur stark
-      fokussiert. Ein durchsichtiges Teilchen, dessen Brechungsindex über dem der Umgebung
-      liegt, bricht das Licht und erfährt dabei Kräfte, die es zum Ort der höchsten Intensität,
-      also in den Fokus, ziehen. So lassen sich Zellen, Bakterien oder Mikrokügelchen berührungslos
-      festhalten und verschieben, und aus der Auslenkung im Fokus lassen sich Kräfte im Piconewton-Bereich
-      messen.
+      Ein stark fokussierter Laserstrahl erzeugt ein steiles Intensitätsgefälle. Dielektrische
+      Partikel erfahren in diesem Feldgradienten eine Polarkraft, die sie ins Zentrum der
+      höchsten Lichtintensität zieht. Der Dipolkraft wirkt der Strahlungsdruck in Ausbreitungsrichtung
+      entgegen, weshalb die Fallenwirkung eine extrem starke Bündelung des Lichts erfordert.
     example: >-
-      Kraftmessung an Motorproteinen und DNA, Sortieren und Handhaben von Zellen, Viskositätsmessung
-      in kleinsten Volumina, Montage von Mikrostrukturen
-    conditions: >-
-      Ein stark fokussierter Laserstrahl und Teilchen, die wenig Licht absorbieren und einen
-      höheren Brechungsindex als die Umgebung haben.
+      Optische Pinzette, Holografische Optische Pinzette, Einzelmolekül-Kraftspektroskopie,
+      Magneto-optische Falle, Mikro-Laserskalpell
+    conditions: ''
     limits: >-
-      Die Kräfte sind sehr klein und reichen nur für Teilchen von einigen zehn Nanometern
-      bis zu einigen zehn Mikrometern.
-    sideEffects: Das intensive Licht kann biologische Proben erwärmen und schädigen.
+      Der Brechungsindex des Objekts muss sich von dem des umgebenden Mediums unterscheiden.
+      Stark absorbierende oder reflektierende Materialien lassen sich schwer stabil fixieren,
+      da der Strahlungsdruck die Gradientenkraft überwiegt.
+    sideEffects: >-
+      Die hohe Strahlungsdichte im Brennpunkt führt zu thermischer Erwärmung des Partikels.
+      In biologischen Proben entstehen durch die fotochemische Belastung reaktive Sauerstoffspezies,
+      die Zellstrukturen schädigen können.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Optical tweezers
+    name: Optical Tweezers
     description: >-
-      A laser beam is tightly focused through a microscope objective with a high numerical
-      aperture. A transparent particle with a higher refractive index than its surroundings
-      refracts the light and experiences forces that pull it towards the point of highest
-      intensity, the focus. Cells, bacteria or microbeads can thus be held and moved without
-      contact, and forces in the piconewton range can be measured from the displacement within
-      the trap.
+      A strongly focused laser beam generates a steep intensity gradient. Dielectric particles
+      experience a polar force within this field gradient, pulling them toward the point of
+      highest light intensity. The radiation pressure acts against this dipole force along
+      the direction of propagation, requiring tight focusing of the light to achieve a stable
+      trap.
     example: >-
-      Force measurements on motor proteins and DNA, sorting and handling cells, viscosity
-      measurement in tiny volumes, assembly of microstructures
-    conditions: >-
-      A tightly focused laser beam and particles that absorb little light and have a higher
-      refractive index than their surroundings.
+      Optical tweezers, Holographic optical tweezers, Single-molecule force spectroscopy,
+      Magneto-optical trap, Laser microdissection
+    conditions: ''
     limits: >-
-      The forces are very small and suffice only for particles from a few tens of nanometres
-      to a few tens of micrometres.
-    sideEffects: The intense light can heat and damage biological samples.
+      The refractive index of the object must differ from that of the surrounding medium.
+      Strongly absorbing or reflective materials are difficult to trap stably because radiation
+      pressure outweighs the gradient force.
+    sideEffects: >-
+      High irradiance at the focal point causes thermal heating of the particle. In biological
+      samples, photochemical stress generates reactive oxygen species that can damage cellular
+      structures.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

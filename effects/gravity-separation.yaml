@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: gravity-separation
+kind: effect
+home: separate|particles
+functions:
+  - hold|gas
+  - separate|particles
+parameters:
+  - decrease|concentration
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Gravity_separation
+  - https://doi.org/10.1080/1478647031000104293
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schwerkraftabscheidung
+    description: >-
+      Unterschiedliche Dichten der Komponenten eines Gemischs führen im Schwerefeld zu ungleichen
+      Absetzgeschwindigkeiten. Schwere Stoffe sinken schneller nach unten oder steigen bei
+      geringerer Dichte als das Trägermedium auf, wodurch sich Phasen entmischen. Die Kinetik
+      hängt von Partikelgröße, Viskosität des Mediums und Dichteabstand ab.
+    example: >-
+      Absetzbecken, Dichtesortiertisch, Gegenstromklassierer, Schwerflüssigkeitsabscheider,
+      Sinkkammer, Wendelscheider
+    conditions: ''
+    limits: >-
+      Bei verschwindendem Dichteunterschied oder sehr feinen Partikeln dominiert die Brownsche
+      Molekularbewegung die Sedimentation. Geringe Absetzgeschwindigkeiten machen den Vorgang
+      extrem langsam.
+    sideEffects: >-
+      Lange Verweilzeiten machen große Behältervolumina nötig. Verunreinigungen können agglomerieren
+      oder den Boden blockieren, was regelmäßige Reinigung erfordert.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Gravity Separation
+    description: >-
+      Differing component densities within a mixture lead to unequal settling velocities under
+      gravitational force. Dense materials sink more rapidly or float if their density is
+      lower than the carrier medium, causing phase separation. Kinetics depend on particle
+      dimensions, fluid viscosity, and density difference.
+    example: >-
+      Settling basin, gravity separation table, counter-current classifier, heavy medium separator,
+      settling chamber, spiral concentrator
+    conditions: ''
+    limits: >-
+      When density differences vanish or particle sizes become extremely small, Brownian motion
+      dominates over sedimentation. Extremely low settling rates render the process excessively
+      slow.
+    sideEffects: >-
+      Extended retention times necessitate large vessel volumes. Accumulated impurities can
+      agglomerate or block the bottom outlet, requiring periodic cleaning.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

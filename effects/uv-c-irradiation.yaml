@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: uv-c-irradiation
+kind: effect
+home: preserve|liquid
+functions:
+  - destroy|particles
+  - preserve|liquid
+  - preserve|particles
+parameters:
+  - decrease|quantity
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Ultraviolettstrahlung
+  - https://en.wikipedia.org/wiki/Ultraviolet
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: UV-C-Bestrahlung
+    description: >-
+      Hochenergetische Photonen der Wellenlänge 100 bis 280 Nanometer schädigen das Erbgut
+      von Mikroorganismen. Die Strahlung bricht chemische Bindungen in Nukleinsäuren auf und
+      verhindert die Zellteilung sowie die Vermehrung von Erregern.
+    example: >-
+      Quecksilberdampf-Niederdruckstrahler, UV-C-Entkeimungslampe, UV-Wasserdesinfektionsanlage,
+      UV-Luftentkeimungsgerät, UV-C-Oberflächensterilisator
+    conditions: ''
+    limits: >-
+      Strahlungsschattierte Bereiche werden nicht entkeimt. Starke Trübungen in Flüssigkeiten
+      oder hohe Staubbelastungen schirmen die Erreger vor den Photonen ab.
+    sideEffects: >-
+      Sauerstoffmoleküle wandeln sich bei Wellenlängen unter 200 Nanometern in gesundheitsschädliches
+      Ozon um. Kunststoffbauteile verspröden und vergilben bei ständiger Exposition.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: UV-C Irradiation
+    description: >-
+      High-energy photons with wavelengths between 100 and 280 nanometers damage the genetic
+      material of microorganisms. The radiation breaks chemical bonds in nucleic acids and
+      prevents cell division as well as pathogen replication.
+    example: >-
+      Low-pressure mercury-vapor lamp, UV-C disinfection lamp, UV water disinfection system,
+      UV air sterilization unit, UV-C surface sterilizer
+    conditions: ''
+    limits: >-
+      Shaded areas do not undergo sterilization. High turbidity in liquids or heavy dust accumulation
+      shields pathogens from the photons.
+    sideEffects: >-
+      Oxygen molecules convert into harmful ozone at wavelengths below 200 nanometers. Polymer
+      components become brittle and yellow under continuous exposure.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

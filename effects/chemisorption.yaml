@@ -1,24 +1,35 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: chemisorption
 kind: effect
-home: absorb|gas
+home: absorb|particles
 functions:
   - absorb|gas
+  - absorb|particles
+  - absorb|solid
+  - change-phase|gas
+  - hold|gas
+  - hold|particles
+  - join|gas
+  - produce|solid
   - remove|gas
-  - absorb|liquid
 parameters:
   - decrease|concentration
-  - increase|purity
+  - decrease|purity
+  - increase|concentration
+  - increase|mass
+  - stabilise|concentration
 uses: []
 domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Chemisorption
   - https://en.wikipedia.org/wiki/Chemisorption
+  - https://doi.org/10.1021/cr60205a003
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,44 +38,48 @@ text:
   de:
     name: Chemisorption
     description: >-
-      Bei der Chemisorption gehen Moleküle aus einem Gas oder einer Flüssigkeit eine echte
-      chemische Bindung mit den Atomen einer Feststoffoberfläche ein. Die Bindung ist deutlich
-      stärker und spezifischer als bei der Physisorption, beschränkt sich auf eine einzige
-      Molekülschicht und erfordert oft eine Aktivierungsenergie, also eine erhöhte Temperatur.
-      Häufig werden die adsorbierten Moleküle dabei verändert oder gespalten; darauf beruht
-      die heterogene Katalyse.
+      Bei der Chemisorption verbinden sich Atome oder Moleküle eines Stoffes über echte chemische
+      Bindungen fest mit einer festen Oberfläche. Die Reaktion findet ausschließlich in einer
+      einzelnen Molekülschicht an der Schnittstelle statt und verändert die elektronische
+      Struktur der beteiligten Partner dauerhaft. Häufig spalten sich dabei die adsorbierten
+      Moleküle auf oder verharren in einem hochreaktiven Zustand.
     example: >-
-      Getter in Vakuumröhren und Vakuumdämmungen, Katalysatoroberflächen, Gassensoren, selbstorganisierte
-      Monoschichten (Thiole auf Gold), Bestimmung der aktiven Metalloberfläche von Katalysatoren
-    conditions: >-
-      Eine reaktive Oberfläche und genug Energie, um die Aktivierungsbarriere zu überwinden.
+      Haber-Bosch-Reaktor, Fahrzeugkatalysator, Thiol-Gold-Selbstanordnende Monoschicht, Titan-Sublimationspumpe,
+      Feststoff-Wasserstoffspeicher
+    conditions: ''
     limits: >-
-      Ist die Oberfläche mit einer Monolage bedeckt, kommt die Aufnahme zum Erliegen; die
-      Bindung lässt sich oft nur schwer wieder lösen.
+      Der Vorgang setzt das Vorhandensein freier, spezifischer Bindungsstellen voraus und
+      endet zwingend nach Ausbildung einer vollständigen Monoschicht. Hohe Aktivierungsenergien
+      können den Prozess bei niedrigen Temperaturen blockieren.
     sideEffects: >-
-      Unerwünschte Chemisorption von Fremdstoffen vergiftet Katalysatoren und Sensoren.
+      Starke chemische Bindungen erschweren die schadfreie Rückgewinnung der Ausgangsstoffe
+      und erfordern hohe Zersetzungstemperaturen. Fremdstoffe mit zu hoher Bindungsaffinität
+      blockieren die Reaktionsplätze dauerhaft und inaktivieren die Oberfläche.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Chemisorption
     description: >-
-      In chemisorption, molecules from a gas or liquid form a genuine chemical bond with the
-      atoms of a solid surface. The bond is much stronger and more specific than in physisorption,
-      is limited to a single molecular layer and often requires activation energy, i.e. an
-      elevated temperature. The adsorbed molecules are frequently altered or split in the
-      process, which is the basis of heterogeneous catalysis.
+      During chemisorption, atoms or molecules of a substance bind tightly to a solid surface
+      through genuine chemical bonds. The reaction occurs exclusively within a single molecular
+      layer at the interface and permanently alters the electronic structure of the involved
+      species. The adsorbed molecules frequently dissociate or remain in a highly reactive
+      state.
     example: >-
-      Getters in vacuum tubes and vacuum insulation, catalyst surfaces, gas sensors, self-assembled
-      monolayers (thiols on gold), determining the active metal surface area of catalysts
-    conditions: A reactive surface and enough energy to overcome the activation barrier.
+      Haber-Bosch reactor, automotive catalytic converter, thiol-gold self-assembled monolayer,
+      titanium sublimation pump, solid-state hydrogen storage
+    conditions: ''
     limits: >-
-      Uptake stops once the surface is covered by a monolayer; the bond is often hard to release
-      again.
+      The process requires available, specific binding sites and strictly terminates upon
+      the formation of a complete monolayer. High activation energies can prevent the reaction
+      at low temperatures.
     sideEffects: >-
-      Unwanted chemisorption of foreign substances poisons catalysts and sensors.
+      Strong chemical bonds complicate the damage-free recovery of the original substances
+      and demand elevated decomposition temperatures. Contaminants possessing excessive binding
+      affinity permanently occupy the reaction sites and deactivate the surface.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: vacuum-insulation-panel-vip
+kind: effect
+home: keep-temp|solid
+functions:
+  - keep-temp|solid
+parameters:
+  - decrease|heat-conduction
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Vakuumd%C3%A4mmplatte
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Vakuum-Isolationspaneel (VIP)
+    description: >-
+      Ein evakuierter, poröser Stützkörper unterbindet die Gaskonvektion und verringert die
+      Stoßprozesse zwischen Gasmolekülen auf ein Minimum, sodass der Wärmetransport durch
+      das eingeschlossene Medium weitgehend austrocknet. Eine gasdichte Umhüllung hält das
+      innere Vakuum gegenüber dem Umgebungsdruck aufrecht, während dem Kern beigegebene Trübungsmittel
+      die Infrarotstrahlung blockieren. Da nur noch die Festkörperleitung des Skeletts verbleibt,
+      sinkt der Gesamtwärmestrom im Vergleich zu konventionellen Dämmstoffen drastisch.
+    example: >-
+      Labor-Gefrierschrank, Kühl-Transportbehälter, Gebäude-Fassadendämmung, Warmwasserspeicher,
+      Passivhaus-Bodendämmung
+    conditions: ''
+    limits: >-
+      Beschädigungen der Außenhülle führen zum sofortigen Druckausgleich und heben den Isolationseffekt
+      auf. Die Lebensdauer wird durch schrittweise Gas- und Feuchtigkeitsdiffusionsprozesse
+      durch die Hüllfolie begrenzt.
+    sideEffects: >-
+      Entlang der metallisierten Folienschichten an den Plattenrändern entstehen thermische
+      Brücken, die zu lokalen Wärmeverlusten führen. Zudem lassen sich die vorgefertigten
+      Paneele nachträglich weder zuschneiden noch anbohren.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Vacuum Insulation Panel (VIP)
+    description: >-
+      An evacuated, porous core body suppresses gas convection and reduces collisions between
+      gas molecules to a minimum, largely eliminating heat transfer through the trapped medium.
+      A gas-tight envelope maintains the internal vacuum against ambient pressure, while opacifiers
+      added to the core block infrared radiation. Because only the solid-state conduction
+      of the structural skeleton remains, the total heat flux decreases drastically compared
+      to conventional insulating materials.
+    example: >-
+      Laboratory freezer, refrigerated transport container, building facade insulation, hot
+      water storage tank, passive house floor insulation
+    conditions: ''
+    limits: >-
+      Damage to the outer shell causes immediate pressure equalization and destroys the insulation
+      effect. The service life is limited by gradual gas and moisture diffusion processes
+      through the barrier film.
+    sideEffects: >-
+      Thermal bridges form along the metallized foil layers at the panel edges, causing localized
+      heat losses. In addition, the prefabricated panels cannot be cut to size or drilled
+      after production.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

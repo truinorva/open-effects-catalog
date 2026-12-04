@@ -1,14 +1,17 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: sublimation
 kind: effect
-home: change-phase|solid
+home: change-phase|liquid
 functions:
+  - change-phase|liquid
   - change-phase|solid
-  - remove|solid
-  - separate|solid
   - cool|solid
+  - remove|solid
 parameters:
   - change|state
+  - decrease|humidity
+  - decrease|mass
+  - decrease|quantity
   - decrease|temperature
 uses: []
 domain:
@@ -17,9 +20,9 @@ domain:
   en: Physics
 maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Sublimation_(Phasen%C3%BCbergang)
   - https://en.wikipedia.org/wiki/Sublimation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -28,46 +31,41 @@ text:
   de:
     name: Sublimation
     description: >-
-      Bei der Sublimation geht ein Stoff direkt vom festen in den gasförmigen Zustand über,
-      ohne vorher flüssig zu werden. Das geschieht unterhalb des Tripelpunkts, wo die flüssige
-      Phase nicht stabil ist; die Moleküle verlassen die Kristalloberfläche unmittelbar. Der
-      Übergang verbraucht Wärme, die Sublimationsenthalpie, und kühlt dadurch den Stoff und
-      seine Umgebung.
+      Ein fester Stoff geht durch Energiezufuhr direkt in den gasförmigen Zustand über, ohne
+      vorher zu schmelzen. Dies geschieht, wenn der Umgebungsdruck unter dem Tripelpunktsdruck
+      des jeweiligen Stoffes liegt. Der Prozess entzieht der Umgebung Wärmeenergie.
     example: >-
-      Gefriertrocknung von Lebensmitteln und Arzneimitteln, Kühlen mit Trockeneis, Reinigen
-      von Stoffen wie Iod oder organischen Halbleitern durch Sublimation, Thermosublimationsdruck,
-      Trockeneisstrahlen
-    conditions: >-
-      Temperatur unterhalb des Tripelpunkts und ein Partialdruck des Stoffs in der Umgebung,
-      der unter seinem Dampfdruck über dem Feststoff liegt.
+      Gefriertrocknung, Iod-Fingerabdruckverfahren, Trockeneis-Kühlung, Sublimationsreinigung,
+      Zink-Vakuumvermeidung
+    conditions: ''
     limits: >-
-      Die Sublimation verläuft meist langsam, weil die nötige Wärme nur über die Oberfläche
-      zugeführt werden kann.
+      Der Prozess erfordert einen ausreichend niedrigen Partialdruck des Stoffes in der Gasphase.
+      Bei zu hohem Druck schmilzt der Stoff stattdessen oder der Übergang kommt zum Erliegen.
     sideEffects: >-
-      Eis und gefrorene Lebensmittel verlieren durch Sublimation Wasser (Gefrierbrand).
+      Die hohe benötigte Sublimationswärme kann zu unerwünschter Abkühlung führen. Zudem lagert
+      sich das Gas an kalten Stellen unkontrolliert wieder als Feststoff ab.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Sublimation
     description: >-
-      In sublimation a substance passes directly from the solid to the gaseous state without
-      first becoming liquid. This happens below the triple point, where the liquid phase is
-      not stable, and molecules leave the crystal surface directly. The transition consumes
-      heat, the enthalpy of sublimation, and thus cools the substance and its surroundings.
+      A solid substance transitions directly into the gaseous state through energy input,
+      without melting beforehand. This occurs when the ambient pressure is below the triple
+      point pressure of the respective substance. The process absorbs thermal energy from
+      the environment.
     example: >-
-      Freeze-drying of food and pharmaceuticals, cooling with dry ice, purifying substances
-      such as iodine or organic semiconductors by sublimation, dye-sublimation printing, dry-ice
-      blasting
-    conditions: >-
-      Temperature below the triple point and a partial pressure of the substance in the surroundings
-      below its vapour pressure over the solid.
+      Freeze-drying, Iodine fingerprint enhancement, Dry ice cooling, Purification by sublimation,
+      Zinc vacuum avoidance
+    conditions: ''
     limits: >-
-      Sublimation is usually slow because the required heat can only be supplied through the
-      surface.
-    sideEffects: Ice and frozen food lose water through sublimation (freezer burn).
+      The process requires a sufficiently low partial pressure of the substance in the gas
+      phase. If the pressure is too high, the substance melts instead or the transition stops.
+    sideEffects: >-
+      The high sublimation heat required can lead to unwanted cooling. Additionally, the gas
+      redeposits uncontrollably as a solid on cold surfaces.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

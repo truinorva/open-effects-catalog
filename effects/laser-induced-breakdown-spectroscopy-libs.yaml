@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: laser-induced-breakdown-spectroscopy-libs
+kind: effect
+home: disassemble|gas
+functions:
+  - disassemble|gas
+  - disassemble|solid
+parameters:
+  - change|state
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Laserinduzierte_Plasmaspektroskopie
+  - https://en.wikipedia.org/wiki/Laser-induced_breakdown_spectroscopy
+  - https://doi.org/10.1366/0003702001949591
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Laserinduzierte Plasmaspektroskopie (LIBS)
+    description: >-
+      Hochenergetische Laserimpulse verdampfen auf einer Probenoberfläche winzige Materialmengen
+      und erzeugen ein leuchtendes Plasma. Die chemischen Elemente der Probe emittieren beim
+      Abkühlen dieser Plasmawolke lichtwellenlängenspezifische Strahlung, welche spektrometrisch
+      zur Elementanalyse ausgewertet wird.
+    example: >-
+      Handheld-Laser-Spektrometer zur Schrottsortierung, ChemCam-Instrument des Mars-Rovers
+      Curiosity, Schlacken-Analysesystem in der Sekundärmetallurgie, Online-Erzerkennungsanlage
+      im Bergbau, Standoff-Detektionssystem für Sprengstoffrückstände
+    conditions: ''
+    limits: >-
+      Bei räumlich ungleichmäßig zusammengesetzten Werkstoffen erfasst das Verfahren ausschließlich
+      die exakt vom Laserstrahl getroffene Mikrozone, was ohne Mittelung zu verfälschten Gesamtergebnissen
+      führt. Ferner ist eine Mindestleistungsdichte des Lasers erforderlich, um den optischen
+      Durchbruch im Zielmaterial auszulösen.
+    sideEffects: >-
+      Der fokussierte Laserstrahl hinterlässt mikroskopische Einbrennspuren auf der Objektoberfläche.
+      Bei Messungen in komplexen Optiken oder Schutzgasen entstehenudem störende Plasmazündungen
+      in der Umgebungsatmosphäre.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Laser-Induced Breakdown Spectroscopy (LIBS)
+    description: >-
+      High-energy laser pulses vaporize tiny amounts of material on a sample surface, generating
+      a luminous plasma. As this plasma cloud cools, the chemical elements in the sample emit
+      radiation at specific wavelengths, which is analyzed spectrometrically for elemental
+      composition.
+    example: >-
+      Handheld laser spectrometer for scrap sorting, ChemCam instrument on the Curiosity Mars
+      rover, Slag analysis system in secondary metallurgy, Online ore detection system in
+      mining, Standoff detection system for explosive residues
+    conditions: ''
+    limits: >-
+      For spatially non-uniform materials, the process only captures the exact micro-zone
+      hit by the laser beam, leading to biased overall results without averaging. Furthermore,
+      a minimum laser power density is required to trigger the optical breakdown in the target
+      material.
+    sideEffects: >-
+      The focused laser beam leaves microscopic burn marks on the object surface. Additionally,
+      unwanted plasma ignition can occur in the surrounding atmosphere during measurements
+      in complex optics or protective gases.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

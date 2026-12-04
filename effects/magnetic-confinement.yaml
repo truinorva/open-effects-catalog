@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: magnetic-confinement
+kind: effect
+home: hold|liquid
+functions:
+  - hold|liquid
+  - stabilise|liquid
+parameters:
+  - decrease|volume
+  - increase|density
+  - stabilise|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: nische
+sources:
+  - https://en.wikipedia.org/wiki/Magnetic_confinement_fusion
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Magnetischer Einschluss
+    description: >-
+      Geladene Teilchen in einem Plasma werden durch starke Magnetfelder auf spiralförmigen
+      Bahnen um die Feldlinien gezwungen. Dadurch lässt sich das extrem heiße Gas berührungslos
+      in einem definierten Raum einschließen und von den materiellen Wänden eines Behälters
+      fernhalten. Dies verhindert sowohl die Abkühlung des Plasmas als auch die Zerstörung
+      der Reaktorwand.
+    example: >-
+      Tokamak, Stellarator, Magnetischer Spiegel, Z-Pinch-Anlage, Tandem-Spiegel-Maschine
+    conditions: ''
+    limits: >-
+      Das Prinzip versagt bei neutralen, ungeladenen Teilchen, da diese nicht auf die Magnetfelder
+      reagieren und aus dem Einschluss entweichen. Zudem bricht der Einschluss zusammen, wenn
+      die Plasmadichte oder der Druck kritische Stabilitätsgrenzen überschreiten.
+    sideEffects: >-
+      Es entstehen Instabilitäten im Plasma, die zu plötzlichen Ausbrüchen von Teilchen und
+      Wärme auf die Reaktorwände führen. Zudem erfordert der Aufbau extrem leistungsstarke,
+      meist supraleitende Magnetsysteme mit hohem Kühlaufwand.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Magnetic Confinement
+    description: >-
+      Charged particles in a plasma are forced by strong magnetic fields into helical paths
+      around the field lines. This allows the extremely hot gas to be confined without contact
+      in a defined space and kept away from the material walls of a vessel. This prevents
+      both the cooling of the plasma and the destruction of the reactor wall.
+    example: >-
+      Tokamak, Stellarator, Magnetic mirror, Z-pinch device, Tandem mirror machine
+    conditions: ''
+    limits: >-
+      The principle fails with neutral, uncharged particles, as they do not react to the magnetic
+      fields and escape the confinement. Furthermore, the confinement collapses if the plasma
+      density or pressure exceeds critical stability limits.
+    sideEffects: >-
+      Instabilities arise in the plasma, leading to sudden bursts of particles and heat onto
+      the reactor walls. Additionally, the setup requires extremely powerful, mostly superconducting
+      magnet systems with high cooling demands.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

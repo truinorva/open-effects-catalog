@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: gas-barrier-film
+kind: effect
+home: hold|gas
+functions:
+  - hold|gas
+  - preserve|gas
+parameters:
+  - stabilise|pressure
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: ''
+sources:
+  - Verpackungstechnik
+  - 'Wikipedia: Barrierefolie'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Gasbarrierefolie
+    description: >-
+      Eine Barrierefolie lässt Gase wie Sauerstoff, Kohlendioxid oder Wasserdampf nur sehr
+      langsam hindurch. Gasmoleküle lösen sich in der Folie und wandern hindurch; dichte,
+      geordnete Werkstoffe bremsen diesen Weg stark. Oft verbindet man mehrere Schichten,
+      etwa eine dünne Lage aus EVOH, Aluminium oder Oxid mit tragenden Kunststoffen. So bleibt
+      ein Gas in einer Verpackung eingeschlossen oder wird draußen gehalten.
+    example: >-
+      Schutzgasverpackung für Fleisch und Käse, Kaffeeverpackungen, PET-Flaschen mit Barriereschicht
+      für Bier und Saft, Verkapselung von OLEDs und organischen Solarzellen, Vakuumdämmplatten,
+      Kraftstofftanks aus Mehrschichtkunststoff
+    conditions: >-
+      Die Barriereschicht muss lückenlos sein, ohne Risse, Poren oder undichte Siegelnähte.
+    limits: >-
+      Kein Kunststoff ist völlig gasdicht, daher lässt die Schutzwirkung mit der Zeit nach.
+      Manche Barrierestoffe wie EVOH verlieren bei Feuchte deutlich an Wirkung, und Knicken
+      kann dünne Metall- oder Oxidschichten brechen.
+    sideEffects: >-
+      Mehrschichtfolien aus verschiedenen Werkstoffen lassen sich schlecht recyceln. Metallisierte
+      Folien sind undurchsichtig und stören beim Erwärmen in der Mikrowelle.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Gas Barrier Film
+    description: >-
+      A barrier film lets gases such as oxygen, carbon dioxide or water vapour pass only very
+      slowly. Gas molecules dissolve in the film and migrate through it; dense, ordered materials
+      slow this path strongly. Often several layers are combined, such as a thin layer of
+      EVOH, aluminium or oxide with load-bearing plastics. This keeps a gas enclosed in a
+      package or keeps it out.
+    example: >-
+      Modified atmosphere packaging for meat and cheese, coffee packaging, PET bottles with
+      a barrier layer for beer and juice, encapsulation of OLEDs and organic solar cells,
+      vacuum insulation panels, multilayer plastic fuel tanks
+    conditions: >-
+      The barrier layer must be continuous, without cracks, pinholes or leaking seals.
+    limits: >-
+      No plastic is completely gas-tight, so the protection fades over time. Some barrier
+      materials such as EVOH lose much of their effect when humid, and folding can crack thin
+      metal or oxide layers.
+    sideEffects: >-
+      Multilayer films made of different materials are hard to recycle. Metallised films are
+      opaque and interfere with heating in a microwave oven.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

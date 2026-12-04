@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: shock-wave-fragmentation
+kind: effect
+home: disassemble|liquid
+functions:
+  - destroy|solid
+  - disassemble|liquid
+  - disassemble|solid
+parameters:
+  - decrease|size
+  - decrease|strength
+  - increase|pressure
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Lithotripsie
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Stoßwellenfragmentierung
+    description: >-
+      Mechanische Spannungen zerlegen spröde Feststoffe in kleinere Fragmente, sobald hochenergetische
+      Druckwellen auf eine Grenzfläche treffen. Die plötzliche Druckänderung überschreitet
+      die strukturelle Festigkeit des Materials und führt zu Rissen. Dadurch zerfällt der
+      getroffene Körper, ohne dass ein direkter mechanischer Kontakt mit einem Werkzeug nötig
+      ist.
+    example: >-
+      Extrakorporale Stosswellenlithotripsie, Laser-Lithotripsie, Ultraschall-Lithotripsie,
+      Pneumatische Lithotripsie, Elektrohydraulische Lithotripsie
+    conditions: ''
+    limits: >-
+      Elastische oder sehr weiche Materialien absorbieren die Energie, ohne zu brechen. Zudem
+      nimmt die Wirkung stark ab, sobald die Fragmente eine kritische Mindestgrösse unterschreiten
+      und den Wellen ausweichen.
+    sideEffects: >-
+      Unerwünschte Gewebeschäden oder Materialzerstörungen im umgebenden Medium können durch
+      unkontrollierte Streuung auftreten. Zudem besteht die Gefahr, dass die Trümmerteile
+      unkontrolliert weggeschleudert werden.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Shock Wave Fragmentation
+    description: >-
+      Mechanical stresses break brittle solids into smaller fragments as soon as high-energy
+      pressure waves hit a boundary layer. The sudden change in pressure exceeds the structural
+      strength of the material and leads to cracks. As a result, the targeted body disintegrates
+      without requiring direct mechanical contact with a tool.
+    example: >-
+      Extracorporeal shock wave lithotripsy, Laser lithotripsy, Ultrasound lithotripsy, Pneumatic
+      lithotripsy, Electrohydraulic lithotripsy
+    conditions: ''
+    limits: >-
+      Elastic or very soft materials absorb the energy without fracturing. Furthermore, the
+      effect decreases significantly once the fragments fall below a critical minimum size
+      and evade the waves.
+    sideEffects: >-
+      Unwanted tissue damage or material destruction in the surrounding medium can occur due
+      to uncontrolled scattering. Additionally, there is a risk of the debris being flung
+      away in an uncontrolled manner.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

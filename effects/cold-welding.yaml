@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: cold-welding
+kind: effect
+home: join|solid
+functions:
+  - deform|solid
+  - join|solid
+parameters:
+  - decrease|surface-finish
+  - increase|strength
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Kaltverschwei%C3%9Fen
+  - https://en.wikipedia.org/wiki/Cold_welding
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Kaltpressschweißen
+    description: >-
+      Zwei metallische Werkstücke verbinden sich bei starker Annäherung ihrer sauberen Grenzflächen
+      ohne Schmelzphase miteinander. Die atomaren Anziehungskräfte fügen die Gitterstrukturen
+      zusammen, sobald verhindernde Trennschichten aus Oxiden oder Verunreinigungen fehlen
+      oder durch Druck zerstört werden. Der Prozess findet unterhalb der Rekristallisationstemperatur
+      statt und beruht auf plastischer Verformung sowie direkter Atomberührung.
+    example: >-
+      Kaltpressschweißen, Wickelverbindung, Schneidklemmtechnik, Pulverpressen, Ansprengen
+      von Parallelendmaßen
+    conditions: ''
+    limits: >-
+      Oxidschichten, Fette oder Mikrorauheiten verhindern den direkten Kontakt der Atome.
+      Schlecht formbare Metalle verhindern die erforderliche Oberflächenvergrößerung beim
+      Pressen.
+    sideEffects: >-
+      Festsitzende Gewinde sowie blockierende Mechaniken bei Satelliten durch ungewollte Haftung
+      im Vakuum. Zerstörte Oberflächen beim Trennen festgefressener Bauteile.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Cold Welding
+    description: >-
+      Two metallic components join without a molten phase when their clean contact surfaces
+      are brought into extreme proximity. Atomic attraction forces merge the crystal lattices
+      as soon as isolating oxide layers or contaminants are removed or broken by pressure.
+      The process occurs below the recrystallization temperature and relies on plastic deformation
+      alongside direct atomic contact.
+    example: >-
+      Cold pressure welding, Wire wrap connection, Insulation-displacement connector, Powder
+      pressing, Gauge block wringing
+    conditions: ''
+    limits: >-
+      Oxide films, grease, or surface roughness block direct atomic contact. Low-ductility
+      metals prevent the necessary surface expansion during pressing.
+    sideEffects: >-
+      Seized threads and jammed satellite mechanisms due to unintended adhesion in a vacuum.
+      Damaged surfaces when forcing stuck components apart.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

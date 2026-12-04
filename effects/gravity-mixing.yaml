@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: gravity-mixing
+kind: effect
+home: mix|particles
+functions:
+  - mix|particles
+parameters: []
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Gravity_biking
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Gravitationsmischen
+    description: >-
+      Unterschiedliche Dichten oder Fallgeschwindigkeiten von Stoffen führen unter dem Einfluss
+      der Erdbeschleunigung zu Relativbewegungen im Gemisch. Durch das Absinken schwerer Phasen
+      und das Aufsteigen leichterer Komponenten oder durch das schwerkraftgetriebene Abgleiten
+      entlang geneigter Flächen durchmischen sich die Fraktionen.
+    example: >-
+      Fallrohrmischer, Taumelmischer, Trommelmischer, Kaskadenmischer, Silomischer, Betonmischfahrzeug
+    conditions: ''
+    limits: >-
+      Stoffe mit identischer Dichte oder stark kohäsive Pulver, die zur Klumpenbildung neigen,
+      lassen sich durch Schwerkraft nicht durchmischen. Bei sehr feinen Partikeln überlagert
+      die Elektrostatik die Schwerkraftwirkung.
+    sideEffects: >-
+      Längere Mischvorgänge können zur Entmischung (Entmischungseffekt) führen, wenn sich
+      bereits homogene Anteile aufgrund unterschiedlicher Partikelgrößen wieder trennen. Durch
+      die stetige Reibung des Gemischs an den Behälterwänden entsteht Abrieb.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Gravity Mixing
+    description: >-
+      Differences in density or settling velocities of substances cause relative movements
+      within a mixture under the influence of gravitational acceleration. The sinking of heavier
+      phases, the rising of lighter components, or gravity-driven sliding along inclined surfaces
+      mixes the fractions.
+    example: >-
+      Downpipe mixer, tumble mixer, drum mixer, cascade mixer, silo mixer, concrete transit
+      mixer
+    conditions: ''
+    limits: >-
+      Substances with identical densities or highly cohesive powders prone to agglomeration
+      cannot be mixed by gravity. For very fine particles, electrostatic forces override the
+      effect of gravity.
+    sideEffects: >-
+      Extended mixing duration can lead to segregation if already homogeneous components separate
+      again due to different particle sizes. Continuous friction of the mixture against the
+      container walls generates wear and abrasion.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

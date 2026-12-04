@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: phase-change-expansion-e-g-water-to-ice
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - expand|liquid
+  - expand|particles
+  - expand|solid
+parameters:
+  - change|state
+  - decrease|temperature
+  - increase|volume
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Dichteanomalie
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Phasenwechsel-Ausdehnung (z.B. Wasser zu Eis)
+    description: >-
+      Einige Stoffe vergrößern ihr Volumen beim Übergang von der flüssigen in die feste Phase
+      oder bei der Abkühlung unter eine bestimmte Temperaturschwelle. Diese Dichteanomalie
+      erzeugt bei der Erstarrung extrem hohe mechanische Drücke im umschlossenen Raum. Durch
+      die Kombination solcher Materialien mit sich normal ausdehnenden Stoffen lassen sich
+      zudem Werkstoffe mit einem thermischen Ausdehnungskoeffizienten von null herstellen.
+    example: >-
+      Glaskeramik-Kochfeld, Zahnfüllung, Frostsprengung von Gestein, Eisbrecher-Rumpfschutz,
+      Null-Ausdehnungs-Präzisionsbauteil
+    conditions: ''
+    limits: >-
+      Der Effekt bleibt aus, wenn der Umgebungsdruck extrem hoch ist, wie beispielsweise bei
+      Wasser ab einem Druck von 1000 Bar. Zudem ist die Volumenänderung an spezifische, stoffabhängige
+      Temperaturbereiche gebunden.
+    sideEffects: >-
+      Die auftretenden Expansionskräfte können Rohrleitungen, Behälter oder Gehäuse zerstören.
+      Beim unkontrollierten Gefrieren von Flüssigkeiten in geschlossenen Systemen kommt es
+      zu schweren strukturellen Schäden.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Phase Change Expansion (e.g., Water to Ice)
+    description: >-
+      Some substances increase their volume during the transition from the liquid to the solid
+      phase or when cooling below a specific temperature threshold. This density anomaly generates
+      extremely high mechanical pressures within enclosed spaces during solidification. Combining
+      such materials with normally expanding substances also allows the creation of materials
+      with a thermal expansion coefficient of zero.
+    example: >-
+      Glass-ceramic cooktop, dental filling, frost weathering of rock, icebreaker hull protection,
+      zero-expansion precision component
+    conditions: ''
+    limits: >-
+      The effect does not occur if the ambient pressure is extremely high, such as with water
+      at pressures above 1000 bar. Additionally, the volume change is restricted to specific,
+      substance-dependent temperature ranges.
+    sideEffects: >-
+      The resulting expansion forces can destroy pipelines, containers, or housings. Uncontrolled
+      freezing of liquids in closed systems leads to severe structural damage.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

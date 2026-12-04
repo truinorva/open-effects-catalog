@@ -132,9 +132,13 @@ def main() -> int:
     for line in vocab_diff:
         print(f"  vocab  {line}")
 
+    # Drafts taken over from the curation page (tools/import_tcg_curation.py) are
+    # not released upstream yet, so only reviewed entries can have gone missing.
     upstream_entry_ids = {raw["id"] for raw in effects["effects"]}
     gone = [p.name for p in out_dir.glob("*.yaml")
-            if p.stem not in upstream_entry_ids and (yamlio.load(p) or {}).get("origin") == ORIGIN]
+            if p.stem not in upstream_entry_ids
+            and (e := yamlio.load(p) or {}).get("origin") == ORIGIN
+            and e.get("review", {}).get("status") == "geprueft"]
     for name in gone:
         print(f"  note   {name}: imported earlier but no longer upstream - decide by hand")
 

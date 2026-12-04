@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrical-conductivity
+kind: effect
+home: detect|liquid
+functions:
+  - detect|liquid
+  - detect|solid
+  - measure|liquid
+parameters:
+  - measure|conductivity
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Elektrische_Leitf%C3%A4higkeit
+  - https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity
+authors:
+  - Maximilian Kreppel
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrische Leitfähigkeit
+    description: >-
+      Freie Ladungsträger bewegen sich unter dem Einfluss eines elektrischen Feldes durch
+      ein Material und transportieren dabei elektrische Ladung. Die Leitfähigkeit des Werkstoffs
+      hängt von der Dichte und der Beweglichkeit dieser Ladungsträger ab. Bei elektronischer
+      Leitung verändert sich der Leiter dabei stofflich nicht.
+    example: >-
+      Kupferwicklung, Aluminiumstromschiene, Schmelzsicherung, Erdungsspieß, Koaxialkabel,
+      Schleifkontakt
+    conditions: ''
+    limits: >-
+      Bei sehr hohen Temperaturen nimmt der Schwingungszustand der Atome im Kristallgitter
+      zu, was die Bewegung der Elektronen behindert und den Stromfluss schwächt. Extrem hohe
+      Stromdichten zerstören den Leiter durch Schmelzen.
+    sideEffects: >-
+      Der Stromfluss durch den Widerstand erzeugt Joulesche Wärme. Sie verursacht Leistungsverluste,
+      Spannungsabfall, Wärmedehnung, Alterung der Isolierung und im Extremfall Brände. An
+      Verbindungen verschiedener Metalle (z. B. Cu/Al) entsteht Kontaktkorrosion. Schleifkontakte
+      verschleißen und bilden Funken.
+    kind: geprueft
+    author: Maximilian Kreppel
+    model: gemini-3.5-flash
+    updated: '2026-11-11'
+  en:
+    name: Electrical Conductivity
+    description: >-
+      Charge carriers move through a material under the influence of an electric field, thereby
+      transporting electrical current. The magnitude of this current flow depends on the density
+      and mobility of the free charge carriers within the specific material. This transport
+      occurs without chemical alteration of the conductor, provided the conduction is electronic.
+    example: >-
+      Copper winding, Aluminium busbar, Fuse link, Ground rod, Coaxial cable, Sliding contact
+    conditions: ''
+    limits: >-
+      In metals, resistance increases with temperature because lattice vibrations scatter
+      the electrons. In semiconductors, the opposite is true. Impurities and lattice defects
+      reduce conductivity. In very thin layers and wires (nanometer range), resistance increases
+      additionally due to scattering at the surfaces. At high frequencies, the current flows
+      only near the surface (skin effect). High current densities displace metal atoms (electromigration)
+      or melt the conductor.
+    sideEffects: >-
+      The flow of current through the resistor generates Joule heating. It causes power losses,
+      voltage drops, thermal expansion, insulation aging, and in extreme cases, fires. Contact
+      corrosion occurs at connections between different metals (e.g., Cu/Al). Sliding contacts
+      wear out and generate sparks.
+    kind: geprueft
+    author: Maximilian Kreppel
+    model: gemini-3.6-flash
+    updated: '2026-11-11'

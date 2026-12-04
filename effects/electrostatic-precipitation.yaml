@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrostatic-precipitation
+kind: effect
+home: absorb|particles
+functions:
+  - absorb|particles
+  - absorb|solid
+  - remove|gas
+  - remove|particles
+  - separate|particles
+parameters:
+  - change|position
+  - decrease|concentration
+  - increase|charge
+  - increase|mass
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Electrostatic_precipitator
+  - https://doi.org/10.1109/94.879357
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrofilterung
+    description: >-
+      Eine hohe elektrische Gleichspannung erzeugt an Sprühelektroden eine Koronaentladung,
+      die vorbeiströmende Partikel in einem Gasstrom auflädt. Das entstandene elektrische
+      Feld lenkt die geladenen Teilchen zu entgegengesetzt gepolten Niederschlagselektroden
+      ab, wo sie haften bleiben und mechanisch oder flüssig entfernt werden.
+    example: >-
+      Kohlekraftwerk-Rauchgasreinigung, Holzheizkraftwerk-Entstaubung, Nass-Elektrofilter
+      für Säurenebel, Küchendunst-Raumluftreiniger, Ölnebelabscheider in der Werkzeugmaschinenbearbeitung
+    conditions: ''
+    limits: >-
+      Sehr hohe elektrische Widerstände der Partikel führen zu Rückentladungen, während zu
+      geringe Widerstände ein erneutes Mitreißen der entladenen Teilchen auslösen. Zudem sinkt
+      die Wirkungsweise bei extrem hohen Strömungsgeschwindigkeiten drastisch.
+    sideEffects: >-
+      Die Gasentladung erzeugt unerwünschtes Ozon sowie Stickoxide. Zudem besteht bei brennbaren
+      Stäuben oder Dämpfen die Gefahr von Funkenüberschlägen und Explosionen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Electrostatic precipitation
+    description: >-
+      A high direct current voltage generates a corona discharge at discharge electrodes,
+      charging particles in a passing gas stream. The resulting electric field deflects the
+      charged particles toward oppositely charged collection electrodes, where they adhere
+      until removed mechanically or with liquids.
+    example: >-
+      Coal-fired power plant flue gas cleaning, wood biomass plant dust collection, wet electrostatic
+      precipitator for acid mist, kitchen exhaust air purifier, oil mist collector in machine
+      tool machining
+    conditions: ''
+    limits: >-
+      Extremely high particle electrical resistivity causes back corona discharge, whereas
+      very low resistivity leads to re-entrainment of discharged particles into the gas stream.
+      Additionally, performance drops severely at excessively high flow velocities.
+    sideEffects: >-
+      The electrical discharge generates unwanted ozone and nitrogen oxides. Flammable dusts
+      or vapors also pose a risk of electrical arcing and explosions.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,20 +1,26 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: diffusion-welding
-kind: application
+kind: effect
 home: join|solid
 functions:
+  - deform|solid
   - join|solid
-parameters: []
-uses:
-  - diffusion
+parameters:
+  - decrease|porosity
+  - increase|strength
+  - increase|tightness
+uses: []
 domain:
   id: Materialwissenschaft
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: verbreitet
 sources:
+  - https://de.wikipedia.org/wiki/Schwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Diffusion_bonding
+  - https://doi.org/10.1179/030634582790427028
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -23,45 +29,42 @@ text:
   de:
     name: Diffusionsschweißen
     description: >-
-      Zwei sehr glatte, saubere Bauteile werden bei hoher Temperatur, aber unterhalb des Schmelzpunkts,
-      längere Zeit unter Druck aneinandergepresst. Die Oberflächen verformen sich an den Rauheitsspitzen,
-      bis sie vollflächig anliegen, und Atome diffundieren über die Grenzfläche, so dass eine
-      Verbindung ohne Schmelze und meist ohne Zusatzwerkstoff entsteht.
+      Hoher Druck und erhöhte Temperatur pressen ebene Festkörperflächen aneinander, worauf
+      Atome über die Grenzfläche hinwegwandern. Das Gittergefüge wächst ohne Verflüssigung
+      der Grundwerkstoffe an der Nahtstelle zusammen. Dadurch entsteht eine stoffschlüssige
+      Verbindung ohne Abweichungen in den mechanischen Eigenschaften des Kernmaterials.
     example: >-
-      Titan-Strukturteile in der Luft- und Raumfahrt (oft kombiniert mit superplastischem
-      Umformen), kompakte Plattenwärmeübertrager, Verbindungen ungleicher Werkstoffe wie Metall
-      und Keramik, Kühlkanäle in Werkzeugen
-    conditions: >-
-      Glatte, oxidfreie Oberflächen, Vakuum oder Schutzgas, eine Temperatur von meist 50 bis
-      80 % der absoluten Schmelztemperatur und gleichmäßiger Anpressdruck.
+      Raketendüse, Schaufelblatt für Flugtriebwerke, Titan-Wabenkernplatte, Mikrostruktur-Wärmeübertrager,
+      Multimetall-Blechpaket, Beryllium-Fenster für Röntgenstrahler
+    conditions: ''
     limits: >-
-      Lange Prozesszeiten und teure Vakuumanlagen, und die Bauteilgröße ist durch Ofen oder
-      Presse begrenzt.
-    sideEffects: Gefügeveränderungen wie Kornwachstum durch die lange Wärmebehandlung.
-    kind: maschinell
-    author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
-  en:
-    name: Diffusion welding (diffusion bonding)
-    description: >-
-      Two very smooth, clean parts are pressed together for an extended time at high temperature,
-      but below the melting point. The surfaces deform at their roughness peaks until they
-      are in full contact, and atoms diffuse across the interface, creating a joint without
-      melting and usually without filler metal.
-    example: >-
-      Titanium structural parts in aerospace (often combined with superplastic forming), compact
-      plate heat exchangers, joints between dissimilar materials such as metal and ceramic,
-      cooling channels in tools
-    conditions: >-
-      Smooth, oxide-free surfaces, vacuum or shielding gas, a temperature usually at 50 to
-      80 % of the absolute melting temperature and uniform contact pressure.
-    limits: >-
-      Long process times and expensive vacuum equipment, and the component size is limited
-      by the furnace or press.
+      Unzureichende Oberflächenplanarität oder Oxidschichten verhindern die atomare Kontaktherstellung.
+      Das Verfahren benötigt viele Stunden Prozesszeit unter Vakuum oder Schutzgas.
     sideEffects: >-
-      Microstructural changes such as grain growth due to the long heat treatment.
+      Lange Haltezeiten bei hohen Temperaturen begünstigen kornvergrößernde Gefügeveränderungen.
+      Bei unterschiedlichen Ausdehnungskoeffizienten verbleiben Spannungen in der Fügezone.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Diffusion Bonding
+    description: >-
+      High pressure and elevated temperature press planar solid surfaces together, causing
+      atoms to migrate across the interface. The lattice structure merges at the junction
+      without liquefying the base materials. This creates a bonded joint without variations
+      in the mechanical properties of the core material.
+    example: >-
+      Raketendüse, Schaufelblatt für Flugtriebwerke, Titan-Wabenkernplatte, Mikrostruktur-Wärmeübertrager,
+      Multimetall-Blechpaket, Beryllium-Fenster für Röntgenstrahler
+    conditions: ''
+    limits: >-
+      Insufficient surface planarity or oxide layers prevent atomic contact formation. The
+      process requires many hours of processing time under vacuum or shielding gas.
+    sideEffects: >-
+      Long holding times at high temperatures encourage grain-coarsening structural changes.
+      Differing thermal expansion coefficients leave residual stresses in the joining zone.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

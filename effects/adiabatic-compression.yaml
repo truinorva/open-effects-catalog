@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: adiabatic-compression
+kind: effect
+home: compress|gas
+functions:
+  - compress|gas
+  - heat|gas
+parameters:
+  - decrease|volume
+  - increase|density
+  - increase|pressure
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Adiabatische_Zustands%C3%A4nderung
+  - https://en.wikipedia.org/wiki/Adiabatic_process
+  - https://doi.org/10.1088/0953-4075/36/13/314
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Adiabatische Kompression
+    description: >-
+      Eine schnelle Verringerung des Volumens eines Gases erhöht dessen Druck und Temperatur
+      ohne nennenswerten Wärmeaustausch mit der Umgebung. Die mechanische Arbeit der Verdichtung
+      verbleibt als innere Energie vollständig im System, da dem thermischen Fluss die Zeit
+      zur Ausbreitung fehlt.
+    example: >-
+      Dieselmotor, Pneumatisches Feuerzeug, Kolbenkompressor, Schallwellenausbreitung, Luftpumpe
+    conditions: ''
+    limits: >-
+      Der Vorgang verliert seinen adiabatischen Charakter bei sehr langsamen Bewegungen oder
+      extrem kleinen Volumina, da dann die Wärmeableitung über die Systemgrenzen dominiert.
+    sideEffects: >-
+      Die starke Erwärmung führt zu thermischer Belastung der Bauteile, Schmiermitteldegradation
+      und ungewollter Selbstzündung von Gasgemischen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-29'
+  en:
+    name: Adiabatic compression
+    description: >-
+      A rapid reduction in the volume of a gas increases its pressure and temperature without
+      significant heat exchange with the environment. The mechanical work of compression remains
+      entirely within the system as internal energy because there is insufficient time for
+      thermal dissipation.
+    example: >-
+      Diesel engine, Fire piston, Reciprocating compressor, Sound wave propagation, Bicycle
+      pump
+    conditions: ''
+    limits: >-
+      The process loses its adiabatic character during very slow movements or in extremely
+      small volumes, as heat dissipation through the system boundaries then dominates.
+    sideEffects: >-
+      The intense heating leads to thermal stress on components, lubricant degradation, and
+      accidental self-ignition of gas mixtures.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-29'

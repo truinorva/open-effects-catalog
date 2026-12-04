@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: gamma-ray-attenuation
+kind: effect
+home: measure|solid
+functions:
+  - measure|solid
+parameters:
+  - measure|density
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Gammastrahlung
+  - Dämpfung
+  - 'Wikipedia: Gammastrahlen-Füllstandsmessung'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Gammastrahlungsdämpfung
+    description: >-
+      Gammastrahlung wird beim Durchgang durch Materie geschwächt, weil Photonen absorbiert
+      oder gestreut werden. Die Intensität nimmt exponentiell mit der durchstrahlten Masse
+      je Fläche ab, also mit Dicke mal Dichte. Ein Detektor gegenüber der Strahlenquelle misst
+      die durchgelassene Strahlung. Daraus ergibt sich bei bekannter Dicke die Dichte eines
+      Feststoffs, bei bekannter Dichte seine Dicke. Ebenso zeigt sich, ob ein Behälter auf
+      dieser Höhe gefüllt ist.
+    example: >-
+      Füllstandsmessung in geschlossenen Behältern, Dichtemessung von Schlämmen in Rohrleitungen,
+      Dickenmessung von Walzblech, Verdichtungskontrolle von Böden im Straßenbau, Massenstrommessung
+      von Schüttgut auf Förderbändern
+    conditions: >-
+      Nötig sind eine Gammastrahlenquelle, ein Detektor und eine Strahlstrecke mit bekannter
+      Geometrie durch das Messobjekt.
+    limits: >-
+      Die Messung liefert nur einen Mittelwert entlang des Strahls. Sehr dünne oder leichte
+      Objekte schwächen die Strahlung kaum, und das statistische Rauschen der Zählrate verlangt
+      längere Messzeiten.
+    sideEffects: >-
+      Radioaktive Quellen erfordern Genehmigung, Abschirmung und Strahlenschutz. Die Quelle
+      zerfällt mit der Zeit, sodass Messgeräte nachkalibriert und Quellen ersetzt werden müssen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Gamma-ray attenuation
+    description: >-
+      Gamma radiation is weakened when it passes through matter, because photons are absorbed
+      or scattered. The intensity falls exponentially with the mass per area traversed, that
+      is, with thickness times density. A detector opposite the radiation source measures
+      the transmitted radiation. With known thickness this gives the density of a solid; with
+      known density, its thickness. It also shows whether a vessel is filled at that height.
+    example: >-
+      Level measurement in closed vessels, density measurement of slurries in pipelines, thickness
+      measurement of rolled sheet, compaction testing of soils in road construction, mass
+      flow measurement of bulk material on conveyor belts
+    conditions: >-
+      A gamma source, a detector and a beam path of known geometry through the object are
+      required.
+    limits: >-
+      The measurement only gives an average along the beam. Very thin or light objects hardly
+      weaken the radiation, and the statistical noise of the count rate requires longer measuring
+      times.
+    sideEffects: >-
+      Radioactive sources require licensing, shielding and radiation protection. The source
+      decays over time, so gauges must be recalibrated and sources replaced.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

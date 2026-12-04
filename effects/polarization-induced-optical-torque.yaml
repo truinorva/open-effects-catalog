@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: polarization-induced-optical-torque
+kind: effect
+home: move|solid
+functions:
+  - move|particles
+  - move|solid
+  - rotate|solid
+parameters:
+  - change|orientation
+  - change|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: nische
+sources:
+  - https://de.wikipedia.org/wiki/Optische_Pinzette
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Polarisationsinduziertes optisches Drehmoment
+    description: >-
+      Zirkular oder elliptisch polarisiertes Licht überträgt bei der Interaktion mit anisotropen
+      oder doppelbrechenden Objekten seinen Drehimpuls auf diese. Durch die Brechung oder
+      Absorption des elektrischen Feldes entsteht ein mechanisches Drehmoment, das den Körper
+      um seine Achse in Rotation versetzt.
+    example: >-
+      Optische Pinzette, Lichtangetriebener Mikromotor, Optische Mikropumpe, Zell-Rotator
+    conditions: ''
+    limits: >-
+      Der Drehimpulsübertrag sinkt bei vollständig transparenten, isotropen Medien ohne Doppelbrechung
+      auf null. Hohe Lichtintensitäten beschränken die Anwendung durch thermische Zerstörung
+      der Probe.
+    sideEffects: >-
+      Die stetige Absorption von Laserleistung erwärmt den manipulierten Körper und das umgebende
+      Medium. Bei biologischen Strukturen kann die lokale Erhitzung zu Zellschäden führen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Polarization-induced Optical Torque
+    description: >-
+      Circularly or elliptically polarized light transfers its angular momentum to anisotropic
+      or birefringent objects during interaction. Refraction or absorption of the electric
+      field generates a mechanical torque that induces rotation of the body around its axis.
+    example: >-
+      Optical tweezers, Light-driven micromotor, Optical micropump, Cell rotator
+    conditions: ''
+    limits: >-
+      The angular momentum transfer drops to zero for completely transparent, isotropic media
+      lacking birefringence. High light intensities restrict applications due to thermal destruction
+      of the sample.
+    sideEffects: >-
+      Continuous absorption of laser power heats the manipulated body and the surrounding
+      medium. For biological structures, this localized heating can cause cellular damage.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

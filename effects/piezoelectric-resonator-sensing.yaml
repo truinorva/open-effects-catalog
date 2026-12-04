@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: piezoelectric-resonator-sensing
+kind: effect
+home: measure|gas
+functions:
+  - measure|gas
+parameters:
+  - measure|mass
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Quartz_crystal_microbalance
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Piezoelektrische Resonatorsensorik
+    description: >-
+      Elektrische Wechselspannung regt ein piezoelektrisches Element zu mechanischen Eigen-
+      beziehungsweise Scher-Schwingungen an. Die Frequenz dieser Resonanz verschiebt sich,
+      sobald Masse an der Oberfläche anlagert oder viskose Medien die Bewegung dämpfen. Aus
+      der Messung von Frequenzänderung und Dämpfung lassen sich Schichtdicken, Masseveränderungen
+      oder rheologische Stoffeigenschaften bestimmen.
+    example: >-
+      Quarzmikrowaage, Oberflächenwellensensor, Bulk-Acoustic-Wave-Sensor, Love-Wellen-Sensor,
+      Langasit-Hochtemperatursensor, viskosimetrischer Resonatorsensor
+    conditions: ''
+    limits: >-
+      Dicke oder stark viskoelastische Schichten entkoppeln von der Schwingung und hebeln
+      den proportionalen Frequenzbezug aus. Stark dämpfende Flüssigkeiten verringern die Güte
+      der Resonanz so weit, dass das Signal abbricht.
+    sideEffects: >-
+      Rauhigkeitseffekte und unwillkürliche Flüssigkeitseinschlüsse verfälschen das eigentliche
+      Messergebnis der Masse. Temperaturänderungen erzeugen thermomechanische Spannungen,
+      die die Eigenfrequenz überlagern.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Piezoelectric Resonator Sensing
+    description: >-
+      An alternating electrical voltage excites a piezoelectric element into mechanical self-
+      or shear oscillations. The frequency of this resonance shifts as mass accumulates on
+      the surface or viscous media damp the movement. Layer thicknesses, mass variations,
+      or rheological material properties are determined by measuring frequency changes and
+      damping.
+    example: >-
+      Quartz crystal microbalance, Surface acoustic wave sensor, Bulk acoustic wave sensor,
+      Love wave sensor, Langasite high-temperature sensor, Viscometric resonator sensor
+    conditions: ''
+    limits: >-
+      Thick or highly viscoelastic layers decouple from the oscillation, invalidating the
+      proportional frequency relationship. Strongly damping liquids reduce the resonance quality
+      factor to the point of signal loss.
+    sideEffects: >-
+      Surface roughness effects and involuntary liquid entrapment distort the actual mass
+      measurement result. Temperature fluctuations induce thermomechanical stresses that overlay
+      the natural frequency.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

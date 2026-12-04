@@ -1,26 +1,29 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: freeze-drying
-kind: application
+kind: effect
 home: remove|solid
 functions:
-  - remove|solid
-  - preserve|solid
   - change-phase|solid
+  - destroy|liquid
+  - preserve|solid
+  - remove|liquid
+  - remove|solid
 parameters:
+  - change|state
   - decrease|humidity
-  - increase|porosity
-uses:
-  - freezing
-  - deposition-phase-transition
+  - decrease|pressure
+  - decrease|temperature
+uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Gefriertrocknung
   - https://en.wikipedia.org/wiki/Freeze_drying
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -29,42 +32,42 @@ text:
   de:
     name: Gefriertrocknung
     description: >-
-      Das Gut wird zunächst eingefroren und dann in eine Kammer mit so niedrigem Druck gebracht,
-      dass das Eis direkt in Dampf übergeht, ohne zu schmelzen. Der Dampf schlägt sich an
-      einem kalten Kondensator als Eis nieder; zurück bleibt ein poröser, trockener Körper,
-      der seine Form und viele empfindliche Inhaltsstoffe behält.
+      Wasser wird aus einem gefrorenen Stoff entfernt, indem der Druck unter den Tripelpunkt
+      gesenkt und das Eis direkt in Wasserdampf überführt wird. Dieser Phasenübergang umgeht
+      den flüssigen Zustand und schont temperaturempfindliche Strukturen. Die Zufuhr von Wärme
+      gleicht dabei den Energieverlust durch die Sublimation aus.
     example: >-
-      Instantkaffee, Astronauten- und Trekkingnahrung, Impfstoffe und Antibiotika, Konservierung
-      biologischer Proben, Rettung durchnässter Archivalien
-    conditions: >-
-      Das Gut muss vollständig gefroren bleiben; der Druck liegt unter dem Tripelpunkt des
-      Wassers (etwa 6 mbar).
+      Instantkaffeeherstellung, Gefriertrockenfleisch, gefriergetrocknete Früchte, Blutplasmasicherung,
+      Antibiotikapulver, Impfstoffkonservierung
+    conditions: ''
     limits: >-
-      Das Verfahren ist langsam (Stunden bis Tage) und energieaufwendig, daher teuer.
+      Der Prozess stoppt oder misslingt, wenn die Temperatur über den Tripelpunkt oder die
+      Kollapstemperatur des Materials steigt, wodurch das Eis schmilzt statt zu sublimieren.
     sideEffects: >-
-      Das getrocknete Gut ist porös und stark hygroskopisch und muss feuchtedicht verpackt
-      werden.
+      Der hohe Energiebedarf für Vakuum und Kühlung verteuert das Verfahren. Zudem können
+      Proteine ohne schützende Hilfsstoffe ihre räumliche Struktur verlieren.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Freeze drying
     description: >-
-      The product is first frozen and then placed in a chamber at such low pressure that the
-      ice turns directly into vapour without melting. The vapour freezes out on a cold condenser;
-      what remains is a porous, dry body that keeps its shape and many sensitive ingredients.
+      Water is extracted from a frozen substance by reducing the pressure below the triple
+      point, causing the ice to transition directly into water vapor. This phase change bypasses
+      the liquid state and protects temperature-sensitive structures. The addition of heat
+      compensates for the energy loss caused by sublimation.
     example: >-
-      Instant coffee, astronaut and trekking food, vaccines and antibiotics, preserving biological
-      samples, saving water-damaged archive documents
-    conditions: >-
-      The product must stay completely frozen; the pressure is below the triple point of water
-      (about 6 mbar).
+      Instant coffee production, freeze-dried meat, freeze-dried fruits, blood plasma preservation,
+      antibiotic powder, vaccine preservation
+    conditions: ''
     limits: >-
-      The process is slow (hours to days) and energy-intensive, hence expensive.
+      The process fails or stops if the temperature rises above the triple point or the collapse
+      temperature of the material, causing the ice to melt instead of sublimating.
     sideEffects: >-
-      The dried product is porous and highly hygroscopic and must be packed moisture-tight.
+      The high energy consumption for vacuum and cooling increases process costs. Additionally,
+      proteins can lose their spatial structure without protective excipients.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

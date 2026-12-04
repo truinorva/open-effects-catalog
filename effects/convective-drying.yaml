@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: convective-drying
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - heat|solid
+  - remove|solid
+parameters:
+  - decrease|humidity
+  - increase|temperature
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - Wärmeübertragung
+  - 'Wikipedia: Konvektive Trocknung'
+authors:
+  - Obaidullah Sharifi
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Konvektive Trocknung
+    description: >-
+      Konvektive Trocknung ist ein Trocknungsverfahren, bei dem die Feuchtigkeit eines Materials
+      durch einen strömenden Gasstrom, meist erwärmte Luft, abgeführt wird. Die Wärme wird
+      durch Konvektion vom Trocknungsmedium auf das feuchte Gut übertragen, wodurch Wasser
+      an der Oberfläche verdampft. Anschließend wird die Feuchtigkeit durch den Luftstrom
+      abtransportiert
+    example: >-
+      Konvektive Trocknung wird überall eingesetzt, wo Feuchtigkeit durch einen Strom warmer
+      Luft entfernt werden soll. Die häufigsten industriellen Anwendungen sind Lebensmittel-,
+      Pharma-, Papier-, Holz- und Textilindustrie
+    conditions: ''
+    limits: >-
+      Die konvektive Trocknung wird durch die Temperaturbeständigkeit des Materials, die Größe
+      des Produkts, die Feuchtigkeit des Trocknungsgases und die erreichbare Restfeuchte begrenzt.
+      Besonders die Entfernung der letzten Wassermengen wird zunehmend schwierig und ineffizient.
+    sideEffects: >-
+      Gefahr thermischer Schädigung bei temperaturempfindlichen Produkten oder Relativ hoher
+      Energiebedarf.
+    kind: original
+    author: Obaidullah Sharifi
+    model: ''
+    updated: '2026-11-11'
+  en:
+    name: Convective Drying
+    description: >-
+      Convective drying is a drying process in which moisture is removed from a material by
+      a flowing gas stream, usually heated air. Heat is transferred from the drying medium
+      to the moist material by convection, causing water to evaporate at the surface. The
+      moisture is subsequently transported away by the airflow.
+    example: >-
+      Convective drying is used wherever moisture needs to be removed by a stream of warm
+      air. The most common industrial applications are the food, pharmaceutical, paper, wood,
+      and textile industries
+    conditions: ''
+    limits: >-
+      Convective drying is limited by the temperature resistance of the material, the size
+      of the product, the humidity of the drying gas, and the achievable residual moisture.
+      Especially the removal of the final amounts of water becomes increasingly difficult
+      and inefficient.
+    sideEffects: >-
+      Risk of thermal damage in temperature-sensitive products or relatively high energy requirement.
+    kind: geprueft
+    author: Obaidullah Sharifi
+    model: gemini-3.6-flash
+    updated: '2026-11-11'

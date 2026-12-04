@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: antioxidant-addition
+kind: effect
+home: preserve|liquid
+functions:
+  - preserve|liquid
+  - preserve|particles
+parameters:
+  - decrease|speed
+  - stabilise|concentration
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Antioxidans
+  - https://doi.org/10.1021/ef049682s
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Antioxidantien-Zugabe
+    description: >-
+      Zugesetzte Verbindungen stoppen oder verlangsamen den chemischen Abbau von Substanzen
+      durch Sauerstoff. Sie fangen dabei reaktive Radikale ab oder lassen sich bevorzugt anstelle
+      des zu schützenden Materials reduzieren serve als Opferanode auf molekularer Ebene.
+    example: >-
+      Hydraulikölschmierung, Lebensmittelkonservierung, Polymerstabilisierung, Bi Kraftstoffkonditionierung,
+      Kosmetikformulierung
+    conditions: ''
+    limits: >-
+      Bei extrem hohen Temperaturen oder intensiver UV-Strahlung zerfallen die Schutzstoffe
+      rasch. Zudem beschleunigt eine zu hohe Konzentration mancher Radikalfänger die Oxidation
+      unbeabsichtigt.
+    sideEffects: >-
+      Verbrauchte Zusatzstoffe bilden oft schwer lösliche Ablagerungen oder verfärben das
+      Zielprodukt. In biologischen Systemen und Lebensmitteln können toxische Abspaltprodukte
+      entstehen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Antioxidant Addition
+    description: >-
+      Added compounds halt or slow down the chemical degradation of substances caused by oxygen.
+      They achieve this by scavenging reactive radicals or by being preferentially reduced
+      instead of the target material, acting as a molecular sacrificial anode.
+    example: >-
+      Hydraulic oil lubrication, Food preservation, Polymer stabilization, Biofuel conditioning,
+      Cosmetic formulation
+    conditions: ''
+    limits: >-
+      Extremely high temperatures or intense UV radiation rapidly decompose the protective
+      agents. Furthermore, excessively high concentrations of certain radical scavengers inadvertently
+      accelerate oxidation.
+    sideEffects: >-
+      Spent additives frequently form poorly soluble deposits or cause discoloration of the
+      target product. Toxic breakdown products can develop in biological systems and food.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

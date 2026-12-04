@@ -1,0 +1,85 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: modified-atmosphere-packaging-map
+kind: effect
+home: preserve|liquid
+functions:
+  - keep-temp|liquid
+  - preserve|gas
+  - preserve|liquid
+  - preserve|particles
+  - preserve|solid
+parameters:
+  - decrease|concentration
+  - decrease|humidity
+  - decrease|speed
+  - stabilise|concentration
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Modified_Atmosphere_Packaging
+  - https://en.wikipedia.org/wiki/Modified_atmosphere
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schutzgasverpackung (MAP)
+    description: >-
+      Das Verdrängen der Umgebungsluft durch inerte oder reaktionsverzögernde Gasgemische
+      verlangsamt oxidative Vorgänge sowie den Abbau organischer Substanzen. Der verringerte
+      Sauerstoffanteil in der abgeschlossenen Hülle bremst das Wachstum aerober Mikroorganismen
+      und verlangsamt Stoffwechselprozesse des verpackten Gutem. Feinabstimmungen der Durchlässigkeit
+      der Umhüllung ermöglichen die Aufrechterhaltung stabiler Konzentrationsverhältnisse
+      auch bei fortlaufender Eigenatmung.
+    example: >-
+      Schutzgasverpackungsmaschine, Schlauchbeutelverpackung mit Gasdurchspülung, Schalenversiegelungsgerät
+      mit Kompensationsvakuum, Frischfleischverpackung mit Sauerstoffanreicherung, Aromaschutzventilverpackung,
+      Mikroperforierte Gemüseverpackungsfolie
+    conditions: ''
+    limits: >-
+      Bei unzureichender Barrierewirkung der Nahtstellen oder Beschädigung der Umhüllung dringt
+      Umgebungsluft ein und hebt die Schutzwirkung auf. Zu hohe Kohlendioxidkonzentrationen
+      schädigen pflanzliches Gewebe oder führen zum Kollaps der Hülle durch Absorption des
+      Gases in der Matrix.
+    sideEffects: >-
+      Unter Sauerstoffausschluss steigt das Vermehrungsrisiko anaerober Krankheitserreger,
+      ohne dass sensorische Fäulniszeichen frühzeitig sichtbar werden. Undichte Schweißnähte
+      oder ungleichmäßige Gaszusammensetzungen führen zu schwankenden Haltbarkeiten innerhalb
+      einer Chargeneinheit.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Modified Atmosphere Packaging (MAP)
+    description: >-
+      Displacing ambient air with inert or reaction-retarding gas mixtures slows oxidation
+      and the degradation of organic matter. The reduced oxygen level inside the sealed enclosure
+      suppresses the proliferation of aerobic microorganisms and decelerates metabolic processes
+      of the contents. Fine-tuning the permeability of the enclosure maintains stable concentration
+      levels even during ongoing product respiration.
+    example: >-
+      Modified atmosphere packaging machine, Flow wrapping machine with gas flushing, Tray
+      sealer with compensated vacuum, Red meat packaging with oxygen enrichment, Degassing
+      valve package, Microperforated produce packaging film
+    conditions: ''
+    limits: >-
+      Inadequate barrier properties at the seals or mechanical damage to the enclosure allow
+      ambient air to enter, rendering the protection ineffective. Excessive carbon dioxide
+      levels damage plant tissue or cause package collapse due to gas absorption into the
+      product matrix.
+    sideEffects: >-
+      Oxygen exclusion increases the risk of anaerobic pathogen growth without presenting
+      early organoleptic signs of spoilage. Imperfect seal seams or uneven gas mixing result
+      in inconsistent shelf-life times across a production batch.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

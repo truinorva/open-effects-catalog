@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: phase-change-material-pcm
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - change-phase|solid
+  - keep-temp|gas
+  - keep-temp|liquid
+  - keep-temp|particles
+  - keep-temp|solid
+parameters:
+  - change|state
+  - increase|heat-capacity
+  - stabilise|temperature
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Phase-change_material
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Phasenwechselmaterial (PCM)
+    description: >-
+      Ein Stoff nimmt bei einer Phasenänderung, meist beim Übergang von fest zu flüssig, große
+      Mengen Wärmeenergie isotherm auf oder gibt diese beim Erstarren wieder ab. Diese latente
+      Wärme übersteigt die sensible Wärmekapazität des Materials deutlich, wodurch die Temperatur
+      während des Prozesses konstant bleibt. Der Effekt ermöglicht die Speicherung und Freisetzung
+      thermischer Energie auf einem definierten Temperaturniveau.
+    example: >-
+      Kühlweste, Latentwärmespeicher, Transportbehälter für Impfstoffe, Funktionsbekleidung
+      mit Mikrokapseln, Gipsplatte mit Phasenwechselmaterial, Schlafsack mit Temperaturregulierung,
+      Kühlkörper für Elektronikbauteile
+    conditions: ''
+    limits: >-
+      Der nutzbare Temperaturbereich ist fest an den Schmelzpunkt des gewählten Materials
+      gebunden. Organische Stoffe zersetzen sich bei zu hohen Temperaturen, während anorganische
+      Salze bei tiefen Temperaturen unvollständig erstarren können.
+    sideEffects: >-
+      Geringe Wärmeleitfähigkeit verzögert das Laden und Entladen des Speichers. Unterkühlungseffekte
+      verhindern das rechtzeitige Erstarren, und Entmischungsprozesse mindern die Speicherkapazität
+      über die Betriebszeit. Zudem drohen Korrosion an Metallbehältern durch Salzhydrate sowie
+      Leckagen bei schmelzenden organischen Medien.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Phase Change Material (PCM)
+    description: >-
+      A substance absorbs large amounts of thermal energy isothermally during a phase transition,
+      typically from solid to liquid, or releases it upon solidification. This latent heat
+      significantly exceeds the material's sensible heat capacity, keeping the temperature
+      constant during the process. The effect enables the storage and release of thermal energy
+      at a defined temperature level.
+    example: >-
+      Cooling vest, latent heat storage unit, vaccine transport container, functional apparel
+      with microcapsules, gypsum board with phase change material, sleeping bag with temperature
+      regulation, heat sink for electronic components
+    conditions: ''
+    limits: >-
+      The usable temperature range is strictly bound to the melting point of the selected
+      material. Organic substances decompose at excessively high temperatures, while inorganic
+      salts may solidify incompletely at low temperatures.
+    sideEffects: >-
+      Low thermal conductivity delays the charging and discharging of the storage unit. Supercooling
+      effects prevent timely solidification, and phase segregation reduces the storage capacity
+      over operating cycles. Additionally, there are risks of corrosion in metal containers
+      from salt hydrates and leakage of melting organic media.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

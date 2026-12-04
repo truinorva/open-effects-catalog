@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: bridging-particle
+kind: effect
+home: compress|particles
+functions:
+  - compress|particles
+  - hold|particles
+  - join|particles
+  - stabilise|particles
+  - stop|particles
+parameters:
+  - decrease|porosity
+  - increase|rigidity
+  - increase|strength
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Granulation
+  - https://doi.org/10.1016/j.ces.2020.115471
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Brückenbildung (Partikel)
+    description: >-
+      Flüssigkeitsbrücken oder Feststoffbrücken verbinden benachbarte Partikel an ihren Kontaktpunkten
+      durch Kapillarkräfte, Oberflächenspannung oder erstarrte Bindemittel. Diese Verbindung
+      fügt feine Einzelpartikel zu stabileren, größeren Agglomeraten zusammen. Dadurch verändern
+      sich das Fließverhalten, die Dichte und die mechanische Belastbarkeit des Schüttguts.
+    example: >-
+      Feuchtgranulierung, Wälzgranulierung im Drehrohr, Wirbelschichtgranulierung, Walzenkompaktierung
+    conditions: ''
+    limits: >-
+      Bei zu hoher Temperatur verdampft das Bindemittel vorzeitig, während ein Überschuss
+      an Flüssigkeit zur Verklumpung des gesamten Bettes führt.
+    sideEffects: >-
+      Unerwünschte Partikelvergrößerung kann Fördereinrichtungen verstopfen und das Auflösungsverhalten
+      von Wirkstoffen im Zielmedium verlangsamen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Bridging (Particle)
+    description: >-
+      Liquid or solid bridges connect adjacent particles at their contact points via capillary
+      forces, surface tension, or solidified binders. This connection joins fine individual
+      particles into more stable, larger agglomerates. As a result, the flow behavior, density,
+      and mechanical strength of the bulk material are altered.
+    example: >-
+      Wet granulation, Drum granulation, Fluidized bed granulation, Roller compaction
+    conditions: ''
+    limits: >-
+      Excessive temperatures cause premature evaporation of the liquid binder, while an overabundance
+      of liquid leads to total blockage of the particle bed.
+    sideEffects: >-
+      Unintended particle enlargement can clog conveying equipment and slow down the dissolution
+      rate of active ingredients in the target medium.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

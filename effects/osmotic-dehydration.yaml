@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: osmotic-dehydration
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - compress|liquid
+  - concentrate|liquid
+  - remove|solid
+parameters:
+  - decrease|humidity
+  - decrease|volume
+  - increase|concentration
+  - increase|density
+uses: []
+domain:
+  id: Biologie
+  de: Biologie
+  en: Biology
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Osmotic_dehydration
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Osmotische Dehydratation
+    description: >-
+      Ein hypertonisches Medium entzieht pflanzlichen Zellen über deren semipermeable Membranen
+      Wasser. Gleichzeitig wandern gelöste Stoffe aus dem Medium in das Gewebe ein. Dieser
+      Konzentrationsunterschied bewirkt einen passiven Flüssigkeitstransport ohne thermische
+      Zerstörung der Zellstruktur.
+    example: >-
+      Zuckerrübenentwässerung, Fruchtvortrocknung, Fischsalzung, Fleischpökelung, Gemüsefermentationsvorbereitung
+    conditions: ''
+    limits: >-
+      Der Prozess verlangsamt sich stark, sobald sich die Konzentrationen der Flüssigkeiten
+      angleichen oder die Zellmembranen durch Hitze beschädigt werden. Dicke Gewebeschichten
+      verlängern die Diffusionszeit unwirtschaftlich.
+    sideEffects: >-
+      Eigene Inhaltsstoffe wie Vitamine, Mineralien und Aromen waschen sich aus den Zellen
+      in die Lösung aus. Zudem verändert der unkontrollierte Einstrom des Osmosemittels den
+      Geschmack des Endprodukts.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Osmotic Dehydration
+    description: >-
+      A hypertonic medium extracts water from plant cells through their semipermeable membranes.
+      Simultaneously, dissolved solutes migrate from the medium into the tissue. This concentration
+      gradient drives a passive liquid transport without thermally destroying the cell structure.
+    example: >-
+      Sugar beet dewatering, fruit pre-drying, fish salting, meat curing, vegetable fermentation
+      preparation
+    conditions: ''
+    limits: >-
+      The process slows down significantly as soon as the liquid concentrations equalize or
+      the cell membranes are damaged by heat. Thick tissue layers extend the diffusion time
+      uneconomically.
+    sideEffects: >-
+      Endogenous substances such as vitamins, minerals, and flavors leach from the cells into
+      the solution. Additionally, the uncontrolled influx of the osmotic agent alters the
+      taste of the final product.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

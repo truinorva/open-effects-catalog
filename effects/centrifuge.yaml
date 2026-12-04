@@ -4,71 +4,72 @@ kind: application
 home: separate|liquid
 functions:
   - separate|liquid
-  - separate|particles
-  - separate|gas
-  - remove|liquid
 parameters:
-  - increase|concentration
-  - increase|purity
+  - decrease|density
+  - increase|density
 uses:
   - centrifugal-force
-  - sedimentation
 domain:
-  id: Verfahrenstechnik
-  de: Verfahrenstechnik
-  en: Process engineering
+  id: ''
+  de: ''
+  en: ''
 maturity: reife
 sources:
-  - https://de.wikipedia.org/wiki/Zentrifuge
-  - https://en.wikipedia.org/wiki/Centrifugation
+  - https://de.wikipedia.org/wiki/Centrifuge_Accommodations_Module
   - https://en.wikipedia.org/wiki/Centrifuge
+  - https://doi.org/10.1680/ijpmg.2007.070301
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Zentrifuge (Zentrifugaltrennung)
+    name: Centrifuge
     description: >-
-      Eine Zentrifuge versetzt ein Gemisch in schnelle Drehung, sodass auf seine Bestandteile
-      ein Vielfaches der Erdbeschleunigung wirkt. Dichtere Bestandteile wandern dadurch nach
-      außen, leichtere bleiben innen; Trennungen, die unter Schwerkraft Stunden dauern oder
-      gar nicht gelingen, laufen so in Minuten ab. Je nach Bauart werden Feststoffe abgeschieden,
-      Flüssigkeiten unterschiedlicher Dichte getrennt oder Flüssigkeit aus einem Feststoff
-      geschleudert.
+      Eine rotierende Kammer erzeugt Trägheitskräfte, die radial nach außen wirken und die
+      Erdschwerkraft überlagern oder ersetzen. Dadurch wandern Stoffe mit höherer Dichte an
+      die Außenwand, während leichtere Bestandteile zur Drehachse verdrängt werden. Dieses
+      Prinzip beschleunigt Trennprozesse von Phasen und simuliert veränderliche Schwerkraftbedingungen
+      für biologische oder physikalische Proben.
     example: >-
-      Milchseparator, Dekanter in Kläranlagen, Laborzentrifuge für Blutproben, Ultrazentrifuge,
-      Gaszentrifugen zur Urananreicherung, Wäscheschleuder
-    conditions: Ein Dichteunterschied zwischen den zu trennenden Bestandteilen.
+      Laborzentrifuge, Gaszentrifuge, Dekanterzentrifuge, Schälzentrifuge, Röhrenzentrifuge,
+      Wäscheschleuder, Astronauten-Zentrifuge, Zuckerzentrifuge
+    conditions: ''
     limits: >-
-      Die Drehzahl ist durch die Festigkeit des Rotors begrenzt; sehr kleine Teilchen mit
-      geringem Dichteunterschied lassen sich nur in Ultrazentrifugen abtrennen.
+      Sehr feine Partikel oder Moleküle mit minimalen Dichteunterschieden erfordern extrem
+      hohe Drehzahlen, die an die Belastungsgrenzen der Werkstoffe stoßen. Bei Gasen schränkt
+      die thermische Eigenbewegung der Moleküle den Trenneffekt ein.
     sideEffects: >-
-      Unwucht verursacht Schwingungen und Lagerbelastungen; ein Rotorbruch kann sehr gefährlich
-      sein.
+      Die hohe Rotationsgeschwindigkeit verursacht starke Vibrationen bei Unwucht, erhebliche
+      Lärmbelastung sowie mechanischen Verschleiß an den Lagern. Durch Luftreibung an der
+      Trommel entsteht Wärme, die empfindliche Proben ohne zusätzliche Kühlung schädigen kann.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-29'
   en:
-    name: Centrifuge (centrifugal separation)
+    name: Centrifuge
     description: >-
-      A centrifuge spins a mixture rapidly, so that its components experience many times the
-      acceleration due to gravity. Denser components move outwards while lighter ones stay
-      inside; separations that would take hours under gravity, or not happen at all, are done
-      in minutes. Depending on the design, solids are separated out, liquids of different
-      density are split or liquid is spun out of a solid.
+      A rotating chamber generates inertial forces acting radially outward, which superimpose
+      or replace Earth's gravity. As a result, substances with higher density migrate to the
+      outer wall, while lighter components are displaced toward the axis of rotation. This
+      principle accelerates phase separation processes and simulates variable gravity conditions
+      for biological or physical samples.
     example: >-
-      Milk separator, decanter centrifuges in sewage plants, laboratory centrifuge for blood
-      samples, ultracentrifuge, gas centrifuges for uranium enrichment, spin dryer
-    conditions: A density difference between the components to be separated.
+      Laboratory centrifuge, gas centrifuge, decanter centrifuge, peeler centrifuge, tubular
+      centrifuge, spin dryer, human centrifuge, sugar centrifuge
+    conditions: ''
     limits: >-
-      Rotational speed is limited by rotor strength; very small particles with a small density
-      difference can only be separated in ultracentrifuges.
+      Very fine particles or molecules with minimal density differences require extremely
+      high rotational speeds that approach the structural limits of the materials. In gases,
+      the thermal motion of the molecules limits the separation efficiency.
     sideEffects: >-
-      Imbalance causes vibration and bearing loads; rotor failure can be very dangerous.
+      The high rotational speed causes severe vibrations in case of imbalance, significant
+      noise, and mechanical wear on the bearings. Air friction on the rotor generates heat,
+      which can damage sensitive samples without additional cooling.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-29'

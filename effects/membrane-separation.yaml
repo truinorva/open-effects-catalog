@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: membrane-separation
+kind: effect
+home: hold|liquid
+functions:
+  - concentrate|gas
+  - concentrate|liquid
+  - hold|liquid
+  - remove|liquid
+  - separate|liquid
+parameters:
+  - decrease|concentration
+  - increase|concentration
+  - increase|purity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Membrantechnik
+  - https://en.wikipedia.org/wiki/Membrane_technology
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Membrantrennung
+    description: >-
+      Eine halbdurchlässige Barriere trennt Stoffgemische aufgrund physikalischer oder chemischer
+      Unterschiede der einzelnen Komponenten. Der Transport erfolgt entweder durch Konvektion
+      in winzigen Poren oder durch Lösen und Diffundieren innerhalb des Membranmaterials.
+      Als Triebkraft dient meist eine Druckdifferenz, ein Konzentrationsgefälle oder ein elektrisches
+      Feld zwischen beiden Seiten.
+    example: >-
+      Dialysator, Umkehrosmoseanlage, Brennstoffzelle, Meerwasserentsalzungsanlage, Tangentialflussfilter,
+      Benzindampfrückgewinnungsanlage
+    conditions: ''
+    limits: >-
+      Zu große Partikel oder klebrige Substanzen verstopfen die Durchlässe dauerhaft. Aggressive
+      Chemikalien und extreme Temperaturen zerstören das empfindliche Barrierepolymer.
+    sideEffects: >-
+      Es bildet sich eine blockierende Deckschicht auf der Oberfläche, die den Durchfluss
+      stark verringert. Die Reinigung erfordert regelmäßige Spülzyklen oder chemische Zusätze.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Membrane Separation
+    description: >-
+      A semi-permeable barrier separates mixtures based on physical or chemical differences
+      of the individual components. Transport occurs either by convection in tiny pores or
+      by dissolution and diffusion within the membrane material. The driving force is usually
+      a pressure difference, a concentration gradient, or an electric field between both sides.
+    example: >-
+      Dialyzer, reverse osmosis system, fuel cell, seawater desalination plant, cross-flow
+      filter, gasoline vapor recovery unit
+    conditions: ''
+    limits: >-
+      Excessively large particles or sticky substances clog the passages permanently. Aggressive
+      chemicals and extreme temperatures destroy the sensitive barrier polymer.
+    sideEffects: >-
+      A blocking cake layer forms on the surface, which greatly reduces the flow rate. Cleaning
+      requires regular backwashing cycles or chemical additives.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: superinsulation
+kind: effect
+home: keep-temp|liquid
+functions:
+  - keep-temp|gas
+  - keep-temp|liquid
+parameters:
+  - decrease|heat-conduction
+  - stabilise|temperature
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Multilayer_Insulation
+  - https://en.wikipedia.org/wiki/Multi-layer_insulation
+  - https://doi.org/10.1016/j.rser.2014.03.017
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Superisolation
+    description: >-
+      Mehrlagige Strahlungsschirme mindern den Wärmeaustausch im Vakuum, indem sie elektromagnetische
+      Strahlungsenergie stufenweise reflektieren. Dünne, metallisch beschichtete Folien sind
+      durch Abstandshalter getrennt, sodass jede Zwischenschicht als thermische Barriere fungiert
+      und die Nettoabstrahlung verringert. Unter atmosphärischem Druck benötigt der Aufbau
+      eine Kombination mit Vakuumkammern, um die Wärmeleitung von Gasen zu unterbinden.
+    example: >-
+      Raumfahrzeug-Thermiersolation, Kryostat, Kryogentank, Supraleitender Magnet, Vakuum-Isolationspaneel,
+      Kryogene Rohrleitung
+    conditions: ''
+    limits: >-
+      Gaskonvektion oder direkter Berührungskontakt zwischen den Folien heben die Dämmwirkung
+      weitgehend auf. Mechanische Pressung oder direkte Wärmeleitung über Befestigungselemente
+      verschlechtern den thermischen Widerstand massiv.
+    sideEffects: >-
+      Eingeschlossene Gasreste können beim Übergang ins Vakuum zu strukturellen Schäden durch
+      Ausdehnung führen. Elektrostatische Aufladungen der metallischen Schichten erfordern
+      eine zusätzliche elektrische Erdung.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Superinsulation
+    description: >-
+      Multiple radiation shields reduce heat exchange in a vacuum by step-wise reflecting
+      electromagnetic radiation energy. Thin, metal-coated films are separated by spacers
+      so that each intermediate layer acts as a thermal barrier, diminishing net radiation.
+      Under atmospheric pressure, the assembly requires combination with vacuum chambers to
+      prevent heat conduction through gases.
+    example: >-
+      Spacecraft thermal insulation, Cryostat, Cryogenic tank, Superconducting magnet, Vacuum
+      insulation panel, Cryogenic pipeline
+    conditions: ''
+    limits: >-
+      Gas convection or direct touch contact between the films largely eliminates the insulating
+      effect. Mechanical compression or direct heat conduction via fastening elements severely
+      degrades the thermal resistance.
+    sideEffects: >-
+      Trapped gas residues can cause structural damage due to expansion during the transition
+      to a vacuum. Electrostatic charging of the metallic layers requires additional electrical
+      grounding.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

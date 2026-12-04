@@ -1,24 +1,28 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: distillation
-kind: application
+kind: effect
 home: separate|liquid
 functions:
-  - separate|liquid
+  - change-phase|liquid
   - concentrate|liquid
+  - remove|liquid
+  - separate|liquid
 parameters:
+  - change|state
+  - decrease|concentration
+  - decrease|purity
   - increase|purity
-  - increase|concentration
-uses:
-  - condensation
+uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Destillation
   - https://en.wikipedia.org/wiki/Distillation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,41 +31,48 @@ text:
   de:
     name: Destillation
     description: >-
-      Ein flüssiges Gemisch wird zum Sieden erhitzt; der Dampf enthält mehr von den leichter
-      flüchtigen Bestandteilen und wird abgeleitet und wieder kondensiert. In Kolonnen mit
-      vielen Böden oder Packungen wiederholen sich Verdampfen und Kondensieren vielfach hintereinander
-      (Rektifikation), so dass sich auch Stoffe mit nahe beieinanderliegenden Siedepunkten
-      sehr rein trennen lassen.
+      Unterschiedliche Siedepunkte der Komponenten einer flüssigen Mischung ermöglichen deren
+      Trennung durch gezieltes Verdampfen und anschließendes Verflüssigen des Dampfes. Das
+      Verfahren trennt flüchtige Stoffe von schwer verdampfbaren Anteilen, ohne dass chemische
+      Hilfsstoffe zugesetzt werden müssen. Die Zusammensetzung des entstehenden Gases weicht
+      dabei von der der flüssigen Phase ab.
     example: >-
-      Erdölraffination, Herstellung von Spirituosen, Luftzerlegung, Lösemittelrückgewinnung,
-      Gewinnung von destilliertem Wasser, Meerwasserentsalzung
-    conditions: >-
-      Unterschiedliche Flüchtigkeit der Komponenten sowie Wärmezufuhr und Kühlung.
+      Erdölrektifikation, Trinkwassergewinnung durch Meerwasserentsalzung, Alkoholbrennerei,
+      kryogene Luftzerlegung, Vakuumdestillation zur Lösemittelrückgewinnung
+    conditions: ''
     limits: >-
-      Azeotrope Gemische lassen sich durch einfache Destillation nicht über die azeotrope
-      Zusammensetzung hinaus trennen, und temperaturempfindliche Stoffe zersetzen sich, wenn
-      man nicht unter vermindertem Druck arbeitet.
-    sideEffects: Hoher Energiebedarf.
+      Das Verfahren versagt bei Azeotropen, deren flüssige und gasförmige Phase dieselbe Zusammensetzung
+      aufweisen. Zudem dürfen sich die zu trennenden Substanzen bei der erforderlichen Siedetemperatur
+      thermisch nicht zersetzen.
+    sideEffects: >-
+      Der Phasenübergang erfordert erhebliche thermische Energie, was zu einem sehr hohen
+      Energiebedarf führt. Bei thermisch empfindlichen Stoffen droht zudem ein chemischer
+      Abbau im Sumpf der Anlage.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Distillation
     description: >-
-      A liquid mixture is heated to boiling; the vapour contains more of the more volatile
-      components and is drawn off and condensed again. In columns with many trays or packings,
-      evaporation and condensation are repeated many times in succession (rectification),
-      so that even substances with close boiling points can be separated to high purity.
+      Different boiling points of the components in a liquid mixture enable their separation
+      through selective vaporization and subsequent liquefaction of the vapor. This process
+      separates volatile substances from less volatile components without requiring additional
+      chemical agents. The composition of the resulting gas phase differs from that of the
+      liquid phase.
     example: >-
-      Crude oil refining, production of spirits, air separation, solvent recovery, production
-      of distilled water, seawater desalination
-    conditions: Different volatility of the components, and heat supply and cooling.
+      Crude oil rectification, drinking water production via seawater desalination, alcohol
+      distillation, cryogenic air separation, vacuum distillation for solvent recovery
+    conditions: ''
     limits: >-
-      Azeotropic mixtures cannot be separated beyond the azeotropic composition by simple
-      distillation, and heat-sensitive substances decompose unless the pressure is reduced.
-    sideEffects: High energy consumption.
+      The process fails with azeotropes, where the liquid and gas phases share the same composition.
+      Additionally, the substances to be separated must not thermally decompose at the required
+      boiling temperature.
+    sideEffects: >-
+      The phase transition requires significant thermal energy, leading to very high energy
+      consumption. Thermally sensitive substances also risk chemical degradation in the bottom
+      of the distillation column.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

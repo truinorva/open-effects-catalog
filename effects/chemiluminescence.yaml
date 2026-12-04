@@ -1,25 +1,24 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: chemiluminescence
 kind: effect
-home: produce|field
+home: detect|gas
 functions:
-  - produce|field
-  - detect|liquid
-  - measure|liquid
-  - measure|gas
+  - absorb|field
+  - detect|gas
 parameters:
   - increase|brightness
-  - measure|concentration
 uses: []
 domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Chemilumineszenz
   - https://en.wikipedia.org/wiki/Chemiluminescence
+  - https://doi.org/10.1021/ja00801a011
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -28,41 +27,44 @@ text:
   de:
     name: Chemilumineszenz
     description: >-
-      Bei manchen chemischen Reaktionen entsteht ein Produkt in einem elektronisch angeregten
-      Zustand, das seine überschüssige Energie als Licht statt als Wärme abgibt. Die Lichtausbeute
-      hängt von der Konzentration der Reaktionspartner ab, sodass sich aus der Helligkeit
-      sehr empfindlich auf Stoffmengen schließen lässt.
+      Elektromagnetische Strahlung entsteht direkt aus der Energie einer chemischen Umwandlung,
+      indem Reaktionsprodukte in einen elektronisch angeregten Zustand geraten und beim Zurückfallen
+      in das Grundniveau Photonen abgeben. Die Lichtemission setzt ohne vorherige Zufuhr von
+      Strahlungsenergie ein und unterscheidet sich dadurch von der Fluoreszenz oder Phosphoreszenz.
+      Die Wellenlänge des ausgesandten Lichts hängt von den beteiligten Molekülstrukturen
+      oder zugesetzten Farbstoffen ab.
     example: >-
-      Knicklichter, Luminol-Nachweis von Blutspuren, Chemilumineszenz-Immunoassays, Stickoxid-Analysatoren
-      mit Ozon, Detektion beim Western Blot
-    conditions: >-
-      Eine Reaktion, die genug Energie freisetzt, um ein Molekül elektronisch anzuregen, und
-      ein Produkt, das diese Energie als Licht abgibt.
+      Kriminaltechnischer Luminol-Test, Knicklicht, Chemilumineszenz-Detektor für Stickoxide,
+      Chemilumineszenz-Immunoassay, Pyrosequenzierung, Western Blot mit HRP-Substrat
+    conditions: ''
     limits: >-
-      Das Leuchten hält nur so lange an, wie die Reaktion läuft, und lässt mit dem Verbrauch
-      der Reaktionspartner nach.
-    sideEffects: ''
+      Hohe Temperaturen beschleunigen den Zerfall der Zwischenprodukte unwiderruflich, während
+      Fremdstoffe oder Quencher die Lichtausbeute stark verringern.
+    sideEffects: >-
+      Verbrauchte Ausgangsstoffe beenden die Lichtabgabe dauerhaft und hinterlassen chemische
+      Abfälle.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Chemiluminescence
     description: >-
-      In some chemical reactions a product is formed in an electronically excited state and
-      releases its excess energy as light instead of heat. The light output depends on the
-      concentration of the reactants, so the brightness allows very sensitive conclusions
-      about amounts of substance.
+      Electromagnetic radiation is generated directly from the energy of a chemical transformation
+      as reaction products enter an electronically excited state and emit photons upon returning
+      to the ground level. The light emission occurs without prior input of radiant energy,
+      distinguishing it from fluorescence or phosphorescence. The wavelength of the emitted
+      light depends on the participating molecular structures or added dyes.
     example: >-
-      Glow sticks, luminol test for blood traces, chemiluminescence immunoassays, nitrogen
-      oxide analysers using ozone, Western blot detection
-    conditions: >-
-      A reaction that releases enough energy to excite a molecule electronically, and a product
-      that gives off this energy as light.
+      Forensic luminol test, glow stick, chemiluminescence detector for nitrogen oxides, chemiluminescence
+      immunoassay, pyrosequencing, Western blot with HRP substrate
+    conditions: ''
     limits: >-
-      The glow lasts only as long as the reaction runs and fades as the reactants are consumed.
-    sideEffects: ''
+      High temperatures irreversibly accelerate the decomposition of intermediates, while
+      impurities or quenchers greatly reduce the quantum yield.
+    sideEffects: >-
+      Depleted reactants permanently stop the light emission and leave behind chemical waste.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermoelasticity
+kind: effect
+home: deform|solid
+functions:
+  - change-phase|solid
+  - deform|solid
+  - heat|solid
+  - vibrate|solid
+parameters:
+  - change|shape
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Thermoplastic
+  - https://doi.org/10.1016/0022-5096(67)90024-5
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Thermoelastizität
+    description: >-
+      Änderungen der Temperatur bewirken eine Verformung fester Körper, während eine mechanische
+      Spannung oder Verformung eine Temperaturänderung im Material auslöst. Dieser Kopplungseffekt
+      beruht auf dem Zusammenspiel zwischen thermischer Ausdehnung und der elastischen Gitterstruktur
+      oder Polymerkettenbewegung. Bei elastischen Deformationen verlaufen diese Temperatur-
+      und Formänderungen im Material reversibel.
+    example: >-
+      Manganin-Widerstandsmessstreifen, Dehnungsstreifen-Temperaturkompensation, Resonanz-Kraftsensor,
+      Infrarot-Elastographie, Mikroelektromechanischer Silizium-Resonator, Ausgleichs-Unruh,
+      Bimetall-Schaltwerk
+    conditions: ''
+    limits: >-
+      Überstiegt die mechanische Last die Elastizitätsgrenze des Werkstoffs, kommt es zu plastischen
+      Verformungen und der Effekt verliert seine Reversibilität. Bei zu hohen Temperaturen
+      zersetzt sich die Materialstruktur oder schmilzt.
+    sideEffects: >-
+      Wechselnde thermische und mechanische Belastungen führen zu Materialermüdung und können
+      Rissbildung im Werkstoff verursachen. Schnelle Temperaturwechsel erzeugen unerwünschte
+      Eigenspannungen in festgehaltenen Bauteilen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Thermoelasticity
+    description: >-
+      Temperature changes induce deformation in solid bodies, whereas mechanical stress or
+      strain triggers a temperature change within the material. This coupling effect relies
+      on the interplay between thermal expansion and the elastic lattice structure or polymer
+      chain movement. During elastic deformations, these temperature and shape changes inside
+      the material remain reversible.
+    example: >-
+      Manganin resistance strain gauge, Strain gauge temperature compensation, Resonating
+      force sensor, Infrared elastography, Silicon microelectromechanical resonator, Thermal
+      compensation balance wheel, Bimetallic switch mechanism
+    conditions: ''
+    limits: >-
+      If the mechanical load exceeds the elastic limit of the material, plastic deformation
+      occurs and the effect loses its reversibility. Excessive temperatures lead to structural
+      decomposition or melting of the material.
+    sideEffects: >-
+      Alternating thermal and mechanical loads lead to material fatigue and can cause microcracks
+      in the component. Rapid temperature shifts generate unwanted internal stresses in constrained
+      components.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

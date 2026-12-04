@@ -1,14 +1,13 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: dielectric-heating
 kind: effect
-home: heat|solid
+home: heat|particles
 functions:
+  - heat|liquid
+  - heat|particles
   - heat|solid
-  - join|solid
-  - remove|solid
 parameters:
   - increase|temperature
-  - decrease|humidity
 uses: []
 domain:
   id: Physik
@@ -19,53 +18,57 @@ sources:
   - https://de.wikipedia.org/wiki/Dielektrische_Erw%C3%A4rmung
   - https://en.wikipedia.org/wiki/Dielectric_heating
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Hochfrequenz-Erwärmung (dielektrisch)
+    name: Dielektrische Erwärmung
     description: >-
-      Ein schlecht leitendes, aber polares oder ionenhaltiges Material wird zwischen zwei
-      Elektroden einem hochfrequenten elektrischen Wechselfeld ausgesetzt, meist bei 13,56,
-      27,12 oder 40,68 MHz. Dipole, die dem Feld ständig nachzudrehen versuchen, und hin-
-      und herwandernde Ionen setzen die Feldenergie im ganzen Volumen in Wärme um. Die Wellenlänge
-      ist viel größer als bei Mikrowellen, so dass auch dicke Güter gleichmäßiger durchwärmt
-      werden.
+      Ein elektrisch isolierendes Material erwärmt sich in einem hochfrequenten elektromagnetischen
+      Wechselfeld, da sich polare Moleküle ständig nach dem Feld ausrichten. Die Reibung und
+      Stöße dieser rotierenden Dipole wandeln die Feldenergie direkt im Inneren des Stoffes
+      in thermische Energie um. Bei leitfähigen Flüssigkeiten trägt zusätzlich die Bewegung
+      von Ionen im Wechselfeld zur Erwärmung bei.
     example: >-
-      Hochfrequenzschweißen von PVC-Folien (Planen, Blutbeutel), Verleimen und Trocknen von
-      Holz, Auftauen von Gefrierblöcken, Entwesung von Lebensmitteln, Vorwärmen von Kunststoffpressmassen
-    conditions: >-
-      Ein Material mit merklichen dielektrischen Verlusten wie PVC, Holz, Lebensmittel oder
-      feuchte Güter, während unpolare Kunststoffe wie PE oder PP sich so nicht erwärmen lassen.
+      Mikrowellenofen, Hochfrequenz-Holztrocknungsanlage, Diathermiegerät, kapazitive Leimpresse,
+      Hochfrequenz-Schädlingsbekämpfungsanlage
+    conditions: ''
     limits: >-
-      Ungleichmäßige Feuchte oder Dicke führt zu Überhitzungsstellen, und Metallteile im Feld
-      können Überschläge auslösen.
-    sideEffects: Elektromagnetische Abstrahlung, die abgeschirmt werden muss.
+      Völlig unpolare Werkstoffe mit sehr geringem Imaginärteil der Permittivität lassen sich
+      nicht erwärmen. Zudem sinkt die Eindringtiefe des Feldes bei sehr hohen Frequenzen auf
+      wenige Millimeter, was die Erwärmung dickerer Objekte auf die Oberfläche beschränkt.
+    sideEffects: >-
+      Es besteht die Gefahr von ungleichmäßiger Erwärmung und lokalen Überhitzungen durch
+      ungleiche Feuchtigkeitsverteilung. Zudem erfordern die Anlagen sehr hohe elektrische
+      Spannungen und verursachen hohe Anschaffungskosten.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Radio-frequency dielectric heating
+    name: Dielectric Heating
     description: >-
-      A poorly conducting but polar or ion-containing material is exposed between two electrodes
-      to a high-frequency alternating electric field, usually at 13.56, 27.12 or 40.68 MHz.
-      Dipoles constantly trying to follow the field and ions moving back and forth convert
-      the field energy into heat throughout the volume. The wavelength is much longer than
-      with microwaves, so even thick goods are heated more evenly.
+      An electrically insulating material heats up in a high-frequency alternating electromagnetic
+      field because polar molecules continuously realign themselves with the field. The friction
+      and collisions of these rotating dipoles convert the field energy into thermal energy
+      directly inside the substance. In conductive liquids, the movement of ions in the alternating
+      field additionally contributes to the heating.
     example: >-
-      High-frequency welding of PVC films (tarpaulins, blood bags), gluing and drying of wood,
-      thawing of frozen blocks, disinfestation of food, preheating of plastic moulding compounds
-    conditions: >-
-      A material with noticeable dielectric losses such as PVC, wood, food or moist goods,
-      while non-polar plastics such as PE or PP cannot be heated this way.
+      Microwave oven, high-frequency wood dryer, diathermy device, capacitive glue press,
+      high-frequency pest control system
+    conditions: ''
     limits: >-
-      Uneven moisture or thickness leads to hot spots, and metal parts in the field can cause
-      flashovers.
-    sideEffects: Electromagnetic radiation that has to be shielded.
+      Completely non-polar materials with a very low imaginary part of the permittivity cannot
+      be heated. Furthermore, at very high frequencies, the penetration depth of the field
+      decreases to a few millimeters, restricting the heating of thicker objects to the surface.
+    sideEffects: >-
+      There is a risk of uneven heating and localized hotspots due to non-uniform moisture
+      distribution. Additionally, the systems require very high electrical voltages and involve
+      high acquisition costs.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

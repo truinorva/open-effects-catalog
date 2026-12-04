@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: decantation
+kind: effect
+home: separate|liquid
+functions:
+  - concentrate|particles
+  - remove|liquid
+  - separate|liquid
+  - separate|particles
+parameters:
+  - change|position
+  - decrease|quantity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Dekantieren
+  - https://en.wikipedia.org/wiki/Decantation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Dekantieren
+    description: >-
+      Beim Dekantieren wird eine obenstehende Flüssigkeit vorsichtig von einem abgesetzten
+      Feststoff oder einer schwereren Flüssigkeitsphase abgegossen. Das Verfahren nutzt den
+      Dichteunterschied der beteiligten Stoffe nach einer erfolgten Entmischung oder Ablagerung.
+    example: >-
+      Vollmantelschneckenzentrifuge, Scheidetrichter, Wein-Dekantierkaraffe, Schlammabsetzbecken,
+      Rahmabscheider
+    conditions: ''
+    limits: >-
+      Das Verfahren erfordert einen ausreichenden Dichteunterschied der Phasen und eine vorherige
+      Sedimentation. Bei sehr feinen Schwebstoffen oder geringen Dichteunterschieden bleibt
+      die Trennung unvollständig.
+    sideEffects: >-
+      Es verbleibt meist ein Rest der leichten Phase beim Sediment, oder ein Teil des Bodensatzes
+      wird beim Abgießen wieder aufgewirbelt und verunreinigt das Dekantat.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Decantation
+    description: >-
+      Decantation involves carefully pouring off a supernatant liquid from a settled solid
+      or a heavier liquid phase. The process utilizes the density difference of the substances
+      involved after separation or sedimentation has occurred.
+    example: >-
+      Decanter centrifuge, separatory funnel, wine decanter, mud settling basin, cream separator
+    conditions: ''
+    limits: >-
+      The process requires a sufficient density difference between the phases and prior sedimentation.
+      With very fine suspended solids or minimal density differences, the separation remains
+      incomplete.
+    sideEffects: >-
+      A residue of the light phase usually remains with the sediment, or part of the sediment
+      is resuspended during pouring, contaminating the decantate.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

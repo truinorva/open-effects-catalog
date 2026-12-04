@@ -1,8 +1,9 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: rheopecty
 kind: effect
-home: stabilise|liquid
+home: hold|liquid
 functions:
+  - hold|liquid
   - stabilise|liquid
 parameters:
   - increase|viscosity
@@ -16,6 +17,7 @@ sources:
   - https://de.wikipedia.org/wiki/Rheopexie
   - https://en.wikipedia.org/wiki/Rheopecty
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -24,36 +26,45 @@ text:
   de:
     name: Rheopexie
     description: >-
-      Rheopexe Stoffe werden unter andauernder Scherung mit der Zeit zäher und kehren in Ruhe
-      wieder zu ihrer ursprünglichen, niedrigeren Viskosität zurück. Ursache ist meist, dass
-      die Scherbewegung den Aufbau einer inneren Struktur fördert, etwa das Zusammenlagern
-      von Teilchen oder Molekülen; das Verhalten ist das zeitabhängige Gegenstück zur Thixotropie.
-    example: Gipssuspensionen, einige Druckfarben und Schmierfette
-    conditions: >-
-      Andauernde, meist mäßige Scherung eines strukturbildenden Stoffes, etwa einer Suspension
-      mit länglichen oder plättchenförmigen Teilchen.
-    limits: ''
+      Rheopexe Fluide verändern ihre Zähflüssigkeit unter anhaltender mechanischer Belastung.
+      Die Viskosität steigt mit der Dauer der Schereinwirkung an und sinkt nach dem Ende der
+      Bewegung zeitverzögert wieder auf den Ausgangswert. Ursache ist eine reversible Umlagerung
+      der inneren Struktur, die stärkere Wechselwirkungen zwischen den Partikeln hervorruft.
+    example: >-
+      Gips-Wasser-Suspension, Polymethylacrylsäure-Wasser-Lösung, Druckfarbe, Gelenkschmiere,
+      rheopexer Stoßdämpfer, rheopexe Schutzkleidung
+    conditions: ''
+    limits: >-
+      Der Verfestigungseffekt bleibt aus, wenn die mechanische Belastung zu kurz einwirkt,
+      da die Strukturänderung Zeit benötigt. Bei unvollständiger Rückbildung verbleibt das
+      Fluid dauerhaft in einem zähflüssigeren Zustand.
     sideEffects: >-
-      Das zeitabhängige Eindicken kann Pump- und Mischvorgänge unerwartet erschweren.
+      Die zeitverzögerte Verflüssigung nach der Belastung kann zu Blockaden in Rohrleitungen
+      oder Ventilen führen. Der mechanische Widerstand während der Scherung erhöht den Energiebedarf
+      von Pumpen und Rührwerken.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Rheopecty
     description: >-
-      Rheopectic materials become more viscous over time under continued shear and return
-      to their original, lower viscosity at rest. The usual cause is that the shearing motion
-      promotes the build-up of an internal structure, such as particles or molecules aggregating;
-      the behaviour is the time-dependent counterpart of thixotropy.
-    example: Gypsum suspensions, some printing inks and lubricating greases
-    conditions: >-
-      Continued, usually moderate shear of a structure-forming material, such as a suspension
-      of elongated or platelet-shaped particles.
-    limits: ''
+      Rheopectic fluids alter their flow properties under continuous mechanical stress. Their
+      viscosity increases with the duration of the shear force and decreases back to the initial
+      state with a time delay once the movement stops. This is caused by a reversible rearrangement
+      of the internal structure, which creates stronger interactions between the particles.
+    example: >-
+      Gypsum-water suspension, polymethylacrylic acid-water solution, printing ink, synovial
+      fluid, rheopectic shock absorber, rheopectic body armor
+    conditions: ''
+    limits: >-
+      The thickening effect fails to occur if the mechanical stress is applied too briefly,
+      as the structural change requires time. Incomplete relaxation leaves the fluid permanently
+      in a more viscous state.
     sideEffects: >-
-      The time-dependent thickening can unexpectedly hamper pumping and mixing.
+      The delayed liquefaction after stress can cause blockages in pipes or valves. The mechanical
+      resistance during shearing increases the energy consumption of pumps and agitators.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,14 +1,15 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: thermoacoustics
 kind: effect
-home: vibrate|gas
+home: move|gas
 functions:
-  - vibrate|gas
-  - produce|field
   - cool|gas
+  - heat|gas
+  - move|gas
+  - vibrate|gas
+  - vibrate|solid
 parameters:
   - increase|vibration
-  - increase|sound
 uses: []
 domain:
   id: Physik
@@ -19,53 +20,57 @@ sources:
   - https://de.wikipedia.org/wiki/Thermoakustik
   - https://en.wikipedia.org/wiki/Thermoacoustics
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Thermoakustik (thermoakustischer Effekt)
+    name: Thermoakustik
     description: >-
-      Wärme und Schall lassen sich ineinander umwandeln: Wird einem schwingenden Gas jeweils
-      im Moment höchster Verdichtung Wärme zugeführt, wächst die Schwingung an, sodass ein
-      starkes Temperaturgefälle in einer Röhre von selbst einen lauten Ton anfacht. Umgekehrt
-      pumpt eine stehende Schallwelle in einem porösen Stapel Wärme von einem Ende zum anderen,
-      weil die hin- und hergeschobenen Gaspakete beim Verdichten Wärme an die Wand abgeben
-      und beim Entspannen wieder aufnehmen.
+      Der Effekt beruht auf der wechselseitigen Umwandlung von thermischer Energie und akustischen
+      Schwingungen in einem gasförmigen Medium. Temperaturunterschiede erzeugen periodische
+      Druck- und Dichteschwankungen, die sich als Schallwellen ausbreiten, während umgekehrt
+      intensive Schallwellen Temperaturdifferenzen hervorrufen können. Dieser Prozess koppelt
+      thermodynamische Zustandsänderungen direkt an die Bewegung des Fluids.
     example: >-
-      Rijke-Rohr, Sondhauss-Rohr beim Glasblasen, thermoakustische Kühler, Brennkammerschwingungen
-      in Gasturbinen und Raketentriebwerken
-    conditions: >-
-      Gas in einem Resonator; ausreichend großes Temperaturgefälle über einer Struktur mit
-      passendem Porendurchmesser.
-    limits: ''
+      Thermoakustische Kältemaschine, Thermoakustischer Generator, Rijke-Rohr, Sondhauss-Rohr,
+      Pulsröhrenkühler
+    conditions: ''
+    limits: >-
+      Der Prozess benötigt sehr hohe Schallpegel von oft über 160 Dezibel, um messbare Temperaturänderungen
+      oder nutzbare mechanische Arbeit zu erzielen. Bei geringen Temperaturgradienten bricht
+      die akustische Schwingung vollständig zusammen.
     sideEffects: >-
-      In Brennkammern kann die Rückkopplung zwischen Flamme und Schall heftige Druckschwingungen
-      auslösen, die Bauteile beschädigen.
+      Die extremen Schallpegel im Inneren der Systeme führen zu starker Lärmbelastung der
+      Umgebung, wenn keine aufwendige Schalldämmung eingesetzt wird. Zudem begrenzen viskose
+      Reibungsverluste des oszillierenden Gases an den Kanalwänden den Wirkungsgrad.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Thermoacoustics (thermoacoustic effect)
+    name: Thermoacoustics
     description: >-
-      Heat and sound can be converted into one another: if heat is added to an oscillating
-      gas at the moment of greatest compression, the oscillation grows, so a steep temperature
-      gradient in a tube excites a loud tone by itself. Conversely, a standing sound wave
-      in a porous stack pumps heat from one end to the other, because the gas parcels shuttling
-      back and forth give off heat to the wall when compressed and take it up again when expanded.
+      The effect is based on the mutual conversion between thermal energy and acoustic oscillations
+      within a gaseous medium. Temperature differences generate periodic pressure and density
+      fluctuations that propagate as sound waves, while conversely, intense sound waves can
+      induce temperature gradients. This process directly couples thermodynamic state changes
+      to the movement of the fluid.
     example: >-
-      Rijke tube, Sondhauss tube in glassblowing, thermoacoustic refrigerators, combustion
-      oscillations in gas turbines and rocket engines
-    conditions: >-
-      Gas in a resonator; sufficiently large temperature gradient across a structure with
-      suitable pore size.
-    limits: ''
+      Thermoacoustic refrigerator, Thermoacoustic generator, Rijke tube, Sondhauss tube, Pulse
+      tube cryocooler
+    conditions: ''
+    limits: >-
+      The process requires very high sound pressure levels, often exceeding 160 decibels,
+      to achieve measurable temperature changes or usable mechanical work. At low temperature
+      gradients, the acoustic oscillation ceases completely.
     sideEffects: >-
-      In combustion chambers the feedback between flame and sound can trigger violent pressure
-      oscillations that damage components.
+      The extreme sound levels inside the systems cause severe noise pollution in the surroundings
+      unless heavy acoustic insulation is applied. Additionally, viscous friction losses of
+      the oscillating gas against the channel walls limit the efficiency.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

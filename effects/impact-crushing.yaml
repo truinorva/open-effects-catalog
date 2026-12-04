@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: impact-crushing
+kind: effect
+home: disassemble|particles
+functions:
+  - deform|solid
+  - disassemble|particles
+parameters:
+  - decrease|size
+  - increase|surface-area
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Rotorm%C3%BChle
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Prallzerkleinerung
+    description: >-
+      Hohe Kinetische Energie bricht spröde Feststoffe beim Aufprall auf eine Prallplatte
+      oder rotierende Werkzeuge. Die schlagartige mechanische Belastung überschreitet die
+      Festigkeit des Materials und führt zum Zerfall in kleinere Fragmente. Ergänzend wirken
+      Scherkräfte und Eigenkollisionen der Partikel zur weiteren Feinzerkleinerung.
+    example: >-
+      Prallbrecher, Rotorprallmühle, Schlagrotormühle, Zentrifugalmühle, Strahlmühle
+    conditions: ''
+    limits: >-
+      Zähe oder elastische Werkstoffe verformen sich plastisch, ohne zu brechen. Feuchte oder
+      klebrige Materialien Anbackungen an den Prallflächen.
+    sideEffects: >-
+      Starker Verschleiß an den Prallwerkzeugen erfordert regelmäßigen Austausch. Die Umwandlung
+      von Bewegungsenergie erzeugt Wärme und Lärm.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Impact Crushing
+    description: >-
+      High kinetic energy fractures brittle solids upon impact with an impact plate or rotating
+      tools. The sudden mechanical stress exceeds the material strength and leads to disintegration
+      into smaller fragments. In addition, shear forces and collisions between particles contribute
+      to further fine comminution.
+    example: >-
+      Impact crusher, Rotor impact mill, Beater rotor mill, Ultra centrifugal mill, Jet mill
+    conditions: ''
+    limits: >-
+      Tough or elastic materials undergo plastic deformation without breaking. Moist or sticky
+      substances cause caking on the impact surfaces.
+    sideEffects: >-
+      Severe wear on the impact tools requires regular replacement. The conversion of kinetic
+      energy generates heat and noise.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

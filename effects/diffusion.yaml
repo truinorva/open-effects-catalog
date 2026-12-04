@@ -1,24 +1,29 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: diffusion
 kind: effect
-home: mix|gas
+home: move|gas
 functions:
+  - change-phase|gas
   - mix|gas
-  - mix|liquid
   - mix|solid
+  - move|gas
+  - remove|gas
   - separate|gas
 parameters:
+  - change|position
+  - decrease|concentration
   - increase|homogeneity
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Diffusion
   - https://en.wikipedia.org/wiki/Diffusion
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,47 +32,46 @@ text:
   de:
     name: Diffusion
     description: >-
-      Durch die ungeordnete Wärmebewegung von Atomen und Molekülen gleichen sich Konzentrationsunterschiede
-      ohne äußeren Antrieb allmählich aus. Der Stoffstrom ist proportional zum Konzentrationsgefälle
-      (Ficksches Gesetz); in Gasen ist die Diffusion schnell, in Flüssigkeiten langsamer und
-      in Festkörpern erst bei hohen Temperaturen merklich. Die zurückgelegte Strecke wächst
-      nur mit der Wurzel aus der Zeit, daher wirkt Diffusion vor allem über kurze Wege.
+      Teilchen bewegen sich aufgrund ihrer thermischen Eigenenergie ungeordnet im Raum und
+      verteilen sich selbsttätig. Dieser physikalische Transportvorgang gleicht Konzentrationsunterschiede
+      ohne äußere mechanische Einwirkung aus. Der Stoffstrom fließt dabei entlang des Konzentrationsgefälles
+      vom Ort der höheren zum Ort der niedrigeren Konzentration.
     example: >-
-      Einsatzhärten und Nitrieren von Stahl, Dotieren von Halbleitern, Wasserstoffreinigung
-      mit Palladiummembranen, Gasaustausch in der Lunge, Dialyse
-    conditions: >-
-      Ein Konzentrationsgefälle und ausreichende Beweglichkeit der Teilchen, in Festkörpern
-      meist eine hohe Temperatur.
+      Einsatzhärten von Stahl, Sintervorgang, Membrantrennverfahren, Lungenatmung, Halbleiterdotierung,
+      Wasserdampfdiffusion in Außenwänden
+    conditions: ''
     limits: >-
-      Über große Entfernungen ist Diffusion sehr langsam und wird in Fluiden von der Konvektion
-      übertroffen.
+      Der Transportweg ist auf mikroskopische Distanzen im Nano- bis Millimeterbereich beschränkt,
+      da die benötigte Zeit quadratisch mit der Entfernung ansteigt. Bei niedrigen Temperaturen
+      erstarrt die Bewegung in Festkörpern nahezu vollständig.
     sideEffects: >-
-      Unerwünschte Durchmischung von Schichten, Gasverlust durch Behälterwände und Alterung
-      von Lötstellen und Halbleiterbauteilen.
+      Unerwünschte Durchmischungsprozesse mindern die Reinheit von abgegrenzten Stoffschichten.
+      In Bauteilen führt das Eindringen fremder Atome zu Materialermüdung, Korrosion oder
+      unbeabsichtigten Gefügeveränderungen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Diffusion
     description: >-
-      Through the random thermal motion of atoms and molecules, concentration differences
-      gradually even out without any external drive. The flow of substance is proportional
-      to the concentration gradient (Fick's law); diffusion is fast in gases, slower in liquids
-      and noticeable in solids only at high temperatures. The distance covered grows only
-      with the square root of time, so diffusion acts mainly over short distances.
+      Particles move randomly in space due to their thermal energy and disperse spontaneously.
+      This physical transport process balances concentration differences without external
+      mechanical influence. The mass flow runs along the concentration gradient from the region
+      of higher to lower concentration.
     example: >-
-      Case hardening and nitriding of steel, doping of semiconductors, hydrogen purification
-      with palladium membranes, gas exchange in the lungs, dialysis
-    conditions: >-
-      A concentration gradient and sufficient mobility of the particles, in solids usually
-      a high temperature.
+      Case hardening of steel, sintering process, membrane separation, pulmonary respiration,
+      semiconductor doping, water vapor diffusion in building envelopes
+    conditions: ''
     limits: >-
-      Over large distances diffusion is very slow and is outpaced by convection in fluids.
+      The transport distance is limited to microscopic scales in the nanometer to millimeter
+      range because the required time increases quadratically with distance. At low temperatures,
+      the movement in solids stops almost completely.
     sideEffects: >-
-      Unwanted intermixing of layers, gas loss through container walls, and ageing of solder
-      joints and semiconductor devices.
+      Unwanted mixing processes reduce the purity of separated material layers. In structural
+      components, the penetration of foreign atoms leads to material fatigue, corrosion, or
+      unintended structural changes.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: friction-braking
+kind: effect
+home: stop|field
+functions:
+  - heat|solid
+  - stop|field
+parameters:
+  - decrease|speed
+  - increase|friction
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Brake
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Reibungsbremsung
+    description: >-
+      Zwei gegeneinander gepresste Festkörper wandeln bei relativer Bewegung die kinetische
+      Energie des Systems durch mechanischen Kontakt in thermische Energie um. Das dabei entstehende
+      Reibungsmoment wirkt der Rotation oder Translation entgegen und verringert die Relativgeschwindigkeit
+      bis zum Stillstand.
+    example: >-
+      Scheibenbremse, Trommelbremse, Klotzbremse, Bandbremse, Fliehkraftbremse, Schienenbremse
+    conditions: ''
+    limits: >-
+      Extreme Temperaturen führen zu Fading und stark reduziertem Reibwert. Flüssigkeiten
+      oder Fett zwischen den Kontaktschichten verringern die Bremswirkung drastisch.
+    sideEffects: >-
+      Am Kontaktbereich entstehen hoher Materialverschleiß sowie erhebliche Erwärmung. Bei
+      ungleichmäßigem Abrieb oder feuchter Umgebung treten zudem Quietschen und Schwingungen
+      auf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Friction Braking
+    description: >-
+      Two solid bodies pressed together convert kinetic energy into thermal energy through
+      mechanical contact during relative motion. The resulting frictional torque opposes rotation
+      or translation, reducing relative speed until movement stops.
+    example: >-
+      Disc brake, drum brake, tread brake, band brake, centrifugal brake, track brake
+    conditions: ''
+    limits: >-
+      Extreme temperatures lead to fading and significantly reduced friction coefficients.
+      Fluids or grease between the contact surfaces drastically diminish braking action.
+    sideEffects: >-
+      High material wear and substantial heating occur at the contact zone. Uneven wear or
+      moist environments additionally generate squealing and vibrations.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

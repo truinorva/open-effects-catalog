@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: differential-scanning-calorimetry
+kind: effect
+home: measure|solid
+functions:
+  - change-phase|solid
+  - measure|solid
+parameters:
+  - measure|temperature
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Dynamische_Differenzkalorimetrie
+  - https://en.wikipedia.org/wiki/Differential_scanning_calorimetry
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Dynamische Differenzkalorimetrie
+    description: >-
+      Eine Analyseprobe und eine inerte Referenz durchlaufen in getrennten oder gemeinsamen
+      Behältern dasselbe Heiz- oder Kühlprogramm. Energetische Vorgänge wie Phasenumwandlungen
+      oder Reaktionen in der Probe verursachen eine Temperaturdifferenz zur Referenz. Der
+      zur Kompensation erforderliche zusätzliche Wärmestrom oder die veränderte Heizleistung
+      dient als direkte Messgröße für thermische Verhaltensmuster.
+    example: >-
+      Wärmestrom-Differenzkalorimeter, Leistungsdifferenzkalorimeter, Fast-Scan-Kalorimeter,
+      temperaturschwingungsmoduliertes Kalorimeter, Simultane Thermoanalyse-Apparatur
+    conditions: ''
+    limits: >-
+      Bei zersetzungsbedingten Verdampfungsprozessen mit hohem Druckaufbau versagt das Verfahren
+      ohne druckfeste Spezialtiegel. Die Reinheitsbestimmung erfordert zudem zwingend ein
+      eutektisches Erstarrungsverhalten der Komponenten.
+    sideEffects: >-
+      Ausgasende Zersetzungsprodukte verschmutzen die Messkammer und schädigen empfindliche
+      Sensoroberflächen. Verfälschte Signalverläufe entstehen zudem durch mangelhaften thermischen
+      Kontakt zwischen Tiegelboden und Messfühler.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Differential Scanning Calorimetry
+    description: >-
+      A test sample and an inert reference undergo an identical heating or cooling schedule
+      within shared or individual compartments. Energetic changes like phase transitions or
+      chemical reactions inside the specimen induce a temperature variance relative to the
+      reference. The compensating heat flow or adjusting power input serves as the primary
+      signal to quantify thermal properties.
+    example: >-
+      Heat-flux differential scanning calorimeter, Power-compensated differential scanning
+      calorimeter, Fast-scan calorimeter, Temperature-modulated differential scanning calorimeter,
+      Simultaneous thermal analyzer
+    conditions: ''
+    limits: >-
+      Decomposition events yielding rapid pressure buildup invalidate standard crucible measurements.
+      Assessing chemical purity remains restricted to systems exhibiting eutectic crystallization
+      behavior.
+    sideEffects: >-
+      Outgassing decomposition products contaminate the furnace interior and degrade delicate
+      temperature sensors. Poor physical contact between crucible bases and sensor plates
+      severely distorts baseline accuracy.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

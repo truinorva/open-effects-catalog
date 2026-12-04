@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrorotation
+kind: effect
+home: orient|particles
+functions:
+  - orient|particles
+parameters:
+  - change|orientation
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: nische
+sources:
+  - https://de.wikipedia.org/wiki/Elektroporation
+  - https://en.wikipedia.org/wiki/Electrorotation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrorotation
+    description: >-
+      Ein hochfrequentes, rotierendes elektrisches Feld induziert ein Dipolmoment in suspendierten
+      Partikeln oder Zellen. Durch die zeitliche Verzögerung zwischen dem äußeren Feld und
+      der Polarisation des Objekts entsteht ein Drehmoment, das den Körper in Rotation versetzt.
+    example: >-
+      Rotationsimpedanzspektroskopie, Elektrorotations-Zellsortierer, Rotations-Dielektrophorese-Analysator
+    conditions: ''
+    limits: >-
+      Ionenreiche Medien dämpfen das rotierende Feld durch elektrische Überleitung und verhindern
+      eine kontrollierte Rotation. Extrem hohe Feldfrequenzen überschreiten zudem die Polarisationsgeschwindigkeit
+      der Moleküle, wodurch kein Drehmoment mehr aufgebaut wird.
+    sideEffects: >-
+      Starke elektrische Felder führen zu lokaler Erwärmung der Flüssigkeit, was Konvektionsströmungen
+      auslöst und Messergebnisse verfälscht. Zu hohe Spannung verändert zudem die Permeabilität
+      von Zellmembranen oder zerstört das Untersuchungsobjekt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Electrorotation
+    description: >-
+      A high-frequency rotating electric field induces a dipole moment in suspended particles
+      or cells. A phase lag between the external field and the object's polarization generates
+      torque, causing the body to rotate.
+    example: >-
+      Rotational impedance spectroscopy, Electrorotation cell sorter, Rotational dielectrophoresis
+      analyzer
+    conditions: ''
+    limits: >-
+      Ion-rich media dampen the rotating field due to electrical conduction and prevent controlled
+      rotation. Extremely high field frequencies also exceed the polarization speed of the
+      molecules, preventing torque generation.
+    sideEffects: >-
+      Strong electric fields cause local heating of the liquid, triggering convection currents
+      that distort measurement results. Excessively high voltage also alters cell membrane
+      permeability or destroys the specimen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

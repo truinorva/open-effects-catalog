@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermal-expansion-of-gases
+kind: effect
+home: expand|gas
+functions:
+  - expand|gas
+  - heat|gas
+parameters:
+  - increase|temperature
+  - increase|volume
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Thermal_expansion
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Thermische Ausdehnung von Gasen
+    description: >-
+      Eine Temperaturerhöhung steigert die mittlere kinetische Energie von Gasmolekülen, wodurch
+      diese einen größeren Raumbedarf beanspruchen. Bei konstantem Druck dehnt sich das Gasvolumen
+      näherungsweise proportional zur absoluten Temperatur aus. Im Vergleich zu Festkörpern
+      und Flüssigkeiten fällt die Volumenzunahme bei Gasen um ein Vielfaches höher aus.
+    example: >-
+      Gasthermometer, Heißluftballon, Stirlingmotor, Pneumatikzylinder, Dehnstoffelement
+    conditions: ''
+    limits: >-
+      Umschließende starre Behälter verhindern die räumliche Ausdehnung und führen stattdessen
+      zu einem Druckanstieg. Extrem hohe Drücke oder tiefste Temperaturen nahe dem Verflüssigungspunkt
+      bewirken Abweichungen vom idealen Gasverhalten.
+    sideEffects: >-
+      Volumenänderungen in geschlossenen Systemen erzeugen hohe mechanische Spannungen oder
+      unerwünschte Druckspitzen. Temperaturschwankungen verändern die Gasdichte, was Massenstrommessungen
+      ohne Kompensation verfälscht.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Thermal Expansion of Gases
+    description: >-
+      An increase in temperature raises the average kinetic energy of gas molecules, causing
+      them to require more spatial volume. At constant pressure, the gas volume expands approximately
+      proportional to the absolute temperature. Compared to solids and liquids, the volumetric
+      expansion in gases is significantly higher.
+    example: >-
+      Gas thermometer, hot air balloon, Stirling engine, pneumatic cylinder, thermal expansion
+      element
+    conditions: ''
+    limits: >-
+      Enclosing rigid containers prevent spatial expansion and instead lead to a pressure
+      build-up. Extremely high pressures or cryogenic temperatures near the liquefaction point
+      cause deviations from ideal gas behavior.
+    sideEffects: >-
+      Volume changes in closed systems generate high mechanical stress or unwanted pressure
+      peaks. Temperature fluctuations alter the gas density, which distorts mass flow measurements
+      if uncompensated.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

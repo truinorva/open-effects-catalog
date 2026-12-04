@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: pulsation-damper
+kind: effect
+home: vibrate|gas
+functions:
+  - compress|gas
+  - expand|gas
+  - vibrate|gas
+parameters:
+  - decrease|vibration
+  - stabilise|pressure
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Pulsationsd%C3%A4mpfer
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Pulsationsdämpfer
+    description: >-
+      Druckschwankungen in strömenden Flüssigkeiten werden durch ein elastisches Ausgleichsvolumen
+      abgefangen. Ein komprimierbares Gaspolster nimmt bei Druckspitzen Flüssigkeit auf und
+      gibt sie bei abfallendem Systemdruck wieder an den Förderstrom ab.
+    example: >-
+      Membrandosierpumpe, Kolbenpumpe für Hochdruckreiniger, Hydraulikspeicher in Werkzeugmaschinen,
+      Kraftstoff-Druckregler
+    conditions: ''
+    limits: >-
+      Bei sehr hohen Frequenzen reagieren die Gaspolster oder Trennmembranen zu träge. Hohe
+      Temperaturen oder aggressive Medien greifen flexible Trennelemente an.
+    sideEffects: >-
+      Verschleißende Membranen führen zu Verunreinigungen des Mediums oder zum Verlust des
+      Gaspolsters. Falsch eingestellter Vordruck hebt die Dämpfungswirkung auf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Pulsation Damper
+    description: >-
+      Pressure fluctuations in flowing liquids are absorbed by an elastic compensating volume.
+      A compressible gas cushion takes in liquid during pressure peaks and releases it back
+      into the flow when system pressure drops.
+    example: >-
+      Diaphragm metering pump, Piston pump for high-pressure cleaners, Hydraulic accumulator
+      in machine tools, Fuel pressure regulator
+    conditions: ''
+    limits: >-
+      At very high frequencies, the gas cushions or separating membranes react too slowly.
+      High temperatures or aggressive media attack flexible separating elements.
+    sideEffects: >-
+      Wearing membranes lead to contamination of the medium or loss of the gas cushion. Incorrectly
+      set pre-charge pressure cancels out the damping effect.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

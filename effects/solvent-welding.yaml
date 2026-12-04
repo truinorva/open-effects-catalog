@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: solvent-welding
+kind: effect
+home: join|solid
+functions:
+  - change-phase|solid
+  - join|solid
+parameters:
+  - change|state
+  - increase|strength
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Kaltverschwei%C3%9Fen
+  - https://en.wikipedia.org/wiki/Plastic_welding
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Quellschweissen
+    description: >-
+      Lösungsmittel weichen die Oberflächen thermoplastischer Kunststoffe an der Fügenaht
+      auf. Dadurch verflechten sich die Makromoleküle der berührenden Grenzflächen. Nach dem
+      Verdunsten der flüssigen Komponente entsteht eine feste, stoffschlüssige Verbindung.
+    example: >-
+      PVC-Rohrverklebung, PVC-Teichfolienverschweißung, Modellbauklebung von Polystyrol, Acrylglasverbindung
+      mit Dichlormethan, Kaltverschweißen von PVC-Bodenbelägen
+    conditions: ''
+    limits: >-
+      Das Verfahren funktioniert nur bei löslichen Thermoplasten; Duroplaste und chemisch
+      hochbeständige Kunststoffe wie Polyethylen oder Polypropylen werden nicht ausreichend
+      angelöst. Ungenügende Ablüftung oder falsche Dosierung führt zu unvollständiger Festigkeit
+      oder Bauteildeformation.
+    sideEffects: >-
+      Freigesetzte Lösungsmitteldämpfe erfordern Schutzmaßnahmen am Arbeitsplatz und ausreichende
+      Belüftung. Der Trocknungsschwund der aufgeweichten Zone kann Eigenspannungen oder Verzug
+      im Werkstück hervorrufen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Solvent Welding
+    description: >-
+      Solvents soften the surfaces of thermoplastic materials at the joint interface. This
+      allows the macromolecules of the contacting boundaries to entangle. As the liquid component
+      evaporates, a solid, material-locking bond is formed.
+    example: >-
+      PVC pipe joining, PVC pond liner welding, polystyrene scale model assembly, acrylic
+      glass bonding with dichloromethane, cold welding of PVC floor coverings
+    conditions: ''
+    limits: >-
+      The process only works with soluble thermoplastics; thermosets and chemically resistant
+      plastics like polyethylene or polypropylene do not dissolve sufficiently. Inadequate
+      evaporation or incorrect dosing leads to incomplete strength or component deformation.
+    sideEffects: >-
+      Released solvent vapors demand workplace safety measures and proper ventilation. Shrinkage
+      during drying of the softened zone can induce residual stresses or warping in the component.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,19 +1,25 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: thermal-shock
 kind: effect
-home: disassemble|solid
+home: disassemble|particles
 functions:
-  - disassemble|solid
-parameters: []
+  - deform|solid
+  - disassemble|particles
+parameters:
+  - change|shape
+  - decrease|strength
 uses: []
 domain:
   id: Materialwissenschaft
   de: Materialwissenschaft
   en: Materials science
-maturity: lehrbuch
+maturity: verbreitet
 sources:
+  - https://de.wikipedia.org/wiki/Thermische_Spannung_(Mechanik)
   - https://en.wikipedia.org/wiki/Thermal_shock
+  - https://doi.org/10.1111/j.1151-2916.1970.tb15997.x
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -22,48 +28,45 @@ text:
   de:
     name: Thermoschock
     description: >-
-      Ändert sich die Temperatur eines Körpers sehr schnell, etwa beim Abschrecken, erwärmt
-      oder kühlt sich zunächst nur die Oberfläche, während das Innere seine Temperatur behält.
-      Die Randschicht will sich ausdehnen oder zusammenziehen, wird aber vom Kern daran gehindert,
-      und es entstehen hohe Wärmespannungen. Spröde Werkstoffe, die diese Spannungen nicht
-      durch plastisches Fließen abbauen können, reißen dabei.
+      Eine abrupte Änderung der Umgebungstemperatur erzeugt ein starkes Wärmegefälle zwischen
+      den äußeren Randschichten und dem Kern eines Bauteils. Die daraus resultierende ungleiche
+      Volumenausdehnung baut innere mechanische Spannungen auf, die bis zum Festigkeitsverlust
+      des Werkstoffs führen können.
     example: >-
-      Feuersetzen im historischen Bergbau, Trennen von Glas durch gezielte örtliche Erwärmung
-      und Abkühlung, Thermoschockprüfung von Keramik und Elektronik; als Schaden an Gläsern,
-      Kochgeschirr und feuerfesten Auskleidungen
-    conditions: >-
-      Schneller Temperaturwechsel; spröder Werkstoff mit hoher Wärmeausdehnung, hoher Steifigkeit,
-      geringer Wärmeleitfähigkeit und geringer Zugfestigkeit.
+      Einscheiben-Sicherheitsglas, Stahlabschreckung, thermische Zerkleinerung, Keramikprüfung,
+      Glashohlkörperfertigung
+    conditions: ''
     limits: >-
-      Zähe Metalle reißen selten, weil sie die Spannungen durch plastische Verformung abbauen.
+      Werkstoffe mit extrem niedriger Wärmeausdehnung oder hoher Wärmeleitfähigkeit bauen
+      kaum schädigende Gefälle auf. Sehr kleine Abmessungen verhindern zudem ein ausgeprägtes
+      Temperaturgefälle im Inneren.
     sideEffects: >-
-      Wiederholte Temperaturwechsel können auch dann zu Ermüdungsrissen führen, wenn jeder
-      einzelne Schock unkritisch ist.
+      Entstehende Mikrorisse vermindern die Dauerfestigkeit und können zum plötzlichen Katastrophenversagen
+      der Struktur führen. Unbeabsichtigtes Abschrecken erzeugt zudem Gefügeumwandlungen oder
+      bleibende Verzugsschäden.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Thermal shock
+    name: Thermal Shock
     description: >-
-      When the temperature of a body changes very rapidly, for example during quenching, at
-      first only the surface heats up or cools down while the interior keeps its temperature.
-      The surface layer tries to expand or contract but is restrained by the core, and high
-      thermal stresses arise. Brittle materials, which cannot relieve these stresses by plastic
-      flow, crack as a result.
+      A sudden shift in ambient temperature creates a steep thermal gradient between the outer
+      boundary layers and the core of a component. The resulting uneven volumetric expansion
+      generates internal mechanical stresses that can exceed the material's strength.
     example: >-
-      Fire-setting in historical mining, cutting glass by controlled local heating and cooling,
-      thermal shock testing of ceramics and electronics; as damage to glassware, cookware
-      and refractory linings
-    conditions: >-
-      A rapid change in temperature; a brittle material with high thermal expansion, high
-      stiffness, low thermal conductivity and low tensile strength.
+      toughened glass manufacturing, steel quenching, thermal comminution, ceramic testing,
+      hollow glass production
+    conditions: ''
     limits: >-
-      Tough metals rarely crack because they relieve the stresses by plastic deformation.
+      Materials possessing extremely low thermal expansion coefficients or high thermal conductivity
+      build up minimal damaging gradients. Very small component dimensions also prevent steep
+      internal temperature differences.
     sideEffects: >-
-      Repeated temperature cycles can cause fatigue cracks even when each single shock is
-      not critical.
+      Microcrack formation reduces fatigue resistance and can trigger sudden catastrophic
+      structural failure. Unintended quenching may also induce phase transformations or permanent
+      geometric distortion.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

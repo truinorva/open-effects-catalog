@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: atomization
+kind: effect
+home: disassemble|liquid
+functions:
+  - disassemble|liquid
+  - mix|gas
+  - remove|liquid
+parameters:
+  - decrease|size
+  - increase|surface-area
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://www.spektrum.de/lexikon/chemie/zerstaeuben/10094
+  - https://de.wikipedia.org/wiki/Zerst%C3%A4uben
+  - >-
+    https://www.lechler.com/de/service-support/technologie/grundlagen-duesentechnik/zerstaeubungsverfahren
+  - >-
+    https://www.lechler.com/fileadmin/media/kataloge/pdfs/industrie/broschueren/DE/lechler_prospekt_planungshilfen.pdf
+  - https://de.wikipedia.org/wiki/Aerosol
+  - https://publikationen.dguv.de/widgets/pdf/download/article/3360
+authors:
+  - Finn-Ole Jensen
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Zerstäubung
+    description: >-
+      Zerstäubung (auch Zerstäuben oder Sprühen) bezeichnet in der Verfahrenstechnik das Feinverteilen
+      einer Flüssigkeit in sehr kleine Tröpfchen innerhalb einer umgebenden Gasphase (z. B.
+      Luft), sodass ein Spray bzw. Aerosol entsteht. Hauptziel des Prozesses ist es, die Oberfläche
+      der Flüssigkeit stark zu vergrößern, um Wärme- und Stoffaustausch sowie chemische Reaktionen,
+      Verdunstung, Trocknung oder Verbrennung deutlich zu beschleunigen. Technisch erfolgt
+      die Zerstäubung unter anderem durch Druckdüsen (Einstoffdüsen), Zweistoffdüsen mit Druckluft,
+      schnell rotierende Fliehkraftzerstäuber oder Ultraschall. Typische Anwendungen sind
+      die Kraftstoffeinspritzung in Motoren, das Lackieren, die Sprühtrocknung (z. B. Milchpulver),
+      medizinische Inhalatoren sowie der Pflanzenschutz.
+    example: >-
+      Diesel-Injektor, Benzin-Injektor, Ultraschallvernebler, Sprühtrockner, Airbrush-Pistole,
+      medizinischer Inhalator, Hochdruckreiniger, Kältespray
+    conditions: ''
+    limits: >-
+      Die Grenzen der Zerstäubung liegen vor allem in den Stoffeigenschaften der Flüssigkeit,
+      dem Energieaufwand und den apparativen Beschränkungen. Eine hohe Viskosität (Zähflüssigkeit)
+      und Oberflächenspannung hemmen den Zerfall des Flüssigkeitsstrahls, sodass größere,
+      ungleichmäßige Tropfen oder Fäden entstehen; herkömmliche Einstoff-Druckdüsen stoßen
+      daher meist schon ab ca. 30–50 mPa·s an ihre Grenzen. Zudem können Feststoffe oder Suspensionen
+      feine Düsenbohrungen verstopfen und zu Verschleiß führen, während nicht-newtonsche Flüssigkeiten
+      (z. B. Polymerlösungen) ein schwer steuerbares Aufbruchsverhalten zeigen.
+    sideEffects: >-
+      Durch die feine Verteilung von Flüssigkeiten entstehen zugleich erhebliche Folgeprobleme
+      für Gesundheit, Arbeitssicherheit, Umwelt und Anlagenbetrieb. Weil feine Aerosole lange
+      in der Luft schweben, können sie leicht eingeatmet werden, tief in die Atemwege und
+      Lungenbläschen eindringen und dort Schleimhautreizungen, Allergien oder toxische Wirkungen
+      verursachen. Beim Zerstäuben brennbarer Flüssigkeiten wie Ölen, Lacken oder Lösemitteln
+      besteht zudem eine akute Brand- und Explosionsgefahr, da feine Nebel-Luft-Gemische aufgrund
+      ihrer großen Oberfläche selbst unterhalb des regulären Flammpunkts der Flüssigkeit durch
+      Funken oder heiße Oberflächen entzündet werden können.
+    kind: geprueft
+    author: Finn-Ole Jensen
+    model: gemini-3.5-flash
+    updated: '2026-12-02'
+  en:
+    name: Atomization
+    description: >-
+      Atomization (also known as liquid breakup or spraying) in process engineering refers
+      to the fine dispersion of a liquid into very small droplets within a surrounding gas
+      phase (e.g., air), creating a spray or aerosol. The primary goal of the process is to
+      significantly increase the surface area of the liquid to substantially accelerate heat
+      and mass transfer as well as chemical reactions, evaporation, drying, or combustion.
+      Technically, atomization is achieved, among other methods, using pressure nozzles (single-fluid
+      nozzles), twin-fluid nozzles with compressed air, high-speed rotary atomizers, or ultrasound.
+      Typical applications include fuel injection in engines, painting, spray drying (e.g.,
+      milk powder), medical inhalers, and crop protection.
+    example: >-
+      Diesel injector, gasoline injector, ultrasonic nebulizer, spray dryer, airbrush gun,
+      medical inhaler, high-pressure cleaner, cooling spray
+    conditions: ''
+    limits: >-
+      The limits of atomization lie primarily in the material properties of the liquid, the
+      energy input, and equipment constraints. High viscosity and surface tension inhibit
+      the breakup of the liquid jet, resulting in larger, non-uniform droplets or filaments;
+      conventional single-fluid pressure nozzles therefore usually reach their limits starting
+      at around 30–50 mPa·s. Furthermore, solids or suspensions can clog fine nozzle orifices
+      and cause wear, while non-Newtonian fluids (e.g., polymer solutions) exhibit breakup
+      behavior that is difficult to control.
+    sideEffects: >-
+      The fine dispersion of liquids simultaneously creates significant follow-on problems
+      regarding health, occupational safety, the environment, and plant operation. Because
+      fine aerosols remain suspended in the air for a long time, they can easily be inhaled,
+      penetrate deep into the respiratory tract and alveoli, and cause mucosal irritation,
+      allergies, or toxic effects there. When atomizing flammable liquids such as oils, paints,
+      or solvents, there is also an acute risk of fire and explosion, as fine mist-air mixtures
+      can be ignited by sparks or hot surfaces even below the liquid's regular flash point
+      due to their large surface area.
+    kind: geprueft
+    author: Finn-Ole Jensen
+    model: gemini-3.6-flash
+    updated: '2026-12-02'

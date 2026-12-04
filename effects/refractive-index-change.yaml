@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: refractive-index-change
+kind: effect
+home: detect|liquid
+functions:
+  - detect|gas
+  - detect|liquid
+  - measure|liquid
+parameters:
+  - measure|refraction
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Brechungsindex
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Brechungsindexänderung
+    description: >-
+      Die gezielte Modifikation des Brechungsindex verfälscht den Ausbreitungswinkel und die
+      Phasengeschwindigkeit von Lichtwellen beim Durchqueren eines Mediums. Diese Änderung
+      beruht auf physikalischen oder chemischen Einflüssen wie Druck, Temperatur, elektrischen
+      Feldern oder Konzentrationsverschiebungen, welche die optische Dichte des Materials
+      lokal variieren. Dadurch lassen sich Lichtstrahlen ohne mechanische Bewegung von Bauteilen
+      ablenken, fokussieren oder in ihrer Phase modulieren.
+    example: >-
+      Lichtwellenleiter, Akustooptischer Modulator, Elektrooptischer Modulator, Flüssigkristallanzeige,
+      Gradientenindexlinse, Refraktometer, Phasenkontrastmikroskop
+    conditions: ''
+    limits: >-
+      Extreme Temperaturen zerstören die optischen Bauteile oder führen zu unkontrollierter
+      thermischer Drift. Zudem begrenzen die materialspezifische Absorptionskante und die
+      Zerstörschwelle bei hohen Laserleistungen den nutzbaren Spektralbereich und die maximale
+      Lichtintensität.
+    sideEffects: >-
+      Unerwünschte thermische Linseneffekte verzerren das Strahlprofil bei hoher Leistungsdichte.
+      Zudem führt die wellenlängenabhängige Dispersion zu chromatischen Abbildungsfehlern
+      und Signalverzerrungen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Refractive Index Change
+    description: >-
+      Targeted modification of the refractive index alters the propagation angle and phase
+      velocity of light waves passing through a medium. This alteration relies on physical
+      or chemical influences such as pressure, temperature, electric fields, or concentration
+      shifts that locally vary the optical density of the material. Consequently, light beams
+      can be deflected, focused, or phase-modulated without any mechanical movement of components.
+    example: >-
+      Optical fiber, Acousto-optic modulator, Electro-optic modulator, Liquid-crystal display,
+      Gradient-index lens, Refractometer, Phase-contrast microscope
+    conditions: ''
+    limits: >-
+      Extreme temperatures destroy the optical components or lead to uncontrolled thermal
+      drift. Additionally, the material-specific absorption edge and the damage threshold
+      at high laser powers limit the usable spectral range and the maximum light intensity.
+    sideEffects: >-
+      Unwanted thermal lensing distorts the beam profile at high power densities. Furthermore,
+      wavelength-dependent dispersion causes chromatic aberrations and signal distortions.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

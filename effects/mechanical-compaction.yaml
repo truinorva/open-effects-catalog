@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: mechanical-compaction
+kind: effect
+home: compress|particles
+functions:
+  - compress|particles
+  - deform|particles
+  - stabilise|particles
+parameters:
+  - decrease|porosity
+  - increase|density
+  - increase|strength
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Powder_metallurgy
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Mechanische Verdichtung
+    description: >-
+      Äußere Druckkräfte verringern das Hohlraumvolumen in einem schüttfähigen oder porösen
+      Stoffgemenge. Durch das Zusammentreffen der Partikel nehmen die Kontaktoberflächen zu,
+      was mechanische Verhakungen sowie zwischenmolekulare Adhäsionskräfte aktiviert. Das
+      Material verfestigt sich dadurch zu einem zusammenhängenden Körper erhöhter Dichte.
+    example: >-
+      Matrizenpresse, Isostatisches Kaltpressen, Tablettenpresse, Walzenpresse, Brikettierpresse,
+      Brikettierstrangpresse, Dynamische Schneckenpresse
+    conditions: ''
+    limits: >-
+      Extrem harte Stoffe widerstehen der plastischen Verformung und verhindern die ausreichende
+      Ausbildung von Kontaktflächen. Verbleibende Gaseinschlüsse im Porenraum begrenzen die
+      erreichbare Verdichtung, sobald der Innendruck dem äußeren Pressdruck entspricht.
+    sideEffects: >-
+      Ungleichmäßige Druckverteilung führt zu Dichteunterschieden und Spannungsrissen im Bauteil.
+      Hohe Wandreibung erzeugt starken Verschleiß an den Presswerkzeugen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Mechanical Compaction
+    description: >-
+      External compressive forces reduce the void volume within a bulk or porous material
+      mixture. As the particles collide, their contact surface areas increase, activating
+      mechanical interlocking and intermolecular adhesive forces. This consolidates the material
+      into a coherent body with elevated density.
+    example: >-
+      Die press, Cold isostatic press, Tablet press, Roller press, Briquetting press, Briquetting
+      extrusion press, Dynamic screw press
+    conditions: ''
+    limits: >-
+      Extremely hard substances resist plastic deformation and prevent the sufficient formation
+      of contact surfaces. Trapped gas in the pore space limits the achievable compaction
+      once internal pressure balances the applied pressing force.
+    sideEffects: >-
+      Uneven pressure distribution causes density variations and stress fractures within the
+      component. High wall friction leads to severe wear on the pressing tools.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

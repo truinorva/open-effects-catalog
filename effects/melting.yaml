@@ -1,14 +1,16 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: melting
 kind: effect
-home: change-phase|solid
+home: change-phase|liquid
 functions:
+  - change-phase|liquid
+  - change-phase|particles
   - change-phase|solid
-  - join|solid
-  - separate|solid
-  - cool|liquid
+  - heat|solid
+  - produce|liquid
 parameters:
   - change|state
+  - increase|temperature
 uses: []
 domain:
   id: Physik
@@ -16,9 +18,10 @@ domain:
   en: Physics
 maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Schmelzen
+  - https://de.wikipedia.org/wiki/Schmelzpunkt
   - https://en.wikipedia.org/wiki/Melting
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,48 +30,45 @@ text:
   de:
     name: Schmelzen
     description: >-
-      Beim Schmelzen geht ein Feststoff in den flüssigen Zustand über, sobald er seine Schmelztemperatur
-      erreicht und weitere Wärme aufnimmt. Die zugeführte Schmelzwärme löst die feste Ordnung
-      des Kristallgitters auf, ohne dass die Temperatur eines reinen Stoffes dabei weiter
-      steigt; amorphe Stoffe wie Glas und viele Kunststoffe erweichen dagegen allmählich über
-      einen Temperaturbereich. Die Schmelze lässt sich fließen lassen, formen und mischen
-      und wird nach dem Erstarren dauerhaft in ihrer neuen Form festgehalten.
+      Zufuhr von thermischer Energie oder starker Druckaufbau brechen die geordnete Gitterstruktur
+      eines Festkörpers auf. Der Stoff wechselt dadurch in den flüssigen Aggregatzustand,
+      wobei sich seine Viskosität drastisch verringert. Dieser Phasenübergang erster Ordnung
+      verläuft bei reinen kristallinen Substanzen auf einer konstanten Temperaturstufe.
     example: >-
-      Gießen von Metallen und Glas, Löten und Schmelzschweißen, Schmelzsicherung, Schmelzklebstoff,
-      Kühlen von Getränken mit Eis, Recycling von Metallen und Kunststoffen, Zonenschmelzen
-      zur Reinigung von Silizium
-    conditions: >-
-      Wärmezufuhr bis zur Schmelztemperatur und darüber hinaus die Schmelzwärme.
+      Schmelzpunktsbestimmungsapparatur nach Thiele, Kofler-Heizbank, Schmelzsicherung, Feingussverfahren,
+      Heißklebepistole, Lötkolben
+    conditions: ''
     limits: >-
-      Manche Stoffe zersetzen sich oder verbrennen, bevor sie schmelzen, etwa Holz und viele
-      Duroplaste; der Schmelzpunkt verschiebt sich mit dem Druck.
+      Amorphe Werkstoffe besitzen keinen exakten Schmelzpunkt und erweichen stattdessen kontinuierlich.
+      Viele chemische Verbindungen zerfallen thermisch, bevor sie ihren Verflüssigungspunkt
+      erreichen.
     sideEffects: >-
-      Bei den meisten Stoffen ändert sich beim Schmelzen das Volumen, was beim Wiedererstarren
-      Spannungen und Lunker verursacht; heiße Schmelzen oxidieren leicht.
+      Die Phasenumwandlung erfordert erhebliche Energiemengen in Form von Schmelzenthalpie.
+      Flüssige Schmelzen neigen zu unkontrolliertem Fließen und können chemisch aggressive
+      Reaktionen mit Behälterwandungen eingehen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Melting
     description: >-
-      In melting, a solid changes to the liquid state as soon as it reaches its melting temperature
-      and takes up further heat. The heat of fusion supplied breaks up the solid order of
-      the crystal lattice without the temperature of a pure substance rising further; amorphous
-      materials such as glass and many plastics, in contrast, soften gradually over a range
-      of temperatures. The melt can be made to flow, shaped and mixed, and after solidification
-      it is fixed permanently in its new form.
+      Input of thermal energy or intense pressure disrupts the ordered lattice structure of
+      a solid. The substance consequently transitions into the liquid state, resulting in
+      a drastic decrease in viscosity. This first-order phase transition occurs at a constant
+      temperature plateau for pure crystalline substances.
     example: >-
-      Casting of metals and glass, soldering and fusion welding, fuses, hot-melt adhesive,
-      cooling drinks with ice, recycling of metals and plastics, zone melting to purify silicon
-    conditions: Heat supplied up to the melting temperature, plus the heat of fusion.
+      Thiele melting point tube, Kofler hot bench, electrical fuse, investment casting, hot
+      glue gun, soldering iron
+    conditions: ''
     limits: >-
-      Some materials decompose or burn before they melt, such as wood and many thermosets;
-      the melting point shifts with pressure.
+      Amorphous materials lack a precise melting point and soften continuously instead. Numerous
+      chemical compounds decompose thermally before reaching their liquefaction point.
     sideEffects: >-
-      Most materials change volume on melting, which causes stresses and shrinkage cavities
-      on resolidification; hot melts oxidise easily.
+      The phase transition demands substantial amounts of energy in the form of latent heat
+      of fusion. Liquid melts tend to flow uncontrollably and can undergo chemically aggressive
+      reactions with container walls.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

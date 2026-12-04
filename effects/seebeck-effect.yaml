@@ -1,12 +1,9 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: seebeck-effect
 kind: effect
-home: measure|solid
+home: measure|field
 functions:
-  - measure|solid
-  - measure|liquid
-  - measure|gas
-  - produce|field
+  - measure|field
 parameters:
   - measure|temperature
 uses: []
@@ -16,9 +13,10 @@ domain:
   en: Physics
 maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Thermoelektrischer_Effekt
+  - https://de.wikipedia.org/wiki/Thermoelektrizit%C3%A4t
   - https://en.wikipedia.org/wiki/Thermoelectric_effect
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,40 +25,46 @@ text:
   de:
     name: Seebeck-Effekt
     description: >-
-      Verbindet man zwei unterschiedliche Leiter und hält die beiden Kontaktstellen auf verschiedenen
-      Temperaturen, entsteht eine elektrische Spannung. Sie wächst mit dem Temperaturunterschied
-      und dient deshalb zum Messen von Temperaturen oder zum Erzeugen kleiner Leistungen.
+      Ein Temperaturunterschied entlang eines elektrischen Leiters führt zur Ausrichtung und
+      Verschiebung von Ladungsträgern zwischen der warmen und der kalten Seite. An den Enden
+      zweier miteinander verbundener, unterschiedlicher Werkstoffe baut sich dadurch bei thermischem
+      Gefälle eine elektrisch messbare Spannung auf.
     example: >-
-      Thermoelemente, thermoelektrische Generatoren in Raumsonden, Abwärmenutzung
-    conditions: >-
-      Zwei verschiedene Leiter- oder Halbleiterwerkstoffe; Temperaturunterschied zwischen
-      den Kontaktstellen.
+      Thermocouple, Thermopile, Thermoelektrischer Generator, Thermoelektrische Materialsortierung,
+      Radioisotopen-Thermoelementgenerator
+    conditions: ''
     limits: >-
-      Die Spannung ist klein (Mikrovolt je Kelvin bei Metallen); als Generator ist der Wirkungsgrad
-      niedrig.
+      Starke Verunreinigungen im Leiter stoppen oder verfälschen die gerichtete Bewegung der
+      Ladungsträger. Zudem sinkt der Effekt bei sehr hohen Temperaturen, da ungerichtete Gitter-
+      beziehungsweise Phononenschwingungen die Ladungsträger streuen.
     sideEffects: >-
-      Die Vergleichsstelle muss bekannt oder ausgeglichen sein, sonst misst man falsch.
+      Wärmeleitung innerhalb des Materials gleicht den für den Effekt nötigen Temperaturunterschied
+      stetig aus und verringert die Ausbeute. Fließt durch einen angeschlossenen Verbraucher
+      Strom, erzeugt dieser durch den Innenwiderstand zusätzliche Verlustwärme.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Seebeck effect
+    name: Seebeck Effect
     description: >-
-      If two different conductors are joined and their two junctions are kept at different
-      temperatures, an electric voltage appears. It grows with the temperature difference
-      and is therefore used to measure temperatures or to generate small amounts of power.
+      A temperature difference along an electrical conductor causes charge carriers to align
+      and migrate between the hot and cold sides. When a thermal gradient is present across
+      two joined, dissimilar materials, an electrically measurable voltage builds up at their
+      open ends.
     example: >-
-      Thermocouples, thermoelectric generators in space probes, waste-heat recovery
-    conditions: >-
-      Two different conductor or semiconductor materials; temperature difference between the
-      junctions.
+      Thermocouple, Thermopile, Thermoelectric generator, Thermoelectric material sorting,
+      Radioisotope thermoelectric generator
+    conditions: ''
     limits: >-
-      The voltage is small (microvolts per kelvin for metals); as a generator the efficiency
-      is low.
+      Severe impurities within the conductor halt or distort the directed movement of charge
+      carriers. Additionally, the effect decreases at very high temperatures because random
+      lattice or phonon vibrations scatter the charge carriers.
     sideEffects: >-
-      The reference junction must be known or compensated, otherwise the reading is wrong.
+      Thermal conduction within the material continuously balances the required temperature
+      gradient, reducing efficiency. When an external circuit draws current, the internal
+      resistance generates additional resistive heating losses.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

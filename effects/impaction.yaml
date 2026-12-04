@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: impaction
+kind: effect
+home: separate|particles
+functions:
+  - separate|particles
+  - stop|particles
+parameters:
+  - change|position
+  - decrease|speed
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Impaktor
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Impaktion
+    description: >-
+      Ein strömendes Medium erfährt durch eine Geometrieänderung eine scharfe Richtungsänderung.
+      Mitgeführte Partikel oder Tröpfchen besitzen aufgrund ihrer Masse eine höhere Trägheit
+      als das Trägergas und behalten ihre ursprüngliche Bewegungsrichtung bei. Dadurch trennen
+      sich die Phasen, und die schwereren Bestandteile prallen auf eine Abscheidefläche.
+    example: >-
+      Impaktor, Kaskadenimpaktor, Konimeter, Andersen-Impaktor, Berner-Impaktor, Elektrischer
+      Niederdruckimpaktor, Next Generation Impactor, Tropfenabscheider
+    conditions: ''
+    limits: >-
+      Bei extrem kleinen Partikeldurchmessern reicht die Trägheitskraft gegenüber den Gasreibungskräften
+      nicht mehr für ein Verlassen der Strömungslinie aus. Die Strömungsgeschwindigkeit im
+      Düsenbereich ist durch die Schallgeschwindigkeit des Gases begrenzt.
+    sideEffects: >-
+      Bereits abgeschiedene Partikel können durch die hohe Kinetik beim Aufprall von der Fangfläche
+      abprallen oder wieder zersprengt werden. Durch die ständige Feststoffströmung tritt
+      mechanischer Verschleiß an den Prallplatten auf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Impaction
+    description: >-
+      A flowing medium undergoes a sharp change of direction due to a geometric obstacle.
+      Transported particles or droplets possess higher inertia than the carrier gas due to
+      their mass and continue along their original path. This causes phase separation, forcing
+      the heavier components to collide with an impact surface.
+    example: >-
+      Impactor, Cascade impactor, Konimeter, Andersen impactor, Berner low-pressure impactor,
+      Electrical low-pressure impactor, Next Generation Impactor, Mist eliminator
+    conditions: ''
+    limits: >-
+      For extremely small particle diameters, inertial forces are insufficient compared to
+      gas drag forces to deviate particles from the streamline. The flow velocity within the
+      nozzle section is physically limited by the speed of sound of the gas.
+    sideEffects: >-
+      Already deposited particles can bounce off the collection surface or shatter upon impact
+      due to high kinetic energy. Continuous particle bombardment causes mechanical wear on
+      the impact plates.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

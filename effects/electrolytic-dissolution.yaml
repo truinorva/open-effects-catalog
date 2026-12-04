@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrolytic-dissolution
+kind: effect
+home: remove|solid
+functions:
+  - destroy|solid
+  - produce|liquid
+  - remove|solid
+parameters:
+  - decrease|mass
+  - decrease|size
+  - increase|concentration
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Elektropolitur
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrolytisches Auflösen
+    description: >-
+      Ein metallischer Werkstoff wird als Anode in einem flüssigen Elektrolyten unter Gleichstrom
+      gesetzt. Durch den gesteuerten Stromfluss lösen sich Metallionen von der Oberfläche
+      ab und gehen in die Lösung über. Rauheitsspitzen werden dabei bevorzugt abgetragen,
+      da sich in den Tälern eine schützende, transportlimitierende Schicht bildet.
+    example: >-
+      Elektropolieren von Edelstahlbehältern, Feinstentgratung chirurgischer Instrumente,
+      Glänzen von Schmuck, Dickenreduktion von Aluminiumblechen im Flugzeugbau, Oberflächenbehandlung
+      von Vakuumrezipienten, Präparation werkstoffkundlicher Proben
+    conditions: ''
+    limits: >-
+      Das Verfahren setzt eine elektrische Leitfähigkeit des Werkstoffs voraus. Nichtmetallische
+      Einschlüsse oder stark heterogene Gefügegefügestrukturen führen zu ungleichmäßigem Abtrag.
+    sideEffects: >-
+      Es entstehen umwelt- und gesundheitsschädliche Elektrolytabfälle sowie explosive Gase
+      wie Wasserstoff und Sauerstoff an den Elektroden.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Electrolytic Dissolution
+    description: >-
+      A metallic material is configured as an anode in a liquid electrolyte under direct current.
+      The controlled current flow causes metal ions to detach from the surface and dissolve
+      into the solution. Protruding roughness peaks are preferentially removed because a protective,
+      transport-limiting layer forms in the valleys.
+    example: >-
+      Electropolishing of stainless steel vessels, micro-deburring of surgical instruments,
+      brightening of jewelry, thickness reduction of aluminum sheets in aircraft construction,
+      surface treatment of vacuum chambers, preparation of metallographic specimens
+    conditions: ''
+    limits: >-
+      The process requires electrical conductivity of the material. Non-metallic inclusions
+      or highly heterogeneous grain structures lead to uneven material removal.
+    sideEffects: >-
+      The process generates hazardous electrolyte waste as well as explosive gases such as
+      hydrogen and oxygen at the electrodes.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

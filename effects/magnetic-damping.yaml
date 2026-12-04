@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: magnetic-damping
+kind: effect
+home: stop|field
+functions:
+  - stop|field
+  - stop|solid
+parameters:
+  - decrease|speed
+  - decrease|vibration
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Magnetic_damping
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Magnetische Daempfung
+    description: >-
+      Eine Relativbewegung zwischen einem Magnetfeld und einem elektrischen Leiter induziert
+      Wirbelströme im Leitermaterial. Diese Ströme erzeugen ein eigenes Magnetfeld, das der
+      Ursprungsbewegung entgegenwirkt und kinetische Energie in Wärme umwandelt.
+    example: >-
+      Wirbelstrombremse bei Achterbahnen, Magnetdämpfung in Drehspulinstrumenten, Wirbelstrom-Fallbremse
+      in Aufzügen, Kompassnadeldämpfung, mechanischer Tachometer mit Wirbelstromglocke, Magnetdämpfung
+      an Balkenwaagen
+    conditions: ''
+    limits: >-
+      Bei Verschwinden der Relativgeschwindigkeit bricht die Dämpfungskraft vollständig ein.
+      Mit steigender Temperatur nimmt der elektrische Widerstand des Leiters zu, was die Bremswirkung
+      abschwächt.
+    sideEffects: >-
+      Durch den Energieübertrag erhitzt sich der Leiter. Bei hohen Geschwindigkeiten treten
+      starke mechanische Querkräfte auf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Magnetic Damping
+    description: >-
+      Relative motion between a magnetic field and an electrical conductor induces eddy currents
+      within the conductive material. These currents generate a secondary magnetic field that
+      opposes the initial movement and converts kinetic energy into heat.
+    example: >-
+      Eddy current brakes in roller coasters, Magnetic damping in moving-coil meters, Eddy
+      current drop brakes in elevators, Compass needle damping, Mechanical speedometers with
+      eddy current cups, Magnetic damping in beam balances
+    conditions: ''
+    limits: >-
+      The damping force drops to zero when the relative velocity ceases. As temperature rises,
+      the electrical resistance of the conductor increases, which reduces the braking effect.
+    sideEffects: >-
+      The conductor heats up due to energy dissipation. High velocities generate substantial
+      mechanical side loads.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
