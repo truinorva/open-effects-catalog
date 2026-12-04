@@ -21,6 +21,30 @@ engineering design and everyday problem solving.
 > eigene YAML-Datei unter `effects/`; ein Release packt alle Einträge in eine
 > `effects.json`. Die Namensnennung steht gesammelt in `NOTICE.md`, nicht an
 > jedem Effekt.
+>
+> **Mitmachen** geht über das Portal unter
+> [openeffectscatalog.org/de/mitmachen](https://openeffectscatalog.org/de/mitmachen),
+> nicht über Pull Requests hier: Entwürfe prüfen und verbessern oder neue
+> Effekte eintragen, mit oder ohne Konto. Nach der Prüfung durch eine zweite
+> Person schreibt der Bot des Portals den Eintrag als Pull Request in dieses
+> Repository. Fehler in einem Eintrag bitte als Issue hier melden („Fehler
+> melden“ auf der Seite des Eintrags öffnet eins). Releases herunterladen und
+> das Repository unter der MIT-Lizenz forken ist ausdrücklich erlaubt.
+
+## Contributing
+
+Contributions go through the portal at
+[openeffectscatalog.org/en/contribute](https://openeffectscatalog.org/en/contribute),
+not through pull requests here: review and improve a draft or add a new
+effect, with or without an account. After a second person has reviewed it,
+the portal's bot writes the entry into this repository as a pull request.
+Please report errors in an entry as an issue here ("Report an error" on the
+entry's page opens one). [`CONTRIBUTING.md`](CONTRIBUTING.md) has the rules,
+especially the one on **own wording**, and the details.
+
+Downloading releases and forking the repository stay explicitly welcome:
+under the MIT License you may use, change and pass on the data, also in a
+copy of your own.
 
 ## How the data is organised
 
@@ -35,13 +59,13 @@ Each entry is found in two independent grids:
 The vocabulary for both views lives in
 [`vocabulary/vocabulary.yaml`](vocabulary/vocabulary.yaml). It was taken over
 once from the TRIZ Effects Database (version 2.1.1) and is maintained in this
-repository; changes go through pull requests like any entry. Its ids are
-stable; labels, hints and synonyms may be reworded at any time.
+repository by its maintainers. Its ids are stable; labels, hints and synonyms
+may be reworded at any time.
 
 ```text
 effects/                one YAML file per effect or application
 vocabulary/             actions, objects, operations, parameters (maintained here)
-templates/new-effect.yaml  commented template for a new entry
+templates/new-effect.yaml  commented template for a new entry (maintainers)
 schema/                 JSON Schema for an entry (editors validate as you type)
 dataset.yaml            release metadata and upstream collections
 tools/build.py          validate everything and bundle dist/effects.json
@@ -118,18 +142,15 @@ python tools/build.py                             # write dist/effects.json
 vocabulary, every `uses` link, that each id equals its file name, that no two
 entries share a name (duplicates), and that every author and reviewer is
 listed in NOTICE.md. The release contains only reviewed entries. CI runs the
-same check on each pull request.
+same check on each pull request, including those of the portal's bot.
 
-To add an entry, copy [`templates/new-effect.yaml`](templates/new-effect.yaml)
-to `effects/<id>.yaml` and fill it in — on GitHub in the browser is fine. Or,
-locally:
+New entries come through the portal (see "Contributing" above). Maintainers
+create one by hand from [`templates/new-effect.yaml`](templates/new-effect.yaml)
+or with:
 
 ```bash
 python tools/new_effect.py magnetostriction --name-en Magnetostriction --name-de Magnetostriktion --author "Your Name" --source https://en.wikipedia.org/wiki/Magnetostriction
 ```
-
-Read [`CONTRIBUTING.md`](CONTRIBUTING.md) first — especially the rule on
-**own wording**.
 
 ## Releasing
 

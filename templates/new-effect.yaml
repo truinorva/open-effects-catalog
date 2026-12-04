@@ -2,6 +2,10 @@
 #
 # TEMPLATE for a new effect or application
 # ----------------------------------------
+# Contributions come through the portal, which writes this file itself:
+# https://openeffectscatalog.org/en/contribute. The template is for the
+# maintainers (see CONTRIBUTING.md).
+#
 # 1. Search first (GitHub: press T, type the name) - duplicates are rejected.
 # 2. Copy this file to effects/<id>.yaml. The id is English, lower case, words
 #    joined by hyphens (e.g. electrostatic-precipitator) and equals the file name.
