@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: radiation-shielding
+kind: effect
+home: keep-temp|gas
+functions:
+  - keep-temp|gas
+parameters:
+  - decrease|translucency
+  - increase|reflectivity
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Abschirmung_(Strahlung)
+  - https://en.wikipedia.org/wiki/Radiation_protection
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Strahlungsschirmung
+    description: >-
+      Materie schwächt den Durchgang von Teilchen- oder Photonenstrahlung ab, indem sie kinetische
+      Energie absorbiert, Quanten streut oder Reaktionen auslöst. Geladene Teilchen geben
+      ihre Energie durch Ionisation und Anregung kontinuierlich ab, während hochenergetische
+      Quanten über den Photoeffekt, Compton-Streuung oder Paarbildung wechselwirken. Die Wirksamkeit
+      hängt von der Dichte, der Atommasse, der Kernladungszahl und der Dicke des durchstrahlten
+      Stoffs ab.
+    example: >-
+      Bleischürze, Betonschirm von Kernreaktoren, Bor-Verbundwerkstoff für Neutronenabschirmung,
+      Glasfenster mit hohem Bleigehalt, Wasserbecken in Zwischenlagern, Polyethylen-Moderatorschicht
+    conditions: ''
+    limits: >-
+      Gegen hochenergetische Neutrinos existiert im praktischen Maßstab kein Material mit
+      ausreichender Wechselwirkungswahrscheinlichkeit.
+    sideEffects: >-
+      Beim Abbremsen geladener Teilchen sowie bei Wechselwirkungen mit Photonen hoher Energie
+      entsteht sekundäre Brems- oder Gammastrahlung, während Neutronenbeschuss zu Materialaktivierung
+      und versprödenden Spallationsreaktionen führt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Radiation Shielding
+    description: >-
+      Matter attenuates the passage of particle or photon radiation by absorbing kinetic energy,
+      scattering quanta, or triggering nuclear reactions. Charged particles dissipate energy
+      continuously through ionization and excitation, whereas high-energy quanta interact
+      via the photoelectric effect, Compton scattering, or pair production. The effectiveness
+      depends on density, atomic mass, atomic number, and the thickness of the irradiated
+      medium.
+    example: >-
+      Lead apron, concrete biological shield of nuclear reactors, boron composite for neutron
+      shielding, high-lead glass window, spent fuel pool water barrier, polyethylene moderator
+      layer
+    conditions: ''
+    limits: >-
+      No material provides sufficient interaction probability on a practical scale to attenuate
+      high-energy neutrinos.
+    sideEffects: >-
+      Deceleration of charged particles and high-energy photon interactions generate secondary
+      bremsstrahlung or gamma radiation, whereas neutron bombardment induces material activation
+      and embrittling spallation reactions.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

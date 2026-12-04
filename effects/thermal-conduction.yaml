@@ -3,25 +3,23 @@ id: thermal-conduction
 kind: effect
 home: heat|solid
 functions:
-  - heat|solid
-  - cool|solid
+  - heat|gas
   - heat|liquid
-  - cool|liquid
-  - keep-temp|solid
+  - heat|solid
 parameters:
-  - increase|temperature
   - decrease|temperature
-  - stabilise|temperature
+  - increase|temperature
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmeleitung
   - https://en.wikipedia.org/wiki/Thermal_conduction
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -30,39 +28,49 @@ text:
   de:
     name: Wärmeleitung
     description: >-
-      In einem Stoff fließt Wärme ohne Materialbewegung von wärmeren zu kälteren Bereichen,
-      indem stärker schwingende Atome und freie Elektronen Energie an ihre Nachbarn weitergeben.
-      Der Wärmestrom ist proportional zum Temperaturgefälle und zur Wärmeleitfähigkeit (Fouriersches
-      Gesetz). Metalle und Diamant leiten Wärme sehr gut, Gase und poröse Stoffe sehr schlecht.
+      Thermische Energie wandert in Feststoffen, Flüssigkeiten oder Gasen entlang eines Temperaturgefälles
+      durch atomare Schwingungen oder die Bewegung freier Elektronen. Dieser Energietransport
+      erfolgt ohne makroskopischen Stofftransport vom Ort höherer Temperatur zum Ort niedrigerer
+      Temperatur. Die übertragene Wärmeleistung steigt mit der Querschnittsfläche, dem Temperaturunterschied
+      sowie der spezifischen Leitfähigkeit des Materials und sinkt mit zunehmender Schichtdicke.
     example: >-
-      Kühlkörper, Wärmeleitpaste, Kochtopfboden, Dämmstoffe mit eingeschlossener Luft, Lötkolbenspitze
-    conditions: >-
-      Ein Temperaturunterschied innerhalb eines Körpers oder zwischen Körpern, die sich berühren.
+      Lötkolbenspitze, Kühlkörper, Thermoelement, Wärmeleitpaste, Doppelverglasung, Pfannenboden,
+      Isolierkanne
+    conditions: ''
     limits: >-
-      In Gasen und Flüssigkeiten wird die Wärmeleitung oft von Konvektion überlagert, und
-      an Kontaktstellen begrenzen Übergangswiderstände den Wärmefluss.
-    sideEffects: Unerwünschte Wärmebrücken führen zu Wärmeverlusten und Tauwasser.
+      Vakuum unterbindet diesen Transportweg mangels Materiebausteinen vollständig. Gase und
+      poröse Stoffe schränken den Durchgang stark ein, da die geringe Teilchendichte kaum
+      elastische Stöße zulässt.
+    sideEffects: >-
+      Unerwünschte thermische Ausdehnung führt zu mechanischen Spannungen und Gefügebeanspruchungen
+      im Material. Angrenzende temperaturempfindliche Bauteile können durch die abgeleitete
+      Wärme überhitzen und Schaden nehmen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Thermal conduction
     description: >-
-      Within a material, heat flows from warmer to colder regions without any movement of
-      the material itself, as more strongly vibrating atoms and free electrons pass energy
-      on to their neighbours. The heat flow is proportional to the temperature gradient and
-      to the thermal conductivity (Fourier's law). Metals and diamond conduct heat very well,
-      gases and porous materials very poorly.
+      Thermal energy migrates through solids, liquids, or gases along a temperature gradient
+      via atomic vibrations or the movement of free electrons. This energy transfer occurs
+      without macroscopic mass transport from the region of higher temperature to the region
+      of lower temperature. The transferred thermal power increases with the cross-sectional
+      area, the temperature difference, and the specific conductivity of the material, and
+      decreases with increasing thickness.
     example: >-
-      Heat sinks, thermal paste, cookware bases, insulating materials with trapped air, soldering
-      iron tips
-    conditions: A temperature difference within a body or between bodies in contact.
+      Soldering iron tip, Heat sink, Thermocouple, Thermal paste, Double glazing, Saucepan
+      base, Vacuum flask
+    conditions: ''
     limits: >-
-      In gases and liquids conduction is often overshadowed by convection, and at contact
-      points thermal contact resistance limits the heat flow.
-    sideEffects: Unwanted thermal bridges cause heat losses and condensation.
+      A vacuum completely prevents this transport path due to the absence of matter particles.
+      Gases and porous substances severely restrict the transfer because the low particle
+      density allows few elastic collisions.
+    sideEffects: >-
+      Unwanted thermal expansion leads to mechanical stress and structural strain within the
+      material. Adjacent temperature-sensitive components can overheat and suffer damage from
+      the dissipated heat.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

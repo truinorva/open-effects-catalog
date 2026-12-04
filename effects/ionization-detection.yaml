@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ionization-detection
+kind: effect
+home: measure|gas
+functions:
+  - detect|gas
+  - measure|gas
+parameters:
+  - measure|charge
+  - measure|concentration
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Z%C3%A4hlrohr
+  - https://en.wikipedia.org/wiki/Flame_ionization_detector
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Ionisationsdetektion
+    description: >-
+      Energiereiche Strahlung oder thermische Prozesse spalten Gasmoleküle in freie Ladungsträger
+      auf. Ein angelegtes elektrisches Feld zieht die entstandenen Ionen und Elektronen zu
+      Elektroden ab, wodurch ein messbarer Strom fließt. Die Stärke dieser Stromimpulse oder
+      des Dauerstroms lässt Rückschlüsse auf die Strahlungsenergie, die Teilchenanzahl oder
+      die Masse verbrannter Kohlenwasserstoffe zu.
+    example: >-
+      Geiger-Müller-Zählrohr, Proportionalzählrohr, Ionisationskammer, Flammenionisationsdetektor,
+      Photoionisationsdetektor, Hand-Fuß-Monitor, Straw-Detektor, Vieldraht-Proportionalkammer
+    conditions: ''
+    limits: >-
+      Bei zu geringer Betriebsspannung rekombinieren die Ladungsträger vor dem Erreichen der
+      Elektroden. Sehr hohe Partikelflüsse führen zu Sättigungseffekten, während fehlende
+      thermische oder strahlungsbedingte Energie keine Ladungstrennung auslöst.
+    sideEffects: >-
+      Hohe Anodenspannungen erfordern eine präzise Spannungsstabilisierung und Isolierung.
+      In Flammenionisationsdetektoren führt der Messvorgang zur vollständigen Zerstörung der
+      analysierten Stoffprobe.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Ionization Detection
+    description: >-
+      High-energy radiation or thermal processes split gas molecules into free charge carriers.
+      An applied electric field draws the resulting ions and electrons toward electrodes,
+      generating a measurable current. The magnitude of these current pulses or continuous
+      current indicates radiation energy, particle count, or the mass of combusted hydrocarbons.
+    example: >-
+      Geiger-Müller counter, proportional counter, ionization chamber, flame ionization detector,
+      photoionization detector, hand-foot monitor, straw detector, multi-wire proportional
+      chamber
+    conditions: ''
+    limits: >-
+      If the operating voltage is too low, charge carriers recombine before reaching the electrodes.
+      Very high particle fluxes cause saturation effects, whereas a lack of thermal or radiation
+      energy fails to initiate charge separation.
+    sideEffects: >-
+      High anode voltages necessitate precise voltage stabilization and insulation. In flame
+      ionization detectors, the measurement process results in the complete destruction of
+      the analyzed sample.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

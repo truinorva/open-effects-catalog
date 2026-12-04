@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: sorption-pump
+kind: effect
+home: absorb|gas
+functions:
+  - absorb|gas
+  - absorb|liquid
+  - dilute|gas
+  - move|gas
+  - remove|gas
+parameters:
+  - decrease|pressure
+  - decrease|temperature
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Vakuumpumpe
+  - https://en.wikipedia.org/wiki/Sorption_pump
+  - https://doi.org/10.1016/0042-207x(63)90862-5
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Sorptionspumpe
+    description: >-
+      Eine poröse Festkörperstruktur bindet Gasmoleküle an ihrer inneren Oberfläche, sobald
+      man den Behälter stark abkühlt. Durch das Fixieren der Teilchen sinkt der Druck im angeschlossenen
+      Volumen. Erwärmung setzt die gebundenen Gase wieder frei.
+    example: >-
+      Ultrahockvakuum-Vorvakuumpumpe, ölfreie Vakuumpumpe für Oberflächenanalytik, Kryosorptionspumpe
+    conditions: ''
+    limits: >-
+      Gase mit sehr niedriger Kondensationstemperatur wie Wasserstoff, Helium oder Neon werden
+      kaum gebunden. Der Pumpvorgang stoppt, sobald die Saugflächen gesättigt sind oder sich
+      der Behälter erwärmt.
+    sideEffects: >-
+      Beim Aufwärmen baut sich im Inneren rasch Druck auf, was ohne Sicherheitsventil zum
+      Bersten führt. Eingeschlossene Feuchtigkeit vermindert die Aufnahmekapazität und erfordert
+      regelmäßiges Ausheizen bei mehreren hundert Grad Celsius.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Sorption Pump
+    description: >-
+      A porous solid structure binds gas molecules to its internal surface as soon as the
+      container is cooled significantly. Fixing the particles reduces the pressure in the
+      connected volume. Heating releases the bound gases again.
+    example: >-
+      Ultra-high vacuum roughing pump, oil-free vacuum pump for surface analysis, cryosorption
+      pump
+    conditions: ''
+    limits: >-
+      Gases with very low condensation temperatures such as hydrogen, helium, or neon are
+      barely bound. The pumping process stops as soon as the sorbent surfaces are saturated
+      or the vessel warms up.
+    sideEffects: >-
+      Pressure builds up rapidly inside during warmup, which can cause bursting without a
+      safety valve. Trapped moisture reduces the adsorption capacity and requires regular
+      baking at several hundred degrees Celsius.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

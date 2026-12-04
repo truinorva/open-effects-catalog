@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: shrink-fitting
+kind: effect
+home: hold|solid
+functions:
+  - deform|solid
+  - hold|solid
+  - join|solid
+parameters:
+  - change|position
+  - increase|friction
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Shrink-fitting
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schrumpfverbindung
+    description: >-
+      Zwei Bauteile werden durch eine Presspassung gefügt, indem ein Partner vor dem Zusammenbau
+      erwärmt oder abgekühlt wird. Die thermische Ausdehnung oder Kontraktion weitet das Außen-
+      oder verengt das Innenteil, sodass sie sich kräftefrei fügen lassen. Nach dem Temperaturausgleich
+      blockiert die Maßänderung die Verbindung kraftschlüssig.
+    example: >-
+      Eisenbahnradreifen, Schrumpfscheibe, Werkzeugaufnahme mit Induktionsschrumpfung, Holzspeichenrad
+      mit Eisenreifen, Wellen-Naben-Verbindung, Laufbuchse im Zylinderblock
+    conditions: ''
+    limits: >-
+      Die Festigkeit sinkt, wenn die Betriebstemperatur die Fügetemperatur erreicht oder die
+      Streckgrenze des Materials beim Erwärmen überschritten wird. Extrem spröde Werkstoffe
+      brechen beim Schrumpfvorgang durch die hohen Zugspannungen.
+    sideEffects: >-
+      Beim Fügen entstehen Gefügeveränderungen durch Hitze oder Spannungsrisse durch ungleichmäßige
+      Abkühlung. Ein zerstörungsfreies Lösen der Verbindung ist oft nur unter hohem Energieaufwand
+      oder gar nicht möglich.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Shrink Fitting
+    description: >-
+      Two components are joined via an interference fit by heating or cooling one partner
+      prior to assembly. Thermal expansion or contraction widens the outer part or shrinks
+      the inner part, allowing force-free assembly. After temperature equalization, the dimensional
+      change locks the joint frictionally.
+    example: >-
+      Railway wheel tyre, Shrink disc, Induction shrink fit tool holder, Wooden spoke wheel
+      with iron tyre, Shaft-hub connection, Cylinder block sleeve
+    conditions: ''
+    limits: >-
+      Joint strength drops when the operating temperature reaches the assembly temperature
+      or when the material's yield strength is exceeded during heating. Extremely brittle
+      materials fracture during the shrinking process due to high tensile stresses.
+    sideEffects: >-
+      Joining causes microstructural changes from heat or stress cracks from uneven cooling.
+      Non-destructive disassembly of the joint is often energy-intensive or impossible.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

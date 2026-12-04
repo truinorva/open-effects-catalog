@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: hydrodynamic-orientation
+kind: effect
+home: orient|solid
+functions:
+  - move|solid
+  - orient|solid
+parameters:
+  - change|orientation
+uses: []
+domain:
+  id: Rheologie
+  de: Rheologie
+  en: Rheology
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Str%C3%B6mungsmechanik
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Hydrodynamische Ausrichtung
+    description: >-
+      Scherkräfte in einer bewegten Flüssigkeit richten längliche oder asymmetrische Objekte
+      entlang der Strömungslinien aus. Dieser Effekt beruht auf dem Geschwindigkeitsgradienten
+      innerhalb der Scherströmung, der ein Drehmoment auf die suspendierten Teilchen ausübt.
+      Die Ausrichtung stabilisiert sich, sobald die Längsachse der Objekte parallel zur Strömungsrichtung
+      liegt.
+    example: >-
+      Durchflusszytometer, Nassvliesherstellung, Faseroptik-Herstellung, Papierstoffauflauf,
+      Spinnprozess für synthetische Fasern
+    conditions: ''
+    limits: >-
+      Zu starke Brownsche Molekularbewegung bei Nanopartikeln stört die Ordnung. Extrem hohe
+      Viskositäten oder turbulente Strömungen verhindern eine geordnete Ausrichtung.
+    sideEffects: >-
+      Es entstehen anisotrope Materialeigenschaften im Endprodukt, die quer zur Strömungsrichtung
+      zu verringerter Festigkeit führen. Hohe Scherraten können empfindliche biologische Zellen
+      oder lange Molekülketten beschädigen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Hydrodynamic Orientation
+    description: >-
+      Shear forces in a moving fluid align elongated or asymmetric objects along the streamlines.
+      This effect is based on the velocity gradient within the shear flow, which exerts a
+      torque on the suspended particles. The orientation stabilizes as soon as the longitudinal
+      axis of the objects is parallel to the flow direction.
+    example: >-
+      Flow cytometer, wet-laid nonwoven manufacturing, fiber optics manufacturing, paper headbox,
+      synthetic fiber spinning process
+    conditions: ''
+    limits: >-
+      Excessive Brownian motion in nanoparticles disrupts the alignment. Extremely high viscosities
+      or turbulent flows prevent orderly orientation.
+    sideEffects: >-
+      Anisotropic material properties occur in the final product, leading to reduced strength
+      transverse to the flow direction. High shear rates can damage sensitive biological cells
+      or long molecular chains.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

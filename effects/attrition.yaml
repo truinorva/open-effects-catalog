@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: attrition
+kind: effect
+home: disassemble|particles
+functions:
+  - deform|particles
+  - disassemble|particles
+parameters:
+  - change|shape
+  - decrease|size
+  - increase|surface-area
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Abrieb
+  - https://en.wikipedia.org/wiki/Attrition
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Abrieb
+    description: >-
+      Mechanische Reibungskräfte oder Kollisionen zwischen festen Körpern führen zu einem
+      fortlaufenden Materialabtrag an den Oberflächen. Die gelösten Partikel trennen sich
+      dabei in Form feiner Stäube oder Krümel vom Grundwerkstoff ab. Der Prozess verändert
+      sowohl die Geometrie als auch die Oberflächenrauheit der beteiligten Partner.
+    example: >-
+      Zitronenabrieb, Asphaltkonditionierung, Textilspurenanalyse, Schliffbildpräparation
+    conditions: ''
+    limits: >-
+      Bei extrem weichen oder hochviskosen Materialien plastifiziert der Werkstoff eher, anstatt
+      partikulär abzutragen. Starke Flüssigkeitsfilme zwischen den Oberflächen verhindern
+      den direkten Kontakt und unterbinden den Effekt.
+    sideEffects: >-
+      Entstehender Feinstaub und Mikroplastik belasten die Umwelt oder erfordern Absauganlagen.
+      Der permanente Substanzverlust verkürzt die Lebensdauer von Bauteilen und verändert
+      Maßtoleranzen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Attrition
+    description: >-
+      Frictional forces or collisions between solid bodies cause progressive material removal
+      at the surfaces. The detached particles separate from the base material as fine dust
+      or granules. This process alters both the geometry and the surface roughness of the
+      contacting partners.
+    example: >-
+      Lemon zest preparation, Asphalt surface conditioning, Textile fiber trace analysis,
+      Metallographic specimen preparation
+    conditions: ''
+    limits: >-
+      Extremely soft or highly viscous materials tend to plasticize rather than wear away
+      as particles. Thick fluid films between surfaces prevent direct contact and suppress
+      the process.
+    sideEffects: >-
+      Generated particulate matter and microplastics pollute the environment or necessitate
+      extraction systems. Permanent loss of material reduces component lifespan and alters
+      dimensional tolerances.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

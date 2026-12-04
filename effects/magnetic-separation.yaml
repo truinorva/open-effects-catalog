@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: magnetic-separation
+kind: effect
+home: remove|particles
+functions:
+  - concentrate|solid
+  - dilute|particles
+  - move|particles
+  - remove|particles
+  - separate|particles
+  - stop|particles
+parameters:
+  - change|position
+  - decrease|quantity
+  - decrease|speed
+  - increase|magnetism
+  - increase|purity
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Magnetic_separation
+  - https://doi.org/10.1016/s0006-3495(78)85482-4
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Magnetische Separation
+    description: >-
+      Ein ungleichmäßiges Magnetfeld übt Kräfte auf ferromagnetische oder paramagnetische
+      Stoffe aus und zieht diese in Bereiche höherer Feldstärke. Dadurch trennen sich magnetisierbare
+      Bestandteile von einer nichtmagnetischen Restmenge in einem Gemisch.
+    example: >-
+      Overheadmagnet, Magnettrommelscheider, Magnetrolle, Wetherill-Separationsanlage, Immunmagnetische
+      Zellseparation, Heizungswasser-Magnetfilter
+    conditions: ''
+    limits: >-
+      Bei Überschreiten der Curie-Temperatur verliert das Material seine magnetischen Eigenschaften.
+      Diamagnetische Stoffe sowie sehr kleine Partikel bei geringen Feldgradienten verbleiben
+      im Gemisch.
+    sideEffects: >-
+      Anhaftende Partikel können Abrieb an mechanischen Anlagenteilen verursachen. Die angesammelten
+      Fremdstoffe erfordern eine regelmäßige Abreinigung der Magnete.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Magnetic Separation
+    description: >-
+      An inhomogeneous magnetic field exerts forces on ferromagnetic or paramagnetic materials,
+      pulling them toward regions of higher field strength. This separates magnetizable components
+      from a non-magnetic remainder within a mixture.
+    example: >-
+      Overhead magnet, Magnetic drum separator, Magnetic pulley, Wetherill magnetic separator,
+      Immunomagnetic cell separation, Boiler magnetic filter
+    conditions: ''
+    limits: >-
+      Exceeding the Curie temperature causes the material to lose its magnetic properties.
+      Diamagnetic substances and extremely small particles subject to low field gradients
+      remain in the mixture.
+    sideEffects: >-
+      Adhering particles can cause abrasive wear on mechanical system components. Accumulated
+      foreign matter requires periodic cleaning of the magnets.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

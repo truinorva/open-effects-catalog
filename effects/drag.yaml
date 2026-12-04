@@ -1,25 +1,24 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: drag
 kind: effect
-home: stop|solid
+home: stop|gas
 functions:
-  - stop|solid
-  - move|solid
-  - measure|gas
-  - separate|particles
+  - stop|gas
 parameters:
   - decrease|speed
-  - measure|speed
+  - increase|drag
+  - increase|pressure
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Str%C3%B6mungswiderstand
-  - https://en.wikipedia.org/wiki/Drag_(physics)
+  - https://en.wikipedia.org/wiki/Flow_resistance
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -28,44 +27,41 @@ text:
   de:
     name: Strömungswiderstand
     description: >-
-      Ein Körper, der sich relativ zu einem Gas oder einer Flüssigkeit bewegt, erfährt eine
-      bremsende Kraft entgegen der Anströmung. Sie setzt sich aus der Reibung an der Oberfläche
-      und dem Druckunterschied zwischen Vorder- und Rückseite zusammen, der durch Strömungsablösung
-      und Wirbel im Nachlauf entsteht. Bei üblichen Geschwindigkeiten wächst der Widerstand
-      etwa mit dem Quadrat der Geschwindigkeit, mit der Stirnfläche und mit der Dichte des
-      Fluids.
+      Ein Fluid übt eine entgegengesetzte Kraft auf Objekte aus, die sich relativ zu ihm bewegen,
+      oder auf die Wände eines von ihm durchströmten Kanals. Dieser Gesamtwiderstand ergibt
+      sich aus den Druckunterschieden zwischen Vorder- und Rückseite des Körpers sowie den
+      Reibungskräften entlang der benetzten Oberfläche. Mit steigender Relativgeschwindigkeit
+      nimmt die Krafteinwirkung exponentiell zu.
     example: >-
-      Fallschirm, Bremsklappen an Flugzeugen, Treibanker, Schalensternanemometer, Savonius-Rotor,
-      Windsichter, Prallscheiben-Durchflussmesser
-    conditions: Eine Relativbewegung zwischen Körper und Fluid.
+      Fallschirm, Bremsklappen, Windkanalversuch, Rohrleitungsdrossel, Kugelabsperrhahn, Wirbelstrombremse
+    conditions: ''
     limits: >-
-      Der Widerstand nimmt mit sinkender Geschwindigkeit stark ab, so dass er langsame Bewegungen
-      kaum noch bremst.
+      Bei sehr niedrigen Geschwindigkeiten oder extrem geringen Fluiddichten bricht die klassische
+      mathematische Beschreibung des Druckwiderstands zusammen.
     sideEffects: >-
-      Höherer Kraftstoff- und Energieverbrauch von Fahrzeugen, Pumpen und Rohrleitungen sowie
-      Erwärmung und Lärm.
+      Durch das Entstehen von Turbulenzen und Reibung treten verringerte Durchflussmengen,
+      Druckverluste im Leitungssystem sowie eine Erwärmung des Mediums auf.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Drag
+    name: Flow Resistance
     description: >-
-      A body moving relative to a gas or liquid experiences a retarding force opposite to
-      the oncoming flow. It consists of friction on the surface and the pressure difference
-      between front and rear caused by flow separation and vortices in the wake. At ordinary
-      speeds the drag grows roughly with the square of the speed, with the frontal area and
-      with the density of the fluid.
+      A fluid exerts an opposing force on objects moving relative to it or on the inner surfaces
+      of a conduit through which it flows. This overall opposition stems from pressure differentials
+      between the front and rear of the body as well as frictional forces along the wetted
+      surface. As relative velocity increases, the resulting force grows exponentially.
     example: >-
-      Parachutes, aircraft air brakes, sea anchors, cup anemometers, Savonius rotors, air
-      classifiers, target flow meters
-    conditions: Relative motion between body and fluid.
+      Parachute, air brake, wind tunnel testing, pipe throttle, ball valve, eddy current brake
+    conditions: ''
     limits: >-
-      Drag decreases sharply as speed falls, so it hardly brakes slow movements any more.
+      At extremely low speeds or very low fluid densities, the conventional mathematical modeling
+      of pressure-based resistance breaks down.
     sideEffects: >-
-      Higher fuel and energy consumption of vehicles, pumps and pipelines, and heating and
-      noise.
+      The generation of turbulence and friction leads to reduced flow rates, system pressure
+      drops, and localized heating of the medium.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

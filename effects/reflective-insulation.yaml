@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: reflective-insulation
+kind: effect
+home: keep-temp|solid
+functions:
+  - keep-temp|solid
+parameters:
+  - increase|reflectivity
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Radiant_barrier
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Reflektierende Isolierung
+    description: >-
+      Glatte metallische Oberflächen reflektieren elektromagnetische Strahlung im Infrarotbereich
+      und besitzen gleichzeitig einen sehr geringen Emissionsgrad. Dadurch verringert sich
+      der Wärmeaustausch durch Strahlung zwischen zwei getrennten Raumbereichen drastisch.
+      Das Prinzip setzt zwingend eine angrenzende Gas- oder Vakuumschicht voraus, um seine
+      reflektierenden Eigenschaften entfalten zu können.
+    example: >-
+      Rettungsdecke, Mehrschichtisolation, Thermoskanne, Low-E-Fensterglas, Unterflachdämmsystem,
+      Überlebensanzug
+    conditions: ''
+    limits: >-
+      Staubablagerungen oder Verschmutzungen auf der metallischen Oberfläche erhöhen den Emissionsgrad
+      und heben die Isolationswirkung weitgehend auf. Bei direktem mechanischem Kontakt mit
+      festen Stoffen dominiert die Wärmeleitung des Metalls, was den Dämmeffekt zerstört.
+    sideEffects: >-
+      Dichte Folien verhindern das Entweichen von Wasserdampf, was ohne Perforation zu Kondensatbildung
+      und Feuchteschäden führt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Reflective Insulation
+    description: >-
+      Smooth metallic surfaces reflect electromagnetic radiation in the infrared spectrum
+      while maintaining a very low degree of emissivity. This drastically reduces radiative
+      heat transfer between two separated spaces. The effect strictly requires an adjacent
+      gas or vacuum layer to exhibit its reflective properties.
+    example: >-
+      space blanket, multi-layer insulation, vacuum flask, low-e window glass, radiant attic
+      barrier, survival suit
+    conditions: ''
+    limits: >-
+      Dust accumulation or contamination on the metallic surface increases emissivity and
+      largely eliminates the insulating effect. Direct mechanical contact with solid materials
+      causes heat conduction to dominate, destroying the thermal barrier.
+    sideEffects: >-
+      Impermeable foils block water vapor escaping, which leads to condensation buildup and
+      moisture damage unless perforated.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

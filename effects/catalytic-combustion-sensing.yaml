@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: catalytic-combustion-sensing
+kind: effect
+home: measure|gas
+functions:
+  - detect|gas
+  - measure|gas
+parameters:
+  - increase|temperature
+  - measure|concentration
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Pellistor
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Katalytische Verbrennungssensorik
+    description: >-
+      Ein brennbares Gas oxidiert an der katalytisch beschichteten Oberfläche eines beheizten
+      Keramikkörpers. Die dabei freigesetzte Reaktionswärme erhöht die Temperatur des Elements
+      und verändert dessen elektrischen Widerstand proportional zur Gaskonzentration.
+    example: >-
+      Wärmetönungssensor, Pellistor-Gasmessgerät, Tragbarer Gaswarner, Hand-Ex-Messgerät,
+      Stationäre Gaswarnanlage für Methan
+    conditions: ''
+    limits: >-
+      Siliziumverbindungen, Bleiverbindungen oder Schwefelverbindungen vergiften den Katalysator
+      irreversibel. Ohne ausreichenden Sauerstoffgehalt in der Umgebungsluft findet keine
+      vollständige Verbrennung statt.
+    sideEffects: >-
+      Der kontinuierliche Heizbetrieb führt zu hoher Leistungsaufnahme und thermischer Alterung
+      des Trägermaterials. Bei extrem hohen Gaskonzentrationen besteht das Risiko einer ungewollten
+      Entzündung der Umgebungsatmosphäre.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Catalytic Combustion Sensing
+    description: >-
+      A combustible gas oxidizes on the catalytically coated surface of a heated ceramic body.
+      The released heat of reaction increases the temperature of the element and alters its
+      electrical resistance proportionally to the gas concentration.
+    example: >-
+      Catalytic bead sensor, Pellistor gas detector, Portable combustible gas monitor, Handheld
+      explosimeter, Stationary methane detection system
+    conditions: ''
+    limits: >-
+      Silicon compounds, lead compounds, or sulfur compounds irreversibly poison the catalyst.
+      Incomplete combustion occurs without sufficient oxygen content in the ambient air.
+    sideEffects: >-
+      Continuous heating causes high power consumption and thermal aging of the substrate
+      material. Extremely high gas concentrations pose a risk of unintentionally igniting
+      the surrounding atmosphere.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

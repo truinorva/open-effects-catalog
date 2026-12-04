@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: coulter-principle
+kind: effect
+home: measure|particles
+functions:
+  - detect|particles
+  - measure|particles
+parameters:
+  - measure|quantity
+  - measure|size
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Coulter_counter
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Coulter-Prinzip
+    description: >-
+      Ein elektrisch leitfähiges Elektrolyt strömt durch eine Verengung, an der eine Spannung
+      anliegt. Tritt ein verhältnismäßig schlecht leitendes Partikel durch diesen Engpass,
+      verdrängt es Elektrolyt und erhöht vorübergehend den elektrischen Widerstand. Die Höhe
+      des gemessenen Stromimpulses skaliert mit dem Partikelvolumen.
+    example: >-
+      Hämatologieanalysator, Durchflusszytometer, Coulter-Zähler zur Partikelgrößenanalyse
+    conditions: ''
+    limits: >-
+      Gleichzeitig durch den Engpass tretende Partikel erzeugen überlagerte Signale und täuschen
+      ein einzelnes, größeres Objekt vor. Das Trägermedium muss eine ausreichende elektrische
+      Leitfähigkeit besitzen, während die zu messenden Partikel isolierend oder deutlich schlechter
+      leitend sein müssen.
+    sideEffects: >-
+      Verstopfungen der Engstelle durch Agglomerate führen zum Ausfall der Messung.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Coulter Principle
+    description: >-
+      An electrically conductive electrolyte flows through a constriction across which a voltage
+      is applied. As a relatively poorly conductive particle enters this bottleneck, it displaces
+      electrolyte and temporarily increases electrical resistance. The amplitude of the resulting
+      current pulse scales with the particle volume.
+    example: >-
+      Hematology analyzer, flow cytometer, Coulter counter for particle size analysis
+    conditions: ''
+    limits: >-
+      Particles entering the bottleneck simultaneously generate overlapping signals and mimic
+      a single, larger object. The carrier fluid must possess sufficient electrical conductivity,
+      whereas the particles to be measured must be insulating or significantly less conductive.
+    sideEffects: >-
+      Clogging of the constriction by agglomerates leads to measurement failure.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

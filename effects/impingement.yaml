@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: impingement
+kind: effect
+home: stop|gas
+functions:
+  - separate|particles
+  - stop|gas
+parameters:
+  - decrease|speed
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Aufprall
+  - https://en.wikipedia.org/wiki/Convection_oven
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Aufprall
+    description: >-
+      Ein gerichteter Fluidstrom prallt mit hoher Geschwindigkeit senkrecht oder im steilen
+      Winkel auf eine Festkörperoberfläche. Dadurch bricht die ruhende Grenzschicht auf der
+      Oberfläche auf, was den lokalen Wärme- und Stofftransport massiv steigert. Zugleich
+      übt das aufgleitende Medium mechanische Kräfte auf das Zielobjekt aus.
+    example: >-
+      Prallströmungskühler, Impingement-Ofen, Wasserstrahlschneidmaschine, Sandstrahlgebläse,
+      Kugelstrahlanlage, Freistrahlturbine, Pelton-Turbine
+    conditions: ''
+    limits: >-
+      Der Effekt erfordert eine kontinuierliche Zufuhr des Fluids mit ausreichend hohem Druck
+      und Durchsatz. Bei zu großem Abstand zwischen Düse und Zieloberfläche fächert der Strahl
+      auf und verliert seine gerichtete Kinetik.
+    sideEffects: >-
+      Die punktuell hohe mechanische Belastung führt zu Erosion und Materialverschleiß an
+      der Prallfläche. Zudem entstehen erhebliche Geräuschemissionen durch Turbulenzen und
+      Strömungsgeräusche.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Impingement
+    description: >-
+      A directed fluid stream impinges on a solid surface at high velocity and a steep angle.
+      This disrupts the stationary boundary layer on the surface, massively increasing local
+      heat and mass transfer. At the same time, the striking medium exerts mechanical forces
+      on the target object.
+    example: >-
+      Impingement jet cooler, Impingement oven, Water jet cutter, Sandblasting machine, Shot
+      peening equipment, Impulse turbine, Pelton wheel
+    conditions: ''
+    limits: >-
+      The effect requires a continuous supply of fluid at sufficiently high pressure and flow
+      rate. If the distance between the nozzle and the target surface is too large, the jet
+      fans out and loses its directed kinetics.
+    sideEffects: >-
+      The locally high mechanical stress leads to erosion and material wear on the impact
+      surface. In addition, significant noise emissions occur due to turbulence and flow noise.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

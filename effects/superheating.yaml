@@ -1,69 +1,66 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: superheating
 kind: effect
-home: heat|liquid
+home: change-phase|liquid
 functions:
-  - heat|liquid
-  - detect|field
+  - change-phase|liquid
 parameters:
+  - change|state
   - increase|temperature
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: nische
 sources:
-  - https://de.wikipedia.org/wiki/Siedeverzug
+  - https://de.wikipedia.org/wiki/Hitze
   - https://en.wikipedia.org/wiki/Superheating
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Siedeverzug (Überhitzung)
+    name: Überhitzung
     description: >-
-      Eine Flüssigkeit lässt sich über ihren Siedepunkt erhitzen, ohne zu sieden, wenn keine
-      Keime vorhanden sind, an denen sich Dampfblasen bilden können, etwa Gasbläschen, Kratzer
-      oder Partikel. Eine neu entstehende Blase muss sehr klein beginnen und gegen die Oberflächenspannung
-      anwachsen, wofür eine Überhitzung nötig ist. Wird der metastabile Zustand gestört, verdampft
-      schlagartig ein großer Teil der Flüssigkeit.
-    example: >-
-      Blasenkammer zum Sichtbarmachen von Teilchenspuren, Blasendetektoren für die Neutronendosimetrie;
-      als Gefahr beim Erhitzen von Wasser in der Mikrowelle
-    conditions: >-
-      Saubere, glatte Gefäße ohne Keime, entgaste Flüssigkeit und ruhiges, gleichmäßiges Erhitzen.
+      Eine Flüssigkeit verbleibt im flüssigen Aggregatzustand, obwohl ihre Temperatur über
+      den eigentlichen Siedepunkt hinaus ansteigt. Dieser metastabile Zustand entsteht durch
+      das Fehlen von Keimzellen oder Unebenheiten, die für eine Blasenbildung zwingend erforderlich
+      sind. Erst eine äußere Erschütterung oder die Zugabe von Fremdkörpern löst das plötzliche,
+      explosionsartige Sieden aus.
+    example: Blasenkammer, Siedeverzug-Demonstrationsapparat
+    conditions: ''
     limits: >-
-      Wie weit sich eine Flüssigkeit überhitzen lässt, ist durch spontane Blasenbildung in
-      ihrem Inneren begrenzt.
+      Der Zustand bricht sofort zusammen, sobald Erschütterungen, Staubpartikel oder raue
+      Oberflächen als Keimbildner wirken. Zudem existiert eine thermodynamische Temperaturgrenze,
+      an der die Flüssigkeit auch ohne Keime instabil wird.
     sideEffects: >-
-      Schlagartiges Aufsieden kann heiße Flüssigkeit herausschleudern; Siedesteine oder Rühren
-      verhindern das.
+      Es besteht die Gefahr von schlagartigen Verpuffungen, unkontrolliertem Herausspritzen
+      heißer Medien und schweren Verbrennungen beim Anwender.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Superheating
     description: >-
-      A liquid can be heated above its boiling point without boiling if there are no nuclei
-      on which vapour bubbles can form, such as gas pockets, scratches or particles. A newly
-      forming bubble must start very small and grow against surface tension, which requires
-      superheating. If the metastable state is disturbed, a large part of the liquid flashes
-      to vapour abruptly.
-    example: >-
-      Bubble chambers for visualising particle tracks, bubble detectors for neutron dosimetry;
-      as a hazard when heating water in a microwave oven
-    conditions: >-
-      Clean, smooth vessels without nuclei, degassed liquid and calm, even heating.
+      A liquid remains in its liquid state even though its temperature rises above its actual
+      boiling point. This metastable state occurs due to the absence of nucleation sites or
+      imperfections that are mandatory for bubble formation. Only an external disturbance
+      or the addition of foreign particles triggers sudden, explosive boiling.
+    example: Bubble chamber, boiling retardation demonstration apparatus
+    conditions: ''
     limits: >-
-      How far a liquid can be superheated is limited by spontaneous bubble formation within
-      it.
+      The state collapses immediately as soon as vibrations, dust particles, or rough surfaces
+      act as nucleation sites. Furthermore, a thermodynamic temperature limit exists at which
+      the liquid becomes unstable even without nuclei.
     sideEffects: >-
-      Sudden eruptive boiling can eject hot liquid; boiling chips or stirring prevent it.
+      There is a risk of sudden explosive boiling, uncontrolled splashing of hot media, and
+      severe burns to the user.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

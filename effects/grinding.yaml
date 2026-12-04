@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: grinding
+kind: effect
+home: disassemble|particles
+functions:
+  - deform|solid
+  - disassemble|particles
+parameters:
+  - decrease|size
+  - increase|surface-area
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Mahlen
+  - https://en.wikipedia.org/wiki/Grind_(disambiguation)
+  - https://doi.org/10.1016/j.cirp.2007.10.005
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Mahlung
+    description: >-
+      Zerkleinerung fester Stoffe durch Druck-, Scher- oder Prallkräfte zwischen rotierenden
+      oder gegeneinander gepressten Mahlkörpern. Der mechanische Beanspruchungsprozess bricht
+      Partikel an Gefügefehlern auf und vergrößert die spezifische Oberfläche des Mahlguts.
+    example: >-
+      Kugelmühle, Walzenmühle, Hammer mühle, Strahlmühle, Rührwerkskugelmühle, Flachschleifmaschine,
+      Spitzenlose Rundschleifmaschine
+    conditions: ''
+    limits: >-
+      Feinstes Mahlgut neigt ab kritischen Partikelgrößen zur Reagglomeration durch van-der-Waals-Kräfte.
+      Duktile oder zähe Werkstoffe verformen sich plastisch, anstatt zu zerbrechen.
+    sideEffects: >-
+      Ein Großteil der aufgewendeten Energie wandelt sich in Wärme um, was thermohsensitive
+      Stoffe schädigen kann. Hoher Verschleiß an Mahlkörpern führt zu Verunreinigungen im
+      Endprodukt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Grinding
+    description: >-
+      Size reduction of solid materials by pressure, shear, or impact forces between rotating
+      or pressed grinding media. The mechanical stress breaks particles along structural defects
+      and increases the specific surface area of the feed material.
+    example: >-
+      Ball mill, Roller mill, Hammer mill, Jet mill, Stirred media mill, Surface grinding
+      machine, Centerless cylindrical grinding machine
+    conditions: ''
+    limits: >-
+      Ultra-fine particles tend to reagglomerate due to van der Waals forces above critical
+      sizes. Ductile or tough materials deform plastically instead of fracturing.
+    sideEffects: >-
+      A large portion of the applied energy converts into heat, which can damage heat-sensitive
+      substances. High wear on the grinding media causes contamination in the final product.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

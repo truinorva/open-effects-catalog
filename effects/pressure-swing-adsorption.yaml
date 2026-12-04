@@ -1,76 +1,73 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: pressure-swing-adsorption
-kind: application
-home: separate|gas
+kind: effect
+home: absorb|gas
 functions:
-  - separate|gas
-  - concentrate|gas
-  - remove|gas
   - absorb|gas
+  - concentrate|gas
+  - dilute|gas
+  - separate|gas
 parameters:
-  - increase|purity
+  - decrease|concentration
   - increase|concentration
 uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Druckwechsel-Adsorption
   - https://en.wikipedia.org/wiki/Pressure_swing_adsorption
+  - https://doi.org/10.1016/j.jclepro.2017.08.012
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Druckwechsel-Adsorption
+    name: Druckwechseladsorption
     description: >-
-      Ein Gasgemisch wird unter erhöhtem Druck durch ein Bett aus Adsorbens wie Zeolith, Aktivkohle
-      oder Kohlenstoffmolekularsieb geleitet, das bestimmte Komponenten bevorzugt festhält,
-      während die übrigen hindurchströmen. Senkt man danach den Druck, geben die beladenen
-      Körner das adsorbierte Gas wieder ab; mit zwei oder mehr Betten im Wechsel entsteht
-      ein kontinuierlicher Produktstrom.
+      Gasgemische werden auf getrennt, indem einzelne Komponenten unter höherem Druck an porösen
+      Feststoffen anlagern. Durch anschließendes Absenken des Systemdrucks lösen sich die
+      gebundenen Gase wieder von der Oberfläche des Adsorbenz. Der Wechsel zwischen Beladungs-
+      und Regenerationsphase ermöglicht die kontinuierliche Isolierung bestimmter Gasanteile.
     example: >-
-      Sauerstoffkonzentratoren für Patienten, Stickstoffgeneratoren mit Kohlenstoffmolekularsieb,
-      Wasserstoffreinigung in Raffinerien, Aufbereitung von Biogas zu Biomethan, Drucklufttrocknung
-    conditions: >-
-      Ein Adsorbens, das die Gaskomponenten unterschiedlich stark oder unterschiedlich schnell
-      bindet, sowie Verdichter und Ventilsteuerung.
+      Sauerstoffkonzentrator, Drucklufttrockner, Biogasaufbereitungsanlage, Wasserstoffreinigungsanlage,
+      Stickstoffgenerator
+    conditions: ''
     limits: >-
-      Sehr hohe Reinheiten und große Mengen erreicht man wirtschaftlicher mit Tieftemperatur-Luftzerlegung;
-      Sauerstoff aus Zeolith-Anlagen erreicht höchstens etwa 95 %, weil Argon mit ihm durchtritt.
+      Bei Stoffen mit sehr hoher Adsorptionsenthalpie erfordert die Entgasung zu viel Energie
+      oder scheitert vollständig. Sehr hohe Gasreinheiten verringern die Ausbeute der Zielkomponente
+      drastisch.
     sideEffects: >-
-      Die Verdichtung kostet Energie, die Ventile takten laut, und Feuchte oder Verunreinigungen
-      können das Adsorbens dauerhaft schädigen.
+      Der schlagartige Druckwechsel erzeugt mechanische Belastungen sowie Lärmemissionen an
+      den Auslassventilen. Das Umschalten führt zu Schwankungen im Produktgasstrom.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Pressure swing adsorption
+    name: Pressure Swing Adsorption (PSA)
     description: >-
-      A gas mixture is passed under elevated pressure through a bed of adsorbent such as zeolite,
-      activated carbon or carbon molecular sieve, which preferentially retains certain components
-      while the others flow through. When the pressure is then lowered, the loaded grains
-      release the adsorbed gas; with two or more beds alternating, a continuous product stream
-      is obtained.
+      Gas mixtures are separated as individual components bind to porous solids under elevated
+      pressure. Lowering the system pressure causes the trapped gases to release from the
+      adsorbent surface. Alternating between the loading and regeneration phases enables continuous
+      isolation of specific gas fractions.
     example: >-
-      Medical oxygen concentrators, nitrogen generators with carbon molecular sieve, hydrogen
-      purification in refineries, upgrading biogas to biomethane, compressed-air drying
-    conditions: >-
-      An adsorbent that binds the gas components with different strength or at different rates,
-      plus a compressor and valve control.
+      Oxygen concentrator, compressed air dryer, biogas upgrading plant, hydrogen purification
+      unit, nitrogen generator
+    conditions: ''
     limits: >-
-      Very high purities and large volumes are more economical with cryogenic air separation;
-      oxygen from zeolite units reaches at most about 95 % because argon passes through with
-      it.
+      Substances with very high adsorption enthalpy require excessive energy for desorption
+      or prevent complete release. Achieving extremely high gas purities significantly reduces
+      the yield of the target component.
     sideEffects: >-
-      Compression costs energy, the valves cycle noisily, and moisture or contaminants can
-      permanently damage the adsorbent.
+      Abrupt pressure changes generate mechanical stress and noise emissions at the exhaust
+      valves. Cyclic switching causes fluctuations in the product gas flow.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

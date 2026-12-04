@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: heat-capacity-high
+kind: effect
+home: keep-temp|gas
+functions:
+  - keep-temp|gas
+parameters:
+  - increase|heat-capacity
+  - stabilise|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/W%C3%A4rmekapazit%C3%A4t
+  - https://en.wikipedia.org/wiki/Heat_capacity
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Wärmekapazität (Hoch)
+    description: >-
+      Materialien mit hohem Wärmespeichervermögen nehmen große Mengen an thermischer Energie
+      auf, bevor sich ihre Temperatur spürbar erhöht. Die zugeführte Energie wird in innere
+      Anregungszustände oder molekulare Bewegungsformen umgewandelt, ohne die kinetische Translation
+      stark zu steigern. Beim Abkühlen gibt der Stoff diese Energie über lange Zeiträume schrittweise
+      wieder ab.
+    example: >-
+      Pufferspeicher, Fernwärmespeicher, Gussasphalt-Solarkollektor, Massivabsorber, PCM-Kühlsystem,
+      Bauteilaktivierung, Sprinkler-Wärmetank, Flüssigsalz-Wärmespeicher
+    conditions: ''
+    limits: >-
+      Bei Phasenumwandlungen oder chemischer Zersetzung verändern sich die Materialeigenschaften
+      schlagartig. Hohe Drücke und extreme Temperaturen verschieben die spezifischen Kennwerte
+      massiv.
+    sideEffects: >-
+      Das System reagiert extrem träge auf Temperaturänderungen, was schnelle Regelprozesse
+      verhindert. Zudem entstehen beim Erwärmen erhebliche mechanische Spannungen im Gefüge.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Heat Capacity (High)
+    description: >-
+      Materials with high thermal energy storage capacities absorb large amounts of heat before
+      their temperature rises noticeably. The supplied energy shifts into internal excitation
+      states or molecular motions without significantly increasing translation kinetics. During
+      cooling, the substance gradually releases this energy over extended periods.
+    example: >-
+      Buffer storage tank, district heating storage, cast asphalt solar collector, solid absorber,
+      PCM cooling system, thermally activated building system, sprinkler water tank, molten
+      salt thermal storage
+    conditions: ''
+    limits: >-
+      Phase transitions or chemical decomposition abruptly alter material properties. High
+      pressures and extreme temperatures heavily shift the specific values.
+    sideEffects: >-
+      Systems respond with high thermal inertia, preventing fast control loops. Heavy structural
+      stresses arise within the material during heating cycles.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

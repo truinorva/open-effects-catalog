@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: spray-pyrolysis
+kind: effect
+home: produce|particles
+functions:
+  - change-phase|liquid
+  - produce|particles
+  - produce|solid
+parameters:
+  - change|state
+  - decrease|size
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Spr%C3%BChpyrolyse
+  - https://en.wikipedia.org/wiki/Chemical_vapor_deposition
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Sprühpyrolyse
+    description: >-
+      Eine flüssige Lösung mit Ausgangsstoffen wird fein zerstäubt und als Aerosol auf eine
+      erhitzte Oberfläche transportiert. Beim Auftreffen verdampft das Lösungsmittel schlagartig,
+      und die gelösten Substanzen reagieren thermisch zu einer festen, dünnen Schicht auf
+      dem Substrat.
+    example: >-
+      Cadmiumsulfid-Dünnschichtsolarzelle, Fluor-Zinnoxid-Flachglasbeschichtung, Zinkoxid-Gassensor,
+      Titanoxid-Photokatalysator, supraleitende YBCO-Schicht
+    conditions: ''
+    limits: >-
+      Die thermische Belastbarkeit des Trägermaterials schränkt das Verfahren ein, da das
+      Substrat für die chemische Reaktion stark erhitzt werden muss. Zudem lassen sich nur
+      lösliche Ausgangsstoffe verwenden.
+    sideEffects: >-
+      Beim Verdampfen des Lösungsmittels entstehen gasförmige Zersetzungsprodukte, die abgesaugt
+      und gefiltert werden müssen. Ungleichmäßige Tröpfchengrößen führen zu Schwankungen in
+      der Schichtdicke.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Spray Pyrolysis
+    description: >-
+      A liquid solution containing precursors is finely atomized and transported as an aerosol
+      onto a heated surface. Upon impact, the solvent evaporates instantly, and the dissolved
+      substances react thermally to form a solid, thin film on the substrate.
+    example: >-
+      Cadmium sulfide thin-film solar cell, fluorine-doped tin oxide flat glass coating, zinc
+      oxide gas sensor, titanium oxide photocatalyst, superconducting YBCO film
+    conditions: ''
+    limits: >-
+      The thermal stability of the substrate material limits the process, as the substrate
+      must be heated significantly to trigger the chemical reaction. Additionally, only soluble
+      precursors can be used.
+    sideEffects: >-
+      The evaporation of the solvent generates gaseous decomposition products that require
+      extraction and filtration. Non-uniform droplet sizes lead to variations in film thickness.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

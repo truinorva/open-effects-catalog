@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ultrasonic-pulse-echo
+kind: effect
+home: measure|solid
+functions:
+  - measure|solid
+parameters:
+  - measure|shape
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Ultraschallpr%C3%BCfung
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Ultraschall-Impuls-Echo
+    description: >-
+      Ein Wandler sendet kurze hochfrequente Schallwellen in ein Material, die sich dort ausbreiten.
+      An internen Materialgrenzen oder Fehlstellen mit abweichender akustischer Impedanz wird
+      ein Teil des Schalls reflektiert. Die Zeitspanne zwischen dem Aussenden des Signals
+      und dem Eintreffen des Echos dient zur Bestimmung der Tiefe von Grenzflächen oder Defekten.
+    example: >-
+      Ultraschall-Wanddickenmessgerät, Ultraschall-Schweißnahtprüfgerät, Schienenprüfzug,
+      Schichtdickenmessgerät, Sonograf
+    conditions: ''
+    limits: >-
+      Starke Streuung an groben Kristallkorngrenzen sowie Dämpfung im Werkstoff begrenzen
+      die maximale Prüftiefe. Unmittelbar unter der Oberfläche befindliche Defekte lassen
+      sich aufgrund des zeitlichen Nachschwingens des Sendesignals nicht erfassen.
+    sideEffects: >-
+      Zur Übertragung des Schalls auf das Bauteil ist der ständige Einsatz flüssiger Koppelmittel
+      erforderlich.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Ultrasonic pulse-echo
+    description: >-
+      A transducer emits short high-frequency sound waves into a material where they propagate.
+      Portions of the sound reflect at internal interfaces or flaws exhibiting differing acoustic
+      impedance. Measuring the time delay between signal emission and echo reception determines
+      the depth of interfaces or defects.
+    example: >-
+      Ultrasonic wall thickness gauge, Ultrasonic weld inspection device, Rail inspection
+      train, Coating thickness gauge, Sonograph
+    conditions: ''
+    limits: >-
+      Severe scattering at coarse crystal grain boundaries and attenuation within the material
+      limit the maximum inspection depth. Flaws located directly beneath the surface cannot
+      be detected due to the ring-down time of the transmitted pulse.
+    sideEffects: >-
+      Continuous application of liquid coupling agents is required to transmit the sound into
+      the component.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

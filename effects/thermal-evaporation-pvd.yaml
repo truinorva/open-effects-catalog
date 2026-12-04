@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermal-evaporation-pvd
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - separate|solid
+parameters:
+  - change|state
+  - decrease|pressure
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Physikalische_Gasphasenabscheidung
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Thermische Verdampfung (PVD)
+    description: >-
+      Ein festes Ausgangsmaterial wird im Vakuum durch Erhitzen verflüssigt und verdampft.
+      Die entstehenden Dampfteilchen bewegen sich geradlinig zum kühleren Substrat und lagern
+      sich dort durch Kondensation als dünne Schicht ab.
+    example: >-
+      Spiegelherstellung, Alubedampfung von Verpackungsfolien, Antireflexbeschichtung von
+      Brillengläsern, Herstellung von Dünnschicht-Solarzellen, Metallisierung von Halbleiterwafern
+    conditions: ''
+    limits: >-
+      Die Abscheidung erfordert eine direkte Sichtlinie zwischen Quelle und Substrat, wodurch
+      Hinterschneidungen und komplexe dreidimensionale Geometrien unvollständig beschichtet
+      werden. Zudem begrenzen sehr hohe Schmelzpunkte des Ausgangsmaterials die thermische
+      Verdampfbarkeit.
+    sideEffects: >-
+      Die starke thermische Belastung der Verdampferquelle führt zu hohem Verschleiß der Tiegel
+      und erfordert eine kontinuierliche Kühlung der Kammerwände. Zudem entstehen Schichtdickenunterschiede
+      auf unbewegten Substraten durch die gerichtete Ausbreitung des Dampfes.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Thermal Evaporation (PVD)
+    description: >-
+      A solid source material is liquefied and vaporized in a vacuum chamber using thermal
+      energy. The resulting vapor particles travel in a straight path to the cooler substrate,
+      where they deposit as a thin film through condensation.
+    example: >-
+      Mirror manufacturing, Aluminum metallization of packaging foils, Anti-reflective coating
+      of eyeglass lenses, Thin-film solar cell fabrication, Metallization of semiconductor
+      wafers
+    conditions: ''
+    limits: >-
+      The deposition requires a direct line of sight between the source and the substrate,
+      leaving shadows and complex three-dimensional geometries incompletely coated. Additionally,
+      extremely high melting points of the source material limit thermal vaporizability.
+    sideEffects: >-
+      The intense thermal load on the evaporation source causes severe crucible wear and necessitates
+      continuous cooling of the chamber walls. Furthermore, thickness variations occur on
+      stationary substrates due to the directional propagation of the vapor.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: spray-drying
+kind: effect
+home: change-phase|liquid
+functions:
+  - change-phase|liquid
+  - remove|solid
+parameters:
+  - change|state
+  - decrease|quantity
+  - increase|surface-area
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Spr%C3%BChtrocknung
+  - https://en.wikipedia.org/wiki/Spray_drying
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Sprühtrocknung
+    description: >-
+      Flüssigkeiten, Suspensionen oder Emulsionen werden fein zerstäubt und in einen heißen
+      Gasstrom geleitet. Durch die extreme Vergrößerung der Oberfläche verdampft das Lösungsmittel
+      schlagartig im Bruchteil einer Sekunde, wodurch feste Partikel als trockenes Pulver
+      zurückbleiben. Die Verdampfungskälte schützt dabei auch temperaturempfindliche Inhaltsstoffe
+      vor thermischer Schädigung.
+    example: >-
+      Milchpulver, Eipulver, Instantkaffee, Waschmittelpulver, Pulverleim, Düngemittel, Keramikpartikel,
+      Rauchgasreinigungsanlage
+    conditions: ''
+    limits: >-
+      Sehr zähflüssige Medien verstopfen die Düsen oder verhindern eine ausreichend feine
+      Zerstäubung. Bei temperaturempfindlichen Stoffen führt eine zu hohe Eintrittstemperatur
+      des Gases zur thermischen Zersetzung des Produkts.
+    sideEffects: >-
+      Die feine Verteilung brennbarer Stäube im heißen Gasstrom erzeugt ein hohes Risiko für
+      Staubexplosionen. Zudem entstehen oft sehr feine, schlecht fließende Pulver, die aufwendig
+      agglomeriert oder über Zyklone abgeschieden werden müssen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Spray Drying
+    description: >-
+      Liquids, suspensions, or emulsions are finely atomized and fed into a hot gas stream.
+      Due to the extreme increase in surface area, the solvent evaporates instantly within
+      a fraction of a second, leaving solid particles behind as a dry powder. The evaporative
+      cooling protects even temperature-sensitive ingredients from thermal damage.
+    example: >-
+      Milk powder, egg powder, instant coffee, laundry detergent powder, powder glue, fertilizers,
+      ceramic particles, flue gas cleaning system
+    conditions: ''
+    limits: >-
+      Highly viscous media clog the nozzles or prevent sufficiently fine atomization. For
+      temperature-sensitive substances, excessively high gas inlet temperatures lead to thermal
+      degradation of the product.
+    sideEffects: >-
+      The fine dispersion of flammable dusts in the hot gas stream creates a high risk of
+      dust explosions. Additionally, the process often produces very fine, poorly flowing
+      powders that require complex agglomeration or separation via cyclones.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

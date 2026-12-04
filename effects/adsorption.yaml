@@ -1,17 +1,32 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: adsorption
 kind: effect
-home: remove|gas
+home: remove|solid
 functions:
+  - absorb|gas
+  - absorb|liquid
+  - absorb|particles
+  - absorb|solid
+  - change-phase|gas
+  - compress|gas
+  - concentrate|liquid
   - remove|gas
   - remove|liquid
+  - remove|solid
   - separate|gas
-  - separate|liquid
-  - absorb|gas
+  - stop|liquid
 parameters:
+  - change|state
   - decrease|concentration
+  - decrease|purity
+  - decrease|quantity
+  - decrease|volume
+  - increase|concentration
+  - increase|density
+  - increase|mass
   - increase|purity
-  - decrease|humidity
+  - increase|surface-area
+  - increase|temperature
 uses: []
 domain:
   id: Chemie
@@ -22,6 +37,7 @@ sources:
   - https://de.wikipedia.org/wiki/Adsorption
   - https://en.wikipedia.org/wiki/Adsorption
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -30,47 +46,48 @@ text:
   de:
     name: Adsorption
     description: >-
-      Moleküle aus einem Gas oder einer Flüssigkeit lagern sich an der Oberfläche eines Feststoffs
-      an und werden dort festgehalten, physikalisch durch schwache Van-der-Waals-Kräfte oder
-      chemisch durch echte Bindungen (Chemisorption). Weil die gebundene Menge mit der verfügbaren
-      Oberfläche wächst, verwendet man hochporöse Adsorbentien; physikalisch gebundene Moleküle
-      lassen sich durch Erwärmen oder Druckabsenkung wieder ablösen (Desorption).
+      Gase oder gelöste Stoffe lagern sich an der Grenzfläche eines flüssigen oder festen
+      Trägermaterials an. Diese Bindung beruht auf ungesättigten Oberflächenkräften des Trägers
+      und führt zu einer Stoffanreicherung an der Oberfläche, ohne dass die Teilchen in das
+      Innere eindringen. Der Vorgang verläuft exotherm und steht im thermischen Gleichgewicht
+      mit der Ablösung der Teilchen.
     example: >-
-      Aktivkohlefilter, Gastrocknung mit Zeolith oder Kieselgel, Druckwechseladsorption zur
-      Sauerstoff- und Stickstoffgewinnung, Chromatographie, heterogene Katalyse
-    conditions: >-
-      Eine große, zugängliche Oberfläche des Adsorbens und eine Affinität zwischen dieser
-      Oberfläche und dem zu bindenden Stoff.
+      Aktivkohlefilter, Adsorptionskältemaschine, Gasmaskenfilter, Kieselgel-Trockenmittelbeutel,
+      Chromatographiesäule, Adsorptionsharz
+    conditions: ''
     limits: >-
-      Die Beladung steigt mit Druck bzw. Konzentration und sinkt mit der Temperatur; ist die
-      Oberfläche belegt, muss das Adsorbens regeneriert werden.
+      Steigende Temperaturen verschieben das Gleichgewicht hin zur Desorption und verringern
+      die gebundene Stoffmenge. Bei sehr hohen Drücken oder Konzentrationen tritt eine Sättigung
+      ein, sobald die Oberfläche vollständig mit einer molekularen Schicht bedeckt ist.
     sideEffects: >-
-      Bei der Anlagerung wird Wärme frei, die das Adsorbens erwärmt und die weitere Aufnahme
-      bremst.
+      Die freigesetzte Adsorptionswärme kann zu einer unerwünschten Erwärmung des Systems
+      führen. Zudem blockieren Verunreinigungen im Stoffstrom die aktiven Oberflächenplätze
+      dauerhaft und machen eine thermische oder chemische Regeneration nötig.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Adsorption
     description: >-
-      Molecules from a gas or liquid attach to the surface of a solid and are held there,
-      physically by weak van der Waals forces or chemically by genuine bonds (chemisorption).
-      Because the amount bound grows with the available surface, highly porous adsorbents
-      are used; physically bound molecules can be released again by heating or lowering the
-      pressure (desorption).
+      Gases or dissolved substances accumulate at the interface of a liquid or solid carrier
+      material. This bonding is caused by unsaturated surface forces of the carrier and leads
+      to a concentration of matter on the surface without the particles penetrating the interior.
+      The process is exothermic and exists in thermal equilibrium with the detachment of the
+      particles.
     example: >-
-      Activated carbon filters, gas drying with zeolite or silica gel, pressure swing adsorption
-      for producing oxygen and nitrogen, chromatography, heterogeneous catalysis
-    conditions: >-
-      A large, accessible adsorbent surface and an affinity between that surface and the substance
-      to be bound.
+      Activated carbon filter, Adsorption chiller, Gas mask filter, Silica gel desiccant bag,
+      Chromatography column, Adsorption resin
+    conditions: ''
     limits: >-
-      Loading rises with pressure or concentration and falls with temperature; once the surface
-      is occupied, the adsorbent has to be regenerated.
+      Rising temperatures shift the equilibrium toward desorption and reduce the amount of
+      substance bound. At very high pressures or concentrations, saturation occurs as soon
+      as the surface is completely covered with a molecular monolayer.
     sideEffects: >-
-      Heat is released on adsorption, warming the adsorbent and slowing further uptake.
+      The released heat of adsorption can lead to unwanted heating of the system. Additionally,
+      impurities in the material flow permanently block the active surface sites, requiring
+      thermal or chemical regeneration.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,24 +1,27 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: wetting
 kind: effect
-home: move|liquid
+home: hold|liquid
 functions:
-  - move|liquid
-  - join|solid
-  - separate|particles
-  - remove|solid
+  - absorb|liquid
+  - deform|liquid
+  - hold|liquid
+  - remove|liquid
 parameters:
   - change|shape
+  - decrease|surface-area
+  - increase|surface-area
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Benetzung
   - https://en.wikipedia.org/wiki/Wetting
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,36 +30,44 @@ text:
   de:
     name: Benetzung
     description: >-
-      Ob sich eine Flüssigkeit auf einem Festkörper ausbreitet oder zu Tropfen zusammenzieht,
-      hängt vom Gleichgewicht der Grenzflächenenergien zwischen Festkörper, Flüssigkeit und
-      Gas ab; es zeigt sich im Kontaktwinkel. Unter 90° gilt eine Fläche als benetzbar, darüber
-      als nicht benetzbar, und eine raue Oberflächenstruktur verstärkt beide Tendenzen. Über
-      Reinigung, Beschichtung oder Plasmabehandlung lässt sich die Benetzung gezielt einstellen.
+      Benetzung tritt auf, wenn eine Flüssigkeit beim Kontakt mit einem Festkörper dessen
+      Oberfläche bedeckt und dabei ein anderes Medium verdrängt. Das Phänomen beruht auf dem
+      Gleichgewicht zwischen den anziehenden Kräften zwischen Feststoff und Flüssigkeit sowie
+      den inneren Bindungskräften der Flüssigkeit selbst. Je stärker die Anziehung zum Festkörper
+      ist, desto flacher breitet sich der Tropfen aus und desto kleiner wird der Kontaktwinkel.
     example: >-
-      Löten mit Flussmittel, Kleben und Lackieren nach Plasmavorbehandlung, Flotation von
-      Erzen, wasserabweisende Textilien, selbstreinigende Oberflächen, Tintenstrahldruck
+      Lotuseffekt-Beschichtung, Offsetdruckverfahren, Lötprozess, Textilimprägnierung, Flotationsverfahren,
+      Tintenstrahldrucker, Pestizidsprüher, Kondenswasserabscheider
     conditions: ''
-    limits: Schon dünne Verunreinigungen verändern den Kontaktwinkel stark.
-    sideEffects: ''
+    limits: >-
+      Extreme Temperaturen verändern die Oberflächenspannung der Flüssigkeit und heben den
+      Effekt auf. Zudem verhindern raue Oberflächenstrukturen oder chemische Verunreinigungen
+      eine gleichmäßige Ausbreitung.
+    sideEffects: >-
+      Unerwünschte Benetzung führt zu Korrosion, biologischem Bewuchs oder dem Einfrieren
+      von Oberflächen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Wetting
     description: >-
-      Whether a liquid spreads out on a solid or contracts into droplets depends on the balance
-      of interfacial energies between solid, liquid and gas; it shows in the contact angle.
-      Below 90° a surface is considered wettable, above it non-wettable, and a rough surface
-      texture amplifies both tendencies. Wetting can be adjusted deliberately by cleaning,
-      coating or plasma treatment.
+      Wetting occurs when a liquid contacts a solid surface and spreads across it, displacing
+      another substance in the process. This phenomenon is governed by the balance between
+      the attractive forces between the solid and the liquid and the cohesive forces within
+      the liquid itself. Stronger attraction to the solid causes the droplet to flatten, resulting
+      in a smaller contact angle.
     example: >-
-      Soldering with flux, bonding and painting after plasma pretreatment, flotation of ores,
-      water-repellent textiles, self-cleaning surfaces, inkjet printing
+      Lotus effect coating, offset printing process, soldering process, textile impregnation,
+      flotation process, inkjet printer, pesticide sprayer, condensation water separator
     conditions: ''
-    limits: Even thin contamination changes the contact angle considerably.
-    sideEffects: ''
+    limits: >-
+      Extreme temperatures alter the surface tension of the liquid and disrupt the effect.
+      Additionally, rough surface structures or chemical impurities prevent uniform spreading.
+    sideEffects: >-
+      Unwanted wetting leads to corrosion, biological fouling, or the freezing of surfaces.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

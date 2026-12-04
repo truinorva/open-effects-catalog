@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: plasma-etching
+kind: effect
+home: disassemble|gas
+functions:
+  - disassemble|gas
+  - produce|gas
+  - remove|solid
+parameters:
+  - change|shape
+  - decrease|mass
+  - decrease|size
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Plasma%C3%A4tzen
+  - https://en.wikipedia.org/wiki/Plasma_etching
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Plasmaätzen
+    description: >-
+      Ein ionisiertes Gas entfernt gezielt Oberflächenmaterial durch eine Kombination aus
+      chemischen Reaktionen und mechanischem Ionenbeschuss. Die im Plasma erzeugten reaktiven
+      Teilchen bilden mit dem Feststoff leicht flüchtige Verbindungen, die über das Vakuumsystem
+      abgesaugt werden. Durch elektrische Felder lassen sich die Ionen senkrecht auf das Substrat
+      lenken, um stark gerichtete Strukturen zu erzeugen.
+    example: >-
+      Reaktives Ionenätzen, Mikrowellen-Plasmaätzen, Silizium-Tiefenätzen, Fotolack-Ascher,
+      Plasma-Oberflächenaktivierung, Halbleiter-Trockenätzung
+    conditions: ''
+    limits: >-
+      Der Prozess stoppt oder verliert seine Wirkung, wenn die Reaktionsprodukte bei der herrschenden
+      Substrattemperatur nicht flüchtig sind oder der Kammerdruck über ein paar Millibar steigt.
+      Kupfer lässt sich mangels gasförmiger Reaktionsprodukte bei Raumtemperatur nicht auf
+      diese Weise bearbeiten.
+    sideEffects: >-
+      Es entstehen umweltschädliche halogenierte Abgase und aggressive Reaktionsnebenprodukte,
+      die Vakuumpumpen und Kammerwände chemisch angreifen. Zudem führt der ständige Ionenbeschuss
+      zu einem mechanischen Verschleiß der Masken und Elektroden.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Plasma Etching
+    description: >-
+      An ionized gas selectively removes surface material through a combination of chemical
+      reactions and mechanical ion bombardment. The reactive species generated in the plasma
+      form highly volatile compounds with the solid, which are evacuated via the vacuum system.
+      Electric fields can direct the ions perpendicularly onto the substrate to create highly
+      directional structures.
+    example: >-
+      Reactive ion etching, Microwave plasma etching, Deep reactive-ion etching, Photoresist
+      asher, Plasma surface activation, Semiconductor dry etching
+    conditions: ''
+    limits: >-
+      The process stops or loses its effectiveness if the reaction products are not volatile
+      at the prevailing substrate temperature or if the chamber pressure exceeds a few millibars.
+      Copper cannot be processed this way due to the lack of gaseous reaction products at
+      room temperature.
+    sideEffects: >-
+      The process generates environmentally harmful halogenated exhaust gases and aggressive
+      reaction byproducts that chemically attack vacuum pumps and chamber walls. Additionally,
+      the continuous ion bombardment causes mechanical wear on masks and electrodes.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

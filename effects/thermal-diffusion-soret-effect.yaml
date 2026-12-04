@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermal-diffusion-soret-effect
+kind: effect
+home: move|gas
+functions:
+  - concentrate|gas
+  - dilute|gas
+  - move|gas
+  - separate|gas
+  - separate|liquid
+parameters: []
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: nische
+sources:
+  - https://de.wikipedia.org/wiki/Thermophorese
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Thermodiffusion (Soret-Effekt)
+    description: >-
+      Ein Temperaturgefälle in einem Gemisch bewirkt eine gerichtete Wanderung von Teilchen
+      entlang dieses Gradienten. Meistens bewegen sich die Partikel oder Moleküle von der
+      warmen zur kalten Seite, wobei die Stärke dieser Entmischung vom Verhältnis aus Thermodiffusions-
+      und normalem Diffusionskoeffizienten abhängt.
+    example: >-
+      Clusius-Trennrohr, Thermalpräzipitator, optisch erzeugte Thermophorese, mikrofluidische
+      DNA-Akkumulationskammer
+    conditions: ''
+    limits: >-
+      Der Entmischungseffekt ist sehr schwach, da der Thermodiffusionskoeffizient typischerweise
+      um zwei bis drei Größenordnungen kleiner ist als der gewöhnliche Diffusionskoeffizient.
+      Zudem lässt sich die Richtung der Bewegung in Flüssigkeiten theoretisch kaum vorhersagen,
+      da dort komplexe molekulare Wechselwirkungen dominieren.
+    sideEffects: >-
+      Der zur Aufrechterhaltung des Gradienten nötige ständige Wärmestrom verbraucht viel
+      Energie und erzeugt unerwünschte thermische Konvektionsströmungen, die der Trennung
+      entgegenwirken können.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Thermal Diffusion (Soret effect)
+    description: >-
+      A temperature gradient within a mixture causes a directed migration of particles along
+      this gradient. Most frequently, the particles or molecules move from the warm to the
+      cold side, with the magnitude of this separation depending on the ratio of the thermal
+      diffusion coefficient to the ordinary diffusion coefficient.
+    example: >-
+      Clusius separation tube, thermal precipitator, microscale thermophoresis, microfluidic
+      DNA accumulation chamber
+    conditions: ''
+    limits: >-
+      The separation effect is very weak because the thermal diffusion coefficient is typically
+      two to three orders of magnitude smaller than the ordinary diffusion coefficient. Furthermore,
+      the direction of movement in liquids is difficult to predict theoretically due to dominant
+      complex molecular interactions.
+    sideEffects: >-
+      The continuous heat flow required to maintain the gradient consumes a lot of energy
+      and generates undesired thermal convection currents that can counteract the separation.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

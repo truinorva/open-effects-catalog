@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: vibrating-conveying
+kind: effect
+home: move|particles
+functions:
+  - move|particles
+  - orient|particles
+parameters:
+  - change|orientation
+  - change|position
+  - increase|speed
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Förderrinne
+  - 'Wikipedia: Vibrating conveyor'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Vibrationsförderung
+    description: >-
+      Eine Förderrinne schwingt schräg nach vorn und oben und anschließend zurück. Beim Vorwärtshub
+      nimmt sie das Schüttgut mit und wirft es leicht an. Beim Rückhub ist das Gut kurz in
+      der Luft oder gleitet, sodass die Rinne unter ihm zurückläuft. Aus vielen solchen kleinen
+      Würfen entsteht eine gleichmäßige Bewegung in eine Richtung. Ihre Geschwindigkeit lässt
+      sich über Frequenz und Amplitude einstellen.
+    example: >-
+      Schwingrinnen für Schüttgut, Dosierrinnen unter Silos und Bunkern, Wendelförderer zum
+      Zuführen und Ausrichten von Kleinteilen, Kühlrinnen für heiße Gussteile, Zuführung in
+      Mehrkopfwaagen
+    conditions: >-
+      Die Rinne muss quer und längs zur Förderrichtung schwingen, mit genug Beschleunigung,
+      um das Gut kurz abzuheben oder rutschen zu lassen.
+    limits: >-
+      Klebrige, feuchte oder sehr feine Pulver fördern schlecht, weil sie haften oder sich
+      mit Luft auflockern. Steigungen schafft die Rinne nur in geringem Maß.
+    sideEffects: >-
+      Lärm und Schwingungen übertragen sich auf das Gestell und das Gebäude. Rinne und Gut
+      verschleißen durch Abrieb, und Gemische können sich nach Größe und Dichte entmischen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Vibrating Conveying
+    description: >-
+      A conveying trough vibrates obliquely forward and upward, then back. On the forward
+      stroke it carries the bulk material along and tosses it slightly. On the return stroke
+      the material is briefly airborne or slides, so the trough moves back beneath it. Many
+      such small throws add up to a steady movement in one direction. Its speed can be set
+      via frequency and amplitude.
+    example: >-
+      Vibratory troughs for bulk material, feeders under silos and hoppers, bowl feeders for
+      supplying and orienting small parts, cooling conveyors for hot castings, feeding multihead
+      weighers
+    conditions: >-
+      The trough must vibrate both across and along the conveying direction, with enough acceleration
+      to briefly lift the material or make it slide.
+    limits: >-
+      Sticky, moist or very fine powders convey poorly because they adhere or become aerated.
+      The trough can handle only slight inclines.
+    sideEffects: >-
+      Noise and vibration pass into the frame and the building. Trough and material wear through
+      abrasion, and mixtures may segregate by size and density.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

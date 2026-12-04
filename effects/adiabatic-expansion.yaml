@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: adiabatic-expansion
+kind: effect
+home: cool|gas
+functions:
+  - cool|gas
+  - cool|particles
+  - cool|solid
+  - expand|gas
+parameters:
+  - decrease|pressure
+  - decrease|temperature
+  - increase|volume
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Adiabatische_Zustands%C3%A4nderung
+  - https://en.wikipedia.org/wiki/Adiabatic_process
+  - https://doi.org/10.1103/physrevlett.67.3227
+authors:
+  - Tim Kunkelmann
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Adiabatische Expansion
+    description: >-
+      Ein Gas dehnt sich aus, ohne thermische Umgebungsenergie aufzunehmen, und verrichtet
+      dabei mechanische Arbeit. Die für diese Arbeit erforderliche Energie wird der inneren
+      Energie des Gases entzogen, was zu einem Abfall seiner Temperatur führt. Dieser Prozess
+      läuft typischerweise so schnell ab, dass kein nennenswerter Wärmeaustausch mit den Behälterwänden
+      stattfinden kann.
+    example: >-
+      Pneumatischer Kälteerzeuger, Expansionsmaschine in Luftverflüssigungsanlagen, CO2-Schneestrahler,
+      Kaltgasantrieb, Wirbelrohr nach Ranque-Hilsch
+    conditions: ''
+    limits: >-
+      Der Temperaturabfall stoppt, sobald das Gas kondensiert oder desublimiert. Zudem verhindern
+      extrem langsame Prozessgeschwindigkeiten eine thermische Entkopplung, da dann Wärme
+      aus der Umgebung nachfließen kann.
+    sideEffects: >-
+      Durch die starke Abkühlung kann Feuchtigkeit aus der Umgebungsluft kondensieren und
+      gefrieren, was zu Eisbildung und Verstopfungen an Ventilen führt.
+    kind: geprueft
+    author: Tim Kunkelmann
+    model: gemini-3.5-flash
+    updated: '2026-11-11'
+  en:
+    name: Adiabatic Expansion
+    description: >-
+      A gas expands without absorbing thermal energy from its surroundings, performing mechanical
+      work in the process. The energy required for this work is drawn from the internal energy
+      of the gas, resulting in a drop in its temperature. This process typically occurs so
+      rapidly that no significant heat exchange can take place with the container walls.
+    example: >-
+      Pneumatic cold generator, expansion engine in air liquefaction plants, CO2 snow blaster,
+      cold gas thruster, Ranque-Hilsch vortex tube
+    conditions: ''
+    limits: >-
+      The temperature drop stops as soon as the gas condensates or desublimates. Furthermore,
+      extremely slow process speeds prevent thermal decoupling, as heat can then flow in from
+      the surroundings.
+    sideEffects: >-
+      The severe cooling can cause moisture from the ambient air to condense and freeze, leading
+      to ice formation and blockages in valves.
+    kind: geprueft
+    author: Tim Kunkelmann
+    model: gemini-3.6-flash
+    updated: '2026-11-11'

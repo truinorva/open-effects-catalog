@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: absorption-gas-in-liquid
+kind: effect
+home: absorb|gas
+functions:
+  - absorb|gas
+  - absorb|liquid
+  - change-phase|gas
+  - compress|gas
+  - concentrate|gas
+  - concentrate|liquid
+  - destroy|gas
+  - remove|gas
+parameters:
+  - change|state
+  - decrease|concentration
+  - decrease|quantity
+  - decrease|volume
+  - increase|concentration
+  - increase|density
+  - increase|solubility
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: ''
+sources:
+  - Stofftransport
+  - Lehrbuch Chemische Verfahrenstechnik
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Absorption (Gas in Flüssigkeit)
+    description: >-
+      Kommt ein Gas mit einer Flüssigkeit in Kontakt, wandern Gasmoleküle über die Grenzfläche
+      und verteilen sich in der Flüssigkeit. Wie viel sich löst, hängt vom Partialdruck des
+      Gases und von seiner Löslichkeit ab. Kälte und hoher Druck erhöhen die aufgenommene
+      Menge, Erwärmen oder Entspannen treibt das Gas wieder aus. Reagiert das Gas chemisch
+      mit der Flüssigkeit, nimmt diese deutlich mehr davon auf.
+    example: >-
+      Kohlensäure in Mineralwasser und Limonade, Rauchgasentschwefelung, CO₂-Abtrennung mit
+      Aminlösungen, Sauerstoffeintrag in Belebungsbecken, Gaswäscher in der Abluftreinigung
+    conditions: >-
+      Gas und Flüssigkeit brauchen eine große Kontaktfläche, und das Gas muss in der Flüssigkeit
+      löslich sein oder mit ihr reagieren.
+    limits: >-
+      Ist die Flüssigkeit gesättigt, nimmt sie kein Gas mehr auf. Schwer lösliche Gase wie
+      Stickstoff lassen sich ohne Reaktionspartner kaum absorbieren.
+    sideEffects: >-
+      Die Flüssigkeit kann sauer und korrosiv werden, etwa durch gelöstes CO₂ oder SO₂. Sinkt
+      der Druck, perlt gelöstes Gas plötzlich aus und verursacht Schaum oder Gasblasen in
+      Pumpen und Leitungen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Absorption (Gas in Liquid)
+    description: >-
+      When a gas touches a liquid, gas molecules cross the interface and spread through the
+      liquid. How much dissolves depends on the partial pressure of the gas and on its solubility.
+      Cold and high pressure increase the amount taken up, while heating or releasing the
+      pressure drives the gas out again. If the gas reacts chemically with the liquid, far
+      more of it is absorbed.
+    example: >-
+      Carbonation of mineral water and soft drinks, flue gas desulphurisation, CO₂ capture
+      with amine solutions, oxygen transfer in aeration tanks, gas scrubbers for exhaust air
+      cleaning
+    conditions: >-
+      Gas and liquid need a large contact area, and the gas must be soluble in the liquid
+      or react with it.
+    limits: >-
+      Once the liquid is saturated it takes up no more gas. Poorly soluble gases such as nitrogen
+      are hardly absorbed without a reaction partner.
+    sideEffects: >-
+      The liquid can become acidic and corrosive, for example from dissolved CO₂ or SO₂. When
+      the pressure drops, dissolved gas suddenly comes out of solution and causes foam or
+      gas bubbles in pumps and pipes.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: photocatalytic-oxidation
+kind: effect
+home: destroy|gas
+functions:
+  - destroy|gas
+parameters:
+  - decrease|quantity
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Photocatalysis
+  - https://doi.org/10.1016/s0360-1323(02)00212-3
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Photokatalytische Oxidation
+    description: >-
+      Lichtregeregte Halbleitermaterialien erzeugen bei Absorption passender Photonen durch
+      Elektronenübertragungen freie Radikale an ihrer Oberfläche. Diese stark oxidierenden
+      Molekülfragmente zersetzen organische Verbindungen und Schadstoffe zu einfachen Endprodukten
+      wie Wasser und Kohlenstoffdioxid. Der Katalysator verbraucht sich während dieses chemischen
+      Prozesses nicht.
+    example: >-
+      Photokatalytischer Luftreiniger, Selbstreinigende Fassadenfarbe, Photokatalytischer
+      Wasseraufbereiter, Selbstreinigendes Fensterglas, Photokatalytischer Reaktor zur Wasserstofferzeugung
+    conditions: ''
+    limits: >-
+      Geringe Lichtintensität oder ein falscher Wellenlängenbereich senken die Ausbeute drastisch.
+      Zu dichte Trübstoffe im Medium blockieren den Strahlungsdurchgang zur aktiven Katalysatorfläche.
+    sideEffects: >-
+      Bei unvollständiger Umsetzung entstehen teilweise toxische Zwischenprodukte. Rekombinationen
+      der gebildeten Ladungsträger vor der Oberflächenreaktion vermindern den Wirkungsgrad
+      und geben Wärme ab.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Photocatalytic Oxidation
+    description: >-
+      Light-excited semiconductor materials generate free radicals at their surface via electron
+      transfers upon absorbing matching photons. These highly oxidative molecular fragments
+      decompose organic compounds and pollutants into simple end products such as water and
+      carbon dioxide. The catalyst is not consumed during this chemical process.
+    example: >-
+      Photocatalytic air purifier, Self-cleaning facade paint, Photocatalytic water purifier,
+      Self-cleaning window glass, Photocatalytic reactor for hydrogen production
+    conditions: ''
+    limits: >-
+      Low light intensity or an incorrect wavelength range drastically reduce the yield. High
+      turbidity in the medium blocks radiation from reaching the active catalyst surface.
+    sideEffects: >-
+      Incomplete conversion can generate toxic intermediate products. Recombination of the
+      charge carriers before the surface reaction reduces efficiency and releases heat.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

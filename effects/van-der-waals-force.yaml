@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: van-der-waals-force
+kind: effect
+home: hold|gas
+functions:
+  - hold|gas
+  - hold|particles
+  - join|gas
+  - orient|gas
+  - stabilise|gas
+parameters:
+  - increase|force
+  - stabilise|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Van-der-Waals-Kr%C3%A4fte
+  - https://en.wikipedia.org/wiki/Van_der_Waals_force
+  - https://doi.org/10.1103/physrevlett.77.1464
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Van-der-Waals-Kraft
+    description: >-
+      Fluktuierende Elektronenverteilungen erzeugen augenblickliche elektrische Polungseffekte
+      in Atomen oder Molekülen. Diese kurzzeitigen Ladungsverschiebungen bewirken elektrische
+      Polarisierungen in benachbarten Teilchen, was zu einer wechselseitigen Anziehung führt.
+      Auf sehr kurzen Distanzen schlägt der Effekt durch die Überlappung der Elektronenhüllen
+      in eine Abstoßung um.
+    example: >-
+      Gecko-Haftband, Kohlenstoffnanoröhren-Bündelung, Rasterkraftmikroskopie, Spinnenseiden-Adhäsion,
+      Graphit-Schichtschmierung, Trockenklebstoff-Pad
+    conditions: ''
+    limits: >-
+      Erhöhte Temperaturen verhindern die Teilchenausrichtung durch Verstärkung der thermischen
+      Eigenbewegung. Zudem sinkt die Anziehungskraft mit steigendem Abstand der Interaktionspartner
+      extrem schnell ab.
+    sideEffects: >-
+      Unerwünschte Agglomeration von Feinstpulvern erschwert deren Verarbeitung. An mikromechanischen
+      Bauteilen tritt häufig unbeabsichtigtes Anhaften beweglicher Elemente auf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Van der Waals Force
+    description: >-
+      Fluctuating electron distributions generate instantaneous electrical polarization effects
+      in atoms or molecules. These short-lived charge shifts induce electrical polarizations
+      in neighboring particles, leading to a mutual attraction. At extremely short distances,
+      electron cloud overlap causes the interaction to become repulsive.
+    example: >-
+      Gecko tape, Carbon nanotube bundling, Atomic force microscopy, Spider silk adhesion,
+      Graphite layer lubrication, Dry adhesive pad
+    conditions: ''
+    limits: >-
+      Elevated temperatures counteract particle alignment by increasing thermal motion. Additionally,
+      the attractive force decays extremely rapidly as the distance between interacting partners
+      increases.
+    sideEffects: >-
+      Unwanted agglomeration of fine powders complicates material processing. Micromechanical
+      systems frequently suffer from unintentional stiction of moving elements.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

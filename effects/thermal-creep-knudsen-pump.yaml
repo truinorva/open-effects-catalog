@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermal-creep-knudsen-pump
+kind: effect
+home: move|gas
+functions:
+  - compress|gas
+  - move|gas
+parameters:
+  - decrease|pressure
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: nische
+sources:
+  - https://en.wikipedia.org/wiki/Thermal_response_test
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Thermischer Kriechstrom (Knudsen-Pumpe)
+    description: >-
+      In engen Kanälen oder porösen Strukturen mit Abmessungen im Bereich der mittleren freien
+      Weglänge der Gasmoleküle erzeugt ein Temperaturgradient eine Gasströmung vom kälteren
+      zum wärmeren Bereich. Diese thermische Kriechströmung entsteht durch die unterschiedliche
+      Impulsübertragung reflektierter Gasmoleküle an den Kanalwänden entlang des Temperaturgefälles.
+      Ohne bewegliche Bauteile lässt sich so eine Druckdifferenz aufbauen.
+    example: >-
+      Knudsen-Pumpe, Mikrogaschromatograph, MEMS-Gassensor, raumfahrtgestütztes Massenspektrometer,
+      thermotranspirationsbasierter Gasverdichter
+    conditions: ''
+    limits: >-
+      Der Pumpeffekt bricht zusammen, sobald der Kanaldurchmesser deutlich größer als die
+      mittlere freie Weglänge der Gasmoleküle wird oder der Gesamtdruck so weit steigt, dass
+      die Stöße zwischen den Molekülen gegenüber den Wandstößen dominieren.
+    sideEffects: >-
+      Die kontinuierliche Erwärmung des Zielbereichs erfordert eine dauerhafte Kühlung der
+      Einlassseite, da der resultierende Wärmestrom das benötigte Temperaturgefälle abbauen
+      möchte.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Thermal Creep (Knudsen Pump)
+    description: >-
+      In narrow channels or porous structures with dimensions on the order of the mean free
+      path of gas molecules, a temperature gradient induces a gas flow from the colder to
+      the warmer region. This thermal creep flow results from the asymmetric momentum transfer
+      of gas molecules reflecting off channel walls along the thermal gradient. Pressure differences
+      can thus be generated without any moving parts.
+    example: >-
+      Knudsen pump, micro gas chromatograph, MEMS gas sensor, spaceborne mass spectrometer,
+      thermal transpiration gas compressor
+    conditions: ''
+    limits: >-
+      The pumping effect collapses as soon as the channel diameter becomes significantly larger
+      than the mean free path of the gas molecules or the total pressure rises high enough
+      for intermolecular collisions to dominate over wall collisions.
+    sideEffects: >-
+      Continuous heating of the target zone requires constant cooling of the inlet side, as
+      the resulting heat flux tends to diminish the necessary temperature gradient.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

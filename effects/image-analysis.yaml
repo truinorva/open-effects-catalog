@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: image-analysis
+kind: effect
+home: measure|particles
+functions:
+  - measure|particles
+parameters:
+  - measure|shape
+  - measure|size
+uses: []
+domain:
+  id: Geometrie
+  de: Geometrie
+  en: Geometry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Image_analysis
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Bildanalyse
+    description: >-
+      Algorithmen oder elektronische Schaltungen werten Helligkeitswerte, Farbmuster sowie
+      räumliche Strukturen in digitalen Bilddaten systematisch aus. Dadurch lassen sich abgebildete
+      Objekte identifizieren, geometrische Abmessungen bestimmen oder inhaltliche Merkmale
+      automatisiert isolieren. Die Verarbeitung stützt sich auf mathematische Transformationsverfahren,
+      statistische Auswertungen oder gelernte neuronale Netze.
+    example: >-
+      Automatische Kennzeichenerkennung, Optische Zeichenerkennung, Industrielle Qualitätsprüfung
+      am Förderband, Rissprüfung bei Schweißnähten, Mikroskopische Keimzählung, Mammografie-Screening,
+      Satellitengestützte Landnutzungskartierung, Barcodescanner
+    conditions: ''
+    limits: >-
+      Starke Bildstörungen durch Überbelichtung, extremer Rauscheinfall oder Verdeckungen
+      verhindern die korrekte Auswertung. Komplexe Szenen mit überschneidenden Objekten oder
+      stark schwankenden Lichtverhältnissen überfordern starre Rechenmodelle.
+    sideEffects: >-
+      Der Einsatz tiefer neuronaler Netze erfordert erhebliche Rechenleistung und Speicherressourcen.
+      Fehlklassifikationen durch unerwartete Artefakte oder Manipulationen im Eingangsdatenstrom
+      können nachgelagerte Systeme fehlerhaft steuern.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Image Analysis
+    description: >-
+      Algorithms or electronic circuits systematically evaluate brightness values, color patterns,
+      and spatial structures in digital image data. This enables the automatic identification
+      of depicted objects, determination of geometric dimensions, or isolation of content
+      features. Processing relies on mathematical transformation techniques, statistical evaluation,
+      or trained neural networks.
+    example: >-
+      Automatic number plate recognition, Optical character recognition, Industrial conveyor
+      belt inspection, Weld seam crack detection, Microscopic germ counting, Mammography screening,
+      Satellite land cover mapping, Barcode scanner
+    conditions: ''
+    limits: >-
+      Severe image degradation caused by overexposure, extreme noise, or occlusions prevents
+      correct evaluation. Complex scenes featuring overlapping objects or highly variable
+      lighting conditions exceed the capabilities of rigid computational models.
+    sideEffects: >-
+      Deploying deep neural networks requires substantial computational power and memory resources.
+      Misclassifications caused by unexpected artifacts or manipulations in the input data
+      stream can lead to faulty control of downstream systems.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

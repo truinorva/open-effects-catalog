@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: interferometry
+kind: effect
+home: measure|field
+functions:
+  - measure|field
+parameters:
+  - measure|position
+  - measure|shape
+  - measure|size
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Interferometrie
+  - https://en.wikipedia.org/wiki/Interferometry
+  - https://doi.org/10.1103/revmodphys.81.1051
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Interferometrie
+    description: >-
+      Zwei oder mehr ausgekoppelte Teilstrahlen derselben Wellenquelle legen unterschiedliche
+      Wege zurück und überlagern sich am Detektor. Die resultierende Intensität hängt von
+      der Phasenverschiebung ab, sodass minimale Laufzeitunterschiede oder Änderungen des
+      Brechungsindex sichtbar werden.
+    example: >-
+      Michelson-Interferometer, Mach-Zehnder-Interferometer, Fabry-Pérot-Interferometer, Weißlichtinterferometer,
+      Laser-Doppler-Vibrometer, FTIR-Spektrometer, Atominterferometer, Langbasisinterferometrie
+    conditions: ''
+    limits: >-
+      Sobald die Differenz der Weglängen die Kohärenzlänge der Quelle überschreitet, löst
+      sich das Streifenmuster auf. Erschütterungen im Untergrund sowie Temperaturschwankungen
+      des Führungsmediums verfälschen das Messergebnis bereits ab Bruchteilen der Wellenlänge.
+    sideEffects: >-
+      Mechanische Entkopplungen und Schwingungsdämpfer steigern die Masse sowie die Komplexität
+      des Messaufbaus. In Vakuumröhren oder langen Strahlführungskanälen entsteht ein hoher
+      thermischer und apparativer Regelungsaufwand.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Interferometry
+    description: >-
+      Two or more split partial beams from the same wave source travel along distinct paths
+      and overlap at the detector. The resulting intensity depends on the phase shift, rendering
+      minute differences in transit time or changes in refractive index visible.
+    example: >-
+      Michelson interferometer, Mach-Zehnder interferometer, Fabry-Pérot interferometer, White
+      light interferometer, Laser Doppler vibrometer, FTIR spectrometer, Atom interferometer,
+      Very Long Baseline Interferometry
+    conditions: ''
+    limits: >-
+      As soon as the difference in path lengths exceeds the coherence length of the source,
+      the fringe pattern disappears. Environmental vibrations and temperature fluctuations
+      in the propagation medium distort measurements even at fractions of the wavelength.
+    sideEffects: >-
+      Mechanical isolation and vibration damping increase both the mass and the complexity
+      of the measurement setup. Enclosing long beam paths in vacuum tubes introduces significant
+      thermal and hardware control overhead.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: magnetic-flocculation
+kind: effect
+home: separate|particles
+functions:
+  - compress|liquid
+  - separate|particles
+parameters:
+  - increase|density
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: nische
+sources:
+  - https://de.wikipedia.org/wiki/Flockung
+  - https://doi.org/10.1016/0301-7516(81)90023-5
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Magnetische Flockung
+    description: >-
+      Feinst verteilte Partikel verbinden sich unter dem Einfluss magnetischer Kräfte zu größeren
+      Agglomeraten. Fehlen dem Zielstoff eigene magnetische Eigenschaften, werden ihm ferromagnetische
+      Hilfsstoffe wie Eisenoxid-Nanopartikel beigegeben. Die vergrößerten Einheiten lassen
+      sich anschließend schnell durch Magnetabscheider oder Schwerkraft aus der Flüssigkeit
+      abtrennen.
+    example: >-
+      Magnetische Abwasserreinigung, Abtrennung von Bergbau-Feinerzen, Magnetische Zellseparation,
+      Ölspurbeseitigung auf Gewässern, Magnetische Proteinreinigung
+    conditions: ''
+    limits: >-
+      Bei Temperaturen oberhalb des Curie-Punkts verliert das Trägermaterial seine magnetischen
+      Eigenschaften. Starke Strömungs- oder Scherkräfte brechen die zusammengefügten Flocken
+      wieder auseinander.
+    sideEffects: >-
+      Das zusetzte Magnetpulver muss in einem zusätzlichen Prozessschritt von den abgetrennten
+      Stoffen isoliert und zurückgewonnen werden.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Magnetic Flocculation
+    description: >-
+      Finely dispersed particles combine into larger agglomerates under the influence of magnetic
+      forces. If the target material lacks intrinsic magnetic properties, ferromagnetic additives
+      such as iron oxide nanoparticles are mixed into the suspension. The enlarged units can
+      then be rapidly separated from the liquid using magnetic separators or gravity.
+    example: >-
+      Magnetic wastewater treatment, Magnetic fine ore separation, Magnetic cell separation,
+      Oil spill recovery on water bodies, Magnetic protein purification
+    conditions: ''
+    limits: >-
+      At temperatures above the Curie point, the carrier material loses its magnetic properties.
+      High flow or shear forces break the aggregated flocs apart again.
+    sideEffects: >-
+      The added magnetic powder requires an extra processing step to be isolated and recovered
+      from the separated substances.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrostatic-precipitator
+kind: effect
+home: separate|gas
+functions:
+  - hold|gas
+  - move|gas
+  - orient|particles
+  - remove|particles
+  - separate|gas
+  - stop|particles
+parameters:
+  - change|position
+  - decrease|concentration
+  - decrease|speed
+  - increase|purity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Elektrofilter
+  - https://en.wikipedia.org/wiki/Electrostatic_precipitator
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrofilter
+    description: >-
+      Ein starkes elektrisches Feld ionisiert Gasmoleküle im Umfeld einer Sprühelektrode durch
+      Stoßionisation. Schwebstoffe im vorbeiströmenden Gas laden sich durch Kollision mit
+      diesen Ionen elektrisch auf und wandern aufgrund der Coulombkraft zu einer entgegengesetzt
+      geladenen Niederschlagselektrode. Dort lagern sich die Partikel ab und geben ihre Ladung
+      ab, bevor sie mechanisch entfernt werden.
+    example: >-
+      Elektro-Staubabscheider in Kohlekraftwerken, Elektrofilter für Zementwerke, Raumluftreiniger
+      nach dem Penney-Prinzip, Ölnebelabscheider in Schiffsmaschinenräumen, Abgasreinigung
+      in Müllverbrennungsanlagen
+    conditions: ''
+    limits: >-
+      Der Abscheidegrad sinkt bei extrem hohem elektrischen Widerstand des Staubes, da dies
+      zu Rücksprühen führt. Sehr hohe Strömungsgeschwindigkeiten des Gases verhindern das
+      rechtzeitige Abwandern der Teilchen zur Sammelelektrode.
+    sideEffects: >-
+      Bei der Gasentladung entsteht giftiges Ozon, das besonders in geschlossenen Räumen problematisch
+      ist. Durch das mechanische Abklopfen der Elektroden werden bereits abgeschiedene Partikel
+      teilweise wieder aufgewirbelt und vom Gasstrom mitgerissen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Electrostatic Precipitator
+    description: >-
+      A strong electric field ionizes gas molecules around a discharge electrode via impact
+      ionization. Suspended particles in the passing gas flow acquire an electric charge by
+      colliding with these ions and migrate to an oppositely charged collecting electrode
+      due to the Coulomb force. The particles deposit there and lose their charge before being
+      mechanically removed.
+    example: >-
+      Electrostatic precipitators in coal-fired power plants, electrostatic precipitators
+      for cement works, room air purifiers based on the Penney principle, oil mist eliminators
+      in ship engine rooms, exhaust gas cleaning in waste incineration plants
+    conditions: ''
+    limits: >-
+      The collection efficiency drops when the dust has an extremely high electrical resistivity,
+      as this causes back corona. Very high gas flow velocities prevent the particles from
+      migrating to the collecting electrode in time.
+    sideEffects: >-
+      The gas discharge generates toxic ozone, which is particularly problematic in enclosed
+      spaces. Mechanical rapping of the electrodes partially re-entrains already collected
+      particles back into the gas stream.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: vacuum-insulation
+kind: effect
+home: keep-temp|liquid
+functions:
+  - hold|gas
+  - keep-temp|gas
+  - keep-temp|liquid
+  - keep-temp|particles
+parameters:
+  - decrease|heat-conduction
+  - stabilise|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Vakuumd%C3%A4mmplatte
+  - https://en.wikipedia.org/wiki/Vacuum_flask
+  - https://doi.org/10.1016/j.enbuild.2009.09.005
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Vakuumisolation
+    description: >-
+      Die Evakuierung eines Zwischenraums eliminiert die stützenden Teilchen für Wärmeleitung
+      und Konvektion zwischen zwei Festkörpern. Thermalenergie kann den evakuierten Bereich
+      fast ausschließlich über elektromagnetische Strahlung oder über verbleibende mechanische
+      Verankerungen und Ränder passieren.
+    example: >-
+      Isolierkanne, Kryostat, Vakuumdämmplatte, Flüssiggas-Transportbehälter, Dewar-Gefäß
+    conditions: ''
+    limits: >-
+      Bei sehr hohen Temperaturen dominiert der Strahlungswärmeverlust den Gesamtwärmestrom,
+      wodurch der Isolationseffekt stark nachlässt.
+    sideEffects: >-
+      Mechanische Beschädigungen der Außenhülle führen zu einem schlagartigen Druckanstieg
+      im Innenraum und heben die Isolationswirkung vollkommen auf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Vacuum Insulation
+    description: >-
+      Evacuating a cavity eliminates the material particles required for thermal conduction
+      and convection between two solids. Thermal energy can cross the evacuated zone almost
+      exclusively via electromagnetic radiation or through remaining mechanical supports and
+      edges.
+    example: >-
+      Vacuum flask, Cryostat, Vacuum insulated panel, Liquefied gas transport container, Dewar
+      vessel
+    conditions: ''
+    limits: >-
+      At very high temperatures, thermal radiation dominates the total heat flux, severely
+      diminishing the insulating effect.
+    sideEffects: >-
+      Mechanical damage to the outer enclosure causes a sudden pressure rise inside the cavity,
+      completely destroying the insulating capability.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

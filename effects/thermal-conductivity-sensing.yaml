@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermal-conductivity-sensing
+kind: effect
+home: measure|gas
+functions:
+  - measure|gas
+parameters:
+  - measure|concentration
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Thermal_conductivity_detector
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Wärmeleitfähigkeitsmessung
+    description: >-
+      Ein elektrisch beheizter Leiter gibt Wärme an ein umgebendes Gas ab, wodurch sich seine
+      Temperatur und sein elektrischer Widerstand auf einem stabilen Niveau einpendeln. Ändert
+      sich die Zusammensetzung des Gases, variiert dessen Wärmeleitfähigkeit, was den Abtransport
+      der Wärme verändert. Die resultierende Widerstandsänderung des Leiters wird über eine
+      Messbrücke als Spannungsunterschied erfasst.
+    example: >-
+      Wärmeleitfähigkeitsdetektor, Katharometer, Lungenfunktionstestgerät, Wasserstoff reinheitsprüfer
+      für Turbogeneratoren, Biogas-Methanmessgerät, Lebensmittelecht-Verpackungsgasprüfer
+    conditions: ''
+    limits: >-
+      Bei unterbrochenem Gasstrom brennt der glühende Heizdraht durch. Halogenierte Verbindungen
+      greifen die Schutzschicht des Sensorfadens an.
+    sideEffects: >-
+      Das Messgas erwärmt sich beim Passieren des Sensors leicht. Ist die Wärmeleitfähigkeit
+      von Zielgas und Trägergas sehr ähnlich, sinkt das Ausgangssignal ab.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Thermal Conductivity Sensing
+    description: >-
+      An electrically heated conductor releases heat to a surrounding gas, establishing a
+      stable temperature and electrical resistance. Variations in gas composition alter its
+      thermal conductivity, which changes the rate of heat dissipation. The resulting change
+      in resistance of the conductor is registered as a voltage difference using a bridge
+      circuit.
+    example: >-
+      Thermal conductivity detector, Katharometer, Lung function testing equipment, Hydrogen
+      purity monitor for turbogenerators, Biogas methane analyzer, Food packaging gas verifier
+    conditions: ''
+    limits: >-
+      Interruption of the gas flow causes the hot filament to burn out. Halogenated compounds
+      damage the protective coating of the sensor wire.
+    sideEffects: >-
+      The sample gas experiences minor heating while passing through the sensor. Signal output
+      drops if the thermal conductivities of the target gas and carrier gas are nearly identical.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

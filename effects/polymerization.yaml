@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: polymerization
+kind: effect
+home: join|liquid
+functions:
+  - join|liquid
+  - produce|solid
+parameters:
+  - change|state
+  - increase|strength
+  - increase|viscosity
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Polymerisation
+  - https://en.wikipedia.org/wiki/Polymerization
+  - https://doi.org/10.1039/b210143m
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Polymerisation
+    description: >-
+      Kleine, reaktionsfähige Ausgangsmoleküle verknüpfen sich chemisch zu langkettigen oder
+      netzwerkartigen Makromolekülen. Die Verknüpfung erfolgt entweder durch stufenweise Reaktion
+      funktioneller Gruppen oder durch schlagartige Anlagerung an ein aktiviertes Kettenende.
+    example: >-
+      Polyethylensynthese, Polyvinylchloridherstellung, Nylonherstellung, Stereolithografie,
+      Polymerase-Kettenreaktion, Emulsionspolymerisation
+    conditions: ''
+    limits: >-
+      Unzureichende Reinheit der Monomere oder falsche Mischungsverhältnisse stoppen das Kettenwachstum
+      vorzeitig. Extrem tiefe Temperaturen behindern die Aktivierung der Reaktionszentren.
+    sideEffects: >-
+      Stark exotherme Reaktionsverläufe führen ohne ausreichende Kühlung zu unkontrollierter
+      Wärmeentwicklung oder Explosionen. Die Abtrennung von Lösungsmitteln oder Restmonomeren
+      erfordert aufwendige Nachbearbeitungsschritte.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Polymerization
+    description: >-
+      Small, reactive monomer molecules chemically link together to form long-chain or network-like
+      macromolecules. The connection occurs either through a step-by-step reaction of functional
+      groups or through rapid addition to an activated chain end.
+    example: >-
+      Polyethylene synthesis, Polyvinyl chloride production, Nylon production, Stereolithography,
+      Polymerase chain reaction, Emulsion polymerization
+    conditions: ''
+    limits: >-
+      Insufficient purity of monomers or incorrect stoichiometric ratios stop chain growth
+      prematurely. Extremely low temperatures hinder the activation of reaction centers.
+    sideEffects: >-
+      Highly exothermic reaction pathways lead to uncontrolled heat buildup or explosions
+      without adequate cooling. The separation of solvents or residual monomers requires extensive
+      post-processing steps.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

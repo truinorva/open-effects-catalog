@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electric-field-alignment
+kind: effect
+home: orient|particles
+functions:
+  - orient|liquid
+  - orient|particles
+parameters:
+  - change|orientation
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Dielectrophoresis
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrische Feldorientierung
+    description: >-
+      Ein anliegendes elektrisches Feld induziert Dipole in ungeladenen, polarisierbaren Partikeln
+      oder Molekülen und richtet diese entlang der Feldlinien aus. Bei inhomogenen Feldern
+      entsteht zusätzlich eine Kraftwirkung, die Partikel in Bereiche höherer oder niedrigerer
+      Feldstärke bewegt. Die Stärke und Richtung der Ausrichtung hängen von den dielektrischen
+      Eigenschaften der Partikel und des umgebenden Mediums ab.
+    example: >-
+      Dielektrophoretische Zellsortierung, Nanowire-Assemblierung, Dielektrophorese-Chip,
+      Elektronenmikroskopie-Probenpräparation, Kohlenstoffnanoröhren-Ausrichtung
+    conditions: ''
+    limits: >-
+      Zu hohe Feldstärken führen zu elektrischen Durchschlägen oder Elektrolyse im Trägermedium.
+      Stark leitfähige Medien schirmen das Feld ab und verhindern die Polarisierung.
+    sideEffects: >-
+      Durch den Stromfluss entsteht Joulesche Erwärmung, die thermische Konvektion auslöst
+      und biologische Proben schädigen kann.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Electric Field Alignment
+    description: >-
+      An applied electric field induces dipoles in uncharged, polarizable particles or molecules
+      and aligns them along the field lines. Non-uniform fields additionally generate a net
+      force that shifts particles toward regions of higher or lower field intensity. The magnitude
+      and orientation of the alignment depend on the dielectric properties of the particles
+      and the surrounding medium.
+    example: >-
+      Dielectrophoretic cell sorting, Nanowire assembly, Dielectrophoretic chip, Electron
+      microscopy sample preparation, Carbon nanotube alignment
+    conditions: ''
+    limits: >-
+      Excessive field strengths cause electrical breakdown or electrolysis within the carrier
+      medium. Highly conductive media shield the electric field and hinder polarization.
+    sideEffects: >-
+      Current flow causes Joule heating, which induces thermal convection and can damage biological
+      samples.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

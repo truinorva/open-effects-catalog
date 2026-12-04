@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thickening-with-polymers
+kind: effect
+home: stabilise|liquid
+functions:
+  - hold|liquid
+  - join|liquid
+  - stabilise|liquid
+  - stop|liquid
+parameters:
+  - decrease|speed
+  - increase|viscosity
+uses: []
+domain:
+  id: Rheologie
+  de: Rheologie
+  en: Rheology
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Verdickungsmittel
+  - https://en.wikipedia.org/wiki/Thickening_agent
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Verdickung (mit Polymeren)
+    description: >-
+      Langkettige Makromoleküle binden freies Wasser in einer Flüssigkeit oder verfangen sich
+      ab einer bestimmten Konzentration ineinander. Dadurch steigt der innere Reibungswiderstand
+      des Mediums, was dessen Fließfähigkeit herabsetzt und die Viskosität erhöht.
+    example: >-
+      Dispersionsfarbe, Zahnpasta, Tablettensprengmittel, Schlichte, Bohrspülung, Textildruckpaste,
+      Wundsalbe
+    conditions: ''
+    limits: >-
+      Bei sehr hohen Temperaturen zerfallen die Polymerketten, wodurch die Viskosität dauerhaft
+      absinkt. Starke Säuren oder Basen zerstören je nach Polymertyp die Molekülstruktur und
+      heben die Bindewirkung auf.
+    sideEffects: >-
+      Die zähere Konsistenz verschlechtert den Wärmeübergang beim Erhitzen, was zu lokalem
+      Anbrennen oder Überhitzen an Wandungen führt. Zudem steigt der Energiebedarf für das
+      Pumpen und Rühren der viskosen Masse.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Thickening (with polymers)
+    description: >-
+      Long-chain macromolecules bind free water within a liquid or entangle with each other
+      once a specific concentration is reached. This increases the internal frictional resistance
+      of the medium, which reduces its fluidity and raises the viscosity.
+    example: >-
+      Emulsion paint, toothpaste, tablet disintegrant, sizing agent, drilling mud, textile
+      printing paste, wound ointment
+    conditions: ''
+    limits: >-
+      Very high temperatures degrade the polymer chains, causing a permanent drop in viscosity.
+      Strong acids or bases destroy the molecular structure depending on the polymer type,
+      neutralizing the binding effect.
+    sideEffects: >-
+      The thicker consistency impairs heat transfer during heating, leading to localized burning
+      or overheating at container walls. Additionally, the energy required for pumping and
+      agitating the viscous mass increases.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

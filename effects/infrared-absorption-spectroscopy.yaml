@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: infrared-absorption-spectroscopy
+kind: effect
+home: measure|gas
+functions:
+  - detect|gas
+  - measure|gas
+parameters:
+  - measure|concentration
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Infrared_spectroscopy
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Infrarot-Absorptionsspektroskopie
+    description: >-
+      Moleküle nehmen elektromagnetische Strahlung im infraroten Spektralbereich auf, wenn
+      deren Frequenz mit ihren eigenen Schwingungsfrequenzen übereinstimmt. Diese Absorption
+      setzt eine Änderung des elektrischen Dipolmoments während der Molekülschwingung voraus.
+      Gemessen wird die Abschwächung des eingestrahlten Lichtes in Abhängigkeit von der Wellenlänge.
+    example: >-
+      FTIR-Spektrometer, Infrarot-Gasanalysator, Lecksuchgerät für Kohlenwasserstoffe, Nahinfrarotspektrometer,
+      IR-Biotyper, Kunststoff-Sortieranlage
+    conditions: ''
+    limits: >-
+      Symmetrische zweiatomige Moleküle wie Stickstoff oder Sauerstoff weisen kein sich änderndes
+      Dipolmoment auf und zeigen keine Absorption. Wässrige Proben überlagern durch die starke
+      Eigenabsorption des Wassers breite Spektralbereiche.
+    sideEffects: >-
+      Starke Überlappungen von Absorptionsbanden bei komplexen Gemischen erschweren die Auswertung
+      ohne mathematische Entflechtungsverfahren. Schwankungen der Probenpräparation oder Temperatur
+      verfälschen die Spektren.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Infrared Absorption Spectroscopy
+    description: >-
+      Molecules absorb electromagnetic radiation in the infrared spectral range when its frequency
+      matches their inherent vibrational frequencies. This absorption requires a change in
+      the electrical dipole moment during the molecular vibration. The attenuation of the
+      incident light is measured as a function of wavelength.
+    example: >-
+      FTIR spectrometer, infrared gas analyzer, hydrocarbon leak detector, near-infrared spectrometer,
+      IR Biotyper, plastic sorting plant
+    conditions: ''
+    limits: >-
+      Symmetrical diatomic molecules such as nitrogen or oxygen lack a changing dipole moment
+      and show no absorption. Aqueous samples obscure wide spectral regions due to the strong
+      intrinsic absorption of water.
+    sideEffects: >-
+      Severe overlap of absorption bands in complex mixtures hinders evaluation without mathematical
+      deconvolution methods. Fluctuations in sample preparation or temperature distort the
+      spectra.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ultra-high-pressure-treatment-hpp
+kind: effect
+home: compress|liquid
+functions:
+  - compress|liquid
+  - compress|solid
+  - preserve|liquid
+parameters:
+  - change|state
+  - decrease|volume
+  - increase|density
+  - increase|pressure
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Lebensmitteltechnologie
+  - 'Wikipedia: Hochdrucksterilisation'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Hochdruckbehandlung (HPP)
+    description: >-
+      Verpackte, wasserhaltige Lebensmittel werden in einem mit Wasser gefüllten Behälter
+      allseitig auf mehrere hundert Megapascal verdichtet. Der Druck wirkt sofort und gleichmäßig
+      im ganzen Produkt, unabhängig von dessen Form. Er schädigt Zellmembranen und Proteine
+      von Bakterien, Hefen und Schimmelpilzen, sodass sie absterben. Kleine Moleküle wie Vitamine,
+      Aroma- und Farbstoffe bleiben weitgehend erhalten. Denn der Druck greift kovalente Bindungen
+      kaum an.
+    example: >-
+      Frisch gepresste Säfte und Smoothies, Guacamole und Dips, Aufschnitt und Kochschinken,
+      Öffnen von Austern, Auslösen von Hummerfleisch aus der Schale
+    conditions: >-
+      Das Produkt muss Wasser enthalten und in einer flexiblen, dichten Verpackung stecken,
+      die den Druck ohne Schaden weitergibt.
+    limits: >-
+      Bakteriensporen und manche Enzyme überstehen den Druck bei Raumtemperatur, daher müssen
+      viele Produkte gekühlt bleiben. Trockene Lebensmittel und solche mit Lufteinschlüssen
+      eignen sich nicht.
+    sideEffects: >-
+      Bei Fleisch und Fisch denaturieren Proteine, sodass sich Farbe und Textur ändern. Das
+      Wasser erwärmt sich beim Verdichten um einige Grad.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Ultra-High Pressure Treatment (HPP)
+    description: >-
+      Packed, water-containing foods are compressed from all sides to several hundred megapascals
+      in a water-filled vessel. The pressure acts instantly and evenly throughout the product,
+      regardless of its shape. It damages cell membranes and proteins of bacteria, yeasts
+      and moulds, so they die. Small molecules such as vitamins, flavours and pigments are
+      largely retained. This is because the pressure hardly attacks covalent bonds.
+    example: >-
+      Fresh-pressed juices and smoothies, guacamole and dips, sliced cold cuts and cooked
+      ham, shucking oysters, extracting lobster meat from the shell
+    conditions: >-
+      The product must contain water and be sealed in flexible, tight packaging that transmits
+      the pressure without damage.
+    limits: >-
+      Bacterial spores and some enzymes survive the pressure at room temperature, so many
+      products must stay refrigerated. Dry foods and foods with air pockets are unsuitable.
+    sideEffects: >-
+      In meat and fish, proteins denature, so colour and texture change. The water warms up
+      by a few degrees during compression.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

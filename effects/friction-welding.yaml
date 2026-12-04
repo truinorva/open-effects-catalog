@@ -1,23 +1,27 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: friction-welding
-kind: application
+kind: effect
 home: join|solid
 functions:
-  - join|solid
+  - deform|solid
   - heat|solid
+  - join|solid
 parameters:
+  - change|shape
+  - increase|strength
   - increase|temperature
-uses:
-  - friction
+uses: []
 domain:
-  id: ''
-  de: ''
-  en: ''
-maturity: reife
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Reibschwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Friction_welding
+  - https://doi.org/10.1080/09506608.2015.1109214
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,42 +30,43 @@ text:
   de:
     name: Reibschweißen
     description: >-
-      Zwei Werkstücke werden unter axialem Druck gegeneinander gedreht oder gerieben, bis
-      die Reibungswärme die Fügezone teigig macht. Dann wird die Bewegung gestoppt und die
-      Teile werden zusammengestaucht; es entsteht eine Verbindung im festen Zustand, ohne
-      dass der Werkstoff schmilzt.
+      Mechanische Reibung zwischen zwei gegeneinander gedrückten Bauteilen erzeugt Wärme an
+      der Kontaktfläche. Der Werkstoff erwärmt sich lokal bis in den plastischen Zustand,
+      woraufhin die Schnittstelle unter hohem Stauchdruck ohne Aufschmelzen fest verbunden
+      wird.
     example: >-
-      Wellen und Achsen, Bimetallverbindungen aus Aluminium und Kupfer, Bohrgestänge, Ventile
-      für Verbrennungsmotoren, Rührreibschweißen von Aluminiumblechen
-    conditions: >-
-      Beim Rotationsreibschweißen muss mindestens ein Teil rotationssymmetrisch sein; die
-      Maschine muss hohe Axialkräfte aufbringen.
+      Rotationsreibschweißen, Linearreibschweißen, Reibrührschweißen, Reibauftragschweißen,
+      Ultraschallschweißen, Reibpunktschweißen
+    conditions: ''
     limits: >-
-      Die Bauteilgeometrie ist eingeschränkt, und die Teile müssen die Stauchkräfte aushalten.
+      Mindestens ein Fügepartner muss den auftretenden mechanischen Kräften ohne ungewollte
+      Deformation standhalten. Zudem setzt das Verfahren zugängliche, definierte Kontaktflächen
+      und bei Rotationsverfahren eine entsprechende Symmetrie voraus.
     sideEffects: >-
-      Es bildet sich ein Stauchwulst, der oft abgearbeitet werden muss, und die Teile werden
-      kürzer.
+      Entstehende Wulste aus verdrängtem Material müssen oft nachträglich abgespannt werden.
+      Hohe Prozesskräfte belasten die Maschinengeometrie und erfordern massive Spannzeuge.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Friction welding
+    name: Friction Welding
     description: >-
-      Two workpieces are rotated or rubbed against each other under axial pressure until frictional
-      heat makes the joint zone plastic. The motion is then stopped and the parts are forged
-      together, producing a solid-state joint without melting the material.
+      Mechanical friction between two components pressed against each other generates heat
+      at the contact surface. The material warms up locally to a plastic state, whereupon
+      the interface is solidly joined under high forging pressure without melting.
     example: >-
-      Shafts and axles, aluminium-copper bimetal joints, drill pipes, engine valves, friction
-      stir welding of aluminium sheets
-    conditions: >-
-      For rotary friction welding at least one part must be rotationally symmetric; the machine
-      must apply high axial forces.
+      Rotary friction welding, Linear friction welding, Friction stir welding, Friction surfacing,
+      Ultrasonic welding, Friction stir spot welding
+    conditions: ''
     limits: >-
-      Part geometry is restricted, and the parts must withstand the forging forces.
+      At least one joining component must withstand the applied mechanical forces without
+      unwanted deformation. Furthermore, the process requires accessible, defined contact
+      surfaces and, in rotary processes, appropriate symmetry.
     sideEffects: >-
-      A flash bead forms that often has to be machined off, and the parts become shorter.
+      Formed flashes of displaced material often require subsequent machining. High process
+      forces place stress on the machine geometry and necessitate massive clamping devices.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

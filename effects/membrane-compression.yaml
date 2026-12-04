@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: membrane-compression
+kind: effect
+home: compress|gas
+functions:
+  - compress|gas
+  - deform|solid
+parameters:
+  - decrease|volume
+  - increase|pressure
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Membranpumpe
+  - https://en.wikipedia.org/wiki/Diaphragm_compressor
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Membrankompression
+    description: >-
+      Eine biegsame Trennschicht verkleinert durch Verformung den Innenraum einer Kammer und
+      setzt das enthaltene Medium unter Druck. Eine mechanische Anlenkung, Pneumatik oder
+      Hydraulik lenkt die Wandung flächig aus, woraufhin Ventile den Auslass steuern. Das
+      abzudichtende Gut bleibt von Mechanik und Schmiermitteln isoliert.
+    example: >-
+      Wasserstoffkompressor, Leckanzeigegerät, Hand-Membranpumpe, Blasebalg, Schwingankerpumpe,
+      Mikromembranpumpe, Druckluft-Membranpumpe
+    conditions: ''
+    limits: >-
+      Hohe Drücke überlasten das Trennelement oder verkürzen dessen Lebensdauer durch Materialermüdung.
+      Steile Temperaturwechsel schwächen die Dauerfestigkeit des flexiblen Werkstoffs.
+    sideEffects: >-
+      Wechselnde Biegebelastungen führen zu Rissen in der Wandung und schlagartigem Druckabfall.
+      Pulsierende Druckverläufe erzeugen Verwirbelungen im Auslassstrom.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Membrane Compression
+    description: >-
+      A flexible barrier reduces the internal volume of a chamber through deformation and
+      pressurizes the enclosed medium. Mechanical linkages, pneumatics, or hydraulics deflect
+      the wall across its surface, after which valves control the outlet. The sealed fluid
+      remains isolated from drive mechanisms and lubricants.
+    example: >-
+      Hydrogen compressor, Leak detector, Manual diaphragm pump, Bellows, Oscillating armature
+      pump, Micro diaphragm pump, Pneumatic diaphragm pump
+    conditions: ''
+    limits: >-
+      High pressures overload the separating element or shorten its service life due to material
+      fatigue. Rapid temperature changes weaken the fatigue strength of the flexible material.
+    sideEffects: >-
+      Alternating bending loads lead to cracks in the wall and sudden loss of pressure. Pulsating
+      pressure profiles create turbulence in the outlet stream.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

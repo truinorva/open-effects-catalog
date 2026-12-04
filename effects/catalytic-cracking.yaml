@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: catalytic-cracking
+kind: effect
+home: disassemble|gas
+functions:
+  - disassemble|gas
+  - produce|gas
+parameters: []
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Cracken
+  - https://en.wikipedia.org/wiki/Kraken
+  - https://doi.org/10.1016/s1387-1811(99)00205-x
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Katalytisches Kracken
+    description: >-
+      Katalysatoren senken die Aktivierungsenergie beim thermischen Spalten langkettiger Kohlenwasserstoffmoleküle.
+      Dadurch läuft die Bindungstrennung bei niedrigeren Temperaturen ab, während gleichzeitig
+      das Produktspektrum gezielt zu höherwertigen, verzweigten Verbindungen oder Aromaten
+      gesteuert wird.
+    example: >-
+      Fluid Catalytic Cracking, Fluid-Bed-Cracker, Hydrocracker, Thermofor Catalytic Cracking,
+      Katalytisches Reforming
+    conditions: ''
+    limits: >-
+      Schwermetalle wie Nickel oder Vanadium sowie Schwefelverbindungen lagern sich auf den
+      Katalysatorpartikeln ab und deaktivieren deren saure Zentren dauerhaft.
+    sideEffects: >-
+      Während der Reaktion bildet sich Petrolkoks auf den Katalysatorkörnern, weshalb der
+      Feststoff kontinuierlich abgezogen, in einem Regenerator durch Abbrennen gereinigt und
+      im Kreis geführt werden muss.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Catalytic Cracking
+    description: >-
+      Catalysts lower the activation energy required to cleave long-chain hydrocarbon molecules.
+      This allows bond scission to occur at reduced temperatures while directing the product
+      spectrum toward higher-value branched compounds or aromatics.
+    example: >-
+      Fluid Catalytic Cracking, fluid-bed cracker, hydrocracker, Thermofor Catalytic Cracking,
+      catalytic reforming
+    conditions: ''
+    limits: >-
+      Heavy metals such as nickel or vanadium along with sulfur compounds deposit on the catalyst
+      particles, permanently deactivating their acidic sites.
+    sideEffects: >-
+      Petroleum coke forms on the catalyst grains during the reaction, requiring continuous
+      removal of the solid material to a regenerator for burnout and recirculation.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

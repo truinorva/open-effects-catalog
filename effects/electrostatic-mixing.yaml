@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrostatic-mixing
+kind: effect
+home: mix|particles
+functions:
+  - mix|particles
+  - move|particles
+parameters:
+  - change|position
+  - increase|homogeneity
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Elektrostatik
+  - Pulvertechnologie
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrostatische Mischung
+    description: >-
+      Werden zwei Pulver entgegengesetzt aufgeladen, ziehen sich ungleiche Teilchen an, während
+      gleichartige einander abstoßen. Dadurch lagern sich die Komponenten bevorzugt aneinander
+      an, und Klumpen einer einzigen Sorte bilden sich seltener. Ein elektrisches Wechselfeld
+      kann die geladenen Teilchen zusätzlich hin und her bewegen. So entsteht ein gleichmäßiges,
+      teils geordnetes Gemisch, in dem feine Teilchen an gröberen haften.
+    example: >-
+      Zweikomponenten-Entwickler aus Toner und Trägerkügelchen in Laserdruckern und Kopierern,
+      Wirkstoff-Laktose-Gemische für Pulverinhalatoren, gezielt entgegengesetzt aufgeladene
+      Pulver für geordnete Mischungen in der Pharmatechnik
+    conditions: >-
+      Die Pulver müssen sich unterschiedlich aufladen lassen und die Ladung lange genug halten,
+      was trockene Luft und isolierende Teilchen voraussetzt.
+    limits: >-
+      Feuchtigkeit und leitfähige Teilchen lassen die Ladung rasch abfließen. Die Aufladung
+      ist schwer reproduzierbar zu steuern, daher wird das Verfahren in der Großproduktion
+      selten genutzt.
+    sideEffects: >-
+      Ungleichmäßige Ladung bewirkt oft das Gegenteil, also Entmischung oder Anhaftungen an
+      Behälterwänden. Aufgeladene Pulverwolken können Funken auslösen und Staubexplosionen
+      zünden.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Electrostatic Mixing
+    description: >-
+      If two powders are charged with opposite polarity, unlike particles attract while like
+      particles repel each other. The components therefore tend to attach to each other, and
+      clumps of a single kind form less often. An alternating electric field can additionally
+      move the charged particles back and forth. The result is a uniform, partly ordered mixture
+      in which fine particles cling to coarser ones.
+    example: >-
+      Two-component developer of toner and carrier beads in laser printers and copiers, drug-lactose
+      blends for dry powder inhalers, deliberately oppositely charged powders for ordered
+      mixtures in pharmaceutical engineering
+    conditions: >-
+      The powders must take on different charges and keep them long enough, which requires
+      dry air and insulating particles.
+    limits: >-
+      Moisture and conductive particles let the charge leak away quickly. Charging is hard
+      to control reproducibly, so the method is rarely used in large-scale production.
+    sideEffects: >-
+      Uneven charging often has the opposite result, namely segregation or build-up on container
+      walls. Charged powder clouds can cause sparks and ignite dust explosions.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

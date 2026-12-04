@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrostatic-orientation
+kind: effect
+home: orient|solid
+functions:
+  - move|particles
+  - orient|solid
+parameters:
+  - change|orientation
+  - change|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Dielektrophorese
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrostatische Ausrichtung
+    description: >-
+      Ein anliegendes elektrisches Feld erzeugt ein elektrisches Dipolmoment in langgestreckten
+      oder unsymmetrischen Partikeln sowie Fasern. Die Polarisierung richtet die Achse der
+      Körper entlang den elektrischen Feldlinien aus. In einem ungleichmäßigen Feld bewegen
+      sich die ausgerichteten Objekte zusätzlich in Richtung ansteigender oder abfallender
+      Feldstärke.
+    example: >-
+      Elektrostatisches Beflocken, Kontaktdrucken von Kohlenstoffnanoröhren, Ausrichtung von
+      Mikronadeln in Verbundwerkstoffen, Manipulieren von Zellsuspensionen mittels Dielektrophorese,
+      Trennen von Faser-Gemischen im Wechselfeld
+    conditions: ''
+    limits: >-
+      Bei starken thermischen Eigenbewegungen mikroskopischer Partikel überdeckt die Brownsche
+      Bewegung die ausrichtenden Feldkräfte. Hohe elektrische Leitfähigkeiten des Trägermediums
+      verursachen Kurzschlüsse oder unterbrechen den Feldaufbau.
+    sideEffects: >-
+      Hohe Feldstärken können elektrische Durchschläge in Gasen oder Flüssigkeiten zünden.
+      Bei biologischen Objekten führen starke Wechselfelder zur thermischen Schädigung durch
+      Ohmsche Erwärmung des Mediums.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Electrostatic Orientation
+    description: >-
+      An applied electric field induces an electric dipole moment in elongated or asymmetrical
+      particles and fibers. This polarization aligns the longitudinal axis of the bodies along
+      the electric field lines. In a non-uniform field, the oriented objects additionally
+      move toward regions of higher or lower field strength.
+    example: >-
+      Electrostatic flocking, Contact printing of carbon nanotubes, Alignment of microneedles
+      in composite materials, Manipulation of cell suspensions via dielectrophoresis, Separation
+      of fiber mixtures in alternating fields
+    conditions: ''
+    limits: >-
+      Intense thermal motion of microscopic particles overrides the orienting field forces
+      through Brownian motion. High electrical conductivity of the surrounding medium causes
+      short circuits or prevents the field from building up.
+    sideEffects: >-
+      High field strengths can trigger electrical breakdown in gases or liquids. In biological
+      samples, strong alternating fields induce Joule heating of the medium, causing thermal
+      damage.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

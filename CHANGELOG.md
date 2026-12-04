@@ -5,7 +5,33 @@ changed or removed.
 
 ## Unreleased
 
-Nothing yet.
+- Took over the unreleased work from the curation page of the TRIZ Effects
+  Database (state of 2026-12-04) as drafts, so that it can be reviewed here
+  (`tools/import_tcg_curation.py`). Every one carries `origin: triz-consulting`
+  and `review.status: ungeprueft`; none is part of a release yet.
+  - 265 proposals with a machine text there (Gemini), mapped like the page's
+    own export: cells and parameter cells checked against the vocabulary,
+    domain, maturity and sources as given there.
+  - 8 entries that people were still working on there, with their texts and
+    their names as authors.
+  - 79 of them replace an AI draft of this repository: 66 with the same id,
+    13 with the same name under another id (the draft's id is kept, so its
+    address stays). `vaporization` is removed; `evaporation` replaces it.
+  - 10 ids lost an "e" there (`piezolectric-effect`) and are taken over under
+    the spelling of their English name.
+  - 41 proposals had only a name, cells and sources there; they get a new AI
+    draft (`kind: maschinell`, model `claude-opus-5-5`) with those cells and
+    sources.
+  - Not taken over: `magnetic-levitation` (the reviewed
+    `magnetic-levitation-maglev` covers it), three proposals without text that
+    duplicate an entry here (`magnetic-alignment`,
+    `optical-total-internal-reflection`,
+    `phase-change-material-pcm-thermal-storage`) and two discarded candidates.
+    `abrasion`, `peltier-effect` and `reflection` had no text there; the AI
+    drafts here stay.
+  - The catalog now has 1187 entries: 60 reviewed, 1127 drafts.
+- `tools/import_tcg.py` no longer reports drafts with `origin: triz-consulting`
+  as "no longer upstream"; only reviewed entries can go missing there.
 
 ## 2026.12.0 (2026-12-03)
 

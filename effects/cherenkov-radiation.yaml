@@ -1,23 +1,24 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: cherenkov-radiation
 kind: effect
-home: detect|field
+home: produce|field
 functions:
-  - detect|field
-  - measure|field
+  - absorb|field
+  - detect|particles
   - produce|field
-parameters:
-  - measure|speed
+parameters: []
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Tscherenkow-Strahlung
   - https://en.wikipedia.org/wiki/Cherenkov_radiation
+  - https://doi.org/10.1103/physrevb.69.155420
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,41 +27,49 @@ text:
   de:
     name: Tscherenkow-Strahlung
     description: >-
-      Bewegt sich ein elektrisch geladenes Teilchen durch ein Medium schneller, als sich Licht
-      in diesem Medium ausbreitet, sendet es Licht aus – ähnlich dem Überschallknall eines
-      Flugzeugs. Das Licht wird kegelförmig unter einem Winkel abgestrahlt, der von der Teilchengeschwindigkeit
-      abhängt, und liegt überwiegend im blauen bis ultravioletten Bereich.
+      Geladene Teilchen polarisieren beim Durchqueren eines Dielektrikums die umgebenden Moleküle,
+      welche beim Rückfall in den Grundzustand Photonen aussenden. Bewegen sich die Teilchen
+      schneller als die lichtbrechungsbedingte Ausbreitungsgeschwindigkeit elektromagnetischer
+      Wellen im jeweiligen Stoff, überlagern sich diese Lichtwellen konstruktiv. Dadurch bildet
+      sich ein kegelförmiger, meist bläulich leuchtender Strahlungskegel entlang der Bewegungsrichtung.
     example: >-
-      Bläuliches Leuchten im Wasser von Forschungsreaktoren und Abklingbecken, Tscherenkow-Detektoren
-      zur Teilchenidentifizierung, Neutrinodetektoren wie Super-Kamiokande, Tscherenkow-Teleskope
-      für Gammastrahlung
-    conditions: >-
-      Geladene Teilchen, die schneller sind als das Licht im Medium (c/n), in einem durchsichtigen
-      Medium.
+      Cherenkov-Teleskop, Ringabbildender Cherenkov-Detektor, Schwellenwert-Cherenkov-Zähler,
+      Wasser-Cherenkov-Detektor, Eis-Cherenkov-Detektor, Radiotherapie-Kamera zur Cherenkov-Dosimetrie,
+      Bremsstrahlungs-Monitorkammer
+    conditions: ''
     limits: >-
-      Die Lichtausbeute ist gering, sodass empfindliche Photomultiplier nötig sind.
-    sideEffects: ''
+      Unterschreitet die Teilchengeschwindigkeit die Phasengeschwindigkeit des Lichts im gewählten
+      Stoff, löschen sich die ausgesandten Wellen gegenseitig aus. Sobald die Brechungszahl
+      eines Mediums bei extrem hohen Frequenzen gegen Eins tendiert, unterbleibt die Kegelbildung.
+    sideEffects: >-
+      Die freiwerdende Strahlung erzeugt bei optischen Nachweissystemen ein störendes Untergrundsignal.
+      Zudem verursacht die kontinuierliche Energieabgabe eine Alterung des durchstrahlten
+      Trägermaterials.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Cherenkov radiation
+    name: Cherenkov Radiation
     description: >-
-      When an electrically charged particle moves through a medium faster than light travels
-      in that medium, it emits light – similar to the sonic boom of an aircraft. The light
-      is emitted in a cone at an angle that depends on the particle's speed and lies mainly
-      in the blue to ultraviolet range.
+      Charged particles passing through a dielectric medium polarize adjacent molecules, which
+      emit photons upon returning to their ground state. When particles move faster than the
+      phase velocity of light within that specific material, these light waves interfere constructively.
+      This produces a conical, typically bluish beam of radiation along the trajectory.
     example: >-
-      Blue glow in the water of research reactors and spent-fuel pools, Cherenkov detectors
-      for particle identification, neutrino detectors such as Super-Kamiokande, Cherenkov
-      telescopes for gamma rays
-    conditions: >-
-      Charged particles faster than light in the medium (c/n), travelling through a transparent
-      medium.
-    limits: The light yield is low, so sensitive photomultipliers are needed.
-    sideEffects: ''
+      Cherenkov telescope, Ring-imaging Cherenkov detector, Threshold Cherenkov counter, Water
+      Cherenkov detector, Ice Cherenkov detector, Radiotherapy camera for Cherenkov dosimetry,
+      Bremsstrahlung monitor chamber
+    conditions: ''
+    limits: >-
+      If the particle velocity drops below the phase velocity of light in the chosen material,
+      the emitted waves cancel each other out. As the refractive index of a medium approaches
+      unity at extremely high frequencies, cone formation ceases.
+    sideEffects: >-
+      The emitted radiation generates unwanted background noise in optical detection systems.
+      Furthermore, the continuous release of energy causes degradation of the irradiated host
+      material.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

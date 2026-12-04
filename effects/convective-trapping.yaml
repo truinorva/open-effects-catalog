@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: convective-trapping
+kind: effect
+home: hold|gas
+functions:
+  - hold|gas
+  - stabilise|gas
+parameters:
+  - change|position
+  - stabilise|position
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Konvektion
+  - Stroemungslehre
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Konvektives Einfangen
+    description: >-
+      Temperatur- und Dichteunterschiede treiben in Gasen Strömungen an, die oft zu geschlossenen
+      Walzen werden. Gas in einer solchen Walze kreist auf der Stelle, statt sich zu verteilen.
+      Warmes, leichtes Gas steigt auf und sammelt sich unter einer nach unten offenen Hülle.
+      Kalte, schwere Luft bleibt dagegen in einem oben offenen Behälter liegen. In beiden
+      Fällen hält die Schichtung das Gas ohne Verschluss fest.
+    example: >-
+      Heißluftballon, Rauchschürzen unter Hallendecken, Absaughauben über Herden und Öfen,
+      oben offene Tiefkühltruhen im Supermarkt
+    conditions: >-
+      Das eingeschlossene Gas muss dauerhaft wärmer oder kälter sein als die Umgebung, und
+      die Öffnung muss in die passende Richtung zeigen.
+    limits: >-
+      Gleichen sich die Temperaturen an, löst sich der Einschluss auf. Wind, Zugluft oder
+      Bewegung der Hülle reißen das Gas heraus.
+    sideEffects: >-
+      Derselbe Effekt hält auch ungewollt Abgase und Schadstoffe fest, etwa bei einer Inversionswetterlage
+      oder als Wärmestau unter Decken.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Convective Trapping
+    description: >-
+      Differences in temperature and density drive flows in gases, which often turn into closed
+      rolls. Gas in such a roll circulates in place instead of spreading. Warm, light gas
+      rises and collects under an envelope that is open at the bottom. Cold, heavy air, in
+      contrast, stays in a container that is open at the top. In both cases the layering holds
+      the gas in place without a seal.
+    example: >-
+      Hot-air balloon, smoke curtains below hall ceilings, extraction hoods above stoves and
+      furnaces, open-top chest freezers in supermarkets
+    conditions: >-
+      The trapped gas must remain warmer or colder than its surroundings, and the opening
+      must face the right direction.
+    limits: >-
+      Once the temperatures equalise, the trapping ends. Wind, draughts or movement of the
+      envelope pull the gas out.
+    sideEffects: >-
+      The same effect also traps exhaust gases and pollutants unintentionally, for example
+      in a temperature inversion or as heat build-up below ceilings.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

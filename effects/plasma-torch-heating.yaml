@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: plasma-torch-heating
+kind: effect
+home: heat|particles
+functions:
+  - change-phase|solid
+  - heat|particles
+parameters:
+  - change|state
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Plasmaschneider
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Plasmafackelerwärmung
+    description: >-
+      Ein elektrischer Lichtbogen ionisiert ein durchströmendes Gas und verwandelt es in ein
+      hochtemperiertes Plasma. Die physikalische Einschnürung dieses Gasstrahls durch eine
+      Düse bündelt die thermische Energie auf eine kleine Fläche. Das strömende Medium überträgt
+      die Wärme direkt auf den Zielstoff und bringt diesen schlagartig zum Schmelzen oder
+      Verdampfen.
+    example: >-
+      Plasmaschneidmaschine, Plasmaschweißgerät, Plasmaspritzen, Müllverglasung durch Plasmabrenner,
+      Plasmatron für die Metallgießerei, Plasmabrenner zur Oberflächenbehandlung
+    conditions: ''
+    limits: >-
+      Elektrisch nicht leitende Werkstoffe verhindern bei übertragenen Lichtbögen den Stromfluss.
+      Sehr dicke Materialquerschnitte begrenzen das vollständige Durchdringen des Plasmastrahls.
+    sideEffects: >-
+      Starke ultraviolete Strahlung erfordert Schutzmaßnahmen für die Augen. Der Prozess erzeugt
+      Lärm, Schmelzspritzer sowie giftige Gase und Ozon.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Plasma Torch Heating
+    description: >-
+      An electric arc ionizes a gas flowing through it, converting it into a high-temperature
+      plasma. Physical constriction of this gas jet through a nozzle focuses the thermal energy
+      onto a small area. The moving medium transfers heat directly to the target material,
+      causing it to melt or vaporize instantly.
+    example: >-
+      Plasma cutting machine, plasma welding equipment, plasma spraying, plasma torch waste
+      vitrification, foundry plasmatron, surface treatment plasma torch
+    conditions: ''
+    limits: >-
+      Non-conductive materials prevent current flow when using transferred arcs. Extremely
+      thick material cross-sections restrict full penetration of the plasma jet.
+    sideEffects: >-
+      Intense ultraviolet radiation necessitates eye protection. The process generates noise,
+      molten spatter, toxic fumes, and ozone.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

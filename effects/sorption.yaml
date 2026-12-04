@@ -4,13 +4,12 @@ kind: effect
 home: absorb|gas
 functions:
   - absorb|gas
-  - absorb|liquid
-  - separate|gas
+  - hold|gas
+  - orient|gas
   - remove|gas
-  - remove|liquid
 parameters:
-  - decrease|concentration
-  - decrease|humidity
+  - decrease|pressure
+  - decrease|quantity
 uses: []
 domain:
   id: Chemie
@@ -21,6 +20,7 @@ sources:
   - https://de.wikipedia.org/wiki/Sorption
   - https://en.wikipedia.org/wiki/Sorption
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -29,44 +29,42 @@ text:
   de:
     name: Sorption
     description: >-
-      Sorption ist der Oberbegriff für Vorgänge, bei denen ein Stoff von einem anderen aufgenommen
-      und gebunden wird. Bei der Adsorption lagern sich Moleküle an einer Oberfläche an, bei
-      der Absorption dringen sie in das Innere einer Flüssigkeit oder eines Festkörpers ein.
-      Wie viel aufgenommen wird, hängt von Konzentration, Druck und Temperatur ab; durch Erwärmen
-      oder Druckabsenkung lässt sich der gebundene Stoff meist wieder freisetzen (Desorption).
+      Sorption umfasst das Einlagern eines Stoffes in eine andere Phase oder dessen Anlagerung
+      an einer Grenzfläche. Der Vorgang beruht auf physikalischen Anziehungskräften oder chemischen
+      Bindungen zwischen Sorbens und Sorptiv. Zwischen Aufnahme und Abgabe des Stoffes stellt
+      sich ein temperaturbedingtes Gleichgewicht ein.
     example: >-
-      Trockenmittel wie Silicagel, Aktivkohlefilter, Gaswäsche zur CO2-Abtrennung, Druckwechseladsorption
-      zur Gewinnung von Sauerstoff und Stickstoff, Sorptionskältemaschinen
-    conditions: >-
-      Ein Sorbens mit großer Oberfläche oder hoher Aufnahmefähigkeit für den Zielstoff.
+      Adsorptionskältemaschine, Absorptionskältemaschine, Solare Klimatisierung, Gasfilter,
+      Atemschutzfilter, Luftentfeuchter mit Adsorptionsmittel, Adsorptionschromatografie
+    conditions: ''
     limits: >-
-      Ist das Sorbens gesättigt, nimmt es nichts mehr auf und muss regeneriert oder ersetzt
-      werden.
+      Sättigung des Sorbens stoppt den Stoffübergang. Hohe Temperaturen verschieben das Gleichgewicht
+      zur Desorption und verhindern die weitere Bindung.
     sideEffects: >-
-      Bei der Aufnahme wird meist Wärme frei, die das Sorbens erwärmt und seine Kapazität
-      mindert.
+      Freigesetzte Bindungswärme erwärmt das System während des Vorgangs. Der Beladungsrückstand
+      blockiert die Kapazität für nachfolgende Zyklen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Sorption
     description: >-
-      Sorption is the umbrella term for processes in which one substance is taken up and bound
-      by another. In adsorption, molecules attach to a surface; in absorption, they penetrate
-      into the bulk of a liquid or solid. How much is taken up depends on concentration, pressure
-      and temperature; heating or lowering the pressure usually releases the bound substance
-      again (desorption).
+      Sorption involves the incorporation of a substance into another phase or its attachment
+      to an interface. The process relies on physical attractive forces or chemical bonds
+      between the sorbent and the sorptive. A temperature-dependent equilibrium forms between
+      uptake and release of the substance.
     example: >-
-      Desiccants such as silica gel, activated-carbon filters, gas scrubbing for CO2 capture,
-      pressure swing adsorption for oxygen and nitrogen production, sorption chillers
-    conditions: >-
-      A sorbent with a large surface area or high capacity for the target substance.
+      Adsorption chiller, Absorption refrigerator, Solar cooling system, Gas filter, Respirator
+      cartridge, Sorption dehumidifier, Adsorption chromatography
+    conditions: ''
     limits: >-
-      Once the sorbent is saturated it takes up nothing more and must be regenerated or replaced.
+      Saturation of the sorbent halts mass transfer. High temperatures shift the equilibrium
+      toward desorption and prevent further bonding.
     sideEffects: >-
-      Uptake usually releases heat, which warms the sorbent and reduces its capacity.
+      Released heat of sorption warms the system during the process. Remaining load blocks
+      capacity for subsequent cycles.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

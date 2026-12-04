@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: infrared-heating
+kind: effect
+home: heat|particles
+functions:
+  - heat|particles
+  - heat|solid
+parameters:
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Infrarotstrahler
+  - https://en.wikipedia.org/wiki/Infrared_heater
+  - https://doi.org/10.1046/j.1365-2621.2001.00420.x
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Infrarotheizung
+    description: >-
+      Elektromagnetische Strahlung im infraroten Spektralbereich trifft auf Körper und wird
+      von deren Molekülen absorbiert. Die aufgenommene Strahlungsenergie regt Molekülschwingungen
+      an und wandelt sich direkt in Wärme um, ohne das dazwischenliegende Transportmedium
+      aufzuheizen.
+    example: >-
+      Dunkelstrahler, Hellstrahler, Infrarotsauna, Warmhalteplatte, Lacktrocknungstunnel,
+      Ferkelwärmelampe, Terrarienheizung, Infrarot-Lötstation
+    conditions: ''
+    limits: >-
+      Schattenwürfe blockieren den Wärmetransport vollständig, da eine direkte Sichtverbindung
+      zwischen Quelle und Zieloberfläche vorliegen muss. Bei transparenten Substraten oder
+      stark reflektierenden Oberflächen fällt der Energieübertrag minimal aus.
+    sideEffects: >-
+      Unbedeckte Strahleroberflächen bergen bei Kontakt hohe Verbrennungsrisiken und Brandgefahren.
+      Beim Dauerbetrieb zur Raumbeheizung entsteht im Vergleich zu thermischen Wärmepumpen
+      ein sehr hoher elektrischer Energiebedarf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Infrared Heating
+    description: >-
+      Electromagnetic radiation in the infrared spectrum strikes objects and is absorbed by
+      their molecules. The absorbed radiant energy stimulates molecular vibrations and converts
+      directly into heat without warming the intermediate transport medium.
+    example: >-
+      Dark radiator, bright radiator, infrared sauna, food warming plate, paint drying tunnel,
+      piglet heat lamp, terrarium heater, infrared soldering station
+    conditions: ''
+    limits: >-
+      Shadows completely block heat transfer because a direct line of sight between the source
+      and the target surface is required. Translucent substrates or highly reflective surfaces
+      result in minimal energy transfer.
+    sideEffects: >-
+      Uncovered emitter surfaces pose severe burn and fire hazards upon contact. Continuous
+      operation for space heating causes high electrical energy demand compared to thermal
+      heat pumps.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

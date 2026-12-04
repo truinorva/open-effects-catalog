@@ -5,18 +5,18 @@ home: move|field
 functions:
   - move|field
 parameters:
-  - measure|mass
-  - increase|brightness
+  - change|position
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: nische
 sources:
   - https://de.wikipedia.org/wiki/Gravitationslinseneffekt
   - https://en.wikipedia.org/wiki/Gravitational_lens
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -25,44 +25,52 @@ text:
   de:
     name: Gravitationslinseneffekt
     description: >-
-      Große Massen wie Galaxien oder Galaxienhaufen krümmen die Raumzeit und lenken dadurch
-      Licht ab, das nahe an ihnen vorbeiläuft. Licht eines dahinterliegenden Objekts erreicht
-      den Beobachter dann auf mehreren Wegen, sodass Mehrfachbilder, Bögen oder Ringe entstehen
-      und die Quelle heller erscheint.
+      Schwere Massen krümmen die Raumzeit in ihrer Umgebung und verändern dadurch die Bahn
+      vorbeifliegender elektromagnetischer Wellen. Diese Richtungsänderung bündelt oder verzerrt
+      das Licht einer dahinterliegenden Strahlungsquelle für einen entfernten Beobachter.
+      Da die Stärke der Ablenkung vom Abstand zum Massenzentrum abhängt, entsteht kein einzelner
+      Brennpunkt, sondern eine verteilte Brennlinie.
     example: >-
-      Bestimmung der Masse und der Dunklen Materie in Galaxienhaufen, Entdeckung von Exoplaneten
-      durch Mikrolinsen, Beobachtung sehr ferner Galaxien wie durch ein natürliches Teleskop,
-      Einstein-Ringe
-    conditions: >-
-      Sehr große Massen und eine nahezu fluchtende Anordnung von Quelle, Linse und Beobachter.
+      Kosmologische Dunkle-Materie-Kartierung, Exoplanetensuche mittels Gravitations-Mikrolinseneffekt,
+      Abell 370 Galaxienhaufen-Durchmusterung, Macho-Erfassung der Milchstraße, Zeitverzögerungsmessung
+      an Quasaren
+    conditions: ''
     limits: >-
-      Der Effekt ist nur bei astronomischen Massen messbar und auf der Erde technisch nicht
-      nutzbar.
+      Der Ablenkwinkel verringert sich bei kleinem Massenaufkommen stark, wodurch der Effekt
+      bei Objekten unterhalb stellarer Dimensionen messtechnisch nicht mehr erfassbar ist.
+      Zudem müssen die Strahlenquelle, die ablenkende Masse und der Detektor nahezu exakt
+      auf einer Fluchtlinie liegen.
     sideEffects: >-
-      Er verzerrt die Bilder ferner Objekte und muss bei Himmelsdurchmusterungen herausgerechnet
-      werden.
+      Die Überlagerung und Verzerrung erzeugt Mehrfachabbildungen sowie optische Artefakte,
+      die mathematisch aufwendig aus den Rohdaten herausgerechnet werden müssen. Eigene physikalische
+      Merkmale der ablenkenden Masse überdecken zudem oft die schwachen Signale des im Hintergrund
+      befindlichen Objekts.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Gravitational lensing
+    name: Gravitational Lensing
     description: >-
-      Large masses such as galaxies or galaxy clusters curve spacetime and thereby deflect
-      light passing close to them. Light from an object behind them then reaches the observer
-      along several paths, producing multiple images, arcs or rings and making the source
-      appear brighter.
+      Massive objects warp spacetime in their vicinity, thereby altering the path of passing
+      electromagnetic waves. This deflection focuses or distorts the light from a background
+      radiation source for a distant observer. Because the degree of deflection depends on
+      the distance to the center of mass, no single focal point is formed, but rather a distributed
+      focal line.
     example: >-
-      Determining the mass and dark matter of galaxy clusters, discovering exoplanets by microlensing,
-      observing very distant galaxies as through a natural telescope, Einstein rings
-    conditions: >-
-      Very large masses and a nearly aligned arrangement of source, lens and observer.
+      Cosmological dark matter mapping, Exoplanet detection via gravitational microlensing,
+      Abell 370 galaxy cluster survey, Milky Way MACHO survey, Time delay measurement of quasars
+    conditions: ''
     limits: >-
-      The effect is measurable only with astronomical masses and cannot be used for technology
-      on Earth.
+      The deflection angle decreases significantly with low mass, making the effect unmeasurable
+      for objects below stellar dimensions. Furthermore, the radiation source, the deflecting
+      mass, and the detector must be aligned almost perfectly along a single line of sight.
     sideEffects: >-
-      It distorts the images of distant objects and has to be corrected for in sky surveys.
+      The superposition and distortion produce multiple images and optical artifacts that
+      require complex mathematical reconstruction from the raw data. Additionally, intrinsic
+      physical features of the foreground mass often obscure the faint signals from the background
+      object.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

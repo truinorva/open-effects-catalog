@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: convective-heat-transfer
+kind: effect
+home: heat|particles
+functions:
+  - heat|gas
+  - heat|liquid
+  - heat|particles
+parameters:
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Konvektion
+  - https://en.wikipedia.org/wiki/Convection_(heat_transfer)
+  - https://doi.org/10.1115/1.1532008
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Konvektiver Wärmeübergang
+    description: >-
+      Wärmeenergie wird durch die makroskopische Bewegung von Teilchen in Gasen oder Flüssigkeiten
+      transportiert. Dieser Prozess kombiniert die reine Wärmeleitung auf molekularer Ebene
+      mit dem physikalischen Stofftransport der Strömung. Der Antrieb erfolgt entweder passiv
+      durch Dichteunterschiede im Schwerefeld oder aktiv über externe Förderorgane.
+    example: >-
+      Thermosiphonkühlung, Schwerkraftheizung, Pkw-Kühlmittelkreislauf, PC-Lüfter, Solar-Luftkollektor,
+      Rohrbündelwärmeübertrager
+    conditions: ''
+    limits: >-
+      Der passive Transport bricht im Zustand der Schwerelosigkeit zusammen, da kein thermischer
+      Auftrieb entstehen kann. Bei extrem zähflüssigen Medien oder sehr engen Strömungskanälen
+      verhindert die hohe Viskosität eine ausreichende Strömungsgeschwindigkeit.
+    sideEffects: >-
+      Aktive Systeme erzeugen durch Pumpen oder Gebläse mechanische Schwingungen und Strömungsgeräusche.
+      Zudem führt der ständige Stofftransport an den Grenzflächen zu Materialabtrag durch
+      Erosion oder zu Ablagerungen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-29'
+  en:
+    name: Convective Heat Transfer
+    description: >-
+      Thermal energy is transported by the macroscopic movement of particles in gases or liquids.
+      This process combines pure heat conduction at the molecular level with the physical
+      mass transport of the flow. The movement is driven either passively by density differences
+      in a gravitational field or actively via external conveying devices.
+    example: >-
+      Thermosiphon cooling, gravity heating system, automotive coolant loop, PC cooling fan,
+      solar air collector, shell and tube heat exchanger
+    conditions: ''
+    limits: >-
+      Passive transport collapses under zero-gravity conditions because thermal buoyancy cannot
+      develop. In extremely viscous media or very narrow flow channels, high viscosity prevents
+      sufficient flow velocity.
+    sideEffects: >-
+      Active systems generate mechanical vibrations and flow noise due to pumps or blowers.
+      Additionally, the continuous mass transport at the interfaces leads to material removal
+      through erosion or to fouling.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-29'

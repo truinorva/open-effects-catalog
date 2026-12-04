@@ -1,22 +1,28 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: soldering
-kind: application
+kind: effect
 home: join|solid
 functions:
+  - change-phase|liquid
+  - heat|solid
   - join|solid
 parameters:
+  - change|state
+  - decrease|tightness
   - increase|conductivity
-uses:
-  - capillary-action
+  - increase|strength
+  - increase|tightness
+uses: []
 domain:
-  id: Materialwissenschaft
-  de: Materialwissenschaft
-  en: Materials science
-maturity: reife
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/L%C3%B6ten
   - https://en.wikipedia.org/wiki/Soldering
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -25,49 +31,50 @@ text:
   de:
     name: Löten
     description: >-
-      Beim Löten werden metallische Teile mit einem geschmolzenen Zusatzmetall, dem Lot, verbunden,
-      dessen Schmelztemperatur unter der der Grundwerkstoffe liegt. Das flüssige Lot benetzt
-      die von Oxiden befreiten Oberflächen, wird durch Kapillarkräfte in den engen Fügespalt
-      gezogen und bildet an den Grenzflächen eine dünne Legierungsschicht; die Bauteile selbst
-      schmelzen nicht. Unterhalb von 450 °C Arbeitstemperatur spricht man von Weichlöten,
-      darüber von Hartlöten.
+      Ein flüssiges Zusatzmetall mit geringerem Schmelzpunkt als die zu verbindenden Bauteile
+      benetzt deren Oberflächen und erstarrt zu einer stoffschlüssigen Verbindung. Durch Diffusion
+      an den Grenzflächen entsteht eine dünne Legierungsschicht, ohne dass die Grundwerkstoffe
+      selbst aufgeschmolzen werden. Das Verfahren dichtet ab, leitet elektrischen Strom und
+      koppelt Bauteile mechanisch.
     example: >-
-      Bestücken von Leiterplatten in der Elektronik, Kupferrohre in der Haustechnik, hartgelötete
-      Wärmetauscher, Hartmetallschneiden an Werkzeugen
-    conditions: >-
-      Saubere, oxidfreie Fügeflächen, meist mit Flussmittel oder Schutzgas; enger, gleichmäßiger
-      Spalt.
+      Wellenlöten von Leiterplatten, Kupferrohrverbindung in der Sanitärinstallation, Reflow-Löten
+      von SMD-Bauteilen, Weichlöten von Blechdächern, Silberlötung von Musikinstrumenten aus
+      Messing, Aktivlöten von Keramik-Metall-Verbindungen
+    conditions: ''
     limits: >-
-      Die Verbindung hält nur Temperaturen bis unterhalb des Schmelzbereichs des Lots aus;
-      Weichlötstellen sind mechanisch wenig belastbar.
+      Oxidschichten auf den Oberflächen verhindern die Benetzung und erfordern chemische Flussmittel
+      oder Vakuum. Werkstoffe wie Titan, Aluminium oder Edelstahl lassen sich wegen ihrer
+      stabilen Passivschichten nur mit extrem aggressivem Flussmittel oder vorheriger Beschichtung
+      fügen.
     sideEffects: >-
-      Flussmittelreste können korrodierend wirken; bleihaltige Lote und Flussmitteldämpfe
-      sind gesundheitsschädlich.
+      Die Kombination unterschiedlicher Metalle begünstigt elektrochemische Korrosion bei
+      Kontakt mit Feuchtigkeit. Flussmittelrückstände können die Bauteile chemisch angreifen
+      und müssen oft aufwendig abgewaschen werden.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Soldering and brazing
+    name: Soldering
     description: >-
-      Soldering joins metal parts with a molten filler metal, the solder, whose melting point
-      lies below that of the base metals. The liquid solder wets the oxide-free surfaces,
-      is drawn into the narrow joint gap by capillary forces and forms a thin alloy layer
-      at the interfaces; the parts themselves do not melt. Below a working temperature of
-      450 °C the process is called soft soldering, above it brazing.
+      A liquid filler metal with a lower melting point than the components to be joined wets
+      their surfaces and solidifies into a cohesive joint. Diffusion at the interfaces creates
+      a thin alloy layer without melting the base materials themselves. The process seals,
+      conducts electricity, and couples components mechanically.
     example: >-
-      Assembling printed circuit boards, copper pipework in buildings, brazed heat exchangers,
-      carbide tips on tools
-    conditions: >-
-      Clean, oxide-free joint surfaces, usually with flux or shielding gas; a narrow, even
-      gap.
+      Wave soldering of printed circuit boards, copper pipe jointing in plumbing, reflow soldering
+      of SMD components, soft soldering of metal roofs, silver soldering of brass musical
+      instruments, active soldering of ceramic-to-metal joints
+    conditions: ''
     limits: >-
-      The joint withstands temperatures only up to below the melting range of the solder;
-      soft-soldered joints carry little mechanical load.
+      Oxide layers on the surfaces prevent wetting and require chemical fluxes or vacuum.
+      Materials such as titanium, aluminum, or stainless steel can only be joined with extremely
+      aggressive flux or prior plating due to their stable passivation layers.
     sideEffects: >-
-      Flux residues can be corrosive; lead-containing solders and flux fumes are harmful to
-      health.
+      The combination of different metals promotes electrochemical corrosion upon contact
+      with moisture. Flux residues can chemically attack the components and often require
+      costly cleaning.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

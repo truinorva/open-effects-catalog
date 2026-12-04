@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: vibrational-compaction
+kind: effect
+home: compress|particles
+functions:
+  - compress|particles
+  - compress|solid
+  - deform|particles
+  - mix|particles
+  - move|particles
+  - rotate|particles
+  - vibrate|particles
+  - vibrate|solid
+parameters:
+  - change|orientation
+  - decrease|porosity
+  - decrease|volume
+  - increase|density
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Vibrational Compaction
+  - 'Wikipedia: Vibrationsverdichtung'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Vibrationsverdichtung
+    description: >-
+      Rüttelt man ein Haufwerk aus Körnern, Pulver oder frischem Beton, lösen sich die Kontakte
+      zwischen den Teilchen immer wieder kurz. Die innere Reibung sinkt, und die Teilchen
+      rutschen unter ihrem Gewicht oder einer Auflast in die Lücken. Eingeschlossene Luft
+      steigt nach oben und entweicht. So wird das Gut dichter, sein Volumen nimmt ab und die
+      Hohlräume schrumpfen.
+    example: >-
+      Innenrüttler für Beton, Rüttelplatten im Straßen- und Erdbau, Rütteltische für Betonfertigteile,
+      Rütteldruckverdichtung von Baugrund, Einrütteln von Pulver in Kapseln und Dosen, Verdichten
+      von Formsand in der Gießerei
+    conditions: >-
+      Die Teilchen müssen sich gegeneinander verschieben können, und Frequenz und Amplitude
+      müssen zu Korngröße und Schichtdicke passen.
+    limits: >-
+      Die Wirkung nimmt mit dem Abstand zur Schwingungsquelle ab, deshalb verdichtet man dicke
+      Schichten lagenweise. Bindige, feuchte Böden wie Ton sprechen kaum auf Vibration an.
+    sideEffects: >-
+      Zu langes Rütteln entmischt das Gut: Grobe, schwere Teilchen sinken ab, Feines und Wasser
+      steigen auf. Lärm und Erschütterungen belasten Bediener und benachbarte Gebäude.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Vibrational Compaction
+    description: >-
+      When a bed of grains, powder or fresh concrete is vibrated, the contacts between the
+      particles keep loosening for a moment. Internal friction drops, and the particles slide
+      into the gaps under their own weight or a surcharge. Trapped air rises and escapes.
+      The material thus becomes denser, its volume decreases and the voids shrink.
+    example: >-
+      Poker vibrators for concrete, vibrating plates in road and earthworks, vibrating tables
+      for precast concrete, vibro-compaction of the ground, settling powder into capsules
+      and cans, compacting moulding sand in foundries
+    conditions: >-
+      The particles must be able to shift against one another, and frequency and amplitude
+      must suit the grain size and layer thickness.
+    limits: >-
+      The effect fades with distance from the vibration source, so thick layers are compacted
+      in lifts. Cohesive, moist soils such as clay hardly respond to vibration.
+    sideEffects: >-
+      Vibrating too long segregates the material: coarse, heavy particles sink, while fines
+      and water rise. Noise and vibration strain operators and nearby buildings.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

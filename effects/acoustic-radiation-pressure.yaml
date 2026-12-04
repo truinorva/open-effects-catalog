@@ -1,13 +1,10 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: acoustic-radiation-pressure
 kind: effect
-home: move|particles
+home: hold|particles
 functions:
-  - move|particles
   - hold|particles
-  - separate|particles
-  - move|liquid
-  - measure|field
+  - move|particles
 parameters:
   - change|position
 uses: []
@@ -15,10 +12,12 @@ domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://en.wikipedia.org/wiki/Acoustic_tweezers
+  - https://de.wikipedia.org/wiki/Levitation_(Technik)
+  - https://en.wikipedia.org/wiki/Acoustic_radiation_pressure
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,47 +26,50 @@ text:
   de:
     name: Akustischer Strahlungsdruck
     description: >-
-      Eine Schallwelle transportiert Impuls; wird sie an einem Hindernis gestreut, reflektiert
-      oder absorbiert, übt sie im zeitlichen Mittel eine kleine, gleichgerichtete Kraft auf
-      das Hindernis aus. In stehenden Wellen sammeln sich Partikel, Zellen oder Tropfen dadurch
-      je nach ihrer Dichte und Kompressibilität in den Druckknoten oder den Druckbäuchen.
+      Schallwellen übertragen beim Zusammentreffen mit Materie oder Grenzflächen einen Impuls,
+      wodurch eine kontinuierliche gerichtete Kraft auf das Hindernis wirkt. Dieser gerichtete
+      Wechseldruck resultiert aus Nichtlinearitäten des Ausbreitungsmediums sowie der Mittelung
+      des Impulstransfers über die Zeit. Die Stärke des Effekts steigt mit der Intensität
+      der Welle und hängt von den reflexiven sowie absorptiven Eigenschaften des getroffenen
+      Objekts ab.
     example: >-
-      Akustophorese zur Trennung von Blutzellen, akustische Levitation, akustische Pinzetten,
-      Strahlungskraftwaage zur Messung der Ultraschallleistung
-    conditions: >-
-      Hohe Schallintensität, meist Ultraschall, und ein Unterschied in Dichte oder Kompressibilität
-      zwischen Objekt und umgebendem Medium.
+      Akustische Levitation, Ultraschallluftlager, Berührungsfreies Ultraschallgreifen, Akustische
+      Pinzette, Akustofluidische Partikelsortierung
+    conditions: ''
     limits: >-
-      Die Kräfte sind klein, sodass sich nur kleine oder leichte Objekte bewegen lassen, und
-      bei Partikeln unter etwa einem Mikrometer überwiegen akustische Strömung und Brownsche
-      Bewegung.
+      Ausreichend hohe Kräfte erfordern hohe Schalleistungen oder ein Umgebungsmedium mit
+      passender Dichte, wodurch die Wirkung im Vakuum vollständig ausbleibt. Zudem begrenzen
+      thermische Konvektion und Strömungsturbulenzen im Gas die Stabilität bei steigenden
+      Massen der Zielobjekte.
     sideEffects: >-
-      Gleichzeitig auftretende akustische Strömung und Erwärmung können die gewünschte Anordnung
-      stören.
+      Hohe Ultraschallintensitäten erwärmen das Trägermedium sowie die bewegten Objekte und
+      können in Flüssigkeiten störende Kavitation auslösen. Nebenwellen und Raumreflexionen
+      erzeugen oft unerwünschte Nebenkräfte, die eine exakte Ausrichtung erschweren.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Acoustic radiation pressure
+    name: Acoustic Radiation Pressure
     description: >-
-      A sound wave carries momentum; when it is scattered, reflected or absorbed by an obstacle,
-      it exerts a small, time-averaged steady force on it. In standing waves, particles, cells
-      or droplets therefore gather at the pressure nodes or antinodes, depending on their
-      density and compressibility.
+      Sound waves transfer momentum when encountering matter or interfaces, exerting a continuous
+      directional force on the obstacle. This net acoustic pressure stems from non-linearities
+      in the propagation medium and the time-averaged momentum balance. The force magnitude
+      grows with wave intensity and depends on the reflective and absorptive properties of
+      the targeted object.
     example: >-
-      Acoustophoresis for separating blood cells, acoustic levitation, acoustic tweezers,
-      radiation force balances for measuring ultrasound power
-    conditions: >-
-      High sound intensity, usually ultrasound, and a difference in density or compressibility
-      between the object and the surrounding medium.
+      Acoustic levitation, Ultrasonic air bearing, Contactless ultrasonic tactile gripping,
+      Acoustic tweezers, Acoustic fluidic particle sorting
+    conditions: ''
     limits: >-
-      The forces are small, so only small or light objects can be moved, and for particles
-      below about one micrometre acoustic streaming and Brownian motion dominate.
+      Generating sufficient force demands high sound intensities or a dense medium, causing
+      the effect to vanish entirely in a vacuum. Thermal convection and turbulent gas flows
+      further limit stability as the mass of the target object increases.
     sideEffects: >-
-      Acoustic streaming and heating that occur at the same time can disturb the intended
-      arrangement.
+      Elevated acoustic intensities heat the surrounding medium and target objects, potentially
+      triggering unwanted cavitation in liquids. Parasitic acoustic reflections and side lobes
+      frequently induce spurious forces that complicate precise positioning.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

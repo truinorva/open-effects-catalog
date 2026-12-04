@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: direct-contact-cooling
+kind: effect
+home: cool|gas
+functions:
+  - cool|gas
+  - cool|liquid
+  - cool|particles
+  - cool|solid
+  - heat|liquid
+  - mix|gas
+parameters:
+  - decrease|temperature
+  - increase|mass
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Heat_exchanger
+  - https://doi.org/10.1205/026387697523426
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Direktkontaktkühlung
+    description: >-
+      Thermische Energie wechselt direkt zwischen zwei Stoffen, ohne dass eine trennende Festkörperwand
+      dazwischenliegt. Das Kühlmedium vermischt sich dabei kurzzeitig mit dem zu kühlenden
+      Gut oder tritt unmittelbar an dessen Oberfläche in Kontakt, wodurch der Wärmewiderstand
+      stark sinkt. Die Wärmeübertragung erfolgt durch unmittelbaren Molekularstoß, Stoffaustausch
+      oder Phasenwechsel.
+    example: >-
+      Kühlturm, Mischkondensator, Immersion-Cooling-Server, Eiserzeuger für Schuppeneis, Entgasungsbehälter
+    conditions: ''
+    limits: >-
+      Beide Medien müssen chemisch kompatibel sein und dürfen keine unerwünschten Reaktionen
+      eingehen. Bei unvermischbaren Flüssigkeiten begrenzt die Entmischungsgeschwindigkeit
+      den Durchsatz.
+    sideEffects: >-
+      Das Kühlmedium wird verunreinigt oder reichert sich mit Fremdstoffen an. Eine nachträgliche
+      Trennung der Phasen erfordert zusätzlichen apparativen Aufwand.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Direct Contact Cooling
+    description: >-
+      Thermal energy transfers directly between two substances without a separating solid
+      wall. The cooling medium briefly mixes with or directly touches the surface of the object
+      to be cooled, which greatly reduces thermal resistance. Heat transfer occurs through
+      direct molecular impact, mass transfer, or phase change.
+    example: >-
+      Cooling tower, Direct-contact condenser, Immersion cooling server, Flake ice maker,
+      Deaerator
+    conditions: ''
+    limits: >-
+      Both media must be chemically compatible and free from unwanted reactions. For immiscible
+      liquids, the separation rate limits throughput.
+    sideEffects: >-
+      The cooling medium becomes contaminated or accumulates impurities. Subsequent phase
+      separation requires additional equipment.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

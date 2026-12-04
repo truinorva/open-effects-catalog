@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: explosive-compaction
+kind: effect
+home: compress|particles
+functions:
+  - compress|particles
+  - compress|solid
+  - join|particles
+parameters:
+  - decrease|porosity
+  - decrease|volume
+  - increase|density
+  - increase|strength
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Explosive Compaction
+  - 'Wikipedia: Explosionsverdichten'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Explosionsverdichtung
+    description: >-
+      Eine Sprengladung schickt eine Stoßwelle durch ein Pulver und presst es in Mikrosekunden
+      auf sehr hohe Dichte. An den Kontaktstellen der Körner entsteht dabei kurzzeitig starke
+      Wärme, sodass ihre Oberflächen verschweißen. Das Innere der Körner bleibt weitgehend
+      kalt und behält sein feines Gefüge. So lassen sich auch schwer sinterbare Pulver zu
+      festen Körpern verdichten.
+    example: >-
+      Verdichten von Nanopulvern ohne Kornwachstum, Metall-Keramik-Verbundwerkstoffe, Bauteile
+      aus amorphen oder metastabilen Legierungspulvern, dichte Körper aus schwer sinterbaren
+      Keramikpulvern
+    conditions: >-
+      Das Pulver muss in einem Behälter eingeschlossen sein, und die Stoßwelle muss gleichmäßig
+      und stark genug einlaufen.
+    limits: >-
+      Die Teile sind auf einfache Formen wie Zylinder und Platten beschränkt. Sprengstoff
+      erfordert besondere Sicherheitsauflagen, was eine Serienfertigung erschwert.
+    sideEffects: >-
+      Durch die Entlastungswellen nach dem Stoß entstehen leicht Risse, besonders in spröden
+      Werkstoffen. In zylindrischen Proben kann die Mitte überhitzen oder aufreißen, wo die
+      Wellen zusammenlaufen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Explosive Compaction
+    description: >-
+      An explosive charge sends a shock wave through a powder and presses it to very high
+      density within microseconds. Strong heat arises briefly at the contact points of the
+      grains, so their surfaces weld together. The grain interiors stay largely cool and keep
+      their fine microstructure. This makes it possible to consolidate even powders that are
+      hard to sinter into solid bodies.
+    example: >-
+      Consolidating nanopowders without grain growth, metal-ceramic composites, parts from
+      amorphous or metastable alloy powders, dense bodies from ceramic powders that are hard
+      to sinter
+    conditions: >-
+      The powder must be enclosed in a container, and the shock wave must enter evenly and
+      with sufficient strength.
+    limits: >-
+      Parts are limited to simple shapes such as cylinders and plates. Explosives require
+      special safety measures, which makes series production difficult.
+    sideEffects: >-
+      Release waves after the shock easily cause cracks, especially in brittle materials.
+      In cylindrical samples the centre can overheat or tear open where the waves converge.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

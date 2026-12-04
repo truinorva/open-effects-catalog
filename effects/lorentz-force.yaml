@@ -1,15 +1,17 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: lorentz-force
 kind: effect
-home: move|solid
+home: hold|field
 functions:
+  - hold|field
+  - move|particles
   - move|solid
+  - orient|particles
   - rotate|solid
   - vibrate|solid
-  - separate|particles
-  - move|liquid
 parameters:
-  - increase|force
+  - change|orientation
+  - change|position
 uses: []
 domain:
   id: Physik
@@ -20,6 +22,7 @@ sources:
   - https://de.wikipedia.org/wiki/Lorentzkraft
   - https://en.wikipedia.org/wiki/Lorentz_force
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -28,49 +31,49 @@ text:
   de:
     name: Lorentzkraft
     description: >-
-      Eine elektrische Ladung, die sich in einem Magnetfeld bewegt, erfährt eine Kraft senkrecht
-      zu ihrer Bewegungsrichtung und zu den Feldlinien. Fließt Strom durch einen Leiter im
-      Magnetfeld, summieren sich diese Kräfte auf die Ladungsträger zu einer Kraft auf den
-      ganzen Leiter, die proportional zu Stromstärke, Leiterlänge und Flussdichte ist. Damit
-      lässt sich elektrische Energie direkt in Bewegung umsetzen, und geladene Teilchen lassen
-      sich ablenken.
+      Eine bewegte elektrische Ladung erfährt in einem Magnetfeld eine Kraftwirkung senkrecht
+      zu ihrer Bewegungsrichtung und senkrecht zu den Magnetfeldlinien. Befindet sich die
+      Ladung zusätzlich in einem elektrischen Feld, addiert sich dessen elektrostatische Kraftwirkung
+      vektoriell hinzu. Die rein magnetische Kraftkomponente verändert nur die Bewegungsrichtung
+      des Ladungsträgers, nicht jedoch dessen kinetische Energie.
     example: >-
-      Elektromotoren und Lautsprecher, Drehspulmessinstrumente, Wirbelstromscheider für Nichteisenmetalle,
-      Ablenkung von Elektronenstrahlen, elektromagnetische Pumpen für Flüssigmetalle, Schienenkanone
-    conditions: >-
-      Bewegte Ladungen oder ein stromdurchflossener Leiter in einem Magnetfeld, das nicht
-      parallel zur Bewegung oder zum Strom gerichtet ist.
+      Gleichstrommotor, Hall-Sensor, Zyklotron, Massenspektrometer, Magnetohydrodynamischer
+      Generator, Kathodenstrahlröhre, Magnetschienenbahn, Fusionsreaktor mit magnetischem
+      Einschluss
+    conditions: ''
     limits: >-
-      Die Kraft ist durch die erreichbare Flussdichte und die zulässige Stromdichte begrenzt,
-      denn höhere Ströme erwärmen den Leiter.
+      Bei neutralen Teilchen ohne elektrische Nettoladung bleibt die Kraftwirkung aus. Auf
+      atomarer Ebene verliert das klassische Prinzip an Gültigkeit, da quantenmechanische
+      Effekte und der Eigenspin der Teilchen dominieren.
     sideEffects: >-
-      Gegenkräfte wirken auf Magnet und Halterung; in bewegten Leitern induzierte Ströme bremsen
-      die Bewegung und erzeugen Wärme.
+      Die Ablenkung geladener Teilchen führt bei hohen Geschwindigkeiten zu Synchrotronstrahlung,
+      was einen unerwünschten Energieverlust verursacht. In Leitern erzeugt die Bewegung unter
+      Stromeinfluss Joulesche Stromwärme.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Lorentz force
+    name: Lorentz Force
     description: >-
-      An electric charge moving in a magnetic field experiences a force perpendicular both
-      to its direction of motion and to the field lines. When current flows through a conductor
-      in a magnetic field, these forces on the charge carriers add up to a force on the whole
-      conductor proportional to current, conductor length and flux density. Electrical energy
-      can thus be converted directly into motion, and charged particles can be deflected.
+      A moving electric charge experiences a force in a magnetic field that acts perpendicular
+      to both its direction of motion and the magnetic field lines. If the charge is additionally
+      exposed to an electric field, the electrostatic force adds vectorially. The purely magnetic
+      force component alters only the direction of the charge carrier's motion, not its kinetic
+      energy.
     example: >-
-      Electric motors and loudspeakers, moving-coil meters, eddy-current separators for non-ferrous
-      metals, deflection of electron beams, electromagnetic pumps for liquid metals, railgun
-    conditions: >-
-      Moving charges or a current-carrying conductor in a magnetic field whose direction is
-      not parallel to the motion or current.
+      DC motor, Hall effect sensor, cyclotron, mass spectrometer, magnetohydrodynamic generator,
+      cathode-ray tube, maglev train, magnetic confinement fusion reactor
+    conditions: ''
     limits: >-
-      The force is limited by the achievable flux density and the permissible current density,
-      as higher currents heat the conductor.
+      The force is absent for neutral particles without a net electric charge. At atomic scales,
+      the classical principle loses validity as quantum mechanical effects and the intrinsic
+      spin of the particles dominate.
     sideEffects: >-
-      Reaction forces act on the magnet and its mounting; currents induced in moving conductors
-      brake the motion and generate heat.
+      The deflection of charged particles at high velocities leads to synchrotron radiation,
+      causing an unwanted loss of energy. In conductors, the movement under current flow generates
+      Joule heating.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

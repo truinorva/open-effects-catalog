@@ -1,24 +1,27 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: vacuum-packing
-kind: application
-home: preserve|solid
+kind: effect
+home: remove|gas
 functions:
-  - preserve|solid
   - preserve|particles
-  - compress|solid
+  - preserve|solid
+  - remove|gas
+  - remove|liquid
+  - stabilise|solid
 parameters:
-  - decrease|volume
-uses:
-  - vacuum
+  - decrease|concentration
+  - decrease|humidity
+uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Vakuumverpackung
   - https://en.wikipedia.org/wiki/Vacuum_packing
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,41 +30,46 @@ text:
   de:
     name: Vakuumverpackung
     description: >-
-      Vor dem Verschließen wird die Luft aus der Verpackung abgesaugt, sodass sich die Folie
-      eng an das Gut legt. Ohne Sauerstoff verlangsamen sich Oxidation und das Wachstum sauerstoffbedürftiger
-      Mikroorganismen, und Lebensmittel bleiben länger haltbar; weiche Güter wie Textilien
-      werden zugleich auf einen Bruchteil ihres Volumens zusammengedrückt.
+      Das Absaugen der Luft aus einer gasdichten Hülle senkt den Sauerstoffgehalt um das Packgut
+      drastisch. Dadurch verlangsamen sich oxidative Abbauprozesse und das Wachstum aerober
+      Mikroorganismen. Gleichzeitig presst der äußere Atmosphärendruck die flexible Folie
+      eng an die Ware, was das Packvolumen minimiert.
     example: >-
-      Wurst, Käse und Fleisch in Vakuumbeuteln, vakuumverpackter Kaffee, Sous-vide-Garen,
-      Vakuumbeutel für Bettwaren und Kleidung
-    conditions: Folie mit geringer Gasdurchlässigkeit und eine dichte Siegelnaht.
+      Vakuumkammermaschine, Schlauchbeutelmaschine, Thermoform-Verpackungsmaschine, Haushalts-Vakuumierer,
+      Vakuum-Aufbewahrungsbeutel für Textilien
+    conditions: ''
     limits: >-
-      Anaerobe Keime wie Clostridium botulinum wachsen weiter, viele Produkte müssen daher
-      trotzdem gekühlt werden.
+      Mechanisch empfindliche oder scharfkantige Güter zerstören die Folie oder werden durch
+      den Anpressdruck deformiert. Ohne zusätzliche Kühlung oder Sterilisation reicht der
+      Sauerstoffentzug bei feuchten Lebensmitteln nicht aus, um Verderb zu verhindern.
     sideEffects: >-
-      Druckempfindliche Lebensmittel werden gequetscht, und scharfkantiges Gut kann die Folie
-      durchstoßen.
+      Unter Luftabschluss können sich gefährliche anaerobe Keime wie Clostridium botulinum
+      ungehindert vermehren. Zudem diffundieren flüchtige Aromastoffe im Laufe der Zeit durch
+      ungeeignete Kunststoffe nach außen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Vacuum packing
+    name: Vacuum packaging
     description: >-
-      Before sealing, the air is drawn out of the package so that the film fits tightly around
-      the contents. Without oxygen, oxidation and the growth of aerobic microorganisms slow
-      down, so food keeps longer; soft goods such as textiles are at the same time compressed
-      to a fraction of their volume.
+      Extracting air from a gas-tight enclosure drastically lowers the oxygen level around
+      the packaged goods. This slows down oxidative degradation and the growth of aerobic
+      microorganisms. At the same time, external atmospheric pressure presses the flexible
+      film tightly against the product, minimizing the packaging volume.
     example: >-
-      Sausage, cheese and meat in vacuum bags, vacuum-packed coffee, sous-vide cooking, vacuum
-      storage bags for bedding and clothes
-    conditions: Film with low gas permeability and a tight seal.
+      Vacuum chamber machine, flow wrap machine, thermoforming packaging machine, external
+      vacuum sealer, vacuum storage bag for textiles
+    conditions: ''
     limits: >-
-      Anaerobic bacteria such as Clostridium botulinum continue to grow, so many products
-      still need refrigeration.
+      Mechanically sensitive or sharp-edged items can puncture the film or become deformed
+      by the pressure. Without additional refrigeration or sterilization, removing oxygen
+      is insufficient to prevent spoilage in moist foods.
     sideEffects: >-
-      Delicate foods get squashed, and sharp-edged contents can puncture the film.
+      In the absence of oxygen, hazardous anaerobic pathogens such as Clostridium botulinum
+      can proliferate. Additionally, volatile aroma compounds may diffuse through unsuitable
+      plastic barriers over time.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

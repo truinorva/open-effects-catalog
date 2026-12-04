@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: vortex-shedding-suppression
+kind: effect
+home: hold|field
+functions:
+  - hold|field
+  - stabilise|solid
+parameters:
+  - decrease|vibration
+  - stabilise|orientation
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Fluiddynamik
+  - 'Wikipedia: Wirbelablösung'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Wirbelablösungsunterdrückung
+    description: >-
+      Hinter stumpf umströmten Körpern wie Zylindern lösen sich Wirbel abwechselnd links und
+      rechts ab. Sie erzeugen eine periodische Querkraft, die schlanke Bauwerke zum Schwingen
+      bringt, besonders wenn ihre Frequenz einer Eigenfrequenz entspricht. Wendeln, Lochmäntel,
+      Trennplatten oder Verkleidungen stören die regelmäßige, über die Länge gleichphasige
+      Ablösung. Die Kräfte werden dann schwächer und unregelmäßig, und der Körper bleibt ruhig.
+    example: >-
+      Wendeln an Stahlschornsteinen, Wendeln und Verkleidungen an Steigleitungen von Offshore-Plattformen,
+      Leitbleche an Brückenträgern, Schutzrohre von Temperaturfühlern in Rohrleitungen, Drahtwendel
+      an Autoantennen gegen Pfeifgeräusche
+    conditions: >-
+      Die Störelemente müssen über einen ausreichend langen Abschnitt des Körpers reichen,
+      dort wo die Schwingungen angeregt werden.
+    limits: >-
+      Trennplatten und Verkleidungen wirken nur, wenn die Strömung aus der passenden Richtung
+      kommt oder sie sich mitdrehen können. Ganz verhindern lässt sich die Wirbelablösung
+      selten, sie wird nur abgeschwächt.
+    sideEffects: >-
+      Wendeln erhöhen den Strömungswiderstand und damit die statische Windlast deutlich. Sie
+      bringen zusätzliches Gewicht und können Schmutz oder Eis ansammeln.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Vortex Shedding Suppression
+    description: >-
+      Behind bluff bodies such as cylinders, vortices detach alternately from the left and
+      right side. They create a periodic transverse force that makes slender structures vibrate,
+      especially when its frequency matches a natural frequency. Helical strakes, perforated
+      shrouds, splitter plates or fairings disrupt the regular shedding that is in phase along
+      the length. The forces then become weaker and irregular, and the body stays calm.
+    example: >-
+      Helical strakes on steel chimneys, strakes and fairings on offshore risers, guide vanes
+      on bridge girders, thermowells in pipelines, wire helix on car antennas against whistling
+    conditions: >-
+      The disrupting elements must cover a long enough section of the body where the vibrations
+      are excited.
+    limits: >-
+      Splitter plates and fairings only work if the flow comes from the right direction or
+      if they can turn with it. Vortex shedding can rarely be prevented entirely; it is only
+      weakened.
+    sideEffects: >-
+      Strakes noticeably increase drag and thus the static wind load. They add weight and
+      can collect dirt or ice.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

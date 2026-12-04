@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: vibrational-orientation
+kind: effect
+home: orient|solid
+functions:
+  - move|solid
+  - orient|solid
+parameters:
+  - change|orientation
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Schwingungslehre
+  - 'Wikipedia: Vibrationsfördertechnik'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Vibrationsorientierung
+    description: >-
+      Auf einer schwingenden Unterlage springen Teile in kleinen Schritten vorwärts und kommen
+      dabei immer wieder kurz frei. Sie kippen so bevorzugt in ihre stabilste Lage mit tiefem
+      Schwerpunkt. Leitbleche, Ausschnitte und Abstreifer in der Förderbahn werfen falsch
+      liegende Teile ab oder drehen sie um. Am Ausgang kommen dadurch alle Teile in derselben
+      Lage an.
+    example: >-
+      Wendelförderer für Schrauben, Muttern und Nieten in der Montage, Zuführung von Tabletten
+      und Kapseln in Verpackungsmaschinen, Ausrichten elektronischer Bauteile für Bestückungsautomaten,
+      Zuführung von Verschlusskappen beim Abfüllen, Linearförderer zu Pressen und Robotern
+    conditions: >-
+      Die Teile brauchen eine erkennbare Asymmetrie oder eine bevorzugte stabile Lage, und
+      Frequenz und Amplitude müssen zu Masse und Reibung passen.
+    limits: >-
+      Sehr kleine, weiche, klebrige oder sich verhakende Teile lassen sich schlecht vereinzeln
+      und ausrichten. Nahezu symmetrische Teile mit kleinen Unterschieden brauchen oft Kameras
+      statt mechanischer Schikanen.
+    sideEffects: >-
+      Die Vibration erzeugt Lärm und kann empfindliche Oberflächen verkratzen oder Beschichtungen
+      abreiben. Schwingungen übertragen sich leicht auf benachbarte Maschinen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Vibrational Orientation
+    description: >-
+      On a vibrating surface, parts hop forward in small steps and are repeatedly freed for
+      a moment. They thus tend to tip into their most stable position with a low centre of
+      gravity. Guides, cut-outs and wipers in the track reject wrongly positioned parts or
+      turn them over. As a result, all parts arrive at the outlet in the same orientation.
+    example: >-
+      Vibratory bowl feeders for screws, nuts and rivets in assembly, feeding tablets and
+      capsules in packaging machines, aligning electronic components for placement machines,
+      feeding caps in bottling lines, linear feeders to presses and robots
+    conditions: >-
+      Parts need a recognisable asymmetry or a preferred stable position, and frequency and
+      amplitude must suit their mass and friction.
+    limits: >-
+      Very small, soft, sticky or tangling parts are hard to separate and orient. Nearly symmetrical
+      parts with small differences often need cameras instead of mechanical tooling.
+    sideEffects: >-
+      Vibration causes noise and can scratch delicate surfaces or wear off coatings. Vibrations
+      easily spread to neighbouring machines.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

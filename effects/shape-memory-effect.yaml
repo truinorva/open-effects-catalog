@@ -3,10 +3,9 @@ id: shape-memory-effect
 kind: effect
 home: deform|solid
 functions:
+  - change-phase|solid
   - deform|solid
-  - move|solid
-  - join|solid
-  - expand|solid
+  - vibrate|solid
 parameters:
   - change|shape
 uses: []
@@ -16,9 +15,10 @@ domain:
   en: Materials science
 maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Formged%C3%A4chtnislegierung
   - https://en.wikipedia.org/wiki/Shape-memory_alloy
+  - https://doi.org/10.1016/0749-6419(86)90016-1
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,48 +27,51 @@ text:
   de:
     name: Formgedächtniseffekt
     description: >-
-      Bestimmte Legierungen, vor allem Nickel-Titan, lassen sich im kalten Zustand scheinbar
-      bleibend verformen und nehmen beim Erwärmen über eine Umwandlungstemperatur ihre zuvor
-      eingeprägte Form wieder an. Ursache ist eine umkehrbare martensitische Umwandlung: Im
-      kalten Martensit verschiebt die Verformung nur Zwillingsbereiche, beim Rückwandeln in
-      den Austenit kehrt das Gitter in die Ausgangsgeometrie zurück und kann dabei erhebliche
-      Kräfte aufbringen.
+      Die scherungsähnliche Umwandlung der Kristallstruktur zwischen einer Tieftemperatur-Martensitphase
+      und einer Hochtemperatur-Austenitphase stellt mechanisch verzerrte Bauteile durch Erwärmung
+      wieder in ihre ursprüngliche Geometrie zurück. Unterhalb der Umwandlungstemperatur verschieben
+      sich atomare Gitterbereiche durch Zwillingsbildung ohne Bruch der Bindungen, wodurch
+      sich das Material leicht verformen lässt. Die thermisch induzierte Rückverwandlung in
+      die symmetrische Austenitstruktur erzwingt das exakte Einnehmen der vorab fixierten
+      Form.
     example: >-
-      Rohrverbinder, die beim Erwärmen aufschrumpfen, selbstexpandierende Gefäßstützen (Stents),
-      thermische Stellglieder in Ventilen und Klappen, Aktordrähte in Kleinantrieben
-    conditions: >-
-      Legierung mit thermoelastischer martensitischer Umwandlung (z. B. NiTi, CuZnAl, CuAlNi);
-      Erwärmen über die Austenit-Endtemperatur.
+      Gefäßstütze, Ader-Vena-Cava-Filter, Thermostatventil, Rohrkupplung, Endodontie-Feile,
+      Brillengestell
+    conditions: ''
     limits: >-
-      Bei NiTi lassen sich nur Dehnungen bis etwa 8 % vollständig zurückgewinnen; stärkere
-      Verformung bleibt bestehen.
+      Oberhalb der charakteristischen Grenztemperatur Md führt eine mechanische Belastung
+      zu plastischer Deformation statt zur Phasenumwandlung. Wiederholte Lastzyklen verschieben
+      die Umwandlungstemperaturen durch funktionelle Ermüdung des Gefüges.
     sideEffects: >-
-      Über viele Zyklen nimmt der nutzbare Formwechsel ab; Stellbewegungen sind langsam, weil
-      das Abkühlen Zeit braucht.
+      Die ausgeprägte thermische Hysterese verzögert das Ansprechverhalten beim Abkühlen und
+      führt zu Energieverlusten im Zyklus. Erhöhte mechanische Wechselbeanspruchung verursacht
+      Versetzungsansammlungen, die das Formerinnerungsvermögen schrittweise degradieren.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Shape-memory effect
+    name: Shape Memory Effect
     description: >-
-      Certain alloys, above all nickel–titanium, can be deformed apparently permanently while
-      cold and return to a previously set shape when heated above a transformation temperature.
-      The cause is a reversible martensitic transformation: in the cold martensite, deformation
-      only shifts twin domains, and on transforming back to austenite the lattice returns
-      to its original geometry, exerting considerable force in the process.
+      The shear-like crystal structure transformation between a low-temperature martensite
+      phase and a high-temperature austenite phase restores mechanically distorted components
+      to their initial geometry upon heating. Below the transition temperature, atomic lattice
+      domains shift via twinning without breaking interatomic bonds, rendering the material
+      easily deformable. Thermally driven reversion to the symmetric austenite structure forces
+      the component back into its previously set shape.
     example: >-
-      Pipe couplings that shrink on when warmed, self-expanding stents, thermal actuators
-      in valves and flaps, actuator wires in small drives
-    conditions: >-
-      Alloy with a thermoelastic martensitic transformation (e.g. NiTi, CuZnAl, CuAlNi); heating
-      above the austenite finish temperature.
+      Vascular stent, vena cava filter, thermostatic valve, pipe coupling, endodontic file,
+      eyeglass frame
+    conditions: ''
     limits: >-
-      In NiTi only strains up to about 8 % are fully recovered; larger deformation remains.
+      Above the characteristic limit temperature Md, applied mechanical stress causes permanent
+      plastic deformation rather than phase transformation. Repeated cycling shifts transformation
+      temperatures due to functional microstructural fatigue.
     sideEffects: >-
-      The usable shape change declines over many cycles; actuation is slow because cooling
-      takes time.
+      Pronounced thermal hysteresis delays response during cooling and dissipates energy throughout
+      the cycle. High cyclic mechanical loading generates dislocation buildup that progressively
+      degrades shape recovery performance.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

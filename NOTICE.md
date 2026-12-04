@@ -47,6 +47,12 @@ under the MIT License: Copyright (c) 2026 TRIZ Consulting Group GmbH, Robert
 Adunka and contributors. The entries taken over earlier are unchanged in that
 version.
 
+Further drafts come from the curation page of the TRIZ Effects Database
+(state of 2026-12-04), where they were not yet released: machine texts and
+texts of the contributors named below. They carry `origin: triz-consulting`
+and `review.status: ungeprueft` and are reviewed in this repository. As in
+the page's own export, cells the vocabulary does not allow were dropped.
+
 They were converted into one YAML file per entry and one vocabulary file;
 wording and cell allocations were not changed at import. The vocabulary was
 taken over once and has been maintained in this repository since 2026-11-20. Entries taken over
@@ -59,10 +65,13 @@ Authors of entries, in alphabetical order. `tools/build.py` fails if an
 author named in an entry is missing here — add yourself with your first entry.
 
 - Adrian Fischer
+- Caroline Schildt
 - Eric Dirk Pryputsch
 - Felix Voss
 - Finn-Ole Jensen
 - Jonathan Pfarherr
+- Maximilian Kreppel
+- Nils Greve
 - Obaidullah Sharifi
 - Philipp Mahncke
 - Robert Adunka (TRIZ Consulting Group) — author of the TRIZ Effects Database and its vocabulary

@@ -4,8 +4,7 @@ kind: effect
 home: cool|liquid
 functions:
   - cool|liquid
-  - cool|solid
-  - cool|gas
+  - keep-temp|liquid
 parameters:
   - decrease|temperature
 uses: []
@@ -13,11 +12,13 @@ domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Endothermer_Prozess
+  - https://de.wikipedia.org/wiki/Endotherme_Reaktion
   - https://en.wikipedia.org/wiki/Endothermic_process
+  - https://doi.org/10.1016/j.ces.2007.11.010
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,42 +27,45 @@ text:
   de:
     name: Endotherme Reaktion
     description: >-
-      Bei einer endothermen Reaktion oder einem endothermen Vorgang nimmt das System Wärme
-      aus der Umgebung auf, weil die Produkte eine höhere Enthalpie haben als die Ausgangsstoffe.
-      Ohne Wärmezufuhr kühlt sich das Gemisch dabei ab; dass solche Vorgänge dennoch von selbst
-      ablaufen können, liegt an der zunehmenden Entropie, etwa beim Lösen bestimmter Salze
-      in Wasser.
+      Ein Stoffsystem nimmt während der Umwandlung thermische Energie aus seiner Umgebung
+      auf. Die Bindungsenergie der Produkte übersteigt jene der Ausgangsstoffe, weshalb die
+      freie Enthalpie erst durch ständige Zufuhr von Wärme oder eine stark positive Entropieänderung
+      sinkt. Fehlt die externe Energiequelle, verlangsamt sich der Prozess oder bricht vollständig
+      ab.
     example: >-
-      Sofort-Kältekompressen mit Ammoniumnitrat oder Harnstoff, Kältemischungen, Flammschutz
-      durch Zersetzung von Aluminiumhydroxid, Kalkbrennen, Dampfreformierung
-    conditions: >-
-      Bei freiwillig ablaufenden Vorgängen ein ausreichender Entropiegewinn, sonst ständige
-      Wärmezufuhr.
+      Dampfreformierung, Allotherme Biomassevergasung, Kaltkompressen mit Ammoniumnitrat,
+      Industrielle Alkankrackung, Pyrolyseanlage
+    conditions: ''
     limits: >-
-      Die erreichbare Abkühlung ist durch die Reaktionsenthalpie und die Wärmekapazität des
-      Gemischs begrenzt.
-    sideEffects: ''
+      Sinkt die Umgebungstemperatur zu stark ab oder reicht der Wärmestrom nicht aus, erstirbt
+      die Stoffumwandlung. Bei niedrigen Temperaturen blockiert eine unzureichende Entropiezunahme
+      die Reaktion.
+    sideEffects: >-
+      Die Abkühlung des umgebenden Mediums kann zu unerwünschter Kondensation, Minderung der
+      Reaktionsgeschwindigkeit oder zum Einfrieren des Reaktors führen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Endothermic reaction
+    name: Endothermic Reaction
     description: >-
-      In an endothermic reaction or process, the system takes up heat from its surroundings
-      because the products have a higher enthalpy than the starting materials. Without heat
-      input the mixture cools down; such processes can still run spontaneously because of
-      the increase in entropy, for example when certain salts dissolve in water.
+      A material system absorbs thermal energy from its surroundings during conversion. The
+      bond energy of the products exceeds that of the reactants, meaning the Gibbs free energy
+      only decreases with continuous heat input or a strongly positive entropy change. Without
+      an external energy supply, the process slows down or stops completely.
     example: >-
-      Instant cold packs with ammonium nitrate or urea, freezing mixtures, flame retardancy
-      through decomposition of aluminium hydroxide, lime burning, steam reforming
-    conditions: >-
-      For spontaneous processes, a sufficient gain in entropy; otherwise continuous heat input.
+      Steam reforming, Allothermal biomass gasification, Ammonium nitrate cold packs, Industrial
+      alkane cracking, Pyrolysis plant
+    conditions: ''
     limits: >-
-      The achievable cooling is limited by the reaction enthalpy and the heat capacity of
-      the mixture.
-    sideEffects: ''
+      If the ambient temperature drops too low or the heat flux is insufficient, the chemical
+      conversion dies out. At low temperatures, an insufficient entropy increase blocks the
+      reaction.
+    sideEffects: >-
+      Cooling of the surrounding medium can lead to unwanted condensation, reduced reaction
+      rates, or freezing of the reactor.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

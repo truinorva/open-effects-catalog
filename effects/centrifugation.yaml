@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: centrifugation
+kind: effect
+home: separate|particles
+functions:
+  - concentrate|particles
+  - concentrate|solid
+  - separate|liquid
+  - separate|particles
+parameters:
+  - decrease|homogeneity
+  - increase|concentration
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Zentrifuge
+  - https://en.wikipedia.org/wiki/Centrifugation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Zentrifugation
+    description: >-
+      Eine rotierende Bewegung erzeugt Fliehkräfte, die Stoffe unterschiedlicher Dichte radial
+      trennen. Schwerere Bestandteile wandern aufgrund ihrer höheren Trägheit nach außen und
+      verdrängen leichtere Phasen zur Drehachse hin. Dieser Vorgang beschleunigt die natürliche
+      Sedimentation erheblich und überwindet bremsende Viskositäts- oder Adhäsionskräfte.
+    example: >-
+      Laborzentrifuge, Gaszentrifuge, Fliehkraft-Entsafter, Wäscheschleuder, Humanzentrifuge,
+      Fliehkraftabscheider, Dekanterzentrifuge
+    conditions: ''
+    limits: >-
+      Sehr kleine Dichteunterschiede der Komponenten oder extrem hochviskose Trägermedien
+      verhindern eine saubere Entmischung. Zudem begrenzen die mechanische Festigkeit des
+      Rotors und die thermische Belastung durch Luftreibung die maximale Drehzahl.
+    sideEffects: >-
+      Es entstehen starke Vibrationen bei ungleichmäßiger Beladung sowie hohe Lärmemissionen.
+      Die Reibung an der Luft erwärmt das Trenngut, was oft eine zusätzliche Kühlung oder
+      den Betrieb im Vakuum erfordert.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Centrifugation
+    description: >-
+      Rotational movement generates centrifugal forces that radially separate substances of
+      different densities. Heavier components migrate outward due to their greater inertia,
+      displacing lighter phases toward the axis of rotation. This process significantly accelerates
+      natural sedimentation and overcomes hindering viscous or adhesive forces.
+    example: >-
+      Laboratory centrifuge, gas centrifuge, centrifugal juicer, spin dryer, human centrifuge,
+      centrifugal separator, decanter centrifuge
+    conditions: ''
+    limits: >-
+      Very small density differences between components or extremely highly viscous carrier
+      media prevent clean separation. Additionally, the mechanical strength of the rotor and
+      thermal stress from air friction limit the maximum rotational speed.
+    sideEffects: >-
+      Strong vibrations occur in the event of uneven loading, alongside high noise emissions.
+      Friction with the air heats the separated material, often requiring additional cooling
+      or operation in a vacuum.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

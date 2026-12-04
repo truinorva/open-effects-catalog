@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: elastohydrodynamic-lubrication
+kind: effect
+home: hold|liquid
+functions:
+  - hold|liquid
+  - stabilise|liquid
+parameters:
+  - decrease|friction
+  - stabilise|tightness
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Lubrication
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elastohydrodynamische Schmierung
+    description: >-
+      Bei sehr hohen Drücken im Schmierspalt verformen sich die aufeinandergepressten Festkörper
+      elastisch, wodurch sich die tragende Fläche vergrößert. Gleichzeitig steigt die Viskosität
+      des Schmierstoffs unter diesem extremen Druck drastisch an. Diese Wechselwirkung aus
+      elastischer Verformung und zähem Fluidfilm verhindert den direkten Kontakt der Reibpartner
+      selbst bei extremen Lasten.
+    example: >-
+      Wälzlager, Zahnradgetriebe, Nocken-Stößel-System, Zylinder-Kolben-Gruppe, Gelenkprothese
+    conditions: ''
+    limits: >-
+      Bei extrem niedrigen Gleitgeschwindigkeiten oder zu geringer Viskosität bricht der tragende
+      Film zusammen, sodass Mischreibung oder Grenzreibung auftritt. Zu hohe Temperaturen
+      senken die Viskosität des Schmierstoffs so weit ab, dass die elastohydrodynamische Tragfähigkeit
+      verloren geht.
+    sideEffects: >-
+      Die starke Scherung des hochviskosen Schmierstoffs im Spalt erzeugt Wärme, die abgeführt
+      werden muss. Zudem können zyklische Druckbelastungen im Festkörper auf Dauer zu Materialermüdung
+      und Grübchenbildung führen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Elastohydrodynamic Lubrication
+    description: >-
+      Under very high pressures in the lubrication gap, the pressed-together solids deform
+      elastically, which increases the load-bearing area. At the same time, the viscosity
+      of the lubricant rises drastically under this extreme pressure. This interaction of
+      elastic deformation and a highly viscous fluid film prevents direct contact between
+      the friction partners even under extreme loads.
+    example: >-
+      Rolling-element bearing, Gear drive, Cam-follower system, Cylinder-piston assembly,
+      Joint prosthesis
+    conditions: ''
+    limits: >-
+      At extremely low sliding speeds or insufficient viscosity, the supporting film collapses,
+      leading to mixed or boundary lubrication. Excessive temperatures reduce the lubricant
+      viscosity to such an extent that the elastohydrodynamic load-carrying capacity is lost.
+    sideEffects: >-
+      The intense shearing of the highly viscous lubricant in the gap generates heat that
+      must be dissipated. Additionally, cyclic pressure loads in the solid can lead to material
+      fatigue and pitting over time.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,22 +1,22 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: waveguide
-kind: application
-home: hold|field
+kind: effect
+home: move|field
 functions:
-  - hold|field
   - move|field
-parameters: []
-uses:
-  - total-internal-reflection
+parameters:
+  - change|position
+uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Wellenleiter
   - https://en.wikipedia.org/wiki/Waveguide
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -25,43 +25,45 @@ text:
   de:
     name: Wellenleiter
     description: >-
-      Ein Wellenleiter führt elektromagnetische oder akustische Wellen mit geringen Verlusten
-      entlang einer vorgegebenen Bahn, indem er sie seitlich einschließt. Hohlleiter aus Metall
-      reflektieren Mikrowellen an ihren leitenden Wänden; dielektrische Wellenleiter wie Glasfasern
-      halten Licht durch Totalreflexion in einem Kern mit höherer Brechzahl. In Hohlleitern
-      breiten sich nur Wellen oberhalb einer Grenzfrequenz aus, die von den Querabmessungen
-      abhängt.
+      Eine physikalische Struktur begrenzt den Raum zur Ausbreitung einer Welle und zwingt
+      deren Energiefluss entlang einer definierten Bahn. Durch ständige Auslöschung und Überlagerung
+      an den Berandungen wird die Streuung der Wellenenergie in ungenutzte Raumrichtungen
+      unterbunden. Der räumliche Querschnitt sowie die Materialeigenschaften des Zielmediums
+      bestimmen dabei die zugelassenen Schwingungsformen.
     example: >-
-      Radar-Zuleitungen, Hohlleiter im Mikrowellenherd, Glasfasern in der Telekommunikation,
-      integrierte Optik auf Photonik-Chips, Sprachrohre auf Schiffen
-    conditions: >-
-      Querabmessungen passend zur Wellenlänge; glatte, saubere Wände bzw. Grenzflächen.
+      Hohlleiter, Lichtwellenleiter, Stethoskop, Sprechrohr, Mikrostreifenleiter, SOFAR-Kanal
+    conditions: ''
     limits: >-
-      Unterhalb der Grenzfrequenz breitet sich in Hohlleitern nichts aus; enge Biegungen und
-      Fehlstellen verursachen Verluste.
-    sideEffects: Dispersion verbreitert kurze Pulse auf langen Strecken.
+      Unterschreitet die Frequenz des Signals einen von den Abmessungen abhängigen Grenzwert,
+      bricht der Transport vollständig ab. Geometrische Abweichungen oder Biegungen führen
+      zur Reflexion und Abstrahlung der Energie.
+    sideEffects: >-
+      Hohe Feldstärken an Engen im Innenraum können elektrische Überschläge auslösen und das
+      Material schädigen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Waveguide
     description: >-
-      A waveguide carries electromagnetic or acoustic waves along a set path with low losses
-      by confining them laterally. Metal hollow waveguides reflect microwaves at their conducting
-      walls; dielectric waveguides such as optical fibres keep light in a core of higher refractive
-      index by total internal reflection. In hollow waveguides only waves above a cutoff frequency,
-      which depends on the cross-section, propagate.
+      A physical structure confines the space for a wave to propagate, forcing its energy
+      flow along a defined path. Continuous cancellation and superposition at the boundaries
+      prevent the wave energy from scattering into unused spatial directions. The spatial
+      cross-section and the material properties of the medium dictate the allowed propagation
+      modes.
     example: >-
-      Radar feed lines, waveguide in microwave ovens, optical fibres in telecommunications,
-      integrated optics on photonic chips, speaking tubes on ships
-    conditions: >-
-      Cross-sectional dimensions matched to the wavelength; smooth, clean walls or interfaces.
+      Hollow waveguide, optical fiber, stethoscope, speaking tube, microstrip line, SOFAR
+      channel
+    conditions: ''
     limits: >-
-      Below the cutoff frequency nothing propagates in hollow waveguides; tight bends and
-      defects cause losses.
-    sideEffects: Dispersion broadens short pulses over long distances.
+      If the signal frequency falls below a threshold determined by the physical dimensions,
+      propagation ceases entirely. Geometrical imperfections or bends cause reflections and
+      energy radiation.
+    sideEffects: >-
+      High field strengths at internal narrow points can trigger electrical arcing and damage
+      the material.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

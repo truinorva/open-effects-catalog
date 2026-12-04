@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: inertial-separation
+kind: effect
+home: separate|particles
+functions:
+  - hold|gas
+  - orient|gas
+  - remove|particles
+  - separate|particles
+parameters:
+  - change|position
+  - decrease|concentration
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Partikelabscheidung
+  - Abscheider
+  - 'Wikipedia: Inertial separator'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Trägheitsabscheidung
+    description: >-
+      Ein staubbeladener Gasstrom wird durch eine Umlenkung, ein Prallblech oder eine Drallströmung
+      zu einer scharfen Richtungsänderung gezwungen. Das Gas folgt der neuen Bahn, größere
+      oder dichtere Partikel fliegen aufgrund ihrer Trägheit jedoch geradeaus weiter. Sie
+      treffen auf eine Wand oder Prallfläche und werden dort aus dem Strom abgeschieden. Je
+      schneller die Strömung und je enger die Kurve, desto feinere Partikel werden erfasst.
+    example: >-
+      Zyklonabscheider, Kaskadenimpaktoren zur Messung von Partikelgrößen, Lamellen-Tropfenabscheider
+      in Kühltürmen und Wäschern, Partikelabscheider im Lufteinlass von Hubschraubertriebwerken,
+      Zyklonstaubsauger
+    conditions: >-
+      Die Partikel müssen groß oder dicht genug sein, um der Umlenkung nicht zu folgen, und
+      die Strömung muss schnell sein.
+    limits: >-
+      Sehr feine Partikel von wenigen Mikrometern und darunter folgen dem Gas weitgehend und
+      werden schlecht abgeschieden. Eine höhere Abscheideleistung kostet in der Regel einen
+      höheren Druckverlust.
+    sideEffects: >-
+      Der Druckverlust erhöht den Energiebedarf des Gebläses. Harter Staub verschleißt die
+      Prallflächen, und schon abgeschiedene Partikel können abprallen und wieder mitgerissen
+      werden.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Inertial Separation
+    description: >-
+      A dust-laden gas stream is forced into a sharp change of direction by a bend, a baffle
+      or a swirl. The gas follows the new path, but larger or denser particles keep moving
+      straight because of their inertia. They hit a wall or impact surface and are separated
+      from the stream there. The faster the flow and the tighter the turn, the finer the particles
+      that are caught.
+    example: >-
+      Cyclone separators, cascade impactors for measuring particle size, vane-type droplet
+      separators in cooling towers and scrubbers, inlet particle separators on helicopter
+      engines, cyclonic vacuum cleaners
+    conditions: >-
+      The particles must be large or dense enough not to follow the turn, and the flow must
+      be fast.
+    limits: >-
+      Very fine particles of a few micrometres and below largely follow the gas and are poorly
+      separated. Higher separation efficiency usually costs a higher pressure drop.
+    sideEffects: >-
+      The pressure drop raises the fan's energy demand. Hard dust wears the impact surfaces,
+      and particles already caught can bounce off and be carried away again.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

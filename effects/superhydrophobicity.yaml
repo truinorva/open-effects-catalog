@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: superhydrophobicity
+kind: effect
+home: hold|liquid
+functions:
+  - hold|liquid
+  - remove|liquid
+parameters:
+  - decrease|surface-area
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Hydrophobie
+  - https://en.wikipedia.org/wiki/Ultrahydrophobicity
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Superhydrophobie
+    description: >-
+      Eine extrem geringe Benetzbarkeit von Festkörpern führt dazu, dass Wasser auf der Oberfläche
+      fast kugelförmige Tropfen bildet und sofort abperlt. Dieser Zustand wird durch die Kombination
+      einer chemisch wasserabweisenden Substanz mit einer mikroskopisch rauen Oberflächenstruktur
+      erreicht, wodurch Luftpolster unter den Tropfen eingeschlossen bleiben. Die Kohäsionskräfte
+      innerhalb der Flüssigkeit überwiegen dabei deutlich gegenüber den Adhäsionskräften zum
+      Untergrund.
+    example: >-
+      Selbstreinigende Fassadenfarbe, Schmutzabweisende Textilimprägnierung, Kondensatorbeschichtung
+      für Tropfenkondensation, Vereisungsschutz für Flugzeugflügel, Reibungsreduzierende Schiffshaut
+    conditions: ''
+    limits: >-
+      Starke mechanische Reibung zerstört die feinen Oberflächenstrukturen und hebt den Effekt
+      auf. Bei hohen Drücken oder unter dem Einfluss von Tensiden dringt die Flüssigkeit in
+      die Vertiefungen ein und benetzt die Fläche dauerhaft.
+    sideEffects: >-
+      Die raue Mikrostruktur begünstigt das Festsetzen von feinstem, trockenem Staub in den
+      Vertiefungen, wenn kein Wasser zum Abspülen vorhanden ist. Zudem erschwert die Beschichtung
+      das nachträgliche Verkleben oder Lackieren der Bauteile.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Superhydrophobicity
+    description: >-
+      An extremely low wettability of solids causes water to form nearly spherical droplets
+      on the surface and roll off immediately. This state is achieved by combining a chemically
+      water-repellent substance with a microscopically rough surface structure, which traps
+      air cushions beneath the droplets. The cohesive forces within the liquid significantly
+      outweigh the adhesive forces to the substrate.
+    example: >-
+      Self-cleaning facade paint, Dirt-repellent textile impregnation, Condenser coating for
+      dropwise condensation, Anti-icing coating for aircraft wings, Friction-reducing ship
+      hull
+    conditions: ''
+    limits: >-
+      Strong mechanical friction destroys the delicate surface structures and eliminates the
+      effect. Under high pressures or in the presence of surfactants, the liquid penetrates
+      into the cavities and permanently wets the surface.
+    sideEffects: >-
+      The rough microstructure encourages the accumulation of ultra-fine, dry dust in the
+      cavities when no water is present to wash it away. Additionally, the coating makes subsequent
+      gluing or painting of the components difficult.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

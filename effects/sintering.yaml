@@ -3,11 +3,25 @@ id: sintering
 kind: effect
 home: join|particles
 functions:
-  - join|particles
+  - absorb|solid
+  - change-phase|particles
+  - change-phase|solid
   - compress|particles
+  - compress|solid
+  - deform|particles
+  - deform|solid
+  - expand|solid
+  - hold|particles
+  - join|particles
+  - stabilise|particles
 parameters:
-  - increase|density
+  - change|shape
+  - change|state
   - decrease|porosity
+  - decrease|speed
+  - decrease|surface-area
+  - decrease|volume
+  - increase|density
   - increase|strength
 uses: []
 domain:
@@ -18,7 +32,9 @@ maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Sintern
   - https://en.wikipedia.org/wiki/Sintering
+  - https://doi.org/10.1002/adem.201300409
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,43 +43,45 @@ text:
   de:
     name: Sintern
     description: >-
-      Ein Pulverpressling wird auf eine Temperatur unterhalb des Schmelzpunkts erhitzt, und
-      die Körner verwachsen an ihren Kontaktstellen zu festen Brücken. Treibende Kraft ist
-      die Verringerung der großen Oberflächenenergie des Pulvers; der Stofftransport erfolgt
-      vor allem durch Diffusion von Atomen. Dabei schrumpft das Teil, Poren schließen sich,
-      und Dichte und Festigkeit nehmen zu.
+      Thermische Energie treibt Diffusionsprozesse an den Kontaktstellen benachbarter Pulverpartikel
+      an, wodurch sich Stoffbrücken ausbilden und Hohlräume verringern. Die Erwärmung erfolgt
+      unterhalb des Hauptschmelzpunkts, um den thermodynamisch angestrebten Zustand minimaler
+      Oberflächenenergie ohne verflüssigende Formauflösung zu erreichen. Erhöhter Druck oder
+      partielle Schmelzphasen können die Materialverdichtung beschleunigen.
     example: >-
-      Pulvermetallurgische Zahnräder und Lagerbuchsen, technische Keramik und Porzellan, Hartmetall-Schneidplatten,
-      Sinterfilter, Lasersintern im 3D-Druck
-    conditions: >-
-      Hohe Temperatur, meist deutlich über der Hälfte der absoluten Schmelztemperatur, aber
-      unterhalb des Schmelzpunkts der Hauptphase; feines Pulver mit großer Oberfläche.
-    limits: Ohne zusätzlichen Druck bleibt meist eine Restporosität im Bauteil.
+      Sinterlager, Hartmetall-Wendeschneidplatte, Selektives Lasersintern, Ferritkern, Keramik-Zahnersatz,
+      Schneidkeramik
+    conditions: ''
+    limits: >-
+      Bei ungleichmäßiger Wärmeeinwirkung oder schwankender Partikelgrößenverteilung verzieht
+      sich das Werkstück unkontrolliert. Eine vollständige Beseitigung von Poren gelingt ohne
+      zusätzlichen äußeren Druck meist nicht.
     sideEffects: >-
-      Das Bauteil schrumpft beim Verdichten, was die Maßhaltigkeit erschwert; zu lange Haltezeiten
-      lassen die Körner wachsen.
+      Der Schrumpfungsprozess verringert die Maßhaltigkeit und erfordert häufig mechanische
+      Nacharbeit. Verbleibende Restporosität verschlechtert die Festigkeit gegenüber kompaktem
+      Vollmaterial.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Sintering
     description: >-
-      A compacted powder is heated to a temperature below its melting point, and the grains
-      grow together at their contact points, forming solid bridges. The driving force is the
-      reduction of the powder's large surface energy; material is transported mainly by atomic
-      diffusion. The part shrinks, pores close, and density and strength increase.
+      Thermal energy drives diffusion at the contact points of adjacent powder particles,
+      forming material necks and reducing void space. Heating occurs below the primary melting
+      point to reach a lower surface energy state without liquid collapse of the overall shape.
+      Applied pressure or localized liquid phases can accelerate this consolidation.
     example: >-
-      Powder-metallurgy gears and bearing bushes, technical ceramics and porcelain, cemented-carbide
-      cutting inserts, sintered filters, laser sintering in 3D printing
-    conditions: >-
-      High temperature, usually well above half the absolute melting temperature but below
-      the melting point of the main phase; fine powder with a large surface area.
-    limits: Without additional pressure some residual porosity usually remains.
+      Sintered bearing, Cemented carbide indexable insert, Selective laser sintering, Ferrite
+      core, Ceramic dental prosthesis, Cutting ceramic
+    conditions: ''
+    limits: >-
+      Uneven temperature distribution or inconsistent particle sizes cause uncontrolled warping.
+      Eliminating all internal porosity is usually impossible without applying external pressure.
     sideEffects: >-
-      The part shrinks during densification, which makes dimensional accuracy difficult; excessive
-      holding times cause grain growth.
+      Volumetric shrinkage impairs dimensional accuracy, often requiring secondary machining.
+      Residual pores reduce structural strength compared to fully dense materials.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: inertial-braking
+kind: effect
+home: stop|solid
+functions:
+  - deform|solid
+  - stop|solid
+parameters:
+  - change|shape
+  - decrease|speed
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Inertia
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Trägheitsbremsung
+    description: >-
+      Ein abgebremster Massenkörper behält aufgrund seiner Trägheit seinen Bewegungszustand
+      bei und übt eine Kraft auf ein koaxial oder parallel gelagertes Element aus. Diese Relativbewegung
+      klinkt Sperrmechanismen ein, staucht Deformationselemente oder presst Reibbeläge an.
+      Die Verzögerung des Gesamtsystems wird dadurch direkt in eine mechanische Stell- oder
+      Bremskraft gewandelt.
+    example: >-
+      Trägheitssicherheitsgurt, Auflaufbremse, Kettensägen-Kettenbremse, Fliehkraftbremse,
+      Aufzugsfangvorrichtung
+    conditions: ''
+    limits: >-
+      Bei zu geringer Eigenmasse oder minimaler Verzögerung reicht die kinetische Energie
+      für ein Auslösen nicht aus. Übermäßige Erschütterungen können Fehlauslösungen bewirken.
+    sideEffects: >-
+      Mechanische Komponenten verschleißen durch schlagartige Belastungsspitzen beim Blockieren.
+      Nach dem Ansprechen ist oft ein manuelles Zurücksetzen erforderlich.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Inertial Braking
+    description: >-
+      A decelerated mass body maintains its state of motion due to inertia and exerts a force
+      on a coaxially or parallely mounted element. This relative movement engages locking
+      mechanisms, compresses deformation elements, or presses friction linings. The deceleration
+      of the overall system is thus directly converted into a mechanical actuating or braking
+      force.
+    example: >-
+      Inertia seatbelt, surge brake, chainsaw chain brake, centrifugal brake, elevator safety
+      gear
+    conditions: ''
+    limits: >-
+      If the internal mass is too low or the deceleration is minimal, the kinetic energy is
+      insufficient for actuation. Excessive vibrations can cause false triggering.
+    sideEffects: >-
+      Mechanical components suffer wear from sudden load peaks during locking. Manual resetting
+      is often required after activation.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

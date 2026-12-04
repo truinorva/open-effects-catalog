@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: gas-generation-by-chemical-reaction
+kind: effect
+home: produce|gas
+functions:
+  - expand|liquid
+  - expand|solid
+  - produce|gas
+parameters:
+  - increase|pressure
+  - increase|volume
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: ''
+sources:
+  - Gasentwicklungsreaktion
+  - 'Wikipedia: Gas evolution'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Gasentwicklung durch chemische Reaktion
+    description: >-
+      Bei manchen Reaktionen entsteht als Produkt ein Gas, etwa Kohlendioxid, wenn eine Säure
+      auf ein Carbonat trifft. Ein Gas braucht bei gleicher Stoffmenge ein Vielfaches des
+      Volumens eines Feststoffs. Deshalb wächst das Volumen stark an. In einem offenen System
+      bläht das Gas einen Teig oder Schaum auf. In einem geschlossenen Raum baut es schnell
+      Druck auf, der eine Hülle füllen oder etwas antreiben kann.
+    example: >-
+      Backpulver im Teig, Gasgenerator im Airbag, Brausetabletten, Treibmittel für Polyurethanschaum,
+      Sauerstoffgeneratoren in Flugzeugen, Gasentwicklung im Labor mit dem Kippschen Apparat
+    conditions: >-
+      Die Reaktionspartner müssen zusammenkommen oder gezündet werden, und das entstehende
+      Gas darf nicht sofort gelöst oder gebunden werden.
+    limits: >-
+      Die Gasmenge ist durch den Vorrat an Reaktionspartnern begrenzt, eine Füllung ist meist
+      nur einmal nutzbar. Einmal gestartet, lässt sich die Reaktion kaum noch steuern.
+    sideEffects: >-
+      Oft entstehen Wärme sowie ätzende oder giftige Nebenprodukte. In dicht verschlossenen
+      Behältern kann der Druck unbeabsichtigt bis zum Bersten steigen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Gas Generation by Chemical Reaction
+    description: >-
+      Some reactions produce a gas, for example carbon dioxide when an acid meets a carbonate.
+      For the same amount of substance, a gas takes up many times the volume of a solid. The
+      volume therefore increases sharply. In an open system the gas inflates a dough or foam.
+      In a closed space it quickly builds up pressure that can fill an envelope or drive something.
+    example: >-
+      Baking powder in dough, airbag gas generator, effervescent tablets, blowing agent for
+      polyurethane foam, oxygen generators in aircraft, laboratory gas generation with a Kipp's
+      apparatus
+    conditions: >-
+      The reactants must come together or be ignited, and the gas formed must not be dissolved
+      or bound right away.
+    limits: >-
+      The amount of gas is limited by the supply of reactants, so a charge can usually be
+      used only once. Once started, the reaction can hardly be controlled.
+    sideEffects: >-
+      Heat and corrosive or toxic by-products often form. In tightly sealed containers, pressure
+      can rise unintentionally until they burst.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

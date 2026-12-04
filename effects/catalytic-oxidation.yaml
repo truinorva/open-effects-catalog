@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: catalytic-oxidation
+kind: effect
+home: destroy|gas
+functions:
+  - destroy|gas
+parameters:
+  - decrease|quantity
+  - increase|temperature
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Catalytic_oxidation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Katalytische Oxidation
+    description: >-
+      Katalysatoren senken die Aktivierungsenergie für die Anlagerung von Sauerstoff an chemische
+      Elemente oder Verbindungen. Das Trägermaterial oder der gelöste Komplex verändert die
+      Reaktionspfade, sodass Oxidationen bereits bei niedrigeren Temperaturen und mit höherer
+      Selektivität ablaufen als bei der reinen Verbrennung.
+    example: >-
+      Drei-Wege-Katalysator, Gas-Prozess-Katalysator zur Kohlenmonoxid-Oxidation, Sharpless-Epoxidierung,
+      Terephthalsäure-Synthese, Direktdimethylether-Brennstoffzelle, Katalytofen
+    conditions: ''
+    limits: >-
+      Fremdstoffe im Gas- oder Flüssigkeitsstrom blockieren die aktiven Zentren des Katalysators
+      dauerhaft. Bei übermäßiger Wärmezufuhr sintert das Feststoffmaterial und verliert seine
+      wirksame Oberfläche.
+    sideEffects: >-
+      Unerwünschte Nebenreaktionen führen zur vollständigen Verbrennung der Edukte zu Kohlendioxid
+      und Wasser anstelle des Zielprodukts. Die freigesetzte Reaktionswärme erfordert eine
+      kontinuierliche Kühlung, um ein thermisches Durchgehen zu verhindern.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Catalytic Oxidation
+    description: >-
+      Catalysts lower the activation energy required to attach oxygen to chemical elements
+      or compounds. The support material or dissolved complex alters the reaction pathways,
+      enabling oxidations to occur at lower temperatures and with higher selectivity than
+      unassisted combustion.
+    example: >-
+      Three-way catalytic converter, Gas-phase carbon monoxide oxidation catalyst, Sharpless
+      epoxidation, Terephthalic acid synthesis, Direct dimethyl ether fuel cell, Catalytic
+      heater
+    conditions: ''
+    limits: >-
+      Impurities in the gas or liquid stream permanently block the active sites of the catalyst.
+      Excessive heat input causes sintering of the solid material, reducing its effective
+      surface area.
+    sideEffects: >-
+      Unwanted side reactions lead to complete combustion of the reactants into carbon dioxide
+      and water instead of the desired product. The released heat of reaction necessitates
+      continuous cooling to prevent thermal runaway.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

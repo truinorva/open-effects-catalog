@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ultrasonic-machining
+kind: effect
+home: disassemble|solid
+functions:
+  - deform|solid
+  - disassemble|solid
+  - vibrate|solid
+parameters:
+  - change|shape
+  - decrease|size
+  - increase|vibration
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Ultrasonic_machining
+  - https://doi.org/10.1016/s0890-6955(97)00036-9
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Ultraschallbearbeitung
+    description: >-
+      Ein Werkzeug versetzt eine Suspension aus Hartelementen und Trägerflüssigkeit in hochfrequente
+      Schwingungen mit geringer Auslenkung. Die im Spalt beschleunigten Mikroteilchen prallen
+      auf die Bauteiloberfläche und spalten durch lokal begrenzte Stoßkräfte winzige Partikel
+      ab. Das abgebildete Profil entsteht durch den fortlaufenden mechanischen Abtrag spröder
+      Werkstoffstrukturen.
+    example: >-
+      Ultraschallbohren von Glaskeramiken, Ultraschallfräsen von Siliziumkarbid, Ultraschallerodieren
+      von Hartmetall, Ultraschallschleifen von Quarzglas, Rotiertes Ultraschallbohren von
+      Titanguss
+    conditions: ''
+    limits: >-
+      Zähe oder weiche Werkstoffe absorbieren die Stoßenergie plastisch und verhindern das
+      Abplatzen von Material. Hohe Schnitttiefen hemmen zudem den Austausch der verbrauchten
+      Abrasivsuspension im Bearbeitungsspalt.
+    sideEffects: >-
+      Das Schwingwerkzeug verschleißt durch die permanente Abrasivbelastung zusammen mit dem
+      Werkstück. Kavitationserscheinungen in der Flüssigkeit sowie Mikrorisse in der Randzone
+      können die Werkstofffestigkeit beeinträchtigen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Ultrasonic Machining
+    description: >-
+      A tool induces high-frequency, low-amplitude vibrations into a suspension containing
+      hard particles and a carrier liquid. Accelerated within the gap, these micro-particles
+      strike the component surface, detaching tiny fragments through localized impact forces.
+      The resulting profile forms via the continuous mechanical erosion of brittle material
+      structures.
+    example: >-
+      Ultrasonic drilling of glass ceramics, Ultrasonic milling of silicon carbide, Ultrasonic
+      erosion of hard metal, Ultrasonic grinding of quartz glass, Rotary ultrasonic drilling
+      of titanium castings
+    conditions: ''
+    limits: >-
+      Ductile or soft materials absorb impact energy plastically, preventing material chipping.
+      High cutting depths also impede the circulation of spent abrasive slurry within the
+      machining gap.
+    sideEffects: >-
+      The vibrating tool wears down alongside the workpiece due to constant abrasive exposure.
+      Cavitation effects in the fluid and microcracking in the boundary layer can impair component
+      strength.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

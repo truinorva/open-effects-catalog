@@ -1,12 +1,10 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: joule-heating
 kind: effect
-home: heat|solid
+home: heat|liquid
 functions:
-  - heat|solid
+  - heat|gas
   - heat|liquid
-  - join|solid
-  - change-phase|solid
 parameters:
   - increase|temperature
 uses: []
@@ -16,56 +14,54 @@ domain:
   en: Physics
 maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Stromw%C3%A4rmegesetz
   - https://en.wikipedia.org/wiki/Joule_heating
-authors: []
+authors:
+  - Walid Sayd
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Joulesche Wärme (Stromwärme)
+    name: Joulesche Erwärmung
     description: >-
-      Fließt elektrischer Strom durch einen Leiter mit Widerstand, geben die Ladungsträger
-      bei Stößen im Atomgitter Energie ab und der Leiter erwärmt sich. Die freigesetzte Leistung
-      ist proportional zum Widerstand und zum Quadrat der Stromstärke. Da die Wärme direkt
-      im Leiter entsteht, lässt sich der Stoff selbst ohne äußere Wärmequelle erhitzen.
+      Fließt elektrischer Strom durch einen Leiter mit endlichem Widerstand, kollidieren die
+      bewegten Ladungsträger mit den Atomen des Gittergerüsts. Diese Zusammenstöße übertragen
+      kinetische Energie auf das Gitter, was sich makroskopisch als Temperaturerhöhung des
+      Leiters äußert.
     example: >-
-      Heizdrähte in Toaster und Wasserkocher, Schmelzsicherung, Widerstandspunktschweißen,
-      ohmsche Erhitzung von Lebensmitteln, Glühlampe, elektrisches Glasschmelzen mit Elektroden
-    conditions: >-
-      Ein elektrisch leitender Stoff mit endlichem Widerstand, also kein Supraleiter.
+      Elektroherd, Lötkolben, Schmelzsicherung, Heizpatrone, Ohmsche Lebensmittelerhitzung,
+      E-Zigarette
+    conditions: ''
     limits: >-
-      Die erreichbare Temperatur ist durch Schmelzen, Oxidation oder Zersetzung des Leiters
-      begrenzt; bei Metallen steigt der Widerstand mit der Temperatur.
+      Der Effekt bleibt aus, wenn das Material unter seine Sprungtemperatur abgekühlt wird
+      und in den Zustand der Supraleitung übergeht.
     sideEffects: >-
-      In Leitungen, Wicklungen und Elektronik verursacht die Stromwärme Energieverluste und
-      muss abgeführt werden.
-    kind: maschinell
-    author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+      Es entstehen unerwünschte thermische Verlustleistungen in elektrischen Übertragungsnetzen
+      und Transformatoren sowie thermisches Rauschen in elektronischen Bauteilen.
+    kind: geprueft
+    author: Walid Sayd
+    model: gemini-3.5-flash
+    updated: '2026-11-11'
   en:
     name: Joule heating
     description: >-
-      When an electric current flows through a conductor with resistance, the charge carriers
-      lose energy in collisions within the atomic lattice and the conductor heats up. The
-      power released is proportional to the resistance and to the square of the current. Because
-      the heat arises directly inside the conductor, the material itself can be heated without
-      an external heat source.
+      When an electric current flows through a conductor with finite resistance, the moving
+      charge carriers collide with the atoms of the lattice structure. These collisions transfer
+      kinetic energy to the lattice, which macroscopically manifests as a temperature increase
+      of the conductor.
     example: >-
-      Heating wires in toasters and kettles, fuses, resistance spot welding, ohmic heating
-      of food, incandescent lamp, electric glass melting with electrodes
-    conditions: >-
-      An electrically conducting material with finite resistance, i.e. not a superconductor.
+      Electric stove, soldering iron, electric fuse, cartridge heater, Ohmic food heating,
+      electronic cigarette
+    conditions: ''
     limits: >-
-      The achievable temperature is limited by melting, oxidation or decomposition of the
-      conductor; in metals the resistance rises with temperature.
+      The effect does not occur if the material is cooled below its transition temperature
+      and enters the state of superconductivity.
     sideEffects: >-
-      In cables, windings and electronics, Joule heating causes energy losses and has to be
-      dissipated.
-    kind: maschinell
-    author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+      Unwanted thermal power losses occur in electrical transmission grids and transformers,
+      alongside thermal noise in electronic components.
+    kind: geprueft
+    author: Walid Sayd
+    model: gemini-3.5-flash
+    updated: '2026-11-11'

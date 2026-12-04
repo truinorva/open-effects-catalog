@@ -1,23 +1,24 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: supercritical-fluid-extraction
-kind: application
-home: separate|solid
+kind: effect
+home: change-phase|liquid
 functions:
-  - separate|solid
+  - change-phase|liquid
   - separate|liquid
-  - remove|solid
+  - separate|solid
 parameters:
-  - increase|purity
-uses:
-  - supercritical-fluid
+  - change|state
+  - decrease|concentration
+uses: []
 domain:
-  id: Verfahrenstechnik
-  de: Verfahrenstechnik
-  en: Process engineering
-maturity: reife
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
 sources:
   - https://en.wikipedia.org/wiki/Supercritical_fluid_extraction
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -26,41 +27,48 @@ text:
   de:
     name: Überkritische Fluidextraktion
     description: >-
-      Ein überkritisches Fluid, fast immer Kohlendioxid, durchströmt ein Feststoffbett oder
-      eine Flüssigkeit und löst die gesuchten Inhaltsstoffe heraus. Danach wird der Druck
-      abgesenkt; das CO2 verliert sein Lösevermögen, wird gasförmig, und der Extrakt fällt
-      frei von Lösungsmittel aus. Das Gas wird wieder verdichtet und im Kreis geführt; über
-      Druck und Temperatur lässt sich steuern, welche Stoffe gelöst werden.
+      Ein überkritisches Fluid dringt aufgrund seiner niedrigen Viskosität und fehlenden Oberflächenspannung
+      tief in Stoffgemische ein und löst gezielt einzelne Komponenten heraus. Durch anschließende
+      Druckabsenkung sinkt die Lösefähigkeit des Fluids schlagartig, wodurch sich die extrahierten
+      Substanzen sauber abscheiden lassen. Die Selektivität des Prozesses wird dabei direkt
+      über Druck und Temperatur gesteuert.
     example: >-
-      Entkoffeinierung von Kaffee und Tee, Hopfenextrakt für Brauereien, ätherische Öle und
-      Aromen, Probenaufbereitung in der Analytik
-    conditions: >-
-      Kohlendioxid oberhalb von etwa 31 °C und 74 bar; zerkleinertes oder poröses Ausgangsmaterial.
+      Kaffee-Entkoffeinierung, Hopfenextraktion, Gewinnung ätherischer Öle, Extraktion von
+      Gewürzextrakten, Pestizidanalytik in Lebensmitteln, Entfettung von Kakaopulver
+    conditions: ''
     limits: >-
-      Polare Stoffe lösen sich in reinem CO2 schlecht; dann wird ein Zusatzlösungsmittel wie
-      Ethanol beigemischt.
-    sideEffects: Hohe Investitionskosten für die Hochdrucktechnik.
+      Unpolare Fluide wie Kohlendioxid lösen polare Stoffe ohne Hilfslösungsmittel kaum. Zudem
+      erfordern manche Stoffe wie Pflanzenöle extreme Drücke von über 800 Bar für eine vollständige
+      Löslichkeit.
+    sideEffects: >-
+      Die starke Abkühlung bei der Entspannung des Fluids kann zum Einfrieren von Restwasser
+      führen und Ventile verstopfen. Zudem quellen Elastomerdichtungen durch eindringendes
+      Kohlendioxid auf und zerstören sich beim Druckabfall selbst.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Supercritical fluid extraction
+    name: Supercritical Fluid Extraction
     description: >-
-      A supercritical fluid, almost always carbon dioxide, flows through a bed of solids or
-      a liquid and dissolves out the desired constituents. The pressure is then lowered; the
-      CO2 loses its solvent power, turns into gas, and the extract separates free of solvent.
-      The gas is recompressed and recycled; pressure and temperature control which substances
-      are dissolved.
+      A supercritical fluid penetrates deeply into complex matrices due to its low viscosity
+      and lack of surface tension, selectively dissolving specific components. Subsequent
+      pressure reduction abruptly lowers the dissolving capacity of the fluid, causing the
+      extracted substances to precipitate cleanly. The selectivity of this process is directly
+      controlled via pressure and temperature.
     example: >-
-      Decaffeination of coffee and tea, hop extract for breweries, essential oils and flavours,
-      sample preparation in analytical chemistry
-    conditions: >-
-      Carbon dioxide above about 31 °C and 74 bar; ground or porous feed material.
+      Coffee decaffeination, hop extraction, essential oil extraction, spice extract production,
+      pesticide analysis in food, cocoa powder defatting
+    conditions: ''
     limits: >-
-      Polar substances dissolve poorly in pure CO2; a co-solvent such as ethanol is then added.
-    sideEffects: High capital costs for the high-pressure equipment.
+      Non-polar fluids like carbon dioxide barely dissolve polar substances without co-solvents.
+      Additionally, certain substances like vegetable oils require extreme pressures exceeding
+      800 bar for complete solubility.
+    sideEffects: >-
+      The severe cooling during fluid expansion can freeze residual water and clog valves.
+      Furthermore, elastomer seals swell due to penetrating carbon dioxide and rupture during
+      depressurization.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

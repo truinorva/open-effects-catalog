@@ -3,15 +3,14 @@ id: thermal-expansion
 kind: effect
 home: expand|solid
 functions:
+  - deform|solid
+  - expand|particles
   - expand|solid
-  - expand|gas
-  - move|solid
-  - join|solid
-  - measure|gas
 parameters:
-  - increase|volume
   - increase|size
-  - measure|temperature
+  - increase|surface-area
+  - increase|temperature
+  - increase|volume
 uses: []
 domain:
   id: Physik
@@ -21,7 +20,9 @@ maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmeausdehnung
   - https://en.wikipedia.org/wiki/Thermal_expansion
+  - https://doi.org/10.1063/1.321373
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -30,48 +31,48 @@ text:
   de:
     name: Wärmeausdehnung
     description: >-
-      Die meisten Stoffe dehnen sich beim Erwärmen aus und ziehen sich beim Abkühlen zusammen.
-      In Festkörpern schwingen die Atome mit steigender Temperatur stärker, und weil die Abstoßung
-      beim Zusammenrücken steiler ansteigt als die Anziehung beim Auseinanderrücken, wächst
-      ihr mittlerer Abstand; in Gasen steigt bei gleichem Druck das Volumen proportional zur
-      absoluten Temperatur. Verschiedene Werkstoffe dehnen sich unterschiedlich stark aus,
-      was sich für Stell- und Messzwecke nutzen lässt.
+      Zufuhr von Wärmeenergie verstärkt die Atombewegung in einem Stoff, wodurch der Platzbedarf
+      der Teilchen steigt. Infolgedessen vergrößert sich das äußere Volumen von Festkörpern,
+      Flüssigkeiten oder Gasen, während sinkende Temperaturen zur Verringerung der Abmessungen
+      führen. Das Ausmaß dieser Raumänderung hängt vom jeweiligen Werkstoff ab und verläuft
+      bei anisotropen Materialien richtungsabhängig.
     example: >-
-      Bimetallschalter und -thermometer, Schrumpfverbindungen, Dehnungsfugen an Brücken und
-      Schienen, Heißluftballon, Gasthermometer
-    conditions: >-
-      Eine Temperaturänderung; bei Gasen zusätzlich die Möglichkeit, sich bei konstantem Druck
-      auszudehnen.
+      Bimetallstreifen, Flüssigkeitsthermometer, Dehnungsfuge, Schrumpfpassung, Heißluftballon,
+      Stirlingmotor, Glaskeramiskochfeld
+    conditions: ''
     limits: >-
-      Nicht alle Stoffe dehnen sich aus: Manche Keramiken und Kristalle ziehen sich in bestimmten
-      Temperaturbereichen beim Erwärmen zusammen.
+      Bei Phasenumwandlungen oder nahe dem absoluten Nullpunkt verliert die kontinuierliche
+      Ausdehnung ihre Gültigkeit. Manche Werkstoffe wie Wasser in einem spezifischen Fenster
+      zwischen null und vier Grad Celsius verhalten sich invers und ziehen sich bei Erwärmung
+      zusammen.
     sideEffects: >-
-      Behinderte Ausdehnung erzeugt Wärmespannungen, die Bauteile verbiegen, Verbindungen
-      lockern oder Risse verursachen.
+      Mechanische Blockaden oder Rissbildung entstehen, sobald angrenzende Bauteile am Ausdehnen
+      gehindert werden. Temperaturwechsel bewirken zudem maßliche Abweichungen in Präzisionsmaschinen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Thermal expansion
+    name: Thermal Expansion
     description: >-
-      Most substances expand when heated and contract when cooled. In solids the atoms vibrate
-      more strongly as temperature rises, and because repulsion rises more steeply when they
-      approach than attraction does when they separate, their average spacing grows; in gases
-      at constant pressure the volume rises in proportion to absolute temperature. Different
-      materials expand by different amounts, which can be exploited for actuation and measurement.
+      Supplying thermal energy intensifies atomic vibration within a substance, increasing
+      the spatial requirement of its particles. Consequently, solids, liquids, or gases experience
+      an increase in external volume, whereas decreasing temperatures lead to dimensional
+      reduction. The magnitude of this spatial change depends on the specific material and
+      can be direction-dependent in anisotropic structures.
     example: >-
-      Bimetallic switches and thermometers, shrink fits, expansion joints on bridges and rails,
-      hot-air balloon, gas thermometer
-    conditions: >-
-      A change in temperature; for gases, also freedom to expand at constant pressure.
+      Bimetallstreifen, Flüssigkeitsthermometer, Dehnungsfuge, Schrumpfpassung, Heißluftballon,
+      Stirlingmotor, Glaskeramiskochfeld
+    conditions: ''
     limits: >-
-      Not all substances expand: some ceramics and crystals contract on heating in certain
-      temperature ranges.
+      During phase transitions or near absolute zero, continuous expansion ceases to apply.
+      Certain materials, such as water within a specific window between zero and four degrees
+      Celsius, exhibit inverse behavior and contract upon heating.
     sideEffects: >-
-      Restrained expansion creates thermal stresses that bend components, loosen joints or
-      cause cracks.
+      Mechanical jamming or structural cracking occurs when adjacent components are prevented
+      from expanding. Temperature fluctuations also induce dimensional deviations in precision
+      machinery.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermal-conductivity
+kind: effect
+home: detect|liquid
+functions:
+  - detect|gas
+  - detect|liquid
+  - measure|liquid
+parameters:
+  - measure|heat-conduction
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/W%C3%A4rmeleitf%C3%A4higkeit
+  - https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Wärmeleitfähigkeit
+    description: >-
+      Wärmeleitung transportiert thermische Energie durch ungeordnete Teilchenbewegung entlang
+      eines Temperaturgefälles in einem Medium ohne Stofftransport. Die stoffspezifische Wärmeleitfähigkeit
+      bestimmt dabei die Stärke des resultierenden Wärmestroms je Fläche und Temperaturgradient.
+      In Festkörpern erfolgt dieser Energietransport vor allem durch Gitterschwingungen oder
+      freie Elektronen.
+    example: >-
+      Kühlkörper, Wärmedämmplatte, Lötkolbenspitze, Thermoelement, Wärmeschutzverglasung,
+      Phasenwechselmaterial, Peltier-Element
+    conditions: ''
+    limits: >-
+      Bei extrem hohen Temperaturen schmilzt oder verdampft das leitende Medium. Vakuum unterbricht
+      diesen Transportmechanismus mangels Materie vollständig.
+    sideEffects: >-
+      Unerwünschte thermische Ausdehnung führt zu mechanischen Spannungen im Material. Starke
+      Erwärmung benachbarter Bauteile kann deren Funktion beeinträchtigen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Thermal Conductivity
+    description: >-
+      Thermal conduction transfers thermal energy through random particle motion along a temperature
+      gradient within a medium without mass transport. The material-specific thermal conductivity
+      determines the magnitude of the resulting heat flow per unit area and temperature gradient.
+      In solids, this energy transport occurs primarily via lattice vibrations or free electrons.
+    example: >-
+      Heat sink, thermal insulation board, soldering iron tip, thermocouple, thermal insulation
+      glazing, phase change material, Peltier element
+    conditions: ''
+    limits: >-
+      At extremely high temperatures, the conducting medium melts or vaporizes. A vacuum completely
+      interrupts this transport mechanism due to the absence of matter.
+    sideEffects: >-
+      Unwanted thermal expansion leads to mechanical stress within the material. Strong heating
+      of adjacent components can impair their function.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: evaporative-cooling
+kind: effect
+home: cool|gas
+functions:
+  - change-phase|liquid
+  - cool|gas
+  - cool|liquid
+  - cool|particles
+  - cool|solid
+  - expand|gas
+  - remove|liquid
+parameters:
+  - change|state
+  - decrease|quantity
+  - decrease|temperature
+  - increase|humidity
+  - increase|volume
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/K%C3%A4ltemaschine
+  - https://en.wikipedia.org/wiki/Evaporative_cooler
+authors:
+  - Tim Kunkelmann
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Verdunstungskühlung
+    description: >-
+      Flüssiges Wasser entzieht der Umgebungsluft thermische Energie, um den Phasenübergang
+      in den gasförmigen Zustand zu vollziehen. Dadurch sinkt die fühlbare Temperatur der
+      Luft, während deren Feuchtigkeitsgehalt ansteigt. Dieser Vorgang wandelt sensible Wärme
+      in latente Wärme um, ohne dass sich die Enthalpie des Gesamtsystems ändert.
+    example: >-
+      Kühlturm, Verdunstungskühler, Windfänger, Tonkrugkühler, Sumpfkühler, Nasskühlturm
+    conditions: ''
+    limits: >-
+      Die Kühlwirkung bricht zusammen, wenn die relative Luftfeuchtigkeit der Umgebung einhundert
+      Prozent erreicht. Zudem limitiert die Feuchtkugeltemperatur die minimal erreichbare
+      Abkühlung der Luft.
+    sideEffects: >-
+      Der kontinuierliche Eintrag von Feuchtigkeit in geschlossene Räume kann zu Schimmelbildung
+      führen. Zudem begünstigt das stehende, warme Wasser in den Anlagen das Wachstum von
+      Krankheitserregern wie Legionellen.
+    kind: geprueft
+    author: Tim Kunkelmann
+    model: gemini-3.5-flash
+    updated: '2026-11-11'
+  en:
+    name: Evaporative Cooling
+    description: >-
+      Liquid water extracts thermal energy from the surrounding air to undergo the phase transition
+      into a gaseous state. This reduces the sensible temperature of the air while increasing
+      its moisture content. This process converts sensible heat into latent heat at a constant
+      total enthalpy.
+    example: >-
+      Cooling tower, Evaporative cooler, Windcatcher, Zeer pot, Swamp cooler, Wet cooling
+      tower
+    conditions: ''
+    limits: >-
+      The cooling effect stops when the relative humidity of the ambient air reaches one hundred
+      percent. Additionally, the wet-bulb temperature limits the minimum temperature that
+      the air can reach.
+    sideEffects: >-
+      The continuous introduction of moisture into enclosed spaces can lead to mold growth.
+      Furthermore, the standing warm water in the systems promotes the growth of pathogens
+      such as legionella.
+    kind: geprueft
+    author: Tim Kunkelmann
+    model: gemini-3.5-flash
+    updated: '2026-11-11'

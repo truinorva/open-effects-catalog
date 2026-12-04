@@ -4,68 +4,64 @@ kind: effect
 home: change-phase|liquid
 functions:
   - change-phase|liquid
-  - heat|solid
-  - preserve|solid
 parameters:
-  - stabilise|state
+  - change|state
   - decrease|temperature
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Unterk%C3%BChlung_(Thermodynamik)
+  - https://de.wikipedia.org/wiki/Unterk%C3%BChlung
   - https://en.wikipedia.org/wiki/Supercooling
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Unterkühlung (Thermodynamik)
+    name: Unterkühlung
     description: >-
-      Eine Flüssigkeit kann unter ihren Gefrierpunkt abgekühlt werden, ohne zu erstarren,
-      wenn keine Keime vorhanden sind, an denen die ersten Kristalle wachsen könnten. Der
-      Zustand ist metastabil: Eine Erschütterung, ein Impfkristall oder ein Staubkorn löst
-      die Kristallisation aus, die sich dann rasch durch die ganze Flüssigkeit ausbreitet
-      und die Schmelzwärme schlagartig freisetzt.
+      Flüssigkeiten kühlen unter ihren Schmelzpunkt ab, ohne zu erstarren. Dies geschieht,
+      wenn Keime für die Kristallbildung fehlen. Erst ein Phasenübergang oder ein Erschütterungsimpuls
+      löst die plötzliche Kristallisation unter Wärmeabgabe aus.
     example: >-
-      Wärmekissen mit Natriumacetat-Trihydrat, unterkühlte Wolkentröpfchen und Wolkenimpfung,
-      Lagerung von Lebensmitteln und Organen knapp unter 0 °C ohne Eisbildung, Eisregen
-    conditions: >-
-      Reine Flüssigkeit ohne Keime, glatte Gefäßwände und langsames, erschütterungsfreies
-      Abkühlen.
+      Latentwärmespeicher, Handwärmer, Kryokonservierung biologischer Proben, Wolkenkammer,
+      Gefriertrocknung
+    conditions: ''
     limits: >-
-      Unterhalb einer stoffabhängigen Grenze setzt spontane Keimbildung ein; bei Wasser liegt
-      sie bei etwa −40 °C.
+      Die Unterkühlung bricht zusammen, sobald Verunreinigungen, Erschütterungen oder die
+      homogene Nukleationstemperatur erreicht werden. Bei Wasser liegt diese Grenze unter
+      Normaldruck bei etwa minus 48 Grad Celsius.
     sideEffects: >-
-      Unterkühlte Wassertropfen gefrieren beim Aufprall und verursachen Eisregen und die Vereisung
-      von Flugzeugen.
+      Schlagartige Eisbildung blockiert Ventile oder beschädigt Oberflächen. Die unkontrollierte
+      Freisetzung der Kristallisationswärme kann thermische Spannungen im Material erzeugen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Supercooling
     description: >-
-      A liquid can be cooled below its freezing point without solidifying if there are no
-      nuclei on which the first crystals could grow. The state is metastable: a jolt, a seed
-      crystal or a speck of dust triggers crystallisation, which then spreads rapidly through
-      the whole liquid and releases the latent heat of fusion abruptly.
+      Liquids cool below their freezing point without solidifying. This occurs in the absence
+      of nucleation sites that initiate crystallization. A phase transition or mechanical
+      shock triggers sudden crystallization, releasing latent heat.
     example: >-
-      Heat packs with sodium acetate trihydrate, supercooled cloud droplets and cloud seeding,
-      storing food and organs just below 0 °C without ice formation, freezing rain
-    conditions: >-
-      Pure liquid without nuclei, smooth vessel walls and slow cooling without vibration.
+      Latent heat storage, hand warmer, cryopreservation of biological samples, cloud chamber,
+      freeze-drying
+    conditions: ''
     limits: >-
-      Below a material-specific limit spontaneous nucleation sets in; for water it lies at
-      about −40 °C.
+      Supercooling collapses upon contact with impurities, mechanical vibration, or when reaching
+      the homogeneous nucleation temperature. For water under standard pressure, this limit
+      is approximately minus 48 degrees Celsius.
     sideEffects: >-
-      Supercooled water droplets freeze on impact, causing freezing rain and aircraft icing.
+      Abrupt ice formation blocks valves or damages surfaces. The uncontrolled release of
+      crystallization heat can induce thermal stress in materials.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

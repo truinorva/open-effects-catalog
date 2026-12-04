@@ -1,26 +1,27 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: shock-wave
 kind: effect
-home: compress|gas
+home: deform|gas
 functions:
   - compress|gas
+  - deform|gas
   - heat|gas
-  - disassemble|solid
-  - deform|solid
 parameters:
+  - change|shape
   - increase|pressure
   - increase|temperature
-  - increase|density
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Sto%C3%9Fwelle
   - https://en.wikipedia.org/wiki/Shock_wave
+  - https://doi.org/10.1017/s0022112057000130
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -29,48 +30,47 @@ text:
   de:
     name: Stoßwelle
     description: >-
-      Eine Stoßwelle ist eine sehr dünne Front, an der Druck, Dichte und Temperatur eines
-      Mediums sprunghaft ansteigen; sie läuft schneller als der Schall durch das ungestörte
-      Medium. Sie entsteht, wenn sich ein Körper mit Überschallgeschwindigkeit bewegt oder
-      schlagartig viel Energie frei wird, etwa bei einer Explosion, weil die Störungen dann
-      nicht mehr vorauslaufen und sich ausgleichen können.
+      Überschreitet eine Störung die lokale Schallgeschwindigkeit eines verdichtbaren Mediums,
+      kumulieren die Druckfronten zu einer extrem schmalen Übergangszone. Innerhalb dieser
+      Zone steigen Druck, Temperatur und Dichte des Mediums abrupt an. Die starke Dissipation
+      führt dazu, dass die Welle mit zunehmendem Abstand schnell Energie verliert und in eine
+      gewöhnliche Schallwelle übergeht.
     example: >-
-      Überschallknall, Stoßwellen-Lithotripsie gegen Nierensteine, Explosionsumformen von
-      Blechen, Stoßwellenrohr für Hochtemperatur-Reaktionsuntersuchungen, Verdichtungsstöße
-      im Einlauf von Überschall-Triebwerken
-    conditions: >-
-      Bewegung schneller als die Schallgeschwindigkeit des Mediums oder schlagartige Energiefreisetzung.
+      Extrakorporale Stoßwellenlithotripsie, Extrakorporale Stoßwellentherapie, Knallgasdetonation,
+      Detonationssynthese, Überschallwindkanal, Explosionivumformen, Meteoritenimpaktforschung,
+      Tscherenkow-Detektor
+    conditions: ''
     limits: >-
-      Mit wachsender Entfernung von der Quelle wird die Stoßwelle schwächer und geht schließlich
-      in eine gewöhnliche Schallwelle über.
+      In inkompressiblen Medien oder bei Unterbrechung des Überschallstroms bildet sich keine
+      Stoßfront aus. Extrem hohe Amplituden zerfallen durch die starke Entropiezunahme rasch
+      auf große Distanzen.
     sideEffects: >-
-      Der Durchgang durch den Stoß ist verlustbehaftet, was beim Überschallflug Wellenwiderstand
-      verursacht; starke Stöße können Bauwerke und Gewebe schädigen.
+      Ruptur von Gewebe oder Bauteilen durch die schlagartige Druckbelastung. Starker Druckverlust
+      im Nachlauf sowie extreme Lärm- und Wärmeentwicklung.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Shock wave
+    name: Shock Wave
     description: >-
-      A shock wave is a very thin front across which the pressure, density and temperature
-      of a medium jump abruptly; it travels faster than sound through the undisturbed medium.
-      It forms when a body moves at supersonic speed or a large amount of energy is released
-      suddenly, for example in an explosion, because the disturbances can no longer run ahead
-      and even out.
+      When a disturbance exceeds the local speed of sound in a compressible medium, pressure
+      fronts accumulate into an extremely narrow transition zone. Across this zone, the pressure,
+      temperature, and density of the medium rise abruptly. Strong energy dissipation causes
+      the wave to quickly lose energy over distance and decay into a conventional sound wave.
     example: >-
-      Sonic boom, shock wave lithotripsy of kidney stones, explosive forming of sheet metal,
-      shock tubes for high-temperature reaction studies, compression shocks in supersonic
-      engine inlets
-    conditions: >-
-      Motion faster than the speed of sound in the medium, or sudden release of energy.
+      Extracorporeal shock wave lithotripsy, Extracorporeal shock wave therapy, Oxyhydrogen
+      detonation, Detonation synthesis, Supersonic wind tunnel, Explosive forming, Meteorite
+      impact research, Cherenkov detector
+    conditions: ''
     limits: >-
-      With growing distance from the source the shock weakens and finally turns into an ordinary
-      sound wave.
+      No shock front forms in incompressible media or when the supersonic flow is interrupted.
+      Extremely high amplitudes decay rapidly over large distances due to the sharp increase
+      in entropy.
     sideEffects: >-
-      Passage through the shock is lossy, which causes wave drag in supersonic flight; strong
-      shocks can damage structures and tissue.
+      Rupture of tissue or structural components caused by the sudden pressure load. Significant
+      total pressure loss downstream, accompanied by severe noise and heat generation.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

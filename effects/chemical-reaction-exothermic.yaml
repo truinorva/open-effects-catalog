@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: chemical-reaction-exothermic
+kind: effect
+home: heat|particles
+functions:
+  - heat|particles
+  - produce|gas
+  - produce|liquid
+parameters:
+  - increase|temperature
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Exotherme_Reaktion
+  - https://en.wikipedia.org/wiki/Chemical_reaction
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Chemische Reaktion (exotherm)
+    description: >-
+      Bei einer exothermen chemischen Reaktion besitzen die Produkte einen niedrigeren Enthalpiewert
+      als die Ausgangsstoffe. Die Differenz der Bindungsenergien wird bei konstantem Druck
+      als Wärmeenergie an die Systemumgebung abgegeben. Um den Prozess zu starten, muss dem
+      System initial eine spezifische Aktivierungsenergie zugeführt werden.
+    example: >-
+      Aluminothermischer Schweißprozess, Haber-Bosch-Verfahren, Kontaktverfahren, Technisches
+      Taschenwärmekissen, Zementhydratation, Thermitreaktion
+    conditions: ''
+    limits: >-
+      Sobald die notwendige Aktivierungsenergie unterschritten wird oder die Edukte verbraucht
+      sind, kommt der Stoffumsatz zum Erliegen. Ungesteuerte Temperaturanstiege können zudem
+      thermische Zersetzungsreaktionen auslösen oder das chemische Gleichgewicht unerwünscht
+      verschieben.
+    sideEffects: >-
+      Freigesetzte thermische Energie führt ohne gezielte Kühlung zu hoher Wärmeentwicklung,
+      was Beschädigungen am Reaktor oder ein thermisches Durchgehen auslösen kann.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Chemical Reaction (Exothermic)
+    description: >-
+      In an exothermic chemical reaction, the products have a lower enthalpy value than the
+      starting materials. At constant pressure, the difference in bond energies is released
+      into the surrounding environment as thermal energy. To initiate the process, a specific
+      activation energy must initially be supplied to the system.
+    example: >-
+      Aluminothermic welding process, Haber-Bosch process, Contact process, Chemical hand
+      warmer, Cement hydration, Thermite reaction
+    conditions: ''
+    limits: >-
+      If the required activation energy is not reached or the reactants are depleted, the
+      reaction stops. Uncontrolled temperature increases can also trigger thermal decomposition
+      or undesirably shift the chemical equilibrium.
+    sideEffects: >-
+      The released thermal energy causes high heat accumulation without targeted cooling,
+      which can lead to reactor damage or thermal runaway.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

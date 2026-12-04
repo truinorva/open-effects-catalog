@@ -1,25 +1,23 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: birefringence
 kind: effect
-home: orient|field
+home: move|field
 functions:
-  - orient|field
+  - move|field
   - separate|field
-  - measure|solid
-  - detect|solid
 parameters:
-  - change|polarisation
-  - measure|pressure
+  - change|position
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Doppelbrechung
   - https://en.wikipedia.org/wiki/Birefringence
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -28,49 +26,46 @@ text:
   de:
     name: Doppelbrechung
     description: >-
-      In optisch anisotropen Stoffen hängt die Brechzahl von der Polarisations- und Ausbreitungsrichtung
-      des Lichts ab. Ein Lichtstrahl wird deshalb in zwei senkrecht zueinander polarisierte
-      Teilstrahlen aufgespalten, die unterschiedlich schnell laufen und verschieden stark
-      gebrochen werden. Die Anisotropie stammt aus einer richtungsabhängigen Kristallstruktur
-      oder wird durch mechanische Spannung, elektrische Felder oder Molekülorientierung hervorgerufen.
+      Ein optisch anisotropes Medium spaltet einen einfallenden Lichtstrahl in zwei unterschiedlich
+      polarisierte Teilstrahlen auf. Das Phänomen entsteht durch anisotrope Brechungsindizes
+      im Material, wodurch die Ausbreitungsgeschwindigkeit der Wellenkomponenten von ihrer
+      Polarisationsrichtung abhängt. Ist das Medium ungleichmäßig aufgebaut oder steht es
+      unter Spannung, legen ordentlicher und außerordentlicher Strahl verschiedene Wege zurück.
     example: >-
-      Kalkspat, Polarisationsprismen, Verzögerungsplatten (Lambda/4, Lambda/2), Spannungsoptik
-      zur Spannungsanalyse, Polarisationsmikroskopie von Mineralien, Flüssigkristallanzeigen
-    conditions: >-
-      Optisch anisotropes Material, z. B. nichtkubische Kristalle, gereckte Kunststoffe oder
-      verspanntes Glas.
+      Spannungsoptische Prüfbank, Verzögerungsplatte, Rochon-Prisma, Nicol-Prisma, Wollaston-Prisma,
+      Flüssigkristallanzeige, Polarisationsmikroskop
+    conditions: ''
     limits: >-
-      Der Gangunterschied hängt von der Wellenlänge ab, sodass Verzögerungsplatten nur in
-      einem begrenzten Wellenlängenbereich exakt wirken.
+      Bei Lichtausbreitung exakt entlang einer optischen Achse des Kristalls unterbleibt die
+      Aufspaltung in zwei Komponenten. Stark steigende Temperaturen verändern die Kristallstruktur
+      oder schmelzen das Material, was die Anisotropie aufhebt.
     sideEffects: >-
-      Ungewollte Doppelbrechung in verspanntem Glas oder spritzgegossenen Kunststofflinsen
-      und -fenstern verschlechtert die Abbildung und erzeugt unter polarisiertem Licht farbige
-      Streifenmuster.
+      Unerwünschte Doppelbrechung in optischen Komponenten erzeugt Bildunschärfen, Verzerrungen
+      oder Verfälschungen des Polarisationszustands.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Birefringence
     description: >-
-      In optically anisotropic materials the refractive index depends on the polarisation
-      and direction of propagation of the light. A beam is therefore split into two perpendicularly
-      polarised beams that travel at different speeds and are refracted differently. The anisotropy
-      comes from a direction-dependent crystal structure or is induced by mechanical stress,
-      electric fields or molecular orientation.
+      An optically anisotropic medium splits an incoming light beam into two components with
+      orthogonal polarizations. This behavior results from direction-dependent refractive
+      indices within the material, causing the propagation speed of the wave components to
+      vary with their polarization state. Unless the light travels precisely along a symmetry
+      axis, the ordinary and extraordinary rays diverge along different paths.
     example: >-
-      Calcite, polarising prisms, wave plates (quarter-wave, half-wave), photoelastic stress
-      analysis, polarised-light microscopy of minerals, liquid crystal displays
-    conditions: >-
-      Optically anisotropic material, e.g. non-cubic crystals, stretched plastics or stressed
-      glass.
+      Photoelastic test bench, waveplate, Rochon prism, Nicol prism, Wollaston prism, liquid
+      crystal display, polarizing microscope
+    conditions: ''
     limits: >-
-      The phase retardation depends on wavelength, so wave plates work exactly only over a
-      limited wavelength range.
+      Light propagating exactly parallel to an optical axis of the crystal experiences no
+      splitting into separate rays. High temperatures can alter the crystal lattice or melt
+      the medium, eliminating its anisotropic properties.
     sideEffects: >-
-      Unwanted birefringence in stressed glass or injection-moulded plastic lenses and windows
-      degrades imaging and produces coloured fringes under polarised light.
+      Unintended birefringence in optical elements causes image blurring, distortion, or unwanted
+      changes in the light's polarization state.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

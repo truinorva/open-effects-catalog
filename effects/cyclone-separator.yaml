@@ -1,26 +1,22 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: cyclone-separator
 kind: application
-home: separate|gas
+home: rotate|liquid
 functions:
-  - separate|gas
-  - separate|liquid
-  - remove|gas
-  - separate|particles
-parameters:
-  - increase|purity
+  - rotate|liquid
+parameters: []
 uses:
-  - centrifugal-force
-  - swirling-flow
+  - vortex-flow
 domain:
-  id: Verfahrenstechnik
-  de: Verfahrenstechnik
-  en: Process engineering
+  id: ''
+  de: ''
+  en: ''
 maturity: reife
 sources:
   - https://de.wikipedia.org/wiki/Fliehkraftabscheider
   - https://en.wikipedia.org/wiki/Cyclonic_separation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -29,38 +25,49 @@ text:
   de:
     name: Zyklonabscheider
     description: >-
-      Ein partikelbeladener Gas- oder Flüssigkeitsstrom wird tangential in einen zylindrisch-konischen
-      Behälter geleitet und in schnelle Drehung versetzt. Die Fliehkraft schleudert die schwereren
-      Teilchen an die Wand, wo sie in einen Sammelbehälter abrutschen, während das gereinigte
-      Fluid in einem inneren Wirbel nach oben durch das Tauchrohr austritt.
+      Ein tangential oder axial eingeleiteter Fluidstrom wird im Inneren eines Hohlkörpers
+      in eine schraubenförmige Drehbewegung versetzt. Die auf die enthaltenen Partikel oder
+      Tröpfchen wirkende Zentrifugalkraft drängt Bestandteile höherer Dichte nach außen an
+      die Gehäusewand, wo sie durch Geschwindigkeitsverlust nach unten gleiten. Das von den
+      schwereren Bestandteilen befreite Medium steigt im Zentrum durch ein zentrales Rohrelement
+      nach oben ab.
     example: >-
-      Beutellose Staubsauger, Vorabscheider in Sägewerken und Zementwerken, Hydrozyklone in
-      der Erzaufbereitung, Abscheidung von Katalysatorstaub in Raffinerien
-    conditions: >-
-      Teilchen, die deutlich dichter sind als das Fluid, und eine ausreichend hohe Eintrittsgeschwindigkeit.
+      Hydrozyklon, Axialabscheider, Multizyklon, Staubabsaugung in Mühlen, Messgaskühler,
+      Vorabscheider für Verbrennungsmotoren, beutelloser Staubsauger
+    conditions: ''
     limits: >-
-      Feinstaub im Bereich weniger Mikrometer und darunter wird nur unvollständig abgeschieden.
-    sideEffects: Druckverlust, Wandverschleiß durch abrasive Teilchen und Geräusche.
+      Sehr feine Schwebstoffe und Aerosole mit geringer Masse folgen der Gasströmung zum Auslass
+      und verbleiben im Gemisch. Zudem verringern extreme Abrasivität der Feststoffe oder
+      sehr hohe Viskositäten des Trägermediums den Abscheidegrad deutlich.
+    sideEffects: >-
+      Körner und scharfe Partikel verursachen kontinuierlichen Materialabtrag an den Innenwänden
+      des Gehäuses. Hohe Strömungsgeschwindigkeiten führen zudem zu einem spürbaren Druckabfall
+      im Gesamtsystem.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Cyclone separator
     description: >-
-      A particle-laden stream of gas or liquid enters a cylindrical-conical vessel tangentially
-      and is set into rapid rotation. Centrifugal force flings the heavier particles to the
-      wall, where they slide down into a collection hopper, while the cleaned fluid leaves
-      upwards in an inner vortex through the vortex finder.
+      A tangentially or axially introduced fluid stream is forced into a helical rotational
+      movement inside a hollow body. The centrifugal force acting on the contained particles
+      or droplets pushes higher-density components outward against the housing wall, where
+      loss of velocity causes them to slide downward. The medium, freed from heavier components,
+      rises in the center through a central pipe element.
     example: >-
-      Bagless vacuum cleaners, pre-separators in sawmills and cement plants, hydrocyclones
-      in ore processing, separation of catalyst dust in refineries
-    conditions: >-
-      Particles considerably denser than the fluid and a sufficiently high inlet velocity.
+      Hydrocyclone, axial separator, multicyclone, dust extraction in mills, sample gas cooler,
+      pre-cleaner for internal combustion engines, bagless vacuum cleaner
+    conditions: ''
     limits: >-
-      Fine dust in the range of a few micrometres and below is separated only incompletely.
-    sideEffects: Pressure loss, wall wear from abrasive particles, and noise.
+      Very fine suspended solids and aerosols with low mass follow the gas flow to the outlet
+      and remain in the mixture. Furthermore, extreme abrasiveness of the solids or very high
+      viscosities of the carrier medium significantly reduce separation efficiency.
+    sideEffects: >-
+      Grit and sharp particles cause continuous material erosion on the inner walls of the
+      housing. High flow velocities also lead to a noticeable pressure drop across the entire
+      system.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

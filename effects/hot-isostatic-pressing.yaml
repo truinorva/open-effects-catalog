@@ -1,24 +1,30 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: hot-isostatic-pressing
-kind: application
-home: compress|solid
+kind: effect
+home: compress|particles
 functions:
-  - compress|solid
   - compress|particles
-  - join|solid
+  - compress|solid
+  - deform|solid
+  - heat|solid
 parameters:
   - decrease|porosity
+  - decrease|volume
   - increase|density
+  - increase|hardness
+  - increase|strength
 uses: []
 domain:
-  id: Materialwissenschaft
-  de: Materialwissenschaft
-  en: Materials science
-maturity: reife
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Hei%C3%9Fisostatisches_Pressen
   - https://en.wikipedia.org/wiki/Hot_isostatic_pressing
+  - https://doi.org/10.1016/j.msea.2015.08.078
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,42 +33,47 @@ text:
   de:
     name: Heißisostatisches Pressen (HIP)
     description: >-
-      Bauteile oder in Kapseln eingeschlossenes Pulver werden in einem Druckbehälter gleichzeitig
-      hoher Temperatur und einem allseitigen Gasdruck, meist Argon, ausgesetzt. Durch Kriechen
-      und Diffusion schließen sich innere Poren und Hohlräume, und der Werkstoff wird nahezu
-      vollständig dicht; weil der Druck von allen Seiten gleich wirkt, schrumpft das Teil
-      gleichmäßig und behält seine Form.
+      Ein Werkstück wird in einem Kessel gleichzeitig sehr hohen Temperaturen und einem allseitig
+      gleichmäßigen Gasdruck ausgesetzt. Der hydrostatische Druck schließt Hohlräume im Materialinneren
+      durch plastische Verformung, Kriechen sowie Diffusion und verdichtet Pulver oder Sinterkörper
+      vollständig.
     example: >-
-      Nachverdichten von Turbinenschaufeln und Feingussteilen, pulvermetallurgische Werkzeugstähle
-      und Superlegierungen, Nachbehandlung metallischer 3D-Druckteile, Diffusionsschweißen
-      und Plattieren
-    conditions: >-
-      Hohe Temperatur unterhalb des Schmelzpunkts und hoher allseitiger Gasdruck.
+      Turbinenschaufel-Nachverdichtung, Hüttenpulvermetallurgie-Bauteile herstellen, PM-HIP-Kapselpressen,
+      Selektives-Laserschmelzen-Nachbearbeitung, Keramik-Kernbrennstoff-Konditionierung, Titanguss-Entporung
+    conditions: ''
     limits: >-
-      Nur geschlossene innere Poren schließen sich, zur Oberfläche offene Poren nur bei gekapselten
-      Teilen; zudem sind die Anlagen teuer und arbeiten chargenweise.
-    sideEffects: Die lange Haltezeit bei hoher Temperatur kann Kornwachstum verursachen.
+      Gaseinschlussstellen mit Verbindung zur Außenfläche lassen sich nicht verdichten, weil
+      das Gas in die offenen Poren dringt und den Druckausgleich verhindert. Zudem begrenzen
+      die maximale Kesselgröße und extrem lange Prozesszyklen den Durchsatz.
+    sideEffects: >-
+      Hohe Betriebskosten durch teure Edelgase wie Argon und den enormen Energiebedarf für
+      die Beheizung des Druckbehälters. Feuchtigkeitsspuren im Gasraum führen bei reaktiven
+      Metallen wie Titan zu Versprödung oder Oberflächenoxidation.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Hot isostatic pressing (HIP)
+    name: Hot Isostatic Pressing (HIP)
     description: >-
-      Components or powder sealed in capsules are exposed in a pressure vessel to high temperature
-      and an all-round gas pressure, usually argon, at the same time. Creep and diffusion
-      close internal pores and cavities and the material becomes almost fully dense; because
-      the pressure acts equally from all sides, the part shrinks uniformly and keeps its shape.
+      A component inside a pressure vessel is subjected to high temperatures and uniform omnidirectional
+      gas pressure simultaneously. This hydrostatic pressure closes internal voids through
+      plastic deformation, creep, and diffusion, resulting in fully dense powdered or cast
+      materials.
     example: >-
-      Densifying turbine blades and investment castings, powder-metallurgy tool steels and
-      superalloys, post-treatment of metal 3D-printed parts, diffusion bonding and cladding
-    conditions: >-
-      High temperature below the melting point and high all-round gas pressure.
+      Turbine blade densification, Powder metallurgy component manufacturing, PM-HIP capsule
+      consolidation, Selective laser melting post-processing, Ceramic nuclear waste conditioning,
+      Titanium casting pore elimination
+    conditions: ''
     limits: >-
-      Only closed internal pores are eliminated, and surface-connected pores only in encapsulated
-      parts; moreover, the equipment is expensive and works in batches.
-    sideEffects: The long hold at high temperature can cause grain growth.
+      Pores connected to the outer surface cannot be consolidated because the pressurizing
+      gas enters the openings and neutralizes the pressure differential. Vessel dimensions
+      and long heating cycle times constrain maximum part size and throughput.
+    sideEffects: >-
+      High operational costs stem from expensive inert gases like argon and heavy energy consumption
+      during heating. Residual moisture inside the vessel oxidizes or embrittles reactive
+      metals such as titanium.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: screw-conveying
+kind: effect
+home: move|particles
+functions:
+  - move|particles
+parameters:
+  - change|position
+  - increase|speed
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Screw_conveyor
+  - https://doi.org/10.1016/j.ces.2021.116654
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schneckenförderung
+    description: >-
+      Eine rotierende Wendel in einem Rohr oder einer Rinne verschiebt Schüttgüter oder zähflüssige
+      Medien entlang der Drehachse. Die Wände des Gehäuses verhindern das Mitdrehen des Förderguts,
+      wodurch eine kontinuierliche Axialbewegung entsteht. Der Volumenstrom hängt direkt von
+      der Drehzahl des Gewindes ab.
+    example: >-
+      Getreideschnecke, Schneckenförderer, Fleischwolf, Spritzgießschnecke, Schneefräse, Eisbearbeitungsmaschine,
+      Pelletsockelheizung
+    conditions: ''
+    limits: >-
+      Bei steigendem Neigungswinkel sinkt die Förderleistung steil ab. Grobstückige oder stark
+      klebende Güter blockieren die Wendel.
+    sideEffects: >-
+      Reibung zwischen Fördergut, Schnecke und Gehäuse führt zu Klemmern, Zerkleinerung des
+      Materials sowie mechanischem Verschleiß.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Screw Conveying
+    description: >-
+      A rotating helical blade inside a pipe or trough moves bulk solids or viscous fluids
+      along the rotational axis. The enclosure walls prevent the material from rotating with
+      the blade, generating continuous axial motion. The volumetric flow rate directly correlates
+      with the shaft rotation speed.
+    example: >-
+      grain auger, screw conveyor, meat grinder, injection molding screw, snowblower, ice
+      resurfacer, pellet stove feed screw
+    conditions: ''
+    limits: >-
+      Conveying capacity drops sharply as the incline angle increases. Large chunks or highly
+      cohesive materials jam the helical blade.
+    sideEffects: >-
+      Friction between the conveyed medium, screw, and casing causes material degradation,
+      jamming, and mechanical wear.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

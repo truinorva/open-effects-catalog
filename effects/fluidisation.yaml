@@ -3,12 +3,13 @@ id: fluidisation
 kind: effect
 home: move|particles
 functions:
-  - move|particles
+  - heat|particles
   - mix|particles
-  - separate|particles
+  - move|particles
 parameters:
+  - change|position
   - decrease|density
-  - increase|homogeneity
+  - decrease|friction
 uses: []
 domain:
   id: Verfahrenstechnik
@@ -16,9 +17,10 @@ domain:
   en: Process engineering
 maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Fluidisierung
-  - https://en.wikipedia.org/wiki/Fluidization
+  - https://de.wikipedia.org/wiki/Wirbelschicht
+  - https://en.wikipedia.org/wiki/Fluidized_bed
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,43 +29,47 @@ text:
   de:
     name: Fluidisierung
     description: >-
-      Strömt ein Gas oder eine Flüssigkeit von unten durch eine Schüttung, wächst der Druckverlust
-      mit der Geschwindigkeit, bis er dem Gewicht der Schüttung je Fläche entspricht. Dann
-      werden die Teilchen vom Fluid getragen, die Schüttung lockert sich auf und verhält sich
-      wie eine Flüssigkeit: Sie fließt, bildet eine waagerechte Oberfläche, und leichte Körper
-      schwimmen auf ihr.
+      Ein von unten aufsteigender Gas- oder Flüssigkeitsstrom hebt ein Pulver oder Granulat
+      an und hält die Teilchen in der Schwebe. Das Gemisch verhält sich dadurch wie eine Flüssigkeit,
+      nimmt deren Strömungsformen an und weist ein ebenerdiges Niveau auf. In diesem Zustand
+      mischen sich Feststoff und Medium intensiv, was den Stoff- und Wärmeaustausch stark
+      beschleunigt.
     example: >-
-      Wirbelschichtreaktoren und -trockner, Fließrinnen zur pneumatischen Förderung von Pulvern,
-      trockene Dichtesortierung von Kohle, Wirbelsintern
-    conditions: >-
-      Fluidgeschwindigkeit zwischen der Lockerungsgeschwindigkeit und der Sinkgeschwindigkeit
-      der Teilchen.
+      Wirbelschichttrockner, Wirbelschichtreaktor, Wirbelschichtfeuerung, Wirbelschicht-Gefriertunnel,
+      Wirbelschicht-Beschichtungsanlage, Fluid-Catalytic-Cracking-Anlage, Winkler-Generator
+    conditions: ''
     limits: >-
-      Sehr feine, kohäsive Pulver bilden Kanäle statt zu fluidisieren, sehr grobe Teilchen
-      neigen zu Blasen- und Stoßbildung.
-    sideEffects: Abrieb der Teilchen und Austrag von Feinanteilen.
+      Bei zu geringer Strömung bleibt die Schüttung fest, während ein zu starker Volumenstrom
+      das Material komplett aus dem Behälter bläst. Extreme Teilchengrößen, stark unregelmäßige
+      Partikelformen oder feuchte, klebrige Stoffe verhindern das schwebende Verhalten.
+    sideEffects: >-
+      Die permanente Reibung der Teilchen aneinander sowie an den Fassungswänden führt zu
+      starkem mechanischem Verschleiß und Staubentwicklung. Zudem erfordert das kontinuierliche
+      Einblasen des Strömungsmediums viel Energie.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Fluidisation
+    name: Fluidization
     description: >-
-      When a gas or liquid flows upwards through a bed of particles, the pressure drop rises
-      with velocity until it equals the weight of the bed per unit area. The particles are
-      then carried by the fluid, the bed loosens and behaves like a liquid: it flows, forms
-      a level surface, and light objects float on it.
+      An upward gas or liquid flow lifts a powder or granular material and holds the particles
+      in suspension. The mixture then behaves like a fluid, adapting to its flow patterns
+      and forming a horizontal surface level. In this state, solid and medium mix intensely,
+      greatly accelerating heat and mass transfer.
     example: >-
-      Fluidised bed reactors and dryers, air slides for pneumatic conveying of powders, dry
-      density separation of coal, fluidised bed powder coating
-    conditions: >-
-      Fluid velocity between the minimum fluidisation velocity and the terminal settling velocity
-      of the particles.
+      Fluidized bed dryer, Fluidized bed reactor, Fluidized bed combustion, Fluidized bed
+      IQF freezer, Fluidized bed coater, Fluid catalytic cracking unit, Winkler generator
+    conditions: ''
     limits: >-
-      Very fine, cohesive powders form channels instead of fluidising, while very coarse particles
-      tend towards bubbling and slugging.
-    sideEffects: Particle attrition and carry-over of fines.
+      Insufficient flow leaves the bed static, whereas excessively high flow rates blow the
+      material out of the vessel entirely. Extreme particle sizes, highly irregular particle
+      shapes, or wet, sticky solids prevent proper suspension.
+    sideEffects: >-
+      Continuous friction between particles and against container walls causes severe mechanical
+      wear and dust formation. Additionally, maintaining the constant fluid flow requires
+      significant energy input.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

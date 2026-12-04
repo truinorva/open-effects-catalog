@@ -95,6 +95,10 @@ If you rewrote a draft substantially, add yourself to `authors` as well.
 
 Entries imported from the TRIZ Effects Database count as reviewed: TRIZ
 Consulting Group releases every entry through a reviewer before publishing it.
+The drafts taken over from its curation page on 2026-12-04
+(`tools/import_tcg_curation.py`) were not released there; they carry
+`origin: triz-consulting` with `review.status: ungeprueft` and are reviewed
+here like every other draft.
 
 ## Changing the vocabulary
 

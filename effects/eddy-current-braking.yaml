@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: eddy-current-braking
+kind: effect
+home: stop|field
+functions:
+  - stop|field
+  - stop|solid
+parameters:
+  - decrease|speed
+  - increase|force
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Wirbelstrombremse
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Wirbelstrombremse
+    description: >-
+      Ein elektrischer Leiter bewegt sich relativ zu einem Magnetfeld, wodurch im Metall kreisförmige
+      Ströme induziert werden. Diese Induktionsströme bauen ihr eigenes Magnetfeld auf, das
+      nach der Lenzschen Regel der Ursachenbewegung entgegenwirkt und die Relativbewegung
+      abbremst. Die kinetische Energie wandelt sich dabei durch den elektrischen Widerstand
+      des Materials komplett in Wärme um.
+    example: >-
+      Lineare Wirbelstrombremse bei Hochgeschwindigkeitszügen, Wirbelstrom-Retarder in Nutzfahrzeugen,
+      Fallturm-Bremssystem, Ergometer-Belastungseinheit, Freifall-Fahrgeschäft-Bremse, Ferraris-Stromzähler
+    conditions: ''
+    limits: >-
+      Bei schwindender Relativgeschwindigkeit fällt die Gegenkraft exponentiell ab, sodass
+      im Stillstand keine Haltekraft mehr wirkt. Umfängliche Risse oder kammartige Strukturen
+      im Leiter unterbrechen die Strompfade und verringern die Bremswirkung deutlich.
+    sideEffects: >-
+      Die umgewandelte Bewegungsenergie führt zu starker Erwärmung des Leitermaterials und
+      angrenzender Bauteile.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Eddy Current Braking
+    description: >-
+      An electrical conductor moves relative to a magnetic field, inducing circular currents
+      within the metal. According to Lenz's law, these induced currents generate their own
+      magnetic field that opposes the initial motion, thereby decelerating the relative movement.
+      The kinetic energy is fully converted into heat due to the electrical resistance of
+      the material.
+    example: >-
+      Linear eddy current brake in high-speed trains, Eddy current retarder in commercial
+      vehicles, Drop tower braking system, Ergometer resistance unit, Free-fall amusement
+      ride brake, Ferraris electricity meter
+    conditions: ''
+    limits: >-
+      As the relative speed approaches zero, the opposing force drops exponentially, leaving
+      no holding force at a complete standstill. Circumferential cracks or comb-like structures
+      in the conductor interrupt the current paths and significantly reduce the braking effect.
+    sideEffects: >-
+      The converted kinetic energy leads to intense heating of the conductive material and
+      adjacent components.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

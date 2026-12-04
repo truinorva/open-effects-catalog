@@ -1,22 +1,24 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: gimbal
-kind: application
+kind: effect
 home: hold|solid
 functions:
   - hold|solid
-  - orient|solid
+  - rotate|solid
 parameters:
+  - change|orientation
   - stabilise|orientation
 uses: []
 domain:
-  id: ''
-  de: ''
-  en: ''
-maturity: reife
+  id: Geometrie
+  de: Geometrie
+  en: Geometry
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Kardanische_Aufh%C3%A4ngung
   - https://en.wikipedia.org/wiki/Gimbal
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -25,35 +27,48 @@ text:
   de:
     name: Kardanische Aufhängung
     description: >-
-      Zwei oder drei ineinander gelagerte Ringe, deren Drehachsen jeweils senkrecht aufeinander
-      stehen, entkoppeln ein Objekt von den Drehbewegungen seines Trägers. Das Objekt behält
-      dadurch seine Lage, etwa durch die Schwerkraft oder einen Kreisel, oder es wird über
-      Motoren in den Achsen aktiv ausgerichtet und stabilisiert.
+      Zwei oder drei verschachtelte, senkrecht zueinander gelagerte Drehringe entkoppeln ein
+      Objekt von den Neigungsbewegungen seiner Umgebung. Durch die freie Beweglichkeit um
+      mehrere Achsen behält der gelagerte Körper seine Orientierung im Raum bei oder richtet
+      sich durch einen tiefen Schwerpunkt stets waagerecht aus. Der physikalische Effekt basiert
+      auf der geometrischen Trennung der Rotationsfreiheitsgrade.
     example: >-
-      Schiffskompass, Kamerastabilisatoren, Kreiselinstrumente, schwenkbare Raketentriebwerke,
-      Schiffschronometer, Schiffslaternen
+      Schiffskompass, Künstlicher Horizont, Kurskreisel, Steadycam, Drohnen-Kameragimbal,
+      Vektorschub-Raketentriebwerk, Einspuranhänger-Kupplung
     conditions: ''
     limits: >-
-      Fallen zwei Achsen zusammen (Gimbal Lock), geht ein Freiheitsgrad verloren.
-    sideEffects: ''
+      Sobald zwei der Drehachsen durch extreme Neigung in einer Ebene parallel zu liegen kommen,
+      geht ein Freiheitsgrad verloren und die Ausrichtung blockiert. Mechanische Reibung in
+      den Gelenklagern kann zudem Störmomente auf das stabilisierte Objekt übertragen.
+    sideEffects: >-
+      Die Gelenkverbindungen verschleißen bei konstanter Schwingungsbelastung und erfordern
+      regelmäßig Wartung oder Schmierung. Zudem erhöht der Schichtenaufbau mehrerer Kardanringe
+      das Eigengewicht und den Raumbedarf des Gesamtsystems.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Gimbal
+    name: Cardan Suspension
     description: >-
-      Two or three nested rings, each with its pivot axis perpendicular to the next, decouple
-      an object from the rotations of its carrier. The object thus keeps its attitude, for
-      example through gravity or a gyroscope, or it is actively aimed and stabilised by motors
-      in the axes.
+      Two or three nested pivot rings mounted orthogonally to each other decouple an object
+      from the tilting movements of its environment. Due to the free movement around multiple
+      axes, the mounted body retains its spatial orientation or remains horizontal through
+      a low center of gravity. The physical effect relies on the geometric separation of rotational
+      degrees of freedom.
     example: >-
-      Ship's compass, camera stabilisers, gyroscopic instruments, gimballed rocket engines,
-      marine chronometers, ship lanterns
+      Schiffskompass, Künstlicher Horizont, Kurskreisel, Steadycam, Drohnen-Kameragimbal,
+      Vektorschub-Raketentriebwerk, Einspuranhänger-Kupplung
     conditions: ''
-    limits: When two axes line up (gimbal lock), one degree of freedom is lost.
-    sideEffects: ''
+    limits: >-
+      When extreme tilting causes two pivot axes to align in the same plane, one degree of
+      freedom is lost and orientation capability locks. Mechanical friction inside the joint
+      bearings can also transfer disturbing torques onto the stabilized object.
+    sideEffects: >-
+      The mechanical joints suffer wear under constant vibration, requiring regular maintenance
+      or lubrication. Additionally, stacking multiple gimbal rings increases both overall
+      weight and spatial requirements.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

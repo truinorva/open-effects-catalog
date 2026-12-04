@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: hydraulic-damping
+kind: effect
+home: stop|field
+functions:
+  - hold|solid
+  - stop|field
+  - stop|solid
+parameters:
+  - decrease|speed
+  - decrease|vibration
+  - increase|pressure
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Schwingungsd%C3%A4mpfer
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Hydraulische Dämpfung
+    description: >-
+      Drosselorgane oder engpassartige Kanäle zwingen eine viskose Flüssigkeit beim Durchströmen
+      zur Disziplinierung ihrer kinetischen Energie. Durch die innere Reibung des Fluids sowie
+      Wirbelbildung an Verengungen wandelt sich die mechanische Verlagerungsarbeit in Wärme
+      um. Der geleistete Widerstand steigt dabei mit der Strömungsgeschwindigkeit des Mediums.
+    example: >-
+      Hydraulischer Teleskopstoßdämpfer, Drehflügeldämpfer, Lenkungsdämpfer, Hydraulik-Endlagendämpfung,
+      Eisenbahnpuffer mit Flüssigkeitsfüllung, Hydraulik-Überströmventil
+    conditions: ''
+    limits: >-
+      Extrem niedrige Temperaturen steigern die Viskosität bis zum Blockieren des Durchflusses,
+      während starke Hitze das Fluid verflüssigt und die Dämpfung abschwächt. Kavitation zerstört
+      bei sehr hohen Kolbengeschwindigkeiten die Oberflächen der Drosselstellen.
+    sideEffects: >-
+      Die dissipated Energie erwärmt die Hydraulikflüssigkeit dauerhaft und verändert deren
+      Fließeigenschaften. Umfassende Dichtsysteme sind erforderlich, deren Verschleiß zu Leckagen
+      und Umweltkontamination führt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Hydraulic Damping
+    description: >-
+      Throttling elements or narrow channels force a viscous liquid to dissipate its kinetic
+      energy during flow. Fluid friction and vortex formation at constrictions convert the
+      mechanical displacement work into heat. The generated resistance increases with the
+      flow velocity of the medium.
+    example: >-
+      Hydraulic telescopic shock absorber, rotary vane damper, steering damper, hydraulic
+      end-position cushioning, fluid-filled railway buffer, hydraulic pressure relief valve
+    conditions: ''
+    limits: >-
+      Extremely low temperatures increase viscosity to the point of blocking flow, while severe
+      heat thins the fluid and weakens damping. Cavitation damages the surfaces of throttles
+      at very high piston speeds.
+    sideEffects: >-
+      The dissipated energy continuously heats the hydraulic fluid and alters its flow properties.
+      Comprehensive sealing systems are required, whose wear leads to leakage and environmental
+      contamination.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

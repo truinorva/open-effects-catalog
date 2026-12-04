@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ribbon-blending
+kind: effect
+home: mix|particles
+functions:
+  - deform|solid
+  - mix|particles
+  - mix|solid
+parameters: []
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Bandfische
+  - https://en.wikipedia.org/wiki/Ribbon_of_Leningrad_Victory
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Bandmischen
+    description: >-
+      Schraubenförmig gewundene Metallbänder bewegen Schüttgüter innerhalb eines ortsfesten
+      Behälters gegensinnig ineinander. Die innere und äußere Wendel fördern das Mischgut
+      in entgegengesetzte Richtungen, wodurch eine kontinuierliche Umlagerung und Durchmischung
+      entsteht. Mechanische Scherkräfte verteilen feste Partikel oder zähe Pasten gleichmäßig
+      im Volumen.
+    example: >-
+      Bandmischer, Doppelpaddelmischer, Pflugscharmischer, Vertikalschneckenmischer
+    conditions: ''
+    limits: >-
+      Bei extrem unterschiedlichen Partikelgrößen oder sehr hohen Dichteunterschieden neigt
+      das Schüttgut zur Entmischung. Hochviskose Knetmassen erfordern zu hohe Drehmomente
+      und blockieren die Wendel.
+    sideEffects: >-
+      Die Reibung zwischen Wandung und Wendel führt zu Abrieb im Mischgut sowie zu Erwärmung
+      des Produkts. Die Reinigung des Behälters und der Wendeln erfordert bei Produktwechseln
+      hohen Aufwand.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Ribbon Blending
+    description: >-
+      Helically wound metal ribbons move bulk materials in opposite directions inside a stationary
+      vessel. The inner and outer ribbons convey the mixture in opposing axial directions,
+      causing continuous displacement and blending. Mechanical shear forces distribute solid
+      particles or viscous pastes uniformly throughout the volume.
+    example: Ribbon blender, twin-paddle mixer, plowshare mixer, vertical screw mixer
+    conditions: ''
+    limits: >-
+      Extremely different particle sizes or large density variations lead to segregation of
+      the bulk material. Highly viscous pastes require excessive torque and can stall the
+      ribbons.
+    sideEffects: >-
+      Friction between the vessel wall and the ribbons causes product contamination through
+      wear and thermal heating of the material. Cleaning the vessel and ribbons requires significant
+      effort during product changes.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

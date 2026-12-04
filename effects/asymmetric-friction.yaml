@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: asymmetric-friction
+kind: effect
+home: move|solid
+functions:
+  - move|solid
+  - rotate|solid
+parameters:
+  - change|orientation
+  - change|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Reibung
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Asymmetrische Reibung
+    description: >-
+      Richtungsabhängige Oberflächenstrukturen oder asymmetrische Verformungen erzeugen unterschiedliche
+      Reibungskräfte je nach Bewegungsrichtung. Eine Verschiebung entgegen der Ausrichtung
+      verursacht einen höheren Widerstand als eine Bewegung in Vorwärtsrichtung. Dadurch lässt
+      sich eine gerichtet verlaufende Relativbewegung erzielen, ohne dass bewegliche mechanische
+      Bauteile erforderlich sind.
+    example: >-
+      Steigfell, Rillenelementförderer, gerichteter Ultraschallmotor, Vibro-Förderer, Textil-Förderband
+      mit gerichteten Fasern, Mikro-Roboter mit asymmetrischen Beinstrukturen
+    conditions: ''
+    limits: >-
+      Starke Abnutzung verringert den Reibungsunterschied zwischen den Richtungen. Verschmutzungen
+      der Textur oder Flüssigkeitsfilme heben die Asymmetrie der Reibwerte auf.
+    sideEffects: >-
+      Mechanischer Abrieb verändert die Geometrie der wirksamen Oberflächenkonturen dauerhaft.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Asymmetric Friction
+    description: >-
+      Direction-dependent surface structures or asymmetric deformations generate varying frictional
+      forces depending on the direction of motion. Movement against the alignment encounters
+      higher resistance than forward motion. This enables a directed relative movement without
+      the need for moving mechanical components.
+    example: >-
+      Climbing skin, grooved element conveyor, directional ultrasonic motor, vibro-conveyor,
+      textile conveyor belt with directional fibers, micro-robot with asymmetric leg structures
+    conditions: ''
+    limits: >-
+      Heavy wear reduces the friction differential between directions. Contamination of the
+      texture or fluid films eliminates the asymmetry of friction coefficients.
+    sideEffects: >-
+      Mechanical abrasion permanently alters the geometry of the active surface contours.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

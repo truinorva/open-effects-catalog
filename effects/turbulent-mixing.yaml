@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: turbulent-mixing
+kind: effect
+home: mix|liquid
+functions:
+  - mix|liquid
+parameters:
+  - increase|homogeneity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Strömungsmechanik
+  - Turbulenz
+  - Mischtechnik
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Turbulente Mischung
+    description: >-
+      In turbulenter Strömung entstehen und zerfallen ständig Wirbel vieler Größen. Große
+      Wirbel tragen Flüssigkeitsballen quer durch die Strömung und falten sie zu dünnen Schichten,
+      kleinere Wirbel strecken diese weiter. Die Diffusion muss danach nur noch sehr kurze
+      Wege überbrücken. Zwei Flüssigkeiten vermischen sich so weit schneller als in ruhender
+      oder laminarer Strömung.
+    example: >-
+      Rührkessel mit Propeller- oder Scheibenrührer, Strahlmischer in Lagertanks, Einmischen
+      von Zusätzen in turbulenter Rohrströmung, Schnellmischer für Flockungsmittel in der
+      Wasseraufbereitung, Hochdruck-Mischköpfe für Polyurethan
+    conditions: >-
+      Die Strömung muss turbulent sein: Hohe Geschwindigkeit und geringe Viskosität müssen
+      die Reynolds-Zahl deutlich über den kritischen Wert heben.
+    limits: >-
+      Sehr zähe Flüssigkeiten werden kaum turbulent, und der Leistungsbedarf steigt dann stark
+      an. Auf der kleinsten Skala bleibt die Mischung auf Diffusion angewiesen.
+    sideEffects: >-
+      Turbulenz kostet viel Energie und erzeugt Druckverlust. Die Scherkräfte können empfindliche
+      Zellen, Polymerketten oder Kristalle schädigen, und an der Oberfläche kann Luft eingezogen
+      werden.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Turbulent Mixing
+    description: >-
+      In turbulent flow, eddies of many sizes form and decay all the time. Large eddies carry
+      fluid packets across the flow and fold them into thin layers, and smaller eddies stretch
+      these further. Diffusion then only has to bridge very short distances. Two liquids thus
+      mix far faster than at rest or in laminar flow.
+    example: >-
+      Stirred tanks with propeller or disc turbine impellers, jet mixers in storage tanks,
+      dosing additives into turbulent pipe flow, rapid mixers for flocculants in water treatment,
+      high-pressure mixing heads for polyurethane
+    conditions: >-
+      The flow must be turbulent: high speed and low viscosity must push the Reynolds number
+      well above its critical value.
+    limits: >-
+      Very viscous liquids hardly become turbulent, and the power demand then rises steeply.
+      At the smallest scale, mixing still relies on diffusion.
+    sideEffects: >-
+      Turbulence costs a lot of energy and causes pressure loss. The shear forces can damage
+      sensitive cells, polymer chains or crystals, and air can be drawn in at the surface.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

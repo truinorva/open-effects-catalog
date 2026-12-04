@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: thermoelectric-effect-seebeck-effect
+kind: effect
+home: produce|field
+functions:
+  - absorb|field
+  - detect|field
+  - produce|field
+parameters:
+  - measure|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Thermoelektrizit%C3%A4t
+  - https://en.wikipedia.org/wiki/Thermoelectric_effect
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Thermoelektrischer Effekt (Seebeck-Effekt)
+    description: >-
+      Ein Temperaturunterschied entlang eines elektrischen Leiters führt zur Wanderung von
+      Ladungsträgern zwischen dem heißen und dem kalten Ende. An der Kontaktstelle zweier
+      unterschiedlicher Materialien entsteht dadurch eine abgreifbare elektrische Spannung.
+    example: >-
+      Thermoelement, Thermokette, Thermoelektrischer Generator, Radioisotopengenerator, Thermoelektrische
+      Sortierung
+    conditions: ''
+    limits: >-
+      Geringe Temperaturdifferenzen liefern nur Millivolt-Spannungen. Bereits minimale Verunreinigungen
+      des Leitermaterials verändern die Thermospannung deutlich.
+    sideEffects: >-
+      Unerwünschte Parasitärspannungen an Verbindungsstellen unterschiedlicher Metalle verfälschen
+      empfindliche Messungen. Wärme fließt durch Eigenleitung des Materials kontinuierlich
+      vom heißen zum kalten Bereich ab.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Thermoelectric Effect (Seebeck Effect)
+    description: >-
+      A temperature difference along an electrical conductor causes charge carriers to migrate
+      between the hot and cold ends. At the junction of two different materials, this generates
+      a measurable electrical voltage.
+    example: >-
+      Thermocouple, Thermopile, Thermoelectric generator, Radioisotope thermoelectric generator,
+      Thermoelectric sorting
+    conditions: ''
+    limits: >-
+      Small temperature differences yield only millivolt-range voltages. Even minor impurities
+      in the conductor material significantly alter the thermoelectric voltage.
+    sideEffects: >-
+      Unwanted parasitic voltages at junctions of different metals distort sensitive measurements.
+      Heat continuously flows from the hot to the cold region due to thermal conduction within
+      the material.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

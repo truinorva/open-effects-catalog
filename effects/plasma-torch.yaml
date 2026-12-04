@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: plasma-torch
+kind: effect
+home: destroy|liquid
+functions:
+  - change-phase|gas
+  - change-phase|solid
+  - destroy|liquid
+  - disassemble|solid
+  - heat|gas
+  - heat|solid
+parameters:
+  - change|shape
+  - change|state
+  - decrease|quantity
+  - decrease|size
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Plasmaschneider
+  - https://en.wikipedia.org/wiki/Plasma_torch
+  - https://doi.org/10.1063/1.1736112
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Plasmabrenner
+    description: >-
+      Ein fokussierter elektrischer Lichtbogen bringt ein vorbeiströmendes Gas in den Plasmazustand
+      und heizt es stark auf. Der entstehende thermische Gasstrahl tritt unter hohem Druck
+      aus einer verengten Düse aus und überträgt hohe Energieanteile direkt auf den Zielwerkstoff.
+      Das Material am Auftreffpunkt schmilzt augenblicklich und wird durch die Strömung rasch
+      weggeblasen.
+    example: >-
+      Plasmaschneidmaschine, Plasmaschweißgerät, Plasmaspritzanlage, Plasmagasifizierungsanlage,
+      Plasmastahlerzeugungsanlage, Plasma-Schmelzofen
+    conditions: ''
+    limits: >-
+      Werkstoffe müssen bei direktem Lichtbogenkontakt elektrisch leitfähig sein. Nicht leitende
+      Stoffe erfordern Spezialbrenner mit internem Bogen, was die eingetragene Schmelzleistung
+      halbiert.
+    sideEffects: >-
+      Starke UV-Strahlung und erhebliche Lärmentwicklung belasten die Arbeitsumgebung. Elektroden
+      und Düsen unterliegen durch die extremen Temperaturen starkem Abbrand.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Plasma torch
+    description: >-
+      A focused electric arc ionizes an incoming gas stream into a highly heated plasma state.
+      The resulting thermal gas jet emerges under high pressure through a constricted nozzle
+      and transfers intense energy directly into the target material. The target substance
+      melts instantly at the point of impact and gets blown away by the force of the gas flow.
+    example: >-
+      Plasma cutting machine, Plasma arc welding equipment, Plasma spraying system, Plasma
+      gasification plant, Plasma steelmaking furnace, Plasma melting furnace
+    conditions: ''
+    limits: >-
+      Target materials must be electrically conductive when using direct arc configurations.
+      Non-conductive substances require specialized torches with an internal arc, which cuts
+      thermal power transfer in half.
+    sideEffects: >-
+      Intense ultraviolet radiation and extreme noise levels affect the surrounding work area.
+      High thermal stress causes severe erosion of electrodes and nozzles over time.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

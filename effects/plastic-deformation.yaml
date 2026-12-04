@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: plastic-deformation
+kind: effect
+home: deform|solid
+functions:
+  - compress|solid
+  - deform|particles
+  - deform|solid
+  - stop|solid
+parameters:
+  - change|shape
+  - decrease|speed
+  - decrease|strength
+  - decrease|volume
+  - increase|density
+  - increase|hardness
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Plastizit%C3%A4t_(Physik)
+authors:
+  - Nils Greve
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Plastische Verformung
+    description: >-
+      Plastizität bezeichnet die Fähigkeit eines Werkstoffes, sich durch Krafteinwirkung dauerhaft
+      und irreversibel zu verformen. Sobald die sogenannte Elastizitäts- bzw. Fließgrenze
+      überschritten wird, verändert das Material seine Form und behält diese auch nach Wegnahme
+      der Kraft bei. Die plastische Verformbarkeit ist abhängig von verschiedenen Faktoren,
+      beispielsweise Material, Temperatur, Druck und Geschwindigkeit der Krafteinwirkung.
+    example: >-
+      Biegen, Kaltwalzen, Extrudieren, Zahnpastatube, Nietverbindung, Knetmasse, Ton beim
+      Töpfern
+    conditions: ''
+    limits: >-
+      Eine plastische Verformung tritt erst nach Überschreiten der Fließgrenze auf. Nicht
+      alle Materialien sind plastisch verformbar. Spröde Werkstoffe wie Keramik können bei
+      Belastung brechen. Bei zu hoher Krafteinwirkung kann ein Material zerstört werden. Die
+      Verformbarkeit hängt von Temperatur und Belastungsgeschwindigkeit ab. Plastische Verformungen
+      sind im Gegensatz zu elastischen Verformungen nicht rückgängig zu machen.
+    sideEffects: >-
+      Durch dauerhafte Verformung kann ein Bauteil seine ursprüngliche Funktion verlieren.
+      Wiederholte plastische Verformungen können zu Materialermüdung und Rissbildung führen.
+      Die Festigkeit und Stabilität eines Bauteils können sich verändern. Unkontrollierte
+      Verformungen können die Maßgenauigkeit und Passform beeinträchtigen. Bei zu starker
+      Belastung kann es zum vollständigen Materialversagen kommen.
+    kind: geprueft
+    author: Nils Greve
+    model: gemini-3.6-flash
+    updated: '2026-11-11'
+  en:
+    name: Plastic Deformation
+    description: >-
+      Mechanical shear or compressive stresses exceeding the yield point permanently shift
+      atomic planes or molecular chains against each other. Dislocations move within crystalline
+      lattices, causing the solid to retain a new geometry after unloading. This process always
+      occurs alongside a residual proportion of elastic recovery.
+    example: >-
+      Deep drawing, drop forging, bending, cold rolling, extrusion, toothpaste tube, riveted
+      joint, clinching
+    conditions: ''
+    limits: >-
+      Excessive tensile loading leads to material necking followed by fracture. Brittle solids
+      such as ceramics or hardened metals fracture under load without significant permanent
+      shape change.
+    sideEffects: >-
+      Accumulating dislocations increase material hardness, raising the force required for
+      further shaping and enhancing crack formation risks. Mechanical energy converted during
+      irreversible deformation generates heat inside the component.
+    kind: geprueft
+    author: Nils Greve
+    model: gemini-3.6-flash
+    updated: '2026-11-11'

@@ -1,26 +1,24 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: reverse-osmosis
-kind: application
+kind: effect
 home: separate|liquid
 functions:
+  - dilute|liquid
   - separate|liquid
-  - remove|liquid
-  - concentrate|liquid
 parameters:
+  - decrease|concentration
   - increase|purity
-  - increase|concentration
-uses:
-  - osmosis
-  - semipermeable-membrane
+uses: []
 domain:
   id: Verfahrenstechnik
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Umkehrosmose
   - https://en.wikipedia.org/wiki/Reverse_osmosis
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -29,48 +27,47 @@ text:
   de:
     name: Umkehrosmose
     description: >-
-      Bei der Umkehrosmose wird eine Lösung mit einem Druck, der höher ist als ihr osmotischer
-      Druck, gegen eine semipermeable Membran gepresst. Dadurch strömt Wasser entgegen der
-      natürlichen osmotischen Richtung durch die Membran, während gelöste Salze, Zucker, Keime
-      und andere Stoffe weitgehend zurückgehalten werden und sich im Konzentrat anreichern.
+      Ein mechanischer Druck presst eine Flüssigkeit durch eine halbdurchlässige Membran gegen
+      das natürliche osmotische Gefälle. Die Membran hält gelöste Stoffe und Ionen zurück,
+      während das reine Lösungsmittel die Barriere durchdringt. Dadurch trennen sich hochkonzentrierte
+      und verdünnte Phasen voneinander.
     example: >-
-      Meerwasser- und Brackwasserentsalzung, Reinstwasser für Halbleiterfertigung und Labor,
-      Trinkwasseraufbereitung im Haushalt, Aufkonzentrieren von Fruchtsäften und Milch, Vorkonzentration
-      von Ahornsaft, Wasser für die Dialyse
-    conditions: >-
-      Ein Druck oberhalb des osmotischen Drucks, bei Meerwasser typischerweise 50 bis 80 bar,
-      und eine Vorbehandlung des Zulaufs gegen Ablagerungen.
+      Meerwasserentsalzung, Deponiesickerwasseraufbereitung, Reinstwasserherstellung, Urinaufbereitung
+      in Raumstationen, Haushalts-Trinkwasserfilter, Kesselspeisewasseraufbereitung
+    conditions: ''
     limits: >-
-      Je höher die Salzkonzentration, desto höher der nötige Druck, was die Ausbeute begrenzt;
-      gelöste Gase und manche kleinen ungeladenen Moleküle passieren die Membran teilweise.
+      Der Prozess stoppt, sobald der osmotische Druck der konzentrierten Lösung den von außen
+      aufgebrachten Arbeitsdruck erreicht. Zudem zerstören abrasive Partikel oder chemische
+      Oxidationsmittel wie Chlor die empfindliche Membranstruktur.
     sideEffects: >-
-      Es entsteht ein salzreiches Konzentrat (Sole), das entsorgt werden muss; die Membranen
-      verschmutzen durch Scaling und Biofouling, und der Energiebedarf ist erheblich.
+      Ausfallende Salze verstopfen die Poren der Membran, was den Durchfluss mindert und den
+      Einsatz von Antibelagmitteln oder Säuren erzwingt. Zudem begünstigt die feuchte Oberfläche
+      das Wachstum von Biofilmen, die chemisch entfernt werden müssen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Reverse osmosis
+    name: Reverse Osmosis
     description: >-
-      In reverse osmosis a solution is pressed against a semipermeable membrane at a pressure
-      higher than its osmotic pressure. Water then flows through the membrane against the
-      natural osmotic direction, while dissolved salts, sugars, microbes and other substances
-      are largely retained and accumulate in the concentrate.
+      Mechanical pressure forces a liquid through a semipermeable membrane against the natural
+      osmotic gradient. The membrane retains dissolved substances and ions while the pure
+      solvent passes through the barrier. This separates highly concentrated and diluted phases
+      from each other.
     example: >-
-      Seawater and brackish water desalination, ultrapure water for semiconductor production
-      and laboratories, household drinking water treatment, concentration of fruit juices
-      and milk, pre-concentration of maple sap, water for dialysis
-    conditions: >-
-      A pressure above the osmotic pressure, typically 50 to 80 bar for seawater, and pretreatment
-      of the feed against deposits.
+      Seawater desalination, landfill leachate treatment, ultrapure water production, urine
+      reclamation in space stations, household drinking water filtration, boiler feedwater
+      treatment
+    conditions: ''
     limits: >-
-      The higher the salt concentration, the higher the pressure needed, which limits the
-      recovery; dissolved gases and some small uncharged molecules partly pass the membrane.
+      The process stops as soon as the osmotic pressure of the concentrated solution reaches
+      the externally applied working pressure. Additionally, abrasive particles or chemical
+      oxidizing agents like chlorine destroy the sensitive membrane structure.
     sideEffects: >-
-      A salt-rich concentrate (brine) is produced that must be disposed of; membranes foul
-      through scaling and biofouling, and energy demand is considerable.
+      Precipitating salts clog the membrane pores, which reduces the flow rate and forces
+      the use of antiscalants or acids. Furthermore, the wet surface promotes the growth of
+      biofilms that require chemical removal.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

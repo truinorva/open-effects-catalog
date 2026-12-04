@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: fluidized-bed-thermal-control
+kind: effect
+home: keep-temp|particles
+functions:
+  - cool|particles
+  - heat|particles
+  - keep-temp|particles
+  - mix|particles
+parameters:
+  - increase|heat-conduction
+  - increase|homogeneity
+  - stabilise|temperature
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Wirbelschicht
+  - https://en.wikipedia.org/wiki/Fluidized_bed
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Wirbelschicht (Temperaturregelung)
+    description: >-
+      Ein von unten nach oben durchströmter Feststoffpartikelstrom versetzt ein Körnungsbett
+      in einen Schwebezustand, wodurch sich das Gemisch wie ein Fluid verhält. Der intensive
+      Partikelkontakt und die ständige Durchmischung sorgen für einen raschen Wärmetransport
+      sowie ein räumlich homogenes Temperaturprofil. Zuleitungen oder integrierte Wärmetauscher
+      übertragen Wärme über die hohe Kontaktfläche der zirkulierenden Feststoffe rasch auf
+      das umgebende Medium.
+    example: >-
+      Wirbelschichttrockner, Wirbelbettreaktor, Wirbelbettfeuerung, Wirbelschichttauchkühlung,
+      Fluid-Catalytic-Cracking-Anlage, Wirbelschicht-Röstofen
+    conditions: ''
+    limits: >-
+      Zu geringe Strömungsgeschwindigkeiten führen zum Zusammenbruch des Schwebezustands,
+      während übermäßig hohe Geschwindigkeiten das Bettmaterial austragen. Sehr feinkörnige,
+      klebrige oder extrem schwere Partikel verhindern eine gleichmäßige Durchströmung und
+      begünstigen Kanäle oder Agglomerate.
+    sideEffects: >-
+      Der kontinuierliche Aufprall der Schüttgutpartikel führt zu mechanischem Verschleiß
+      an Reaktorwänden und Wärmetauscherrohren. Zerkleinerter Feinstaub tritt mit dem Abgasstrom
+      aus und macht aufwendige Abscheidesysteme erforderlich.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Fluidized Bed (thermal control)
+    description: >-
+      An upward gas or liquid flow suspends a bed of solid particles, causing the mixture
+      to exhibit fluid-like behavior. Intense particle contact and continuous mixing enable
+      rapid heat transport and maintain a spatially uniform temperature profile. Embedded
+      heat exchangers or container walls exchange thermal energy swiftly due to the large
+      effective surface area of the moving solids.
+    example: >-
+      Fluidized bed dryer, Fluidized bed reactor, Fluidized bed combustion system, Fluidized
+      bed dip cooler, Fluid catalytic cracking unit, Fluidized bed roaster
+    conditions: ''
+    limits: >-
+      Insufficient flow velocities cause the suspended bed to collapse into a stationary pack,
+      whereas excessive velocities carry the bed material out of the vessel. Cohesive, excessively
+      fine, or highly dense particles obstruct uniform fluidization, forming gas channels
+      or clumps.
+    sideEffects: >-
+      Continuous particle impacts cause mechanical erosion on container boundaries and internal
+      heat exchanger tubes. Abraded fine dust exits with the fluid stream, requiring extensive
+      separation equipment.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

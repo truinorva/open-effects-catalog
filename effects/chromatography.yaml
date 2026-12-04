@@ -1,25 +1,27 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: chromatography
-kind: application
+kind: effect
 home: separate|liquid
 functions:
+  - concentrate|liquid
+  - detect|liquid
+  - remove|liquid
   - separate|liquid
-  - separate|gas
-  - measure|liquid
-  - measure|gas
 parameters:
-  - measure|concentration
+  - decrease|concentration
   - increase|purity
+  - measure|concentration
 uses: []
 domain:
   id: Chemie
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Chromatographie
   - https://en.wikipedia.org/wiki/Chromatography
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -28,44 +30,49 @@ text:
   de:
     name: Chromatographie
     description: >-
-      Ein Stoffgemisch wird von einer mobilen Phase (Gas oder Flüssigkeit) an einer stationären
-      Phase vorbeigetragen, etwa einem Pulver in einer Säule oder einer Schicht auf einer
-      Platte. Weil die einzelnen Bestandteile unterschiedlich stark an der stationären Phase
-      haften oder sich in ihr lösen, wandern sie verschieden schnell und verlassen die Trennstrecke
-      nacheinander. So lassen sich Gemische auftrennen, ihre Bestandteile identifizieren und
-      deren Mengen bestimmen.
+      Ein Stoffgemisch wird durch die unterschiedliche Verteilung seiner Komponenten zwischen
+      einer ruhenden und einer bewegten Phase aufgetrennt. Die einzelnen Substanzen wandern
+      aufgrund ihrer wechselnden Haftung an der stationären Phase und dem Transport in der
+      mobilen Phase mit verschiedenen Geschwindigkeiten durch das System. Dies führt zu einer
+      räumlichen oder zeitlichen Entmischung der Molekülsorten.
     example: >-
-      Gaschromatographie in der Umweltanalytik, HPLC in der Arzneimittelprüfung, Dünnschichtchromatographie,
-      präparative Reinigung von Proteinen und Wirkstoffen, Dopingkontrollen
-    conditions: >-
-      Bestandteile, die sich in ihrer Wechselwirkung mit der stationären Phase unterscheiden.
+      Gaschromatographie, Hochleistungsflüssigkeitschromatographie, Dünnschichtchromatographie,
+      Säulenchromatographie, Affinitätschromatographie, Ionenchromatographie
+    conditions: ''
     limits: >-
-      Präparative Trennungen großer Mengen sind aufwendig und teuer, weil viel Lösungsmittel
-      und Trennmaterial nötig ist.
+      Der Stoffaustausch zwischen den Phasen erfordert extrem kurze Diffusionswege, weshalb
+      die Methode bei zu großen Partikeln der stationären Phase versagt. Zu hohe Strömungsgeschwindigkeiten
+      verhindern die Einstellung des dynamischen Gleichgewichts und verschlechtern die Trennleistung.
     sideEffects: >-
-      Hoher Verbrauch an Lösungsmitteln, die entsorgt oder aufbereitet werden müssen.
+      Sehr feine Pulver als stationäre Phase erzeugen einen hohen Strömungswiderstand, der
+      extrem hohe Betriebsdrücke und robuste Pumpen erforderlich macht. Die Verdünnung der
+      getrennten Substanzen im Lösungsmittel verlangt nachfolgende Aufkonzentrierungsschritte.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Chromatography
     description: >-
-      A mixture is carried by a mobile phase (gas or liquid) past a stationary phase, such
-      as a powder in a column or a layer on a plate. Because the individual components adhere
-      to or dissolve in the stationary phase to different degrees, they travel at different
-      speeds and leave the separation path one after another. This allows mixtures to be separated,
-      their components identified and their amounts determined.
+      A mixture of substances is separated due to the differential partitioning of its components
+      between a stationary phase and a mobile phase. Individual substances travel through
+      the system at different velocities because they alternate between adhering to the stationary
+      phase and being carried by the mobile phase. This results in a spatial or temporal separation
+      of the molecular species.
     example: >-
-      Gas chromatography in environmental analysis, HPLC in pharmaceutical testing, thin-layer
-      chromatography, preparative purification of proteins and active ingredients, doping
-      control
-    conditions: Components that differ in their interaction with the stationary phase.
+      Gas chromatography, High-performance liquid chromatography, Thin-layer chromatography,
+      Column chromatography, Affinity chromatography, Ion chromatography
+    conditions: ''
     limits: >-
-      Preparative separation of large quantities is laborious and expensive because much solvent
-      and separation material is needed.
-    sideEffects: High consumption of solvents that must be disposed of or recycled.
+      Mass transfer between the phases requires extremely short diffusion paths, which is
+      why the method fails if the particles of the stationary phase are too large. Excessive
+      flow rates prevent the establishment of a dynamic equilibrium and degrade separation
+      efficiency.
+    sideEffects: >-
+      Very fine powders used as the stationary phase generate high flow resistance, requiring
+      extremely high operating pressures and robust pumps. The dilution of the separated substances
+      in the solvent necessitates subsequent concentration steps.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: sudden-expansion
+kind: effect
+home: stop|gas
+functions:
+  - stop|gas
+parameters:
+  - decrease|pressure
+  - decrease|speed
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: ''
+sources:
+  - Strömungsmechanik
+  - Drosselventil
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Plötzliche Expansion
+    description: >-
+      Tritt ein Gasstrom aus einem engen Querschnitt abrupt in einen viel weiteren, kann er
+      der Wand nicht folgen. Er strömt als freier Strahl weiter, und an den Rändern bilden
+      sich Rückströmwirbel. In der Mischzone wandelt sich ein großer Teil der Bewegungsenergie
+      in Turbulenz und schließlich in Wärme um. Das Gas wird langsamer, und ein Teil des Gesamtdrucks
+      geht unwiederbringlich verloren, der sogenannte Borda-Carnot-Verlust.
+    example: >-
+      Expansionskammern in Auspuff-Schalldämpfern, Abblaseschalldämpfer an Druckluft- und
+      Dampfleitungen, Absetzkammern zur Staubabscheidung, Beruhigungskammern vor Filtern,
+      Drosselstellen zur gezielten Druckminderung
+    conditions: >-
+      Der Querschnitt muss sich sprunghaft oder so steil erweitern, dass die Strömung von
+      der Wand abreißt.
+    limits: >-
+      Wie stark das Gas abgebremst wird, legt im Wesentlichen das Flächenverhältnis fest.
+      Nahe der Schallgeschwindigkeit treten Verdichtungsstöße auf, und die einfache Rechnung
+      gilt nicht mehr.
+    sideEffects: >-
+      Der bleibende Druckverlust erhöht den Energiebedarf von Gebläsen und Verdichtern. Die
+      Wirbel erzeugen Geräusche und Druckschwankungen, und in den Totzonen können sich Ablagerungen
+      bilden.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Sudden Expansion
+    description: >-
+      When a gas stream passes abruptly from a narrow into a much wider cross-section, it
+      cannot follow the wall. It continues as a free jet, and recirculating eddies form at
+      its edges. In the mixing zone, much of the kinetic energy turns into turbulence and
+      finally into heat. The gas slows down, and part of the total pressure is lost for good,
+      the so-called Borda–Carnot loss.
+    example: >-
+      Expansion chambers in exhaust silencers, blow-off silencers on compressed air and steam
+      lines, settling chambers for dust separation, calming chambers upstream of filters,
+      throttling points for deliberate pressure reduction
+    conditions: >-
+      The cross-section must widen abruptly or so steeply that the flow separates from the
+      wall.
+    limits: >-
+      How much the gas slows down is set mainly by the area ratio. Near the speed of sound,
+      shock waves occur and the simple calculation no longer holds.
+    sideEffects: >-
+      The permanent pressure loss raises the energy demand of fans and compressors. The eddies
+      create noise and pressure fluctuations, and deposits can form in the dead zones.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

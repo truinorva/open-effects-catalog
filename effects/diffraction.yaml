@@ -1,24 +1,21 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: diffraction
 kind: effect
-home: separate|field
+home: move|field
 functions:
-  - separate|field
-  - measure|particles
-  - measure|solid
+  - move|field
 parameters:
-  - measure|size
-  - change|colour
+  - change|position
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Beugung_(Physik)
   - https://en.wikipedia.org/wiki/Diffraction
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -27,43 +24,46 @@ text:
   de:
     name: Beugung
     description: >-
-      Trifft eine Welle auf ein Hindernis, einen Spalt oder eine periodische Struktur, breitet
-      sie sich auch in den geometrischen Schattenraum aus. Die von verschiedenen Stellen ausgehenden
-      Teilwellen überlagern sich und bilden je nach Wellenlänge und Strukturgröße charakteristische
-      Muster aus hellen und dunklen Bereichen. Am stärksten ist die Beugung, wenn die Strukturen
-      etwa so groß sind wie die Wellenlänge.
+      Trifft eine Welle auf Hindernisse oder Spalte, weicht ihre Ausbreitung von einer geradlinigen
+      Bahn ab. Durch Überlagerung der von den Randbereichen ausgehenden Teilwellen entstehen
+      Überlagerungsmuster mit abwechselnden Intensitätsmaxima und -minima. Dieser Effekt tritt
+      bei allen Wellenarten wie Licht, Schall, Wasserwellen oder Materiewellen auf.
     example: >-
-      Beugungsgitter in Spektrometern, Laserbeugung zur Partikelgrößenmessung, Hologramme,
-      Strukturfarben, Regenbogenmuster auf CDs und DVDs, Schall, der um Hausecken dringt
-    conditions: >-
-      Wellen (Licht, Schall, Röntgenstrahlen, Materiewellen) und Strukturen, die nicht viel
-      größer sind als die Wellenlänge.
+      Optisches Gitter, Röntgenstrukturanalyse, Elektronenbeugungsbild, Hologramm, Fresnel-Zonenplatte,
+      XFEL-Kristallographie
+    conditions: ''
     limits: >-
-      Die Beugung begrenzt die Auflösung optischer Instrumente: Mit herkömmlicher Optik lassen
-      sich Details unterhalb etwa der halben Wellenlänge nicht mehr trennen.
-    sideEffects: Unschärfe und Lichtverluste an Blenden und Kanten optischer Systeme.
+      Sind die Öffnungen oder Hindernisse um ein Vielfaches größer als die Wellenlänge, bildet
+      sich kein wahrnehmbares Beugungsmuster aus, sondern geometrische Schattenbildung überwiegt.
+      Zudem zerstört mangelnde Kohärenz der Wellenquelle die scharfen Intensitätsmuster.
+    sideEffects: >-
+      In optischen Systemen begrenzt das Auftreten von Beugungssäumen das physikalisch erreichbare
+      Auflösungsvermögen von Mikroskopen und Teleskopen. Belichtungsverfahren in der Halbleiterfertigung
+      leiden unter Unschärfen an Maskenkanten.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Diffraction
     description: >-
-      When a wave meets an obstacle, a slit or a periodic structure, it also spreads into
-      the geometric shadow. The partial waves from different points overlap and form characteristic
-      patterns of bright and dark regions that depend on wavelength and structure size. Diffraction
-      is strongest when the structures are about as large as the wavelength.
+      When a wave encounters obstacles or apertures, its propagation deviates from a straight
+      path. The superposition of wavelets originating from the boundary regions generates
+      interference patterns with alternating intensity maxima and minima. This behavior occurs
+      across all wave types, including light, sound, water waves, and matter waves.
     example: >-
-      Diffraction gratings in spectrometers, laser diffraction for particle sizing, holograms,
-      structural colours, rainbow patterns on CDs and DVDs, sound bending around building
-      corners
-    conditions: >-
-      Waves (light, sound, X-rays, matter waves) and structures not much larger than the wavelength.
+      Diffraction grating, X-ray crystallography, electron diffraction pattern, hologram,
+      Fresnel zone plate, XFEL crystallography
+    conditions: ''
     limits: >-
-      Diffraction limits the resolution of optical instruments: conventional optics cannot
-      resolve details smaller than about half the wavelength.
-    sideEffects: Blurring and loss of light at apertures and edges in optical systems.
+      If the apertures or obstacles are significantly larger than the wavelength, discernible
+      diffraction patterns fail to develop, and geometric shadowing dominates. Additionally,
+      a lack of coherence in the wave source degrades the sharpness of the intensity fringes.
+    sideEffects: >-
+      In optical systems, the formation of diffraction rings restricts the ultimate resolving
+      power of microscopes and telescopes. Lithography processes in semiconductor manufacturing
+      suffer from blurring at mask edges.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

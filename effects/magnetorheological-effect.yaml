@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: magnetorheological-effect
+kind: effect
+home: orient|liquid
+functions:
+  - deform|liquid
+  - orient|liquid
+  - stabilise|liquid
+parameters:
+  - change|orientation
+uses: []
+domain:
+  id: Rheologie
+  de: Rheologie
+  en: Rheology
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Magnetorheological_fluid
+  - https://doi.org/10.1016/s0142-9418(02)00175-7
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Magnetorheologischer Effekt
+    description: >-
+      Suspensionen aus mikroskopischen Eisenpartikeln in Trägerflüssigkeiten verfestigen sich
+      in einem äußeren Magnetfeld entlang der Feldlinien zu strängigen Strukturen. Die fließfähige
+      Masse wandelt sich dadurch stufenlos in einen viskoelastischen Festkörper mit erhöhtem
+      Fließwiderstand um. Nach dem Abschalten des Magnetfeldes löst sich die Struktur wieder
+      auf und die ursprüngliche Viskosität stellt sich ein.
+    example: >-
+      Magnetorheologischer Stoßdämpfer, Magnetorheologische Knieprothese, Magnetorheologische
+      Bremse, Magnetorheologische Kupplung, Magnetorheologisches Polierverfahren
+    conditions: ''
+    limits: >-
+      Bei zu hohen Temperaturen verliert das Trägeröl seine Stabilität oder die Partikel erreichen
+      ihre Curie-Temperatur. Die maximale Schubspannung ist durch die magnetische Sättigung
+      des Materials begrenzt.
+    sideEffects: >-
+      Die dichten Metallpartikel setzen sich im Ruhezustand ab und verstopfen Strömungskanäle.
+      Die Abrasion der Partikel verschleißt Dichtungen und mechatronische Komponenten.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Magnetorheological Effect
+    description: >-
+      Suspensions of microscopic iron particles in carrier liquids solidify into stringy structures
+      along magnetic field lines when exposed to an external magnetic field. The flowable
+      medium continuously transitions into a viscoelastic solid with increased yield stress.
+      Disconnecting the magnetic field dissolves the structure, restoring the original viscosity.
+    example: >-
+      Magnetorheological damper, Magnetorheological prosthetic knee, Magnetorheological brake,
+      Magnetorheological clutch, Magnetorheological finishing
+    conditions: ''
+    limits: >-
+      Excessive temperatures cause the carrier oil to degrade or the particles to reach their
+      Curie temperature. Maximum yield stress remains restricted by the magnetic saturation
+      threshold of the material.
+    sideEffects: >-
+      Dense metal particles settle during inactivity and clog flow channels. Continuous particle
+      abrasion degrades seals and mechatronic components.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

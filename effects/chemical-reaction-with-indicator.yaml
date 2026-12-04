@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: chemical-reaction-with-indicator
+kind: effect
+home: detect|liquid
+functions:
+  - detect|gas
+  - detect|liquid
+  - detect|particles
+  - detect|solid
+parameters:
+  - change|colour
+  - measure|quantity
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: ''
+sources:
+  - Analytische Chemie
+  - 'Wikipedia: Indikator'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Chemische Reaktion mit Indikator
+    description: >-
+      Ein Indikator ist ein Stoff, der mit einem bestimmten Zielstoff oder Zustand reagiert
+      und dabei seine Farbe ändert. Ursache ist eine Änderung seiner Molekülstruktur, durch
+      die er andere Wellenlängen des Lichts schluckt. Gibt man den Indikator in eine Flüssigkeit,
+      zeigt der Farbumschlag an, ob der gesuchte Stoff vorhanden ist. Oft wird so auch das
+      Überschreiten eines Grenzwerts sichtbar. Über die Farbtiefe oder die bis zum Umschlag
+      zugegebene Menge lässt sich die Stoffmenge bestimmen.
+    example: >-
+      pH-Teststreifen, Umschlagspunkt bei der Titration, Chlortest für Schwimmbadwasser, Wassernachweispaste
+      in Kraftstofftanks, Prüfröhrchen für Gase, Feuchteindikator in Trockenmittelbeuteln
+    conditions: >-
+      Der Indikator muss schnell und gezielt mit dem Zielstoff reagieren, und der Farbumschlag
+      muss in der Probe sichtbar bleiben.
+    limits: >-
+      Stark gefärbte oder trübe Proben verdecken den Umschlag. Unterhalb einer Mindestkonzentration
+      bleibt die Farbe gleich, und ohne Photometer ist das Ergebnis nur grob.
+    sideEffects: >-
+      Der Indikator verunreinigt die Probe und wird meist verbraucht. Andere Stoffe können
+      ihn ebenfalls umschlagen lassen und so einen falschen Befund erzeugen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Chemical Reaction with Indicator
+    description: >-
+      An indicator is a substance that reacts with a specific target substance or condition
+      and changes colour in doing so. The cause is a change in its molecular structure, which
+      makes it absorb other wavelengths of light. Added to a liquid, the indicator shows by
+      its colour change whether the substance sought is present. Often this also reveals that
+      a limit has been exceeded. The depth of colour, or the amount added until the change,
+      gives the quantity.
+    example: >-
+      pH test strips, end point in titration, chlorine test for pool water, water-finding
+      paste in fuel tanks, gas detector tubes, humidity indicator in desiccant sachets
+    conditions: >-
+      The indicator must react quickly and specifically with the target substance, and the
+      colour change must remain visible in the sample.
+    limits: >-
+      Strongly coloured or turbid samples hide the change. Below a minimum concentration the
+      colour stays the same, and without a photometer the result is only rough.
+    sideEffects: >-
+      The indicator contaminates the sample and is usually used up. Other substances can also
+      trigger the change and so give a false result.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

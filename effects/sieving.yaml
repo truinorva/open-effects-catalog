@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: sieving
+kind: effect
+home: remove|particles
+functions:
+  - concentrate|solid
+  - dilute|particles
+  - remove|particles
+  - separate|particles
+parameters:
+  - decrease|quantity
+  - increase|purity
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Sieben
+  - https://en.wikipedia.org/wiki/Sieve
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Sieben
+    description: >-
+      Ein Lochgitter oder Gewebe hält feste Partikel ab einer durch die Maschenweite definierten
+      Geometrie zurück, während kleineres Gut oder Flüssigkeiten die Öffnungen passieren.
+      Die Trennung erfolgt mechanisch durch den Größenunterschied der Bestandteile eines Gemenge-
+      oder Volumenstroms. Relativbewegung zwischen Siebgut und Siebboden verhindert das Verstopfen
+      der Durchlässe und fördert den Durchsatz.
+    example: >-
+      Trommelsieb, Taumelsiebmaschine, Vibrationssiebmaschine, Molekularsieb, Mehlseihschaufel,
+      Passiersieb, Analysensieb
+    conditions: ''
+    limits: >-
+      Feuchte, klebrige oder stark agglomerierende Stoffe verstopfen die Maschen rasch. Bei
+      sehr feinen Partikeln im Mikrometerbereich wirken Kohäsionskräfte der freien Passage
+      entgegen.
+    sideEffects: >-
+      Mechanischer Abrieb an der Siebfläche verändert mit der Zeit die effektive Maschenweite.
+      Schwingungseintrag erfordert konstruktiven Aufwand zur Schalldämpfung und Lagerentlastung.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Sieving
+    description: >-
+      A perforated plate or mesh retains solid particles above a size defined by the aperture,
+      while smaller items or fluids pass through the openings. Separation occurs mechanically
+      based on the dimensional differences within a bulk material or fluid stream. Relative
+      motion between the feed material and the screening surface prevents clogging and enhances
+      throughput.
+    example: >-
+      Trommel screen, Tumbler screening machine, Vibrating screen, Molecular sieve, Flour
+      sifter, Tamis, Test sieve
+    conditions: ''
+    limits: >-
+      Moist, sticky, or strongly agglomerating substances quickly blind the mesh. For extremely
+      fine particles in the micrometer range, cohesive forces impede free passage.
+    sideEffects: >-
+      Mechanical wear on the screening surface alters the effective mesh size over time. Vibrational
+      inputs demand structural measures for noise reduction and bearing protection.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

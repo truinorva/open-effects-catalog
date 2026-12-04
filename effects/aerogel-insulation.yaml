@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: aerogel-insulation
+kind: effect
+home: keep-temp|field
+functions:
+  - keep-temp|field
+  - keep-temp|particles
+  - keep-temp|solid
+parameters:
+  - decrease|density
+  - decrease|heat-conduction
+  - increase|porosity
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Aerogel
+  - https://en.wikipedia.org/wiki/Aerogel
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Aerogel-Isolation
+    description: >-
+      Nanoskalige Porenräume unterbinden die Konvektion von eingeschlossenen Gasen nahezu
+      vollständig. Da die Porenstruktur zudem kleiner als die mittlere freie Weglänge der
+      Gasmoleküle ist, sinkt die Wärmeleitung des Gases unter seinen gewöhnlichen Wert im
+      freien Raum. Der Wärmetransport durch den festen Skelettanteil fällt aufgrund minimaler
+      Kontaktradien und langer Pfade durch die verzweigte Struktur vernachlässigbar gering
+      aus.
+    example: >-
+      Raumfahrtanzug, Solarkollektorabdeckung, Kryostatbehälter, Kühlfahrzeugdämmung, Rohrleitungsisolierung
+    conditions: ''
+    limits: >-
+      Bei mechanischer Zug- oder Schereinwirkung bricht die spröde Silikatstruktur leicht.
+      Feuchtigkeitseintritt führt ohne hydrophobe Funktionalisierung zum Kollaps des Kapillarnetzes.
+    sideEffects: >-
+      Beim Verarbeiten entsteht feiner Staub, der Haut und Atemwege stark austrocknet. Unbeschichtete
+      Varianten verlieren bei Wasserkontakt ihre mechanische Integrität und schrumpfen irreversibel.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Aerogel Insulation
+    description: >-
+      Nanoscale pore spaces suppress the convection of trapped gases almost completely. Because
+      the pore structure is smaller than the mean free path of the gas molecules, thermal
+      conduction of the gas drops below its ordinary value in open space. Heat transport through
+      the solid skeleton matrix is negligible due to minimal contact radii and long paths
+      through the branched network.
+    example: >-
+      Space suit, solar collector cover, cryostat container, refrigerated vehicle insulation,
+      pipeline insulation
+    conditions: ''
+    limits: >-
+      Mechanical tensile or shear loads easily fracture the brittle silicate matrix. Moisture
+      ingress causes the capillary network to collapse unless hydrophobic surface modification
+      is applied.
+    sideEffects: >-
+      Handling generates fine dust that severely dehydrates skin and respiratory tracts. Uncoated
+      variants lose structural integrity and shrink irreversibly upon contact with water.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: capacitive-sensing
+kind: effect
+home: detect|liquid
+functions:
+  - detect|liquid
+  - detect|particles
+  - detect|solid
+  - measure|liquid
+parameters:
+  - measure|charge
+  - measure|quantity
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Kapazitiver_Sensor
+  - https://en.wikipedia.org/wiki/Capacitive_sensing
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Kapazitive Sensorik
+    description: >-
+      Die elektrische Kapazität zwischen zwei leitfähigen Strukturen ändert sich, sobald sich
+      deren Abstand, ihre wirksame Fläche oder das Dielektrikum im Zwischenraum verändert.
+      Diese Kapazitätsänderung wird elektronisch erfasst und in ein elektrisches Signal umgewandelt,
+      um mechanische Bewegungen oder die Annäherung von Objekten berührungslos zu messen.
+      Auch die Einbringung eines leitfähigen Körpers in ein elektrisches Feld beeinflusst
+      die messbare Kapazität gegen Erde.
+    example: >-
+      Kondensatormikrofon, Kapazitiver Drucksensor, Kapazitiver Näherungsschalter, Kapazitiver
+      Bodenfeuchtesensor, Kapazitiver Beschleunigungssensor, Kapazitiver Touchscreen, Drehkondensator,
+      Supraleitendes Gravimeter
+    conditions: ''
+    limits: >-
+      Die Messung wird ungenau, wenn Feuchtigkeit, leitfähiger Schmutz oder Staubfilme auf
+      den Sensorflächen das Dielektrikum unkontrolliert verändern. Zudem nimmt die Empfindlichkeit
+      bei Abständen, die die Sensorabmessungen überschreiten, drastisch ab.
+    sideEffects: >-
+      Die Schaltung reagiert empfindlich auf elektromagnetische Störfelder aus der Umgebung,
+      was aufwendige Abschirmungen erfordert. Zudem können parasitäre Kapazitäten der Zuleitungen
+      das Messergebnis verfälschen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Capacitive Sensing
+    description: >-
+      The electrical capacitance between two conductive structures changes as soon as their
+      distance, their effective area, or the dielectric in the gap is altered. This change
+      in capacitance is electronically detected and converted into an electrical signal to
+      measure mechanical movements or the proximity of objects without physical contact. Introducing
+      a conductive body into an electric field also influences the measurable capacitance
+      to ground.
+    example: >-
+      Condenser microphone, Capacitive pressure sensor, Capacitive proximity sensor, Capacitive
+      soil moisture sensor, Capacitive accelerometer, Capacitive touchscreen, Variable capacitor,
+      Superconducting gravimeter
+    conditions: ''
+    limits: >-
+      The measurement becomes inaccurate when moisture, conductive dirt, or dust films on
+      the sensor surfaces alter the dielectric in an uncontrolled manner. Additionally, sensitivity
+      decreases drastically at distances exceeding the sensor dimensions.
+    sideEffects: >-
+      The circuitry is highly sensitive to electromagnetic interference from the environment,
+      requiring complex shielding. Furthermore, parasitic capacitances in the supply lines
+      can distort the measurement results.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

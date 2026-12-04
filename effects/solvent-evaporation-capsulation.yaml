@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: solvent-evaporation-capsulation
+kind: effect
+home: stabilise|particles
+functions:
+  - preserve|particles
+  - produce|particles
+  - stabilise|particles
+parameters:
+  - stabilise|shape
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Micro-encapsulation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Lösungsmittelverdampfung (Kapselung)
+    description: >-
+      Eine Emulsion enthält fein verteilte Tröpfchen aus Polymer, Lösungsmittel und Wirkstoff.
+      Das Abdestillieren oder Entweichen der flüchtigen organischen Phase verfestigt die gelösten
+      Makromoleküle an den Grenzflächen. Es entstehen feste Mikro- oder Nanopartikel, die
+      den Kernstoff umschließen.
+    example: >-
+      Darreichungsform mit verzögerter Wirkstofffreisetzung, Nanopartikel-Herstellung per
+      Emulsions-Lösungsmittelverdampfung, Mikrokapselung von Duftstoffen, Verkapselung von
+      Pflanzenschutzmitteln
+    conditions: ''
+    limits: >-
+      Siedepunkt und Dampfdruck des Lösungsmittels schränken die Ausbeute ein. Temperaturempfindliche
+      Wirkstoffe leiden unter den nötigen Verdampfungstemperaturen.
+    sideEffects: >-
+      Lösungsmittelrückstände im Kapselinneren erfordern zeitintensive Nachreinigungsschritte.
+      Das Verdampfen setzt flüchtige organische Verbindungen frei, die aufgefangen werden
+      müssen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Solvent Evaporation (Capsulation)
+    description: >-
+      An emulsion contains finely dispersed droplets of polymer, solvent, and active ingredient.
+      Distilling off or evaporating the volatile organic phase solidifies the dissolved macromolecules
+      at the interfaces. Solid micro- or nanoparticles form, enveloping the core material.
+    example: >-
+      Sustained-release drug formulation, nanoparticle production via emulsion solvent evaporation,
+      microencapsulation of fragrances, pesticide encapsulation
+    conditions: ''
+    limits: >-
+      Solvent boiling point and vapor pressure limit the yield. Heat-sensitive active ingredients
+      suffer under the required evaporation temperatures.
+    sideEffects: >-
+      Solvent residues inside the capsules require time-consuming downstream purification
+      steps. Evaporation releases volatile organic compounds that must be captured.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

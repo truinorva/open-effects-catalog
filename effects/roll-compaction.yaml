@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: roll-compaction
+kind: effect
+home: compress|particles
+functions:
+  - compress|particles
+  - compress|solid
+  - deform|particles
+  - deform|solid
+  - join|particles
+parameters:
+  - change|shape
+  - decrease|porosity
+  - decrease|volume
+  - increase|density
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Roll Pressing
+  - 'Wikipedia: Walzenkompaktierung'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Walzenkompaktierung
+    description: >-
+      Pulver wird in den engen Spalt zwischen zwei gegenläufig drehenden Walzen eingezogen.
+      Dort wird der Raum immer kleiner, die Teilchen rücken zusammen, verformen sich und haften
+      aneinander. Es entsteht eine dichte, plattenförmige Schülpe, die anschließend zu Granulat
+      gebrochen wird. So lässt sich feines Pulver kontinuierlich und ohne flüssiges Bindemittel
+      verdichten.
+    example: >-
+      Trockengranulierung von Arzneistoffen vor dem Tablettieren, Kompaktieren von Kali- und
+      anderen Düngesalzen, Brikettieren von Kohle- und Erzfeinstaub, Walzen von Metallpulver
+      zu Bändern, Granulieren feuchteempfindlicher Pulver
+    conditions: >-
+      Das Pulver muss unter Druck Bindungen bilden und gleichmäßig in den Walzenspalt gefördert
+      werden.
+    limits: >-
+      Stark elastische Pulver federn nach dem Spalt zurück und ergeben brüchige Schülpen.
+      An den Walzenrändern bleibt immer ein Teil unverdichtet und muss zurückgeführt werden.
+    sideEffects: >-
+      Beim Brechen der Schülpen entstehen Feinanteil und Staub. Das verdichtete Granulat lässt
+      sich später oft schlechter zu Tabletten pressen als das Ausgangspulver.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Roll Compaction
+    description: >-
+      Powder is drawn into the narrow gap between two counter-rotating rolls. There the space
+      keeps shrinking, so the particles move together, deform and stick to each other. The
+      result is a dense, sheet-like ribbon, which is then broken into granules. In this way
+      fine powder is densified continuously and without a liquid binder.
+    example: >-
+      Dry granulation of drugs before tableting, compaction of potash and other fertiliser
+      salts, briquetting of coal and ore fines, rolling metal powder into strip, granulating
+      moisture-sensitive powders
+    conditions: >-
+      The powder must form bonds under pressure and be fed evenly into the roll gap.
+    limits: >-
+      Highly elastic powders spring back after the gap and give fragile ribbons. At the roll
+      edges some powder always remains uncompacted and must be recycled.
+    sideEffects: >-
+      Breaking the ribbons creates fines and dust. The compacted granules are often harder
+      to press into tablets later than the original powder.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'

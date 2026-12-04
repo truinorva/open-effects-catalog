@@ -1,17 +1,18 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: condensation
 kind: effect
-home: change-phase|gas
+home: change-phase|liquid
 functions:
   - change-phase|gas
-  - heat|liquid
-  - heat|solid
+  - change-phase|liquid
+  - produce|liquid
   - remove|gas
-  - separate|gas
+  - remove|liquid
+  - stop|gas
 parameters:
   - change|state
-  - increase|temperature
-  - decrease|humidity
+  - decrease|temperature
+  - decrease|volume
 uses: []
 domain:
   id: Physik
@@ -22,6 +23,7 @@ sources:
   - https://de.wikipedia.org/wiki/Kondensation
   - https://en.wikipedia.org/wiki/Condensation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -30,43 +32,46 @@ text:
   de:
     name: Kondensation
     description: >-
-      Kühlt ein Dampf an einer Oberfläche oder im Gasraum unter seinen Taupunkt ab, geht er
-      in die flüssige Phase über. Dabei wird die Verdampfungswärme wieder frei; das macht
-      kondensierenden Dampf zu einem sehr wirksamen Wärmeträger, der bei konstanter Temperatur
-      heizt. Zugleich wird die kondensierbare Komponente aus dem Gas abgeschieden.
+      Ein gasförmiger Stoff geht durch Abkühlung oder Druckerhöhung in den flüssigen Zustand
+      über. Bei diesem Phasenwechsel lagern sich die Moleküle aneinander an und geben Wärmeenergie
+      an ihre Umgebung ab. Der Prozess startet entweder spontan im Gasraum oder an kühleren
+      Oberflächen und Schwebstoffen.
     example: >-
-      Dampfheizung, Kondensator im Kraftwerk, Wärmerohr, Luftentfeuchter, Lösemittelrückgewinnung,
-      Tau- und Wolkenbildung
-    conditions: >-
-      Der Partialdruck des Dampfes muss den Sättigungsdampfdruck bei der herrschenden Temperatur
-      erreichen, etwa durch Abkühlen oder Verdichten.
+      Dampfturbinenkondensator, Kompressionskühlschrank, Brennwertkessel, Destillationskolonne,
+      Nebelfänger, Wilson-Nebelkammer
+    conditions: ''
     limits: >-
-      Nicht kondensierbare Gase wie Luft sammeln sich an der Kondensationsfläche und verschlechtern
-      den Wärmeübergang stark.
+      Der Vorgang erfordert das Erreichen des Taupunktes, weshalb eine ausreichende Abkühlung
+      oder Kompression des Gases zwingend nötig ist. Bei extrem niedrigen Drücken oder sehr
+      reinen Gasen ohne Kondensationskeime bleibt der Phasenwechsel aus oder verzögert sich.
     sideEffects: >-
-      Kondenswasser kann Korrosion, Schimmel oder Wasserschläge in Dampfleitungen verursachen.
+      Die freigesetzte Kondensationsenthalpie erhöht die Temperatur der Umgebung und erfordert
+      oft eine aktive Kühlung. Zudem drohen Feuchtigkeitsschäden, Korrosion und Schimmelbildung
+      an betroffenen Bauteilen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
     name: Condensation
     description: >-
-      When a vapour cools below its dew point at a surface or within the gas, it turns into
-      liquid. The latent heat of vaporisation is released again, which makes condensing steam
-      a very effective heat carrier that heats at constant temperature. At the same time the
-      condensable component is removed from the gas.
+      A gaseous substance transitions into a liquid state through cooling or increased pressure.
+      During this phase change, the molecules aggregate and release thermal energy to their
+      surroundings. The process initiates either spontaneously within the gas volume or on
+      cooler surfaces and suspended particles.
     example: >-
-      Steam heating, power-plant condenser, heat pipe, dehumidifier, solvent recovery, dew
-      and cloud formation
-    conditions: >-
-      The partial pressure of the vapour must reach the saturation vapour pressure at the
-      prevailing temperature, e.g. by cooling or compression.
+      Steam turbine condenser, vapor-compression refrigerator, condensing boiler, distillation
+      column, fog fence, cloud chamber
+    conditions: ''
     limits: >-
-      Non-condensable gases such as air accumulate at the condensing surface and severely
-      impair heat transfer.
-    sideEffects: Condensate can cause corrosion, mould or water hammer in steam lines.
+      The process requires reaching the dew point, making sufficient cooling or compression
+      of the gas mandatory. At extremely low pressures or in highly pure gases lacking nucleation
+      sites, the phase transition does not occur or is delayed.
+    sideEffects: >-
+      The released enthalpy of condensation raises the ambient temperature and often necessitates
+      active cooling. Additionally, moisture damage, corrosion, and mold formation can occur
+      on affected components.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

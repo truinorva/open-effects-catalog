@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: sedimentation-analysis
+kind: effect
+home: measure|particles
+functions:
+  - measure|particles
+  - separate|particles
+parameters:
+  - measure|size
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Sedimentationsanalyse
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Sedimentationsanalyse
+    description: >-
+      In einer ruhenden Flüssigkeit sinken suspendierte Feststoffpartikel aufgrund der Schwerkraft
+      unterschiedlich schnell ab. Große oder dichte Teilchen erreichen höhere Sinkgeschwindigkeiten
+      als kleine oder leichte. Aus der Messung der zeitlichen Dichteänderung oder der optischen
+      Absorption in verschiedenen Höhen wird das Partikelgrößenspektrum berechnet.
+    example: >-
+      Sedimentationspipette nach Andreasen, Sedimentationswaage, Photosedimentometer, Röntgen-Sedimentometer,
+      Zentrifugalsedimentometer
+    conditions: ''
+    limits: >-
+      Unterhalb etwa eines Mikrometers überlagert die Brownsche Molekularbewegung das Absinken.
+      Bei Partikeln über hundert Mikrometern brechen die Voraussetzungen für die laminare
+      Umströmung nach Stokes zusammen.
+    sideEffects: >-
+      Agglomerierende Pulver verfälschen das Messergebnis und machen den Einsatz chemischer
+      Dispergiermittel erforderlich. Das Auflösen löslicher Substanzen in der Messflüssigkeit
+      führt zu falschen Partikelgrößen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Sedimentation Analysis
+    description: >-
+      Suspended solid particles settle at different rates in a stationary liquid owing to
+      gravity. Large or dense particles reach higher settling velocities than small or light
+      ones. The particle size distribution is calculated by measuring the change in density
+      or optical absorption over time at specific heights.
+    example: >-
+      Andreasen pipette, sedimentation balance, photosedimentometer, X-ray sedimentometer,
+      centrifugal sedimentometer
+    conditions: ''
+    limits: >-
+      Below approximately one micrometer, Brownian motion overrides particle settling. For
+      particles exceeding one hundred micrometers, the conditions for laminar flow according
+      to Stokes no longer hold.
+    sideEffects: >-
+      Agglomerating powders distort measurement results and necessitate the use of chemical
+      dispersing agents. The dissolution of soluble substances within the measuring liquid
+      leads to incorrect particle sizes.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

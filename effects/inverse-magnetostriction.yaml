@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: inverse-magnetostriction
+kind: effect
+home: vibrate|solid
+functions:
+  - vibrate|solid
+parameters:
+  - measure|force
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Magnetostriktion
+  - https://en.wikipedia.org/wiki/Inverse_magnetostrictive_effect
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Inverse Magnetostriktion
+    description: >-
+      Mechanische Kräftereinwirkung verändere die magnetische Permeabilität sowie die Magnetisierung
+      ferromagnetischer Festkörper. Durch Auslenkung des Kristallgitters unter Zug-, Druck-
+      oder Torsionsspannung richtet sich die Ausrichtung der magnetischen Weiß-Domänen neu
+      aus, was die äußere Magnetflussdichte beeinflusst. Die Stärke dieser Änderung hängt
+      von der spezifischen Sättigungsmagnetostriktion des Werkstoffs ab.
+    example: >-
+      Magnetoelastischer Kraftsensor, Magnetoelastisches Torsionsmessgerät, Magnetoelastischer
+      Drehmomentsensor, Magnetoelastischer Drucksensor
+    conditions: ''
+    limits: >-
+      Bei Erreichen der Curie-Temperatur verliert der Werkstoff seine ferromagnetischen Eigenschaften
+      vollkommen. Exzessive mechanische Spannungen führen zur dauerhaften plastischen Deformation
+      und verfälschen die Hysterese nachhaltig.
+    sideEffects: >-
+      Unerwünschte Signalabweichungen bei induktiven Bauteilen entstehen bereits durch mechanischen
+      Presssitz oder Fertigungsspannungen im Magnetkern. Magnetische Drift tritt bei wechselnden
+      mechanischen Lastzyklen auf.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Inverse Magnetostriction
+    description: >-
+      Mechanical stress alters the magnetic permeability and magnetization of ferromagnetic
+      solids. Deformation of the crystal lattice under tensile, compressive, or torsional
+      stress realigns the magnetic Weiss domains, which changes the external magnetic flux
+      density. The magnitude of this shift depends on the material's specific saturation magnetostriction.
+    example: >-
+      Magnetoelastic force sensor, Magnetoelastic torsion meter, Magnetoelastic torque sensor,
+      Magnetoelastic pressure sensor
+    conditions: ''
+    limits: >-
+      Reaching the Curie temperature causes the material to lose its ferromagnetic properties
+      completely. Excessive mechanical stress leads to permanent plastic deformation and alters
+      the hysteresis permanently.
+    sideEffects: >-
+      Unintended signal deviations occur in inductive components due to press fits or manufacturing
+      stresses within the magnetic core. Magnetic drift develops under cyclic mechanical loading.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

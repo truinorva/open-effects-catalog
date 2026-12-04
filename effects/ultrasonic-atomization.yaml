@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: ultrasonic-atomization
+kind: effect
+home: disassemble|liquid
+functions:
+  - disassemble|gas
+  - disassemble|liquid
+parameters:
+  - change|state
+  - decrease|size
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Ultrasonic_atomization
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Ultraschallzerstäubung
+    description: >-
+      Hochfrequente Schwingungen einer Festkörperoberfläche übertragen sich auf eine angrenzende
+      Flüssigkeit und erzeugen dort stehende Kapillarwellen. Bei ausreichender Amplitude reißen
+      die Wellenkuppen ab, wodurch sich winzige Tröpfchen aus der Oberfläche lösen und einen
+      feinen Nebel bilden. Zusätzlich unterstützen kollabierende Kavitationsblasen in der
+      Flüssigkeit diesen Zerfallsprozess durch lokale Stoßwellen.
+    example: >-
+      Inhalationsgerät, Luftbefeuchter, Ultraschallsprühpyrolyse, Metallpulverherstellung,
+      Ultraschall-Beschichtungsanlage
+    conditions: ''
+    limits: >-
+      Zähflüssige Medien dämpfen die Schwingungen zu stark, während sehr hohe Schmelztemperaturen
+      die Festigkeit des Schwingungserzeugers herabsetzen. Zudem verhindern mangelnde Benetzung
+      der Oberfläche oder zu hohe Durchflussraten eine gleichmäßige Filmbildung.
+    sideEffects: >-
+      Die Kavitation führt zu starkem Materialabtrag an der schwingenden Oberfläche. Zudem
+      droht bei heißen Medien eine Überhitzung der temperaturempfindlichen piezoelektrischen
+      Wandler.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Ultrasonic Atomization
+    description: >-
+      High-frequency vibrations of a solid surface transfer to an adjacent liquid, generating
+      standing capillary waves. When the amplitude is sufficient, the wave crests break apart,
+      releasing tiny droplets from the surface to form a fine mist. Additionally, collapsing
+      cavitation bubbles within the liquid support this disintegration process through local
+      shockwaves.
+    example: >-
+      Medical nebulizer, Ultrasonic humidifier, Ultrasonic spray pyrolysis, Metal powder production,
+      Ultrasonic spray coating system
+    conditions: ''
+    limits: >-
+      Highly viscous media dampen the vibrations excessively, while very high melting temperatures
+      reduce the strength of the vibrating resonator. Furthermore, poor surface wetting or
+      excessive flow rates prevent the formation of a uniform liquid film.
+    sideEffects: >-
+      Cavitation causes severe material erosion on the vibrating surface. Additionally, hot
+      media pose a risk of overheating the temperature-sensitive piezoelectric transducers.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

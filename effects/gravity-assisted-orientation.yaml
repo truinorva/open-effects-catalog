@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: gravity-assisted-orientation
+kind: effect
+home: orient|solid
+functions:
+  - orient|solid
+parameters:
+  - change|orientation
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Blitzkrieg
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schwerkraftunterstützte Ausrichtung
+    description: >-
+      Das Massen- und Dichteungleichgewicht eines Körpers im Erdschwerefeld erzeugt ein Drehmoment,
+      das den Schwerpunkt unter den Aufhänge- oder Lagerpunkt dreht. Asymmetrisch geformte
+      oder mit variablen Massen versehenen Objekte richten sich dadurch ohne externe Energiezufuhr
+      entlang der Vektorlinie der Gravitation aus. Das System verharrt nach dem Abklingen
+      der Pendelbewegung in einem energetisch minimalen, stabilen Gleichgewichtszustand.
+    example: >-
+      Senklot, Inklinometer, Schwerkraft-Förderinext-Separator, Kardanische Aufhängung, Selbstaufrichtende
+      Rettungsinsel, Exzentrischer Fallverschluss
+    conditions: ''
+    limits: >-
+      Starke Beschleunigungen, Vibrationen oder Strömungskräfte überlagern die Gravitationskraft
+      und führen zu Ausrichtungsfehlern. In der Schwerelosigkeit sowie bei extrem geringen
+      Massendifferenzen reicht das resultierende Drehmoment nicht aus.
+    sideEffects: >-
+      Trägheitsbedingtes Überschwingen erfordert zusätzliche Dämpfungsmechanismen. Die Auslenkung
+      reagiert empfindlich auf Erschütterungen des Gesamtsystems.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Gravity-assisted Orientation
+    description: >-
+      The mass and density imbalance of a body within a gravitational field generates a torque
+      that rotates the center of gravity below the point of suspension or support. Objects
+      with asymmetric shapes or variable mass distributions align themselves along the gravitational
+      vector without external energy input. Following the decay of oscillatory motion, the
+      system remains in an energetically minimal, stable equilibrium state.
+    example: >-
+      Plumb bob, Inclinometer, Gravity-assisted separator, Gimbal suspension, Self-righting
+      liferaft, Eccentric gravity latch
+    conditions: ''
+    limits: >-
+      High accelerations, vibrations, or fluid dynamic forces superimpose the gravitational
+      force and lead to alignment errors. Under microgravity or with extremely small mass
+      differentials, the resulting torque is insufficient.
+    sideEffects: >-
+      Inertial overshoot necessitates additional damping mechanisms. The deflection remains
+      sensitive to mechanical shocks affecting the overall system.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

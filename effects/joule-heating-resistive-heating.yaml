@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: joule-heating-resistive-heating
+kind: effect
+home: heat|solid
+functions:
+  - heat|gas
+  - heat|liquid
+  - heat|solid
+parameters:
+  - increase|heat-conduction
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Joule_heating
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Joule-Erwärmung (Widerstandserwärmung)
+    description: >-
+      Fließt ein elektrischer Strom durch einen Leiter mit ohmschem Widerstand, kollidieren
+      die bewegten Ladungsträger mit den Atomen des Gittergerüsts. Diese Zusammenstöße übertragen
+      kinetische Energie auf das Kristallgitter und versetzen es in stärkere Schwingungen,
+      was sich makroskopisch als Temperaturerhöhung des Leiters äußert. Die dabei freigesetzte
+      Wärmeleistung steigt quadratisch mit der Stromstärke und proportional zum elektrischen
+      Widerstand des Materials.
+    example: >-
+      Elektroherd, Lötkolben, Schmelzsicherung, Heizpatrone, E-Zigarette, Ohmic Heating in
+      der Lebensmitteltechnik
+    conditions: ''
+    limits: >-
+      Der Effekt bleibt aus, sobald das Material supraleitend wird und somit keinen elektrischen
+      Widerstand mehr aufweist. Zudem begrenzt die Schmelztemperatur des Leitermaterials die
+      maximal erreichbare thermische Leistung.
+    sideEffects: >-
+      Unerwünschte thermische Verluste in Stromnetzen erfordern eine Transformation auf Hochspannung,
+      um den Stromfluss zu senken. Zudem entsteht in den Widerständen ein thermisches Rauschen,
+      das empfindliche elektronische Signale stört.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Joule Heating (Resistive Heating)
+    description: >-
+      When an electric current flows through a conductor with ohmic resistance, the moving
+      charge carriers collide with the atoms of the lattice structure. These collisions transfer
+      kinetic energy to the crystal lattice, causing stronger vibrations which macroscopically
+      manifest as a temperature rise in the conductor. The released thermal power increases
+      quadratically with the current strength and proportionally to the electrical resistance
+      of the material.
+    example: >-
+      Electric stove, Soldering iron, Electric fuse, Cartridge heater, Electronic cigarette,
+      Ohmic heating in food processing
+    conditions: ''
+    limits: >-
+      The effect does not occur as soon as the material becomes superconducting and thus exhibits
+      zero electrical resistance. Additionally, the melting temperature of the conductor material
+      limits the maximum achievable thermal power.
+    sideEffects: >-
+      Unwanted thermal losses in power grids require transformation to high voltage to reduce
+      the current flow. Furthermore, thermal noise is generated in the resistors, which interferes
+      with sensitive electronic signals.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

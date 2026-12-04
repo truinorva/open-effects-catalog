@@ -1,72 +1,79 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: photoelectric-effect
 kind: effect
-home: detect|field
+home: produce|field
 functions:
+  - absorb|field
   - detect|field
+  - detect|particles
   - measure|field
-  - measure|solid
+  - produce|field
+  - produce|gas
 parameters:
-  - measure|brightness
   - increase|charge
+  - measure|brightness
+  - measure|quantity
 uses: []
 domain:
   id: Physik
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: verbreitet
 sources:
   - https://de.wikipedia.org/wiki/Photoelektrischer_Effekt
   - https://en.wikipedia.org/wiki/Photoelectric_effect
+  - https://doi.org/10.1103/revmodphys.45.273
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Photoelektrischer Effekt (äußerer Photoeffekt)
+    name: Photoelektrischer Effekt
     description: >-
-      Trifft Licht oder andere elektromagnetische Strahlung auf eine Oberfläche, kann ein
-      Photon seine gesamte Energie an ein Elektron abgeben und es aus dem Material herauslösen.
-      Das gelingt nur, wenn die Photonenenergie, also die Frequenz des Lichts, die Austrittsarbeit
-      des Materials übersteigt; die Lichtstärke bestimmt nur die Zahl der Elektronen, nicht
-      ihre Energie. Die freigesetzten Elektronen lassen sich als Strom messen oder vervielfachen.
+      Elektromagnetische Strahlung trifft auf gebundene Elektronen in Materie und überträgt
+      Energie an diese. Übersteigt die Photonenenergie die spezifische Bindungsenergie oder
+      Austrittsarbeit, lösen sich die Ladungsträger aus ihrer Bindung oder verlassen die Festkörperoberfläche.
+      Die kinetische Energie der freigesetzten Elektronen steigt dabei linear mit der Frequenz
+      der einfallenden Strahlung.
     example: >-
-      Photomultiplier, Fotozellen, Bildverstärker in Nachtsichtgeräten, Photoelektronenspektroskopie
-      (XPS) zur Oberflächenanalyse
-    conditions: >-
-      Eine Photonenenergie oberhalb der Austrittsarbeit und meist Vakuum, damit die Elektronen
-      nicht abgebremst werden.
+      Photodiode, Photomultiplier, Solarzelle, CCD-Sensor, Photoelektronenspektrometer, Nachtsichtgerät
+      mit Bildverstärker, Flammenmelder
+    conditions: ''
     limits: >-
-      Für die meisten Metalle reicht sichtbares Licht nicht aus; im Sichtbaren arbeiten nur
-      Schichten mit niedriger Austrittsarbeit, etwa aus Alkalimetallverbindungen.
+      Unterhalb einer vom Material abhängigen Schwellenfrequenz der Strahlung findet keine
+      Elektronenemission statt. Einfallende Strahlung an oxidierten oder kontaminierten Oberflächen
+      verliert die Wirksamkeit zur Auslösung äußerer Photoelektronen.
     sideEffects: >-
-      Sonnenlicht lädt Satelliten und Raumsonden durch Elektronenemission elektrisch auf.
+      Ausgelöste Ladungsträger erzeugen auf isolierenden Oberflächen elektrostatische Aufladungen,
+      die nachfolgende Emissionen hemmen. Hochfrequente Strahlung führt zu einer thermischen
+      Belastung des Bestrahlungsguts.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
-    name: Photoelectric effect
+    name: Photoelectric Effect
     description: >-
-      When light or other electromagnetic radiation strikes a surface, a photon can transfer
-      its entire energy to an electron and eject it from the material. This only works if
-      the photon energy, that is the frequency of the light, exceeds the work function of
-      the material; the light intensity determines only the number of electrons, not their
-      energy. The released electrons can be measured as a current or multiplied.
+      Electromagnetic radiation strikes bound electrons in matter and transfers energy to
+      them. When the photon energy exceeds the specific binding energy or work function, the
+      charge carriers detach from their bond or exit the solid surface. The kinetic energy
+      of the liberated electrons increases linearly with the frequency of the incident radiation.
     example: >-
-      Photomultipliers, phototubes, image intensifiers in night-vision devices, photoelectron
-      spectroscopy (XPS) for surface analysis
-    conditions: >-
-      A photon energy above the work function and usually a vacuum so that the electrons are
-      not stopped.
+      Photodiode, Photomultiplier, Solar cell, CCD sensor, Photoelectron spectrometer, Image
+      intensifier night vision device, Flame detector
+    conditions: ''
     limits: >-
-      For most metals visible light is not enough; in the visible range only low-work-function
-      layers, for example of alkali metal compounds, work.
+      No electron emission occurs below a material-dependent threshold frequency of the radiation.
+      Incident radiation on oxidized or contaminated surfaces loses its effectiveness in triggering
+      external photoelectrons.
     sideEffects: >-
-      Sunlight charges satellites and space probes electrically through electron emission.
+      Liberated charge carriers generate electrostatic charges on insulating surfaces, which
+      inhibit subsequent emissions. High-frequency radiation causes thermal stress in the
+      irradiated material.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: encapsulation-thermal
+kind: effect
+home: keep-temp|particles
+functions:
+  - keep-temp|particles
+parameters:
+  - decrease|heat-conduction
+  - stabilise|temperature
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Bindegewebskapsel
+  - https://en.wikipedia.org/wiki/Micro-encapsulation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Verkapselung (thermisch)
+    description: >-
+      Ein System umhüllt einen Kern mit einer Schutzschicht, um den Wärmeaustausch mit der
+      Umgebung zu verringern oder zeitlich zu verzögern. Die Hülle nutzt isolierende Werkstoffe
+      oder Latentwärmespeicher, die bei Phasenübergängen thermische Energie aufnehmen oder
+      abgeben. Dadurch bleibt das Innere vor Temperaturschwankungen geschützt, oder die Wärmeabgabe
+      wird gezielt gesteuert.
+    example: >-
+      PCM-Mikrokapseln in Textilien, Latentwärmespeicher in Baustoffen, Vakuum-Isolations-Paneel,
+      Thermoskanne, verkapselte thermische Energiespeicher, Wärmeschutzhülle für Batteriezellen
+    conditions: ''
+    limits: >-
+      Bei extremen Temperaturdifferenzen oder anhaltendem Wärmestrom gleicht sich das Temperaturniveau
+      im Inneren trotz Hülle an die Umgebung an. Hohe mechanische Belastungen oder Zersetzung
+      der Hüllsubstanz führen zum Verlust der Isolationswirkung.
+    sideEffects: >-
+      Das vergrößerte Volumen und das zusätzliche Gewicht der Umhüllung schränken den verfügbaren
+      Bauraum ein. Beim Aufbrechen der Schutzschicht kann das eingeschlossene Material austreten.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Encapsulation (thermal)
+    description: >-
+      A system surrounds a core with a protective layer to reduce or delay thermal exchange
+      with the environment. The shell uses insulating materials or phase change materials
+      that absorb or release thermal energy during phase transitions. This protects the interior
+      from temperature fluctuations or controls heat release.
+    example: >-
+      PCM microcapsules in textiles, phase change materials in building construction, vacuum
+      insulation panel, thermos flask, encapsulated thermal energy storage, thermal protection
+      sleeve for battery cells
+    conditions: ''
+    limits: >-
+      Under extreme temperature differences or prolonged heat flow, the internal temperature
+      eventually equalizes with the surroundings despite the shell. Severe mechanical stress
+      or chemical degradation of the shell material causes a loss of insulating performance.
+    sideEffects: >-
+      The increased volume and additional weight of the enclosure restrict available space.
+      Rupturing the protective layer can lead to leakage of the enclosed material.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: acoustic-mirror
+kind: effect
+home: move|field
+functions:
+  - move|field
+parameters:
+  - change|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Schallreflexion
+  - https://en.wikipedia.org/wiki/Acoustic_mirror
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schallreflexion
+    description: >-
+      Auftreffende Schallwellen ändern an Grenzflächen zwischen unterschiedlichen Medien ihre
+      Ausbreitungsrichtung und werden in den Ursprungsraum zurückgeworfen. Bei ebenen oder
+      lokal homogen gekrümmten Flächen entspricht dabei der Einfallswinkel dem Reflexionswinkel.
+      Geometrisch geformte Flächen fokussieren die reflektierte Schallenergie in einem Brennpunkt.
+    example: >-
+      Richtmikrofon mit Parabolreflektor, Hörspiegel für Vogelstimmenaufzeichnung, Flüstergewölbe,
+      Schallspiegel zur Flugzeugortung, Akustik-Parabolspiegel für Sportübertragungen
+    conditions: ''
+    limits: >-
+      Bündelnde Strukturen verlieren ihre Wirkung bei Frequenzen, deren Welle länger als der
+      Reflektordurchmesser ist. Unterschreitet die Reflektorabmessung etwa das Fünffache der
+      Wellenlänge, überlagern Beugungserscheinungen das gerichtete Abprallen.
+    sideEffects: >-
+      Unerwünschte Signalüberlagerungen führen durch Phasenverschiebungen zu Kammfiltereffekten
+      und Klangverfärbungen. In geschlossenen Räumen entstehen durch Mehrfachreflexionen störende
+      Echos sowie Pegelüberhöhungen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Acoustic Mirror
+    description: >-
+      Incident sound waves change their direction of propagation at boundaries between different
+      media and are reflected back into the original space. For flat or locally homogeneously
+      curved surfaces, the angle of incidence equals the angle of reflection. Geometrically
+      shaped surfaces focus the reflected sound energy into a focal point.
+    example: >-
+      Parabolic microphone, directional parabolic reflector for wildlife recording, whispering
+      gallery, acoustic mirror for aircraft detection, parabolic sound reflector for sports
+      broadcasting
+    conditions: ''
+    limits: >-
+      Focusing structures lose their effectiveness at frequencies with wavelengths longer
+      than the reflector diameter. If the reflector dimension is less than about five times
+      the wavelength, diffraction effects dominate over directional reflection.
+    sideEffects: >-
+      Unwanted signal superpositions cause comb filtering and acoustic discoloration due to
+      phase shifts. In enclosed spaces, multiple reflections lead to disruptive echoes and
+      sound pressure level peaks.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

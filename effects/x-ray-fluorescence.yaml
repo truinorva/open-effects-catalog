@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: x-ray-fluorescence
+kind: effect
+home: measure|solid
+functions:
+  - measure|solid
+parameters:
+  - measure|purity
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/R%C3%B6ntgenfluoreszenz
+  - https://en.wikipedia.org/wiki/X-ray_fluorescence
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Röntgenfluoreszenz
+    description: >-
+      Hochenergetische Röntgen- oder Gammastrahlung schlägt Elektronen aus den inneren Schalen
+      eines Atoms heraus. Die entstehenden Lücken werden durch nachrücksende Elektronen aus
+      äußeren Schalen aufgefüllt. Bei diesem Quantensprung wird Photonenstrahlung frei, deren
+      Energie exakt den Abständen der beteiligten Atomorbitale entspricht und somit charakteristisch
+      für das jeweilige Element ist.
+    example: >-
+      Röntgenfluoreszenzanalysator, Energiedispersiver Röntgenfluoreszenzspektrometer, Wellenlängendispersiver
+      Röntgenfluoreszenzspektrometer, Mikro-Röntgenfluoreszenzspektrometer, Handröntgenfluoreszenzspektrometer,
+      Totalreflexions-Röntgenfluoreszenzspektrometer
+    conditions: ''
+    limits: >-
+      Sehr leichte Elemente mit niedriger Ordnungszahl emittieren kaum messbare charakteristische
+      Strahlung, da die Ausbeute mit sinkender Masse stark abfällt. Die Erkennung aus tieferen
+      Proben-Schichten wird durch die Absorption der sekundären Strahlung im Probenmaterial
+      selbst verhindert.
+    sideEffects: >-
+      Der Betrieb erfordert Schutzmaßnahmen gegen die freiwerdende ionisierende Strahlung.
+      Bei Messungen an Luft schwächen Gasatome die Strahlung ab, weshalb Vakuum oder Heliumspülungen
+      nötig werden.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: X-ray fluorescence
+    description: >-
+      High-energy X-rays or gamma rays eject electrons from the inner shells of an atom. Electrons
+      from higher energy levels drop into the vacant sites. This quantum transition releases
+      photon radiation with energies matching the precise gaps between atomic orbitals, creating
+      an elemental fingerprint.
+    example: >-
+      X-ray fluorescence analyzer, Energy-dispersive X-ray fluorescence spectrometer, Wavelength-dispersive
+      X-ray fluorescence spectrometer, Micro-X-ray fluorescence spectrometer, Handheld X-ray
+      fluorescence spectrometer, Total reflection X-ray fluorescence spectrometer
+    conditions: ''
+    limits: >-
+      Light elements with low atomic numbers produce very low fluorescent yields that are
+      difficult to register. Secondary radiation originating from deeper sample layers gets
+      absorbed within the material before reaching the detector.
+    sideEffects: >-
+      Operation requires shielding against hazardous ionizing radiation. Atmospheric gases
+      attenuate the low-energy fluorescence photons, demanding vacuum chambers or helium purge
+      environments.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

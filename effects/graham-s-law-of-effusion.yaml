@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: graham-s-law-of-effusion
+kind: effect
+home: separate|gas
+functions:
+  - dilute|gas
+  - separate|gas
+parameters: []
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Graham's_law
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Grahamsches Gesetz der Effusion
+    description: >-
+      Die Ausströmeschwindigkeit eines Gases durch eine feine Öffnung verhält sich umgekehrt
+      proportional zur Quadratwurzel seiner Molmasse. Leichtfüßigere Moleküle besitzen bei
+      gleicher Temperatur eine höhere mittlere Geschwindigkeit als schwerere Teilchen und
+      passieren eine Pore daher häufiger.
+    example: >-
+      Gasdiffusionsanlage zur Urananreicherung, Effusions-Zelle für die Molekularstrahlepitaxie,
+      Effusions-Knudsen-Zelle, Knudsen-Gasometer zur Molmassenbestimmung
+    conditions: ''
+    limits: >-
+      Die Gesetzmäßigkeit gilt präzise nur für die Effusion einzelner Gase durch Öffnungen,
+      die kleiner als die freie Weglänge der Moleküle sind. Bei größeren Poren oder Gasgemischen
+      überlagern sich viskose Strömungen sowie gegenseitige Stoßprozesse der Teilchen.
+    sideEffects: >-
+      Geringe Dichteunterschiede erfordern extrem viele Kaskadenstufen und riesige Filterflächen,
+      was zu einem immensen Energiebedarf führt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Graham's Law of Effusion
+    description: >-
+      The rate of effusion of a gas through a small orifice is inversely proportional to the
+      square root of its molar mass. At the same temperature, lighter molecules possess a
+      higher average velocity than heavier ones and thus pass through a pore more frequently.
+    example: >-
+      Gaseous diffusion plant for uranium enrichment, effusion cell for molecular beam epitaxy,
+      Knudsen effusion cell, Knudsen gasometer for molar mass determination
+    conditions: ''
+    limits: >-
+      The relationship holds accurately only for the effusion of single gases through apertures
+      smaller than the mean free path of the molecules. Larger pores or gas mixtures introduce
+      viscous flow and inter-particle collisions.
+    sideEffects: >-
+      Small differences in density necessitate numerous cascade stages and large filter areas,
+      resulting in enormous energy consumption.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,66 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: magnetlager
+kind: application
+home: hold|solid
+functions:
+  - hold|solid
+parameters: []
+uses:
+  - magnetic-levitation-maglev
+domain:
+  id: ''
+  de: ''
+  en: ''
+maturity: reife
+sources:
+  - https://de.wikipedia.org/wiki/Magnetlager
+  - https://en.wikipedia.org/wiki/Magne_Langerud
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Magnetlager
+    description: >-
+      Magnetische Felder halten rotierende oder translative Bauteile schwebend auf Abstand,
+      um mechanische Berührung zu unterbinden. Sensoren erfassen Abweichungen von der Sollposition,
+      woraufhin eine Regelungselektronik die Bestromung von Elektromagneten nachführt.
+    example: >-
+      Turbomolekularpumpe, Gasultrazentrifuge, Hochgeschwindigkeits-Frässpindel, Schwungrad-Energiespeicher,
+      Turbokompressor, Magnetschwebebahn
+    conditions: ''
+    limits: >-
+      Extrem hohe Lasten überschreiten die begrenzte Kraftdichte magnetischer Felder. Ein
+      Abfall der Versorgungsspannung bricht das Tragfeld sofort ab.
+    sideEffects: >-
+      Ausfallende Steuerungsschaltkreise erfordern mechanische Auffanglager, die bei einer
+      Notabschaltung abrupten Verschleiß erfahren. Die Spulen erzeugen kontinuierlich Abwärme
+      und erhöhen den Systemaufwand.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Magnetlager
+    description: >-
+      Magnetic fields suspend rotating or translational components to prevent physical contact.
+      Sensors detect deviations from the target position, prompting control electronics to
+      adjust the current supplied to electromagnets.
+    example: >-
+      Turbomolecular pump, Gas centrifuge, High-speed milling spindle, Flywheel energy storage,
+      Turbocompressor, Maglev train
+    conditions: ''
+    limits: >-
+      Excessive loads exceed the limited force density of magnetic fields. A drop in supply
+      voltage immediately collapses the supporting field.
+    sideEffects: >-
+      Failing control circuits require mechanical backup bearings that experience abrupt wear
+      during emergency shutdowns. The coils continuously generate waste heat and increase
+      overall system complexity.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

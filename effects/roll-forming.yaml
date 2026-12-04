@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: roll-forming
+kind: effect
+home: deform|solid
+functions:
+  - deform|solid
+parameters:
+  - change|shape
+  - decrease|surface-finish
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Profilierverfahren
+  - https://en.wikipedia.org/wiki/Roll_forming
+  - https://doi.org/10.1016/j.jmatprotec.2007.08.073
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Rollprofilieren
+    description: >-
+      Nacheinander geschaltete Walzenpaare biegen ein kontinuierlich gefördertes Blechband
+      schrittweise in eine festgelegte Querschnittsform. Durch die Verteilung des Gesamtbiegewinkels
+      auf mehrere Umformstationen bleibt die Wandstärke des Materials weitgehend unverändert.
+      Die elastische Rückfederung des Metalls wird durch abgestimmte Biegewinkel in den einzelnen
+      Werkzeugstufen kompensiert.
+    example: >-
+      Regalsteher, Trapezblech, Fahrzeugstoßfänger, Schaltschrankprofil, Photovoltaik-Montageschiene,
+      Kabelführungskanal
+    conditions: ''
+    limits: >-
+      Profiltiefen über 150 Millimeter verursachen zu hohe Geschwindigkeitsdifferenzen an
+      den Walzenoberflächen, was zu Oberflächenschäden führt. Stark variierende Blechdicken
+      innerhalb desselben Bundes führen zu Maßabweichungen im Endprofil.
+    sideEffects: >-
+      Entlang der Biegekanten tritt Kaltverfestigung auf, die das Umformvermögen des Werkstoffs
+      lokal herabsetzt. Hohen Werkzeugkosten für spezifische Rollensätze erfordern lange Einrichtzeiten
+      bei Produktwechseln.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Roll Forming
+    description: >-
+      Sequentially arranged pairs of rollers incrementally bend a continuously fed metal strip
+      into a defined cross-sectional shape. Distributing the total bending angle across multiple
+      forming stations keeps the wall thickness of the material largely constant. Elastic
+      springback of the metal is compensated by coordinated bending angles in the individual
+      tool stages.
+    example: >-
+      Regalsteher, Trapezblech, Fahrzeugstoßfänger, Schaltschrankprofil, Photovoltaik-Montageschiene,
+      Kabelführungskanal
+    conditions: ''
+    limits: >-
+      Profile depths exceeding 150 millimeters cause excessive surface speed differentials
+      on the rolls, resulting in surface damage. Large variations in sheet thickness within
+      the same coil lead to dimensional inaccuracies in the final profile.
+    sideEffects: >-
+      Work hardening occurs along the bend lines, locally reducing the formability of the
+      material. High tooling costs for specific roll sets require extended setup times during
+      product changeovers.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,22 +1,29 @@
 # yaml-language-server: $schema=../schema/effect.schema.json
 id: cohesion
 kind: effect
-home: hold|liquid
+home: hold|solid
 functions:
+  - hold|gas
   - hold|liquid
-  - move|liquid
-  - join|particles
-parameters: []
+  - hold|solid
+  - join|liquid
+  - join|solid
+  - stabilise|liquid
+parameters:
+  - change|shape
+  - increase|force
+  - increase|strength
+  - increase|viscosity
 uses: []
 domain:
-  id: Chemie
-  de: Chemie
-  en: Chemistry
-maturity: lehrbuch
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Koh%C3%A4sion_(Chemie)
   - https://en.wikipedia.org/wiki/Cohesion_(chemistry)
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
@@ -25,40 +32,46 @@ text:
   de:
     name: Kohäsion
     description: >-
-      Kohäsion ist der innere Zusammenhalt eines Stoffes durch die Anziehungskräfte zwischen
-      seinen eigenen Teilchen, etwa Wasserstoffbrücken, Van-der-Waals- oder Ionenkräfte. Sie
-      bewirkt, dass Flüssigkeiten Tropfen bilden, eine Oberflächenspannung haben und unter
-      Zug gesetzt werden können, ohne sofort abzureißen. In feinen Pulvern sorgen dieselben
-      Kräfte dafür, dass die Körner aneinanderhaften und schlecht fließen.
+      Gleichartige Moleküle oder Atome ziehen sich durch intermolekulare Kräfte wie Wasserstoffbrücken
+      oder Van-der-Waals-Wechselwirkungen gegenseitig an. Diese inneren Bindungskräfte halten
+      einen Stoff zusammen und ermöglichen die Ausbildung von Tropfen sowie Oberflächenspannung.
+      Ist die Kohäsion stärker als die Adhäsion zum umgebenden Material, benetzt die Flüssigkeit
+      den Festkörper nicht.
     example: >-
-      Wassertransport in hohen Bäumen (Kohäsionstheorie), Tropfenbildung, Zusammenballen feiner
-      Pulver
+      Tropfenabscheider, Quecksilber-Neigungsschalter, Kapillarsperre, Pflanzlicher Transpirationsstrom,
+      Lötzinn-Formgebung
     conditions: ''
     limits: >-
-      Flüssigkeitssäulen unter Zug reißen ab, sobald sich Gasblasen bilden (Kavitation).
+      Steigende Temperaturen verringern die thermische Bindungsenergie und schwächen die Anziehungskraft
+      bis zum Siedepunkt. Starke Adhäsionskräfte an Kontaktflächen oder zugeführte Tenside
+      heben den zusammenhaltenden Effekt auf.
     sideEffects: >-
-      Starke Kohäsion feiner Pulver führt zu Brückenbildung in Silos und erschwert das Dosieren.
+      Unerwünschte Tropfenbildung verhindert die gleichmäßige Benetzung von Bauteilen bei
+      Beschichtungsprozessen. Starke Kohäsionskräfte erschweren das Zerstäuben oder Feindosieren
+      von Flüssigkeiten.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
   en:
     name: Cohesion
     description: >-
-      Cohesion is the internal holding together of a substance through attractive forces between
-      its own particles, such as hydrogen bonds, van der Waals or ionic forces. It makes liquids
-      form drops, gives them surface tension and allows them to be put under tension without
-      immediately tearing apart. In fine powders the same forces make the grains stick together
-      and flow poorly.
+      Identical molecules or atoms attract each other through intermolecular forces such as
+      hydrogen bonds or van der Waals interactions. These internal binding forces hold a substance
+      together, enabling the formation of droplets and surface tension. When cohesion exceeds
+      adhesion to the surrounding material, the liquid does not wet the solid body.
     example: >-
-      Water transport in tall trees (cohesion-tension theory), drop formation, clumping of
-      fine powders
+      Droplet separator, Mercury tilt switch, Capillary barrier, Plant transpiration stream,
+      Solder self-alignment
     conditions: ''
     limits: >-
-      Liquid columns under tension break as soon as gas bubbles form (cavitation).
+      Rising temperatures reduce thermal binding energy, weakening the attraction up to the
+      boiling point. Strong adhesive forces at contact surfaces or added surfactants disrupt
+      the cohesive effect.
     sideEffects: >-
-      Strong cohesion of fine powders leads to bridging in silos and makes metering difficult.
+      Unwanted droplet formation prevents uniform wetting of components during coating processes.
+      High cohesive forces complicate the atomization or precise dispensing of liquids.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

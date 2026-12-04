@@ -6,10 +6,9 @@ functions:
   - change-phase|liquid
   - cool|liquid
   - separate|liquid
-  - concentrate|liquid
 parameters:
+  - change|state
   - decrease|temperature
-  - increase|purity
 uses: []
 domain:
   id: Verfahrenstechnik
@@ -17,54 +16,57 @@ domain:
   en: Process engineering
 maturity: verbreitet
 sources:
-  - https://de.wikipedia.org/wiki/Entspannungsverdampfung
   - https://en.wikipedia.org/wiki/Flash_evaporation
 authors: []
+origin: triz-consulting
 review:
   status: ungeprueft
   by: []
   date: ''
 text:
   de:
-    name: Entspannungsverdampfung (Flash-Verdampfung)
+    name: Blitzverdampfung
     description: >-
-      Wird eine gesättigte oder überhitzte Flüssigkeit plötzlich auf einen niedrigeren Druck
-      entspannt, liegt sie über ihrer neuen Siedetemperatur, und ein Teil verdampft schlagartig.
-      Die nötige Verdampfungswärme stammt aus der Flüssigkeit selbst, die sich dabei auf die
-      Siedetemperatur beim neuen Druck abkühlt; Dampf und Restflüssigkeit lassen sich anschließend
-      trennen.
+      Eine gesättigte Flüssigkeit verdampft teilweise schlagartig, sobald sie ein Drosselorgan
+      passiert und dadurch einen plötzlichen Druckabfall erfährt. Die dafür benötigte Verdampfungsenthalpie
+      wird der Flüssigkeit selbst entzogen, was zu einer sofortigen Abkühlung des verbleibenden
+      Gemischs führt. Bei Stoffgemischen reichern sich dabei die leichter flüchtigen Komponenten
+      in der Gasphase an.
     example: >-
-      Mehrstufige Entspannungsverdampfung (MSF) zur Meerwasserentsalzung, Flash-Behälter in
-      Raffinerien und Kraftwerken, Geothermiekraftwerke, Entspannung des Kältemittels im Kältekreis
-    conditions: >-
-      Flüssigkeit unter Druck nahe oder über ihrer Siedetemperatur; Drosselorgan und Abscheidebehälter.
+      Mehrstufige Entspannungsverdampfung, Flash-Kühler, Kompressionskältemaschine, Flash-Destillation,
+      Entgasungsanlage
+    conditions: ''
     limits: >-
-      Je Stufe verdampft nur ein kleiner Anteil, weil die fühlbare Wärme der Flüssigkeit begrenzt
-      ist.
+      Der Prozess erfordert eine ausreichende Druckdifferenz und eine Ausgangstemperatur nahe
+      dem Siedepunkt. Bei zähen Medien oder unzureichendem Druckabfall bleibt die schlagartige
+      Verdampfung aus.
     sideEffects: >-
-      Gelöste Gase werden frei, und mitgerissene Tropfen können den Dampf verunreinigen.
+      Es besteht die Gefahr von Kavitationsschäden an Ventilen und Rohrleitungen durch implodierende
+      Dampfblasen. Unkontrollierte Druckentlastungen können zu einer physikalischen Explosion
+      führen.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
   en:
-    name: Flash evaporation
+    name: Flash Evaporation
     description: >-
-      When a saturated or superheated liquid is suddenly let down to a lower pressure, it
-      is above its new boiling point, and part of it vaporises instantly. The heat of vaporisation
-      comes from the liquid itself, which cools to the boiling temperature at the new pressure;
-      vapour and remaining liquid can then be separated.
+      A saturated liquid partially vaporizes instantly when passing through a throttling device
+      due to a sudden drop in pressure. The required latent heat of vaporization is drawn
+      from the liquid itself, causing immediate cooling of the remaining mixture. In multi-component
+      mixtures, the more volatile components accumulate in the vapor phase.
     example: >-
-      Multi-stage flash (MSF) desalination of seawater, flash drums in refineries and power
-      plants, geothermal power plants, refrigerant expansion in refrigeration circuits
-    conditions: >-
-      Liquid under pressure near or above its boiling temperature; throttling device and separator
-      vessel.
+      Multi-stage flash distillation, flash cooler, vapor-compression refrigeration system,
+      equilibrium flash distillation, flash deaerator
+    conditions: ''
     limits: >-
-      Only a small fraction evaporates per stage, because the liquid's sensible heat is limited.
+      The process requires a sufficient pressure differential and an initial temperature close
+      to the boiling point. Highly viscous media or insufficient pressure drops prevent the
+      rapid vaporization.
     sideEffects: >-
-      Dissolved gases are released, and entrained droplets can contaminate the vapour.
+      Cavitation damage to valves and piping can occur due to collapsing vapor bubbles. Uncontrolled
+      pressure relief can lead to a boiling liquid expanding vapor explosion.
     kind: maschinell
     author: ''
-    model: claude-opus-5-5
-    updated: '2026-11-19'
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

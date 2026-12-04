@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: electrocoagulation
+kind: effect
+home: separate|particles
+functions:
+  - compress|liquid
+  - separate|particles
+parameters:
+  - increase|purity
+uses: []
+domain:
+  id: Chemie
+  de: Chemie
+  en: Chemistry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Hochfrequenz-Chirurgie
+  - https://en.wikipedia.org/wiki/Electrocoagulation
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Elektrokoagulation
+    description: >-
+      An opfernden Metallelektroden gelöste Kationen neutralisieren die Oberflächenladungen
+      von kollodialen Schwebstoffen oder Emulsionen in wässrigen Medien. Die entladenen Partikel
+      ballen sich zu größeren Flocken zusammen und trennen sich von der Flüssigkeitsphase.
+      In der Medizin nutzt das Prinzip hochfrequenten Wechselstrom zur thermischen Denaturierung
+      und zum Verschluss von Gewebestrukturen.
+    example: >-
+      Elektrokoagulationsanlage, Elektrokauter, Elektrochirurgiegerät, HF-Chirurgiegerät,
+      Bipolarzange
+    conditions: ''
+    limits: >-
+      Bei zu geringer elektrischer Leitfähigkeit der Flüssigkeit bricht der Prozess ein. In
+      der Chirurgie verhindern verbrannte Gewebepräparate die spätere histologische Beurteilung
+      der Schnittränder.
+    sideEffects: >-
+      Auf den Elektrodenoberflächen bilden sich passivierende Deckschichten, die den Stromfluss
+      hemmen und eine kontinuierliche Umpolung erfordern. Zudem verbrauchen sich die Anoden
+      durch das stetige Auflösen des Metalls.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Electrocoagulation
+    description: >-
+      Dissolved cations from sacrificial metal electrodes neutralize the surface charges of
+      colloidal suspended solids or emulsions in aqueous media. The neutralized particles
+      aggregate into larger flocs and separate from the liquid phase. In medicine, this principle
+      uses high-frequency alternating current for thermal denaturation and sealing of tissue
+      structures.
+    example: >-
+      Electrocoagulation plant, Electrocautery device, Electrosurgical unit, HF surgical device,
+      Bipolar forceps
+    conditions: ''
+    limits: >-
+      If the electrical conductivity of the liquid is too low, the process breaks down. In
+      surgery, charred tissue specimens prevent subsequent histological evaluation of the
+      margin areas.
+    sideEffects: >-
+      Passivating layers form on the electrode surfaces, inhibiting current flow and requiring
+      continuous polarity reversal. Additionally, the anodes are consumed due to the ongoing
+      dissolution of the metal.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

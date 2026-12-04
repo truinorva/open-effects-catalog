@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: capillary-barrier
+kind: effect
+home: hold|liquid
+functions:
+  - hold|liquid
+  - hold|particles
+  - separate|liquid
+  - stabilise|liquid
+  - stop|liquid
+parameters:
+  - change|position
+  - decrease|speed
+  - increase|tightness
+  - stabilise|humidity
+uses: []
+domain:
+  id: Geometrie
+  de: Geometrie
+  en: Geometry
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Kapillareffekt
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Kapillarsperre
+    description: >-
+      Eine plötzliche Aufweitung des Strömungsquerschnitts stoppt den Fluss einer Flüssigkeit
+      in einer Kapillare. Die Oberflächenspannung verhindert an dieser Kante das weitere Vordringen
+      der Flüssigkeitsfront, solange kein zusätzlicher Druck aufgebaut wird.
+    example: >-
+      Kapillarstoppventil in der Mikrofluidik, Frostschutzschicht im Straßenbau, kapillarbrechende
+      Schicht unter Fundamenten, mikrofluidischer Teststreifen, Tropfenfänger an Ausgussöffnungen
+    conditions: ''
+    limits: >-
+      Ein zu hoher hydrostatischer Druck oder eine starke Erschütterung überwindet die Barriere.
+      Auch Tenside, welche die Oberflächenspannung herabsetzen, machen die Sperre wirkungslos.
+    sideEffects: >-
+      Bei unvollständiger Benetzung nach dem Durchbruch können Luftblasen im System zurückbleiben.
+      Zudem lagern sich an der Kante leicht Partikel ab, was zu Verstopfungen führt.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Capillary Barrier
+    description: >-
+      A sudden expansion of the flow cross-section halts the movement of a liquid inside a
+      capillary. The surface tension prevents the liquid front from advancing past this sharp
+      edge unless additional pressure is applied.
+    example: >-
+      Capillary burst valve in microfluidics, capillary break layer in road construction,
+      capillary break beneath foundations, microfluidic test strip, drip-free pourer
+    conditions: ''
+    limits: >-
+      Excessive hydrostatic pressure or strong vibrations overcome the barrier. Surfactants
+      that lower the surface tension also render the barrier ineffective.
+    sideEffects: >-
+      Incomplete wetting after breakthrough can trap air bubbles inside the system. Additionally,
+      particles tend to accumulate at the edge, leading to clogging.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

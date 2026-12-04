@@ -1,0 +1,77 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: explosive-decompression
+kind: effect
+home: disassemble|liquid
+functions:
+  - destroy|solid
+  - disassemble|liquid
+  - disassemble|particles
+  - expand|solid
+parameters:
+  - decrease|pressure
+  - decrease|size
+  - increase|porosity
+  - increase|surface-area
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Druckabfall_im_Flugzeug
+  - https://en.wikipedia.org/wiki/Uncontrolled_decompression
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Explosive Dekompression
+    description: >-
+      Ein schlagartiger Abfall des Umgebungsdrucks in einem geschlossenen System führt zum
+      explosionsartigen Entweichen des eingeschlossenen Gases. Die extreme Druckdifferenz
+      erzeugt starke mechanische Kräfte und eine rapide Abkühlung des Mediums. Dabei dehnt
+      sich das eingeschlossene Gasvolumen schneller aus, als es durch vorhandene Öffnungen
+      entweichen kann.
+    example: >-
+      Vakuum-Entgasungsanlage, Sprengstoff-Detektionskammer, Berstscheibe, Druckwechsel-Adsorptionsanlage,
+      Autoklavenschnellentlüftung
+    conditions: ''
+    limits: >-
+      Der Effekt bleibt aus, wenn die Austrittsöffnung im Verhältnis zum Gesamtvolumen zu
+      klein ist oder der Druckunterschied zur Umgebung gegen Null geht. Extrem elastische
+      Behälterwände können die Druckwelle dämpfen und die Entweichgeschwindigkeit verringern.
+    sideEffects: >-
+      Es entstehen extreme Lärmbelastungen, strukturelle Schäden durch Materialermüdung sowie
+      spontane Nebelbildung durch Kondensation. Zudem drohen lebensgefährliche Gewebeschäden
+      bei Lebewesen durch expandierende Gase in Körperhöhlen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Explosive Decompression
+    description: >-
+      A sudden drop in ambient pressure within a sealed system leads to an explosive escape
+      of the trapped gas. The extreme pressure differential generates severe mechanical forces
+      and rapid cooling of the medium. The trapped gas volume expands faster than it can vent
+      through existing openings.
+    example: >-
+      Vacuum degasser, explosives detection chamber, rupture disc, pressure swing adsorption
+      plant, autoclave rapid venting system
+    conditions: ''
+    limits: >-
+      The effect does not occur if the vent opening is too small relative to the total volume
+      or if the pressure difference to the environment approaches zero. Extremely elastic
+      vessel walls can dampen the pressure wave and reduce the escape velocity.
+    sideEffects: >-
+      Extreme noise pollution, structural damage due to material fatigue, and spontaneous
+      fog formation due to condensation occur. In addition, there is a risk of life-threatening
+      tissue damage in living organisms caused by expanding gases in body cavities.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

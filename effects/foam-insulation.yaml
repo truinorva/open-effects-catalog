@@ -1,0 +1,73 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: foam-insulation
+kind: effect
+home: keep-temp|field
+functions:
+  - keep-temp|field
+parameters:
+  - decrease|density
+  - decrease|heat-conduction
+  - increase|porosity
+uses: []
+domain:
+  id: Materialwissenschaft
+  de: Materialwissenschaft
+  en: Materials science
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Schaumstoff
+  - https://en.wikipedia.org/wiki/Building_insulation_material
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schaumisolation
+    description: >-
+      Eingeschlossene Gasblasen im Inneren von Festkörpern reduzieren die thermische Leitfähigkeit,
+      da Gase Wärme deutlich schlechter leiten als feste Materialien. Durch die Unterteilung
+      des Raumes in mikroskopische Zellen wird zudem die Konvektion des enthaltenen Gases
+      unterbunden. Der Wärmedurchgang verringert sich dadurch massiv bei gleichzeitig geringer
+      Masse des Bauteils.
+    example: >-
+      Polyurethan-Hartschaumplatte, Rohrdämmhülse aus Elastomerschaum, Kühlgeräte-Isolationsschicht,
+      Ortschaum-Fassadendämmung, Vakuum-Isolationspaneel mit Kernschaum
+    conditions: ''
+    limits: >-
+      Bei Temperaturen oberhalb der Schmelz- oder Zersetzungstemperatur des Trägermaterials
+      bricht die Zellstruktur zusammen. Das Eindringen von Feuchtigkeit in offenzellige Strukturen
+      steigert die Wärmeleitfähigkeit erheblich.
+    sideEffects: >-
+      Ausgasende Treibmittel oder brennbare Zersetzungsprodukte im Brandfall erfordern zusätzlichen
+      Brandschutz. Zudem nimmt das Festigkeit-zu-Volumen-Verhältnis im Vergleich zum Vollmaterial
+      ab.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Foam Insulation
+    description: >-
+      Trapped gas bubbles inside solid matrices reduce thermal conductivity because gases
+      transfer heat far less effectively than solids. Dividing the volume into microscopic
+      cells also prevents convection of the enclosed gas. This greatly diminishes heat transfer
+      while maintaining a low component mass.
+    example: >-
+      Rigid polyurethane foam board, Elastomeric foam pipe insulation, Refrigerator insulation
+      layer, Spray foam facade insulation, Vacuum insulation panel with foam core
+    conditions: ''
+    limits: >-
+      Temperatures exceeding the melting or decomposition point of the base material cause
+      the cellular matrix to collapse. Moisture ingress into open-cell variants substantially
+      increases thermal conductivity.
+    sideEffects: >-
+      Outgassing blowing agents or flammable decomposition products during fires necessitate
+      additional fire protection measures. Furthermore, the strength-to-volume ratio decreases
+      compared to solid materials.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

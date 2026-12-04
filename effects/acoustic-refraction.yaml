@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: acoustic-refraction
+kind: effect
+home: move|field
+functions:
+  - move|field
+parameters:
+  - change|position
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Schallbrechung
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Schallbrechung
+    description: >-
+      Ändert sich die Schallgeschwindigkeit beim Übergang einer Welle in ein anderes Medium
+      oder durch lokale Temperatur- und Strömungsunterschiede, krümmt sich die Ausbreitungsrichtung.
+      Snellius' Brechungsgesetz bestimmt dabei den Ablenkwinkel aus dem Verhältnis der Ausbreitungsgeschwindigkeiten
+      beider Bereiche. Eine höhere Geschwindigkeit im Zielmedium lenkt die Welle vom Einfallslot
+      weg, eine geringere zum Lot hin.
+    example: >-
+      Ultraschall-Fokussierlinse, Akustisches Ozeanthermometer, SOFAR-Kanal-Meldewesen, Ultraschall-Prüfkopf,
+      Akustische Zonenplatte
+    conditions: ''
+    limits: >-
+      Starke Dämpfung im Zielmedium schwächt die gebrochene Welle ab. Bei extrem flachen Einfallswinkeln
+      tritt Totalreflexion ein, sodass kein Schall mehr in das zweite Medium eindringt.
+    sideEffects: >-
+      Fehlausrichtungen von akustischen Fokuszonen entstehen, wenn unbekannte Temperaturgradienten
+      im Ausbreitungsraum das Schallsignal unvorhersehbar ablenken.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Acoustic Refraction
+    description: >-
+      When a sound wave enters a medium with a different speed of sound or passes through
+      local temperature and flow gradients, its propagation path bends. Snell's law determines
+      the refraction angle based on the ratio of sound velocities between the two zones. A
+      higher speed in the target medium bends the wave away from the normal, whereas a lower
+      speed deflects it toward the normal.
+    example: >-
+      Ultrasound focusing lens, Acoustic ocean thermometer, SOFAR channel signaling, Ultrasonic
+      testing probe, Acoustic zone plate
+    conditions: ''
+    limits: >-
+      High attenuation in the target medium weakens the refracted wave. At extremely shallow
+      angles of incidence, total internal reflection occurs, preventing any sound from entering
+      the second medium.
+    sideEffects: >-
+      Misalignment of acoustic focal zones occurs when unknown temperature gradients along
+      the propagation path deflect the sound signal unpredictably.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

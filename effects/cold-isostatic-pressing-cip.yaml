@@ -1,0 +1,74 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: cold-isostatic-pressing-cip
+kind: effect
+home: compress|particles
+functions:
+  - compress|particles
+  - compress|solid
+  - deform|particles
+  - deform|solid
+parameters:
+  - change|shape
+  - decrease|porosity
+  - decrease|volume
+  - increase|density
+  - increase|strength
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Sintern
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Kaltisostatisches Pressen (CIP)
+    description: >-
+      Flüssigkeitsdruck wirkt aus allen Richtungen gleichmäßig auf eine flexible Gussform
+      ein, in der pulverförmiges Material eingeschlossen ist. Durch die allseitig homogene
+      Kompression verdichtet sich das Pulver zu einem festen Formkörper mit gleichmäßiger
+      Dichteverteilung.
+    example: >-
+      Zirkonoxid-Prothese, Keramikisolator, Zündkerzen-Isolierkörper, Hartmetall-Rohling,
+      Graphit-Tiegel, Feuerfest-Baustein, Sputtertarget
+    conditions: ''
+    limits: >-
+      Formabweichungen an den Außenflächen entstehen leicht durch das nachgiebige Hüllenmaterial.
+      Zudem beschränkt das manuelle Befüllen und Entformendes flexiblen Behälters die Ausstoßrate.
+    sideEffects: >-
+      Das verpresste Bauteil erfordert oft eine mechanische Nachbearbeitung zur Einhaltung
+      enger Maßtoleranzen. Reste von Druckflüssigkeit können die Pulverchargen kontaminieren,
+      wenn die Ummantelung beschädigt wird.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Cold Isostatic Pressing (CIP)
+    description: >-
+      Fluid pressure acts uniformly from all directions on a flexible mold containing powdered
+      material. This omnidirectional compression compacts the powder into a solid preform
+      with homogeneous density distribution.
+    example: >-
+      Zirconia prosthesis, ceramic insulator, spark plug insulator, carbide blank, graphite
+      crucible, refractory block, sputtering target
+    conditions: ''
+    limits: >-
+      Dimensional deviations on external surfaces easily occur due to the compliant mold material.
+      Additionally, manually filling and stripping the flexible container restricts production
+      rates.
+    sideEffects: >-
+      The compacted component frequently demands post-process machining to meet tight dimensional
+      tolerances. Leakage of pressing fluid risks contaminating powder batches if the flexible
+      enclosure ruptures.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

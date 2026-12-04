@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: shear-mixing
+kind: effect
+home: mix|particles
+functions:
+  - deform|solid
+  - mix|particles
+  - mix|solid
+parameters:
+  - change|shape
+  - decrease|size
+uses: []
+domain:
+  id: Rheologie
+  de: Rheologie
+  en: Rheology
+maturity: verbreitet
+sources:
+  - https://de.wikipedia.org/wiki/Dmitri_Anatoljewitsch_Scherebtschenko
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Scheremischen
+    description: >-
+      Scheremischen zerteilt hochviskose oder nicht mischbare Phasen durch starke Tangentialkräfte
+      zwischen gegeneinander bewegten Flächen. Die erzeugten Geschwindigkeitsgradienten verkleinern
+      Tröpfchen oder Partikel und vergrößern die Phasengrenzfläche. Das Verfahren überwindet
+      Kohäsions- sowie Oberflächenspannungskräfte und verteilt die Komponenten gleichmäßig.
+    example: >-
+      Rotor-Stator-Dispergiermaschine, Zahnkranz-Dispergiermaschine, Kolloidmühle, Hochdruckhomogenisator,
+      Schneckenextruder zur Polymerblend-Herstellung, Walzenstuhl für Druckfarben
+    conditions: ''
+    limits: >-
+      Bei extrem geringen Viskositäten reicht die erzeugte Schubspannung nicht mehr aus, um
+      Tropfen weiter zu zerkleinern. Zudem stoppen zu hohe Feststoffgehalte die Strömung oder
+      blockieren die Scherspalte.
+    sideEffects: >-
+      Die hohe mechanische Energiezufuhr erwärmt das Mischgut stark, was thermolabile Substanzen
+      schädigen kann. Der direkte Kontakt bei hohen Scherraten führt außerdem zu abrasivem
+      Verschleiß an den Werkzeugen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'
+  en:
+    name: Shear Mixing
+    description: >-
+      Shear mixing disperses highly viscous or immiscible phases by applying strong tangential
+      forces between surfaces moving relative to each other. The resulting velocity gradients
+      reduce droplet or particle sizes and expand the interfacial area. This process overcomes
+      cohesive and surface tension forces to distribute components evenly.
+    example: >-
+      Rotor-stator disperser, toothed generator disperser, colloid mill, high-pressure homogenizer,
+      twin-screw extruder for polymer blending, three-roll mill for printing inks
+    conditions: ''
+    limits: >-
+      At extremely low viscosities, the generated shear stress becomes insufficient to break
+      down droplets further. High solid concentrations can disrupt the flow or block the shear
+      gaps.
+    sideEffects: >-
+      The high input of mechanical energy significantly heats the mixture, which can degrade
+      heat-sensitive compounds. High shear rates also cause abrasive wear on the mixing equipment.
+    kind: maschinell
+    author: ''
+    model: gemini-3.6-flash
+    updated: '2026-11-10'

@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: radiation-absorption
+kind: effect
+home: heat|gas
+functions:
+  - heat|gas
+  - heat|liquid
+  - heat|solid
+parameters:
+  - increase|temperature
+uses: []
+domain:
+  id: Physik
+  de: Physik
+  en: Physics
+maturity: verbreitet
+sources:
+  - https://en.wikipedia.org/wiki/Absorption_(electromagnetic_radiation)
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Strahlungsabsorption
+    description: >-
+      Materie nimmt die Energie auftreffender elektromagnetischer Strahlung auf und wandelt
+      diese in innere Energie wie Wärme um. Dadurch verringert sich die Intensität der durchdringenden
+      Wellen in Abhängigkeit von der Dichte und den Eigenschaften des Mediums. Bei sehr hohen
+      Strahlungsintensitäten kann sich die Durchlässigkeit des Materials nichtlinear verändern.
+    example: >-
+      Röntgenbildgebung, Absorptionsspektroskopie, Pulsoximeter, Sonnenbrille, Laserschweißen,
+      Solarabsorber, Infrarotheizung
+    conditions: ''
+    limits: >-
+      Sättigungseffekte treten bei extrem hohen Strahlungsintensitäten auf, wodurch das Medium
+      für diese Wellenlänge transparent wird. Zudem begrenzen unzureichende Schichtdicken
+      oder zu geringe Dichten des Absorbers die vollständige Energieaufnahme.
+    sideEffects: >-
+      Die Absorption führt zu einer starken Erwärmung des Materials, was thermische Spannungen,
+      Verformungen oder Zerstörung verursachen kann. Zudem können photochemische Reaktionen
+      das absorbierende Medium dauerhaft verändern oder beschädigen.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'
+  en:
+    name: Radiation absorption
+    description: >-
+      Matter absorbs the energy of incident electromagnetic radiation and converts it into
+      internal energy such as heat. This reduces the intensity of the propagating waves depending
+      on the density and properties of the medium. At very high radiation intensities, the
+      transparency of the material can change nonlinearly.
+    example: >-
+      X-ray imaging, absorption spectroscopy, pulse oximeter, sunglasses, laser welding, solar
+      absorber, infrared heater
+    conditions: ''
+    limits: >-
+      Saturation effects occur at extremely high radiation intensities, making the medium
+      transparent to that wavelength. Additionally, insufficient layer thickness or low density
+      of the absorber limits complete energy absorption.
+    sideEffects: >-
+      Absorption leads to strong heating of the material, which can cause thermal stress,
+      deformation, or destruction. Furthermore, photochemical reactions can permanently alter
+      or damage the absorbing medium.
+    kind: maschinell
+    author: ''
+    model: gemini-3.5-flash
+    updated: '2026-09-26'

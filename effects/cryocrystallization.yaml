@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=../schema/effect.schema.json
+id: cryocrystallization
+kind: effect
+home: produce|particles
+functions:
+  - change-phase|liquid
+  - produce|particles
+  - separate|solid
+parameters:
+  - change|state
+  - decrease|temperature
+uses: []
+domain:
+  id: Verfahrenstechnik
+  de: Verfahrenstechnik
+  en: Process engineering
+maturity: ''
+sources:
+  - Kristallisation
+  - Kältetechnik
+  - 'Wikipedia: Cryocrystallization'
+authors: []
+origin: triz-consulting
+review:
+  status: ungeprueft
+  by: []
+  date: ''
+text:
+  de:
+    name: Kryokristallisation
+    description: >-
+      Eine Flüssigkeit oder Lösung wird so tief gekühlt, dass ein Bestandteil in Kristallen
+      ausfällt. Das kann der gelöste Stoff sein oder das Lösemittel selbst, etwa Wasser als
+      Eis. Die Kühlgeschwindigkeit bestimmt die Größe der entstehenden Partikel. Langsames
+      Kühlen ergibt wenige große Kristalle, schnelles Kühlen viele kleine. Die Kristalle lassen
+      sich anschließend abtrennen, oder sie bilden selbst das gewünschte Produkt.
+    example: >-
+      Gefrierkonzentration von Fruchtsäften und Kaffeeextrakt, Entparaffinieren von Schmierölen,
+      Gewinnung von p-Xylol durch Ausfrieren, Einfrieren vor der Gefriertrocknung, Herstellung
+      von Eisbrei zur Kühlung, Einkristallzucht von bei Raumtemperatur flüssigen Stoffen für
+      die Röntgenstrukturanalyse
+    conditions: >-
+      Die Flüssigkeit muss unter die Gefrier- oder Sättigungstemperatur des Zielstoffs gekühlt
+      werden, und die Kristallisationswärme muss abgeführt werden.
+    limits: >-
+      Bei tiefer Temperatur steigt die Viskosität, das Kristallwachstum verlangsamt sich,
+      und manche Flüssigkeiten erstarren glasartig statt zu kristallisieren. Anhaftende Restlösung
+      macht die Trennung unvollständig.
+    sideEffects: >-
+      Kristalle setzen sich an den Kühlflächen fest und behindern den Wärmeübergang. In biologischem
+      Material können Eiskristalle Zellen und Gewebe schädigen.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
+  en:
+    name: Cryocrystallization
+    description: >-
+      A liquid or solution is cooled so far that one component precipitates as crystals. This
+      may be the dissolved substance or the solvent itself, such as water forming ice. The
+      cooling rate sets the size of the particles formed. Slow cooling gives few large crystals,
+      fast cooling many small ones. The crystals can then be separated, or they are themselves
+      the desired product.
+    example: >-
+      Freeze concentration of fruit juices and coffee extract, dewaxing of lubricating oils,
+      recovery of p-xylene by freezing out, freezing before freeze-drying, production of ice
+      slurry for cooling, growing single crystals of substances that are liquid at room temperature
+      for X-ray structure analysis
+    conditions: >-
+      The liquid must be cooled below the freezing or saturation temperature of the target
+      substance, and the heat of crystallisation must be removed.
+    limits: >-
+      At low temperature viscosity rises, crystal growth slows, and some liquids solidify
+      into a glass instead of crystallising. Adhering residual liquid makes the separation
+      incomplete.
+    sideEffects: >-
+      Crystals build up on the cooling surfaces and hinder heat transfer. In biological material,
+      ice crystals can damage cells and tissue.
+    kind: maschinell
+    author: ''
+    model: claude-opus-5-5
+    updated: '2026-12-04'
