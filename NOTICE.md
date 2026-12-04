@@ -81,4 +81,8 @@ author named in an entry is missing here — add yourself with your first entry.
 - Tim Kunkelmann
 - Walid Sayd
 
+Contributors who chose not to be named are credited as:
+
+- Anonymous
+
 Maintained by Truinorva GmbH.
