@@ -5,6 +5,12 @@ changed or removed.
 
 ## Unreleased
 
+- New [`redirects.yaml`](redirects.yaml): where an entry went that left
+  `effects/`, `old-id: new-id` or `old-id: null`. `tools/build.py` checks it
+  and that every id that ever had a file in `effects/` is either still there
+  or listed; CI therefore checks out the whole history. The portal follows it:
+  old addresses lead to the new entry, and contributions move with it. First
+  line: `vaporization: evaporation`.
 - Took over the unreleased work from the curation page of the TRIZ Effects
   Database (state of 2026-12-04) as drafts, so that it can be reviewed here
   (`tools/import_tcg_curation.py`). Every one carries `origin: triz-consulting`

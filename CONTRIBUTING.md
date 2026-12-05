@@ -157,7 +157,9 @@ python tools/new_effect.py <id> --name-en "..." --name-de "..." --author "Your N
 ```
 
 - **id**: English, lower case, words joined by hyphens, e.g. `acoustic-levitation`.
-  It equals the file name and never changes once merged.
+  It equals the file name and never changes once merged. If an entry must be
+  renamed, merged into another or removed after all, see "Renaming or
+  removing an entry" below.
 - **functions**: every `action|object` cell the effect can fulfil. The ids are
   in `vocabulary/vocabulary.yaml`. A verb belongs to a cell only if the effect
   changes or maintains a parameter of that object.
@@ -183,6 +185,31 @@ block you changed. If you substantially rewrite an entry, add your name to
 Entries with `origin: triz-consulting` were written by Robert Adunka and his
 co-authors for the TRIZ Effects Database and are used here under MIT with his
 permission. They may be improved here like any other entry.
+
+### Renaming or removing an entry
+
+An id is an address: links from elsewhere, the entry's page in the portal and
+the portal's records of who contributed what all use it. When it must change
+after all, or an entry leaves the catalog, the old id gets a line in
+[`redirects.yaml`](redirects.yaml), in the same pull request:
+
+- **Renamed:** `git mv` the file, change `id`, and add `old-id: new-id`.
+- **Merged into another entry:** delete the file, add `old-id: kept-id`.
+- **Removed, nothing continues it:** delete the file, add `old-id: null`.
+
+Fix every `uses` that named the old id. A line always points to an entry that
+exists now; when that entry is renamed later, change every line that points to
+it. An old id cannot be used for a new entry while it is listed; to bring it
+back, delete its line. The build checks all of this, and that every id that
+ever had a file in `effects/` is either still there or listed.
+
+The portal reads the file: contributions made there, their credits and review
+notes move to the new id, and the old address leads to the new entry. A
+contribution whose entry was removed (`null`) counts as no longer in the
+catalog, which starts its deletion period (the portal's privacy policy).
+Check in the portal that nobody is working on the entry first: a submission
+in progress for the old id is held up until an admin takes it back into
+review.
 
 ### Reviewing an entry
 

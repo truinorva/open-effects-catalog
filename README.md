@@ -140,8 +140,10 @@ python tools/build.py                             # write dist/effects.json
 
 `build.py` checks every file against the schema, every cell against the
 vocabulary, every `uses` link, that each id equals its file name, that no two
-entries share a name (duplicates), and that every author and reviewer is
-listed in NOTICE.md. The release contains only reviewed entries. CI runs the
+entries share a name (duplicates), that every author and reviewer is
+listed in NOTICE.md, and that every entry ever removed from `effects/` is
+listed in [`redirects.yaml`](redirects.yaml) with the id it lives on under
+(or `null`). The release contains only reviewed entries. CI runs the
 same check on each pull request, including those of the portal's bot.
 
 New entries come through the portal (see "Contributing" above). Maintainers
