@@ -1,0 +1,19 @@
+# Where entries went that left effects/.
+#
+# An id never changes once merged (CONTRIBUTING.md). When an entry must be
+# renamed, merged into another one or removed after all, its old id gets a
+# line here, in the same pull request:
+#
+#   old-id: new-id   the entry lives on under new-id (renamed, or merged into it)
+#   old-id: null     the entry was removed and nothing continues it
+#
+# new-id must be an entry in effects/ now; if that entry is renamed later,
+# change every line that points to it. tools/build.py checks this file and
+# that every id that ever had a file in effects/ is either still there or
+# listed here. The portal follows these lines: old addresses of an entry
+# lead to the new one, and contributions, credits and review notes move with
+# it. A contribution whose entry was removed (null) counts as no longer in
+# the catalog, which starts its deletion period (the portal's privacy policy,
+# section 10).
+
+vaporization: evaporation

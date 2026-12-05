@@ -26,6 +26,10 @@ jobs:
     steps:
       - name: Check out the repository
         uses: actions/checkout@v7
+        with:
+          # The whole history: build.py checks that every entry ever removed
+          # from effects/ is listed in redirects.yaml.
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v7

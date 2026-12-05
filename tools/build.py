@@ -4,6 +4,10 @@
     python tools/build.py                          # validate and write dist/
     python tools/build.py --version 2026.12.0      # what the release workflow runs
 
+Besides the entries it checks redirects.yaml: every id that ever had a file in
+effects/ (git history) is still there or says where it went. That needs the
+whole history; CI checks out with fetch-depth: 0.
+
 dist/ receives:
     effects.json     all entries in one file, with licence and attribution in "meta"
     vocabulary.json  actions, objects, operations and parameters
@@ -23,6 +27,7 @@ import hashlib
 import json
 import re
 import shutil
+import subprocess
 import sys
 import unicodedata
 from pathlib import Path
@@ -38,6 +43,7 @@ except ImportError:  # pragma: no cover
     raise SystemExit("jsonschema is missing: pip install -r requirements.txt")
 
 ROOT = Path(__file__).resolve().parent.parent
+REDIRECTS = "redirects.yaml"
 ENTRY_ORDER = [
     "id", "kind", "home", "functions", "parameters", "uses",
     "domain", "maturity", "sources", "authors", "origin", "review", "text",
@@ -199,6 +205,65 @@ def load_entries(schema: dict[str, Any], ids: dict[str, set[str]], origins: dict
     return entries
 
 
+def entry_ids_in_history(rep: Report) -> set[str] | None:
+    """Every id that ever had a file in effects/, from git; None if the history is not at hand."""
+    def git(*args: str) -> str:
+        return subprocess.run(["git", "-c", "core.quotePath=false", "-C", str(ROOT), *args],
+                              capture_output=True, text=True, encoding="utf-8", check=True).stdout
+
+    if not (ROOT / ".git").exists():
+        rep.warn(REDIRECTS, "not a git checkout - cannot check that every removed entry is listed")
+        return None
+    try:
+        shallow = git("rev-parse", "--is-shallow-repository").strip() == "true"
+        files = git("log", "--no-renames", "--name-only", "-z", "--format=", "HEAD", "--", "effects/")
+    except (OSError, subprocess.CalledProcessError) as exc:
+        rep.error(REDIRECTS, f"git could not list the history of effects/: {exc}")
+        return None
+    if shallow:
+        rep.error(REDIRECTS, "the clone is shallow - removed entries can be checked only with the whole "
+                             "history (actions/checkout with fetch-depth: 0)")
+        return None
+    paths = (f.strip() for f in files.split("\0"))
+    return {Path(f).stem for f in paths if f.startswith("effects/") and f.endswith(".yaml")}
+
+
+def check_redirects(id_pattern: str, rep: Report) -> dict[str, str | None]:
+    """redirects.yaml maps the id of every entry that left effects/ to its new id, or to null."""
+    present = {p.stem for p in (ROOT / "effects").glob("*.yaml")}
+    path = ROOT / REDIRECTS
+    data: Any = None
+    if path.exists():
+        try:
+            data = yamlio.load(path)
+        except Exception as exc:  # noqa: BLE001 - report YAML errors with the file name
+            rep.error(REDIRECTS, f"YAML error: {exc}")
+            return {}
+    if data is None:
+        data = {}
+    if not isinstance(data, dict):
+        rep.error(REDIRECTS, "must be a mapping, one line 'old-id: new-id' (or 'old-id: null') per entry")
+        return {}
+    valid_id = re.compile(id_pattern)
+    redirects: dict[str, str | None] = {}
+    for old, new in data.items():
+        if not isinstance(old, str) or not valid_id.fullmatch(old):
+            rep.error(REDIRECTS, f"{old!r} is not an entry id (quote it if YAML reads it as a boolean or number)")
+            continue
+        where = f"{REDIRECTS}: {old}"
+        if old in present:
+            rep.error(where, f"effects/{old}.yaml exists - an entry cannot redirect elsewhere")
+        if new is not None and (not isinstance(new, str) or new not in present):
+            rep.error(where, f"points to {new!r}, which is not in effects/ - give the entry's current id, "
+                             "or null if nothing continues it")
+        redirects[old] = new
+    history = entry_ids_in_history(rep)
+    for gone in sorted((history or set()) - present - redirects.keys()):
+        rep.error(REDIRECTS, f"effects/{gone}.yaml was removed - add '{gone}: <new id>' if the entry lives on "
+                             f"under another id, or '{gone}: null'")
+    return redirects
+
+
 def released(entries: list[dict[str, Any]], rep: Report) -> list[dict[str, Any]]:
     """Only reviewed entries go into a release; they may not point to drafts."""
     keep = [e for e in entries if e["review"]["status"] == "geprueft"]
@@ -267,6 +332,7 @@ def main() -> int:
     notice = (ROOT / "NOTICE.md").read_text(encoding="utf-8")
     vocab, ids = load_vocabulary(rep)
     entries = load_entries(schema, ids, dataset.get("origins", {}), notice, rep)
+    redirects = check_redirects(schema["$defs"]["id"]["pattern"], rep)
     release = released(entries, rep)
 
     for w in rep.warnings:
@@ -282,7 +348,8 @@ def main() -> int:
     meta = build_meta(dataset, entries, vocab, args.version, drafts)
     print(f"OK: {len(entries) + drafts} entries valid. Release: {meta['effects']} effects, "
           f"{meta['applications']} applications, {meta['cells']} function cells, "
-          f"{meta['parameterCells']} parameter cells; {drafts} unreviewed left out. "
+          f"{meta['parameterCells']} parameter cells; {drafts} unreviewed left out; "
+          f"{len(redirects)} old id(s) in {REDIRECTS}. "
           f"Licence {meta['license']}, fingerprint {meta['fingerprint']}.")
     if args.check:
         return 0

@@ -12,6 +12,7 @@ from __future__ import annotations
 import copy
 import json
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 from typing import Any
@@ -359,6 +360,96 @@ def test_errors_stop_the_release(repo, monkeypatch):
     monkeypatch.setattr(sys, "argv", ["build.py", "--out", "dist"])
     assert build.main() == 1
     assert not (repo / "dist").exists()
+
+
+# --- redirects.yaml ---------------------------------------------------------
+
+
+ID_PATTERN = json.loads((ROOT / "schema" / "effect.schema.json").read_text(encoding="utf-8"))["$defs"]["id"]["pattern"]
+
+
+def redirect_check(repo: Path, text: str | None = None) -> tuple[dict[str, str | None], build.Report]:
+    if text is not None:
+        (repo / build.REDIRECTS).write_text(text, encoding="utf-8")
+    rep = build.Report()
+    return build.check_redirects(ID_PATTERN, rep), rep
+
+
+def test_an_old_id_points_to_an_entry_or_to_null(repo):
+    add(repo, make_entry(id="new-name"))
+    redirects, rep = redirect_check(repo, "old-name: new-name\nremoved-entry: null\n")
+    assert redirects == {"old-name": "new-name", "removed-entry": None}
+    assert rep.errors == []
+
+
+def test_a_redirect_to_a_missing_entry_fails(repo):
+    add(repo, make_entry(id="new-name"))
+    _, rep = redirect_check(repo, "old-name: newer-name\n")
+    assert has(rep.errors, "points to 'newer-name', which is not in effects/")
+
+
+def test_an_entry_in_effects_cannot_redirect(repo):
+    add(repo, make_entry(id="new-name"))
+    add(repo, make_entry(id="old-name", text=machine_text("Old name"), authors=[]))
+    _, rep = redirect_check(repo, "old-name: new-name\n")
+    assert has(rep.errors, "effects/old-name.yaml exists")
+
+
+@pytest.mark.parametrize("line", ["Old Name: null", "on: null", "old_name: null"])
+def test_keys_must_be_entry_ids(repo, line):
+    _, rep = redirect_check(repo, line + "\n")
+    assert has(rep.errors, "is not an entry id")
+
+
+def test_redirects_must_be_a_mapping(repo):
+    _, rep = redirect_check(repo, "- old-name\n")
+    assert has(rep.errors, "must be a mapping")
+
+
+def test_without_git_the_history_is_not_checked(repo):
+    redirects, rep = redirect_check(repo)
+    assert redirects == {} and rep.errors == []
+    assert has(rep.warnings, "not a git checkout")
+
+
+def git(repo: Path, *args: str) -> None:
+    subprocess.run(["git", "-c", "user.name=Test", "-c", "user.email=test@example.org",
+                    "-c", "commit.gpgsign=false", "-C", str(repo), *args],
+                   check=True, capture_output=True)
+
+
+@pytest.fixture
+def history(repo) -> Path:
+    """The temporary catalog as a git repository: old-name was committed, then moved to new-name."""
+    git(repo, "init", "-q")
+    add(repo, make_entry(id="old-name"))
+    git(repo, "add", "-A")
+    git(repo, "commit", "-q", "-m", "add")
+    git(repo, "mv", "effects/old-name.yaml", "effects/new-name.yaml")
+    git(repo, "commit", "-q", "-m", "rename")
+    return repo
+
+
+def test_every_removed_entry_must_be_listed(history):
+    _, rep = redirect_check(history)
+    assert has(rep.errors, "effects/old-name.yaml was removed - add 'old-name: <new id>'")
+    _, rep = redirect_check(history, "old-name: new-name\n")
+    assert rep.errors == []
+
+
+def test_a_file_deleted_but_not_yet_committed_counts_as_removed(history):
+    (history / "effects" / "new-name.yaml").unlink()
+    _, rep = redirect_check(history, "old-name: null\n")
+    assert has(rep.errors, "effects/new-name.yaml was removed")
+
+
+def test_a_shallow_clone_cannot_be_checked(history, tmp_path_factory, monkeypatch):
+    clone = tmp_path_factory.mktemp("shallow") / "clone"
+    subprocess.run(["git", "-c", "protocol.file.allow=always", "clone", "-q", "--depth", "1",
+                    history.as_uri(), str(clone)], check=True, capture_output=True)
+    monkeypatch.setattr(build, "ROOT", clone)
+    _, rep = redirect_check(clone, "old-name: new-name\n")
+    assert has(rep.errors, "the clone is shallow")
 
 
 # --- vocabulary -----------------------------------------------------------
