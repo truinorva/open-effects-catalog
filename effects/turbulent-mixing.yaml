@@ -8,7 +8,7 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Turbulenz kostet viel Energie und erzeugt Druckverlust. Die Scherkräfte können empfindliche
       Zellen, Polymerketten oder Kristalle schädigen, und an der Oberfläche kann Luft eingezogen
       werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Turbulence costs a lot of energy and causes pressure loss. The shear forces can damage
       sensitive cells, polymer chains or crystals, and air can be drawn in at the surface.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

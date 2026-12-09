@@ -12,15 +12,15 @@ uses:
   - freezing
   - freeze-drying
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Freeze-casting
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Bauteilgröße und Gleichmäßigkeit sind begrenzt, weil sich die Gefrierfront über große
       Strecken schwer gleichmäßig führen lässt.
     sideEffects: Beim Sintern schrumpft der Körper.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       Part size and uniformity are limited, because the freezing front is hard to keep uniform
       over long distances.
     sideEffects: The body shrinks during sintering.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

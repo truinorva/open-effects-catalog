@@ -12,17 +12,17 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sorption
   - https://en.wikipedia.org/wiki/Sorption
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Freigesetzte Bindungswärme erwärmt das System während des Vorgangs. Der Beladungsrückstand
       blockiert die Kapazität für nachfolgende Zyklen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Released heat of sorption warms the system during the process. Remaining load blocks
       capacity for subsequent cycles.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -19,10 +19,10 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Taylor-Couette-Str%C3%B6mung
   - https://en.wikipedia.org/wiki/Taylor%E2%80%93Couette_flow
@@ -30,7 +30,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -52,7 +52,7 @@ text:
     sideEffects: >-
       Die Wirbelbildung erhöht den mechanischen Reibungswiderstand und führt zu einer verstärkten
       Erwärmung des Fluids.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-30'
@@ -73,7 +73,7 @@ text:
     sideEffects: >-
       The formation of vortices increases mechanical frictional resistance and leads to enhanced
       heating of the fluid.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-30'

@@ -9,17 +9,17 @@ parameters:
   - change|orientation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Pr%C3%A4zession
   - https://en.wikipedia.org/wiki/Precession
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die auftretenden Querkräfte belasten die Lagerungen der Rotationsachse und erzeugen
       mechanischen Verschleiß. Schnelllaufende Massen erfordern eine kontinuierliche Energiezufuhr
       zur Überwindung von Reibungsverlusten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
       The resulting transverse forces place heavy loads on the bearings of the rotational
       axis, leading to mechanical wear. High-speed rotating masses require continuous power
       input to overcome friction losses.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

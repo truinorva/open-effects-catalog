@@ -9,17 +9,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Joule_heating
 authors:
   - Walid Sayd
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Es entstehen unerwünschte thermische Verlustleistungen in elektrischen Übertragungsnetzen
       und Transformatoren sowie thermisches Rauschen in elektronischen Bauteilen.
-    kind: geprueft
+    kind: reviewed
     author: Walid Sayd
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -61,7 +61,7 @@ text:
     sideEffects: >-
       Unwanted thermal power losses occur in electrical transmission grids and transformers,
       alongside thermal noise in electronic components.
-    kind: geprueft
+    kind: reviewed
     author: Walid Sayd
     model: gemini-3.5-flash
     updated: '2026-11-11'

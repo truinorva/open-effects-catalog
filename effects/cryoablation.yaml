@@ -14,13 +14,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Kryoablation
   - https://en.wikipedia.org/wiki/Cryoablation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Kälteschäden an benachbarten Organen und Nerven, etwa am Zwerchfellnerv bei der Behandlung
       am Herzen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Cold injury to neighbouring organs and nerves, for example the phrenic nerve in cardiac
       treatment.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

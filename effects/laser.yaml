@@ -13,16 +13,16 @@ parameters:
   - increase|brightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Laser
   - https://en.wikipedia.org/wiki/Laser
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Direkte oder reflektierte Strahlung kann Augen und Haut schwer schädigen; ein großer
       Teil der Pumpenergie fällt als Abwärme an.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Direct or reflected radiation can severely damage eyes and skin; much of the pump energy
       ends up as waste heat.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

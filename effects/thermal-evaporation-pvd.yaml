@@ -10,16 +10,16 @@ parameters:
   - decrease|pressure
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Physikalische_Gasphasenabscheidung
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die starke thermische Belastung der Verdampferquelle führt zu hohem Verschleiß der Tiegel
       und erfordert eine kontinuierliche Kühlung der Kammerwände. Zudem entstehen Schichtdickenunterschiede
       auf unbewegten Substraten durch die gerichtete Ausbreitung des Dampfes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
       The intense thermal load on the evaporation source causes severe crucible wear and necessitates
       continuous cooling of the chamber walls. Furthermore, thickness variations occur on
       stationary substrates due to the directional propagation of the vapor.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

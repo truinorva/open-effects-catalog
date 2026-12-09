@@ -11,17 +11,17 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Abrieb
   - https://en.wikipedia.org/wiki/Attrition
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Entstehender Feinstaub und Mikroplastik belasten die Umwelt oder erfordern Absauganlagen.
       Der permanente Substanzverlust verkürzt die Lebensdauer von Bauteilen und verändert
       Maßtoleranzen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -66,7 +66,7 @@ text:
       Generated particulate matter and microplastics pollute the environment or necessitate
       extraction systems. Permanent loss of material reduces component lifespan and alters
       dimensional tolerances.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -13,16 +13,16 @@ uses:
   - magnetic-saturation
   - magnetoresistance
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Magnetometer
   - https://en.wikipedia.org/wiki/Magnetometer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Eisenteile, Ströme und elektrische Geräte in der Nähe verfälschen die Messung; die empfindlichsten
       Sensoren brauchen Abschirmung oder Kühlung.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
       Nearby iron parts, currents and electrical devices distort the measurement; the most
       sensitive sensors need shielding or cooling.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

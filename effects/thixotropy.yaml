@@ -9,10 +9,10 @@ parameters:
   - decrease|viscosity
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Thixotropie
   - https://en.wikipedia.org/wiki/Thixotropy
@@ -21,7 +21,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -45,7 +45,7 @@ text:
       Beim Seetransport von feuchten Erzen kann die Vibration des Schiffes zu einer unerwarteten
       Verflüssigung der Ladung führen, was durch gefährliche Ladungsverlagerungen die Stabilität
       des Schiffes bedroht.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       During the maritime transport of moist ores, ship vibrations can cause unexpected liquefaction
       of the cargo, which threatens the ship's stability due to dangerous cargo shifting.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

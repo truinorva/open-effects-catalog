@@ -10,10 +10,10 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kolbenkompressor
   - https://en.wikipedia.org/wiki/Reciprocating_compressor
@@ -21,7 +21,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -45,7 +45,7 @@ text:
       Die Verdichtung erzeugt starke Wärme, die gekühlt werden muss. Oszillierende Massen
       verursachen Vibrationen und Lärm, während der Abrieb an den Dichtungen den Wartungsbedarf
       erhöht.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       The compression generates significant heat that requires cooling. Oscillating masses
       cause vibrations and noise, while wear on the seals increases maintenance requirements.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

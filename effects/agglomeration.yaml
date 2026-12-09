@@ -9,14 +9,14 @@ parameters:
   - increase|size
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources: []
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Ungewollt führt Agglomeration zu Klumpen, Brückenbildung in Silos und schlecht dosierbaren
       Pulvern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       When unwanted, agglomeration causes lumps, bridging in silos and powders that are hard
       to dose.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

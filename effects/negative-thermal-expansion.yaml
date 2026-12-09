@@ -11,16 +11,16 @@ parameters:
   - stabilise|size
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Dichteanomalie
   - https://en.wikipedia.org/wiki/Negative_thermal_expansion
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Wegen der Dichteanomalie ist Wasser bei 4 °C am dichtesten, weshalb Seen von oben her
       zufrieren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Because of the density anomaly, water is densest at 4 °C, which is why lakes freeze
       from the top down.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

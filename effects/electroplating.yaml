@@ -12,16 +12,16 @@ parameters:
 uses:
   - electrolysis
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Galvanotechnik
   - https://en.wikipedia.org/wiki/Electroplating
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Bei manchen Verfahren dringt Wasserstoff in den Grundwerkstoff ein und kann hochfeste
       Stähle verspröden; viele Bäder enthalten giftige Stoffe wie Cyanide oder sechswertiges
       Chrom.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       In some processes hydrogen enters the base metal and can embrittle high-strength steels;
       many baths contain toxic substances such as cyanides or hexavalent chromium.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -14,16 +14,16 @@ parameters:
   - increase|heat-conduction
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Konvektion_(W%C3%A4rme%C3%BCbertragung)
   - https://en.wikipedia.org/wiki/Convection_(heat_transfer)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       entfällt der Effekt.
     sideEffects: >-
       Es bildet sich eine Temperaturschichtung, bei der sich warme Luft unter der Decke sammelt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       disappears.
     sideEffects: >-
       Temperature stratification develops, with warm air collecting under the ceiling.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

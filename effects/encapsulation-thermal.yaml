@@ -9,17 +9,17 @@ parameters:
   - stabilise|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Bindegewebskapsel
   - https://en.wikipedia.org/wiki/Micro-encapsulation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Das vergrößerte Volumen und das zusätzliche Gewicht der Umhüllung schränken den verfügbaren
       Bauraum ein. Beim Aufbrechen der Schutzschicht kann das eingeschlossene Material austreten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The increased volume and additional weight of the enclosure restrict available space.
       Rupturing the protective layer can lead to leakage of the enclosed material.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

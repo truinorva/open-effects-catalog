@@ -14,15 +14,15 @@ parameters:
   - change|conductivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       einen kleinen Temperaturkoeffizienten von etwa 0,4 % pro Kelvin.
     sideEffects: >-
       Der Messstrom erwärmt den Sensor selbst (Eigenerwärmung) und verfälscht so die Messung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       only a small temperature coefficient of about 0.4 % per kelvin.
     sideEffects: >-
       The measuring current heats the sensor itself (self-heating) and so distorts the reading.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,16 +11,16 @@ parameters:
   - change|magnetism
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Magnetostriktion
   - https://en.wikipedia.org/wiki/Magnetostriction
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die feldinduzierte Volumenänderung ist sehr klein, und die Kompensation der Wärmeausdehnung
       gelingt nur in einem begrenzten Temperaturbereich unterhalb der Curie-Temperatur.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       The field-induced volume change is very small, and the compensation of thermal expansion
       only works in a limited temperature range below the Curie temperature.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

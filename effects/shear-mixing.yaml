@@ -11,16 +11,16 @@ parameters:
   - decrease|size
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Dmitri_Anatoljewitsch_Scherebtschenko
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Die hohe mechanische Energiezufuhr erwärmt das Mischgut stark, was thermolabile Substanzen
       schädigen kann. Der direkte Kontakt bei hohen Scherraten führt außerdem zu abrasivem
       Verschleiß an den Werkzeugen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The high input of mechanical energy significantly heats the mixture, which can degrade
       heat-sensitive compounds. High shear rates also cause abrasive wear on the mixing equipment.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -9,16 +9,16 @@ parameters:
   - measure|pressure
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Drucksensitive_Farbe
   - https://en.wikipedia.org/wiki/Pressure-sensitive_paint
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Die Farbschicht verändert die Oberflächenrauheit des Modells, und die Farbstoffe bleichen
       unter Licht allmählich aus.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       for small pressure differences, such as in low-speed flow.
     sideEffects: >-
       The paint layer changes the surface roughness of the model, and the dyes gradually photobleach.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

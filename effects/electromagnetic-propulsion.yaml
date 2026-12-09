@@ -12,15 +12,15 @@ uses:
   - electromagnetic-induction
   - magnetohydrodynamics-mhd
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Electromagnetic_propulsion
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Hohe Pulsströme verursachen Erwärmung und bei Schienenbeschleunigern starken Verschleiß
       der Schienen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Electrically conductive or magnetisable object or fluid and a powerful power supply.
     limits: ''
     sideEffects: High pulse currents cause heating and, in railguns, severe rail wear.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

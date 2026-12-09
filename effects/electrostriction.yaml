@@ -10,16 +10,16 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Elektrostriktion
   - https://en.wikipedia.org/wiki/Electrostriction
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       In gewöhnlichen Dielektrika ist die Verformung sehr klein; selbst Relaxor-Keramiken
       erreichen nur Dehnungen in der Größenordnung von einem Promille.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       In ordinary dielectrics the deformation is very small; even relaxor ceramics only reach
       strains of the order of one part per thousand.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

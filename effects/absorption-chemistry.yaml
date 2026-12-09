@@ -12,16 +12,16 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Absorption_(Chemie)
   - https://en.wikipedia.org/wiki/Absorption_(chemistry)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Bei der Aufnahme wird Lösungswärme frei, die das Absorptionsmittel erwärmt und seine
       Aufnahmefähigkeit senkt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       Uptake stops once the absorbent is saturated; it then has to be regenerated or replaced.
     sideEffects: >-
       Heat of solution is released during uptake, warming the absorbent and reducing its capacity.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,10 +10,10 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - >-
     https://de.wikipedia.org/wiki/Levitation_(Technik)#Magnetische_Levitation
@@ -22,7 +22,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -49,7 +49,7 @@ text:
       Wirbelströme, die zu einer starken Erwärmung der beteiligten Komponenten führen. Zudem
       erfordern aktive Regelungen komplexe elektronische Steuerungen und verursachen elektromagnetische
       Störfelder.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-28'
@@ -74,7 +74,7 @@ text:
       The alternating currents used for stabilization and field generation induce unwanted
       eddy currents, leading to severe heating of the components. Additionally, active control
       requires complex electronic circuitry and generates electromagnetic interference.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-28'

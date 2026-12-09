@@ -11,10 +11,10 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Zentrifugalkompressor
   - https://en.wikipedia.org/wiki/Centrifugal_compressor
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Hohe Umfangsgeschwindigkeiten erzeugen starke mechanische Fliehkraftspannungen im Laufrad.
       Strömungsabriss bei zu geringem Durchsatz führt zu schädlichen Druckschwingungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       High tip speeds induce severe mechanical centrifugal stresses within the impeller rotor.
       Low mass flow conditions can cause aerodynamic stall, leading to harmful pressure surges.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

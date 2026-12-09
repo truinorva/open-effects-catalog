@@ -8,7 +8,7 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -18,7 +18,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Teilchen werden abgerieben oder zerbrechen, und trockene Pulver laden sich elektrostatisch
       auf. Feiner Staub belastet die Luft und kann explosionsfähig sein.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Particles get abraded or break, and dry powders become electrostatically charged. Fine
       dust pollutes the air and can be explosive.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

@@ -11,16 +11,16 @@ parameters:
   - increase|reflectivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Photonischer_Kristall
   - https://en.wikipedia.org/wiki/Photonic_crystal
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Dreidimensionale Kristalle für sichtbares Licht sind schwer fehlerarm herzustellen,
       und Fertigungsfehler streuen Licht.
     sideEffects: Die Strukturfarbe hängt vom Betrachtungswinkel ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       Three-dimensional crystals for visible light are hard to make with few defects, and
       fabrication errors scatter light.
     sideEffects: The structural colour depends on the viewing angle.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

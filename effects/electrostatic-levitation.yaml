@@ -15,17 +15,17 @@ parameters:
   - stabilise|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Electrostatic_levitation
 authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -49,7 +49,7 @@ text:
       Die notwendige Hochspannung erzeugt ein hohes Risiko von Funkenüberschlägen und Ionisation
       der Umgebungsluft. Zudem beeinflussen die starken elektrischen Felder empfindliche Messinstrumente
       in der Nähe des Schwebekörpers.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-10-01'
@@ -72,7 +72,7 @@ text:
       The required high voltage creates a high risk of sparking and ionization of the surrounding
       air. Additionally, the strong electric fields interfere with sensitive measuring instruments
       near the levitated object.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-10-01'

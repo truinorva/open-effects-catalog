@@ -15,16 +15,16 @@ parameters:
   - stabilise|temperature
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Phase-change_material
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -50,7 +50,7 @@ text:
       verhindern das rechtzeitige Erstarren, und Entmischungsprozesse mindern die Speicherkapazität
       über die Betriebszeit. Zudem drohen Korrosion an Metallbehältern durch Salzhydrate sowie
       Leckagen bei schmelzenden organischen Medien.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -76,7 +76,7 @@ text:
       effects prevent timely solidification, and phase segregation reduces the storage capacity
       over operating cycles. Additionally, there are risks of corrosion in metal containers
       from salt hydrates and leakage of melting organic media.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

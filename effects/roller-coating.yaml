@@ -9,16 +9,16 @@ parameters:
   - change|surface-finish
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Rolle-zu-Rolle-Verfahren
   - https://en.wikipedia.org/wiki/Roll-to-roll_processing
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Bei ungünstiger Viskosität oder Geschwindigkeit entstehen Streifen und Rillenmuster,
       und beim Trocknen werden Lösemittel freigesetzt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Unfavourable viscosity or speed produces streaks and ribbing patterns, and solvents
       are released during drying.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

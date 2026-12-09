@@ -9,17 +9,17 @@ parameters:
   - decrease|surface-area
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hydrophobie
   - https://en.wikipedia.org/wiki/Hydrophobic_effect
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       und Verstopfungen in Rohrleitungen führen. Bei biologischen Systemen oder Proteinen
       droht bei extremen Temperaturen eine Denaturierung durch den Verlust der stabilisierenden
       Faltungskräfte.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       The accumulation of nonpolar substances at interfaces can lead to unwanted deposits
       and clogging in pipelines. In biological systems or proteins, extreme temperatures risk
       denaturation due to the loss of stabilizing folding forces.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

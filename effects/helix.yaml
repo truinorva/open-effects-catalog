@@ -10,16 +10,16 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Helix
   - https://en.wikipedia.org/wiki/Helix
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Bei kleinem Steigungswinkel ist ein Gewinde selbsthemmend und lässt sich nicht durch
       eine Axialkraft zurückdrehen.
     sideEffects: Die Gewindereibung zehrt einen großen Teil der eingeleiteten Arbeit auf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       At a small helix angle a thread is self-locking and cannot be turned back by an axial
       force.
     sideEffects: Thread friction consumes a large part of the work put in.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

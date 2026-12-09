@@ -10,15 +10,15 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Entropic_explosion
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -35,7 +35,7 @@ text:
     limits: ''
     sideEffects: >-
       Solche Stoffe sind oft extrem empfindlich gegen Schlag, Reibung und Wärme.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -52,7 +52,7 @@ text:
     limits: ''
     sideEffects: >-
       Such substances are often extremely sensitive to impact, friction and heat.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

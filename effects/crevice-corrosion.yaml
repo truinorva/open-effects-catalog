@@ -8,16 +8,16 @@ parameters:
   - decrease|strength
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Spaltkorrosion
   - https://en.wikipedia.org/wiki/Crevice_corrosion
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Verborgene Schwächung tragender Teile und Undichtigkeiten, die oft erst beim Versagen
       entdeckt werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       In very wide gaps enough oxygen is supplied, and the effect does not occur.
     sideEffects: >-
       Hidden weakening of load-bearing parts and leaks that are often discovered only on failure.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

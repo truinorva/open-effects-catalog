@@ -11,16 +11,16 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Aufkohlen
   - https://en.wikipedia.org/wiki/Carburizing
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Bei der Gasaufkohlung kann Randoxidation auftreten; lange Glühzeiten vergröbern das
       Korn, und das anschließende Härten verursacht Verzug.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Gas carburising can cause internal oxidation near the surface; long treatment times
       coarsen the grain, and the subsequent hardening causes distortion.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

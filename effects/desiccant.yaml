@@ -15,13 +15,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Trocknungsmittel
   - https://en.wikipedia.org/wiki/Desiccant
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Bei der Wasseraufnahme wird Wärme frei, und manche Trockenmittel sind ätzend oder als
       Staub gesundheitsschädlich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Heat is released when water is taken up, and some desiccants are corrosive or harmful
       as dust.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

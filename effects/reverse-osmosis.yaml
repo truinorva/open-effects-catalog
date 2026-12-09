@@ -10,17 +10,17 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Umkehrosmose
   - https://en.wikipedia.org/wiki/Reverse_osmosis
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Ausfallende Salze verstopfen die Poren der Membran, was den Durchfluss mindert und den
       Einsatz von Antibelagmitteln oder Säuren erzwingt. Zudem begünstigt die feuchte Oberfläche
       das Wachstum von Biofilmen, die chemisch entfernt werden müssen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -67,7 +67,7 @@ text:
       Precipitating salts clog the membrane pores, which reduces the flow rate and forces
       the use of antiscalants or acids. Furthermore, the wet surface promotes the growth of
       biofilms that require chemical removal.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

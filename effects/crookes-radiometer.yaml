@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Lichtm%C3%BChle
   - https://en.wikipedia.org/wiki/Crookes_radiometer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Bei Normaldruck bremst die Gasreibung das Rad und im Hochvakuum fehlen die Gasmoleküle,
       so dass es sich nur in einem engen Druckbereich dreht und Strahlung nur grob anzeigt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       few gas molecules, so it turns only in a narrow pressure range and indicates radiation
       only roughly.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

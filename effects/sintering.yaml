@@ -25,10 +25,10 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sintern
   - https://en.wikipedia.org/wiki/Sintering
@@ -36,7 +36,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -60,7 +60,7 @@ text:
       Der Schrumpfungsprozess verringert die Maßhaltigkeit und erfordert häufig mechanische
       Nacharbeit. Verbleibende Restporosität verschlechtert die Festigkeit gegenüber kompaktem
       Vollmaterial.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -81,7 +81,7 @@ text:
     sideEffects: >-
       Volumetric shrinkage impairs dimensional accuracy, often requiring secondary machining.
       Residual pores reduce structural strength compared to fully dense materials.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

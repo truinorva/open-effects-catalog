@@ -8,16 +8,16 @@ parameters: []
 uses:
   - electric-spark
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Funkenerodieren
   - https://en.wikipedia.org/wiki/Electrical_discharge_machining
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -34,7 +34,7 @@ text:
       Elektrisch leitfähiges Elektrodenmaterial; inertes Trägergas wie Argon oder Stickstoff.
     limits: ''
     sideEffects: Die Partikel neigen im Gas zur Agglomeration.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -52,7 +52,7 @@ text:
       Electrically conductive electrode material; inert carrier gas such as argon or nitrogen.
     limits: ''
     sideEffects: The particles tend to agglomerate in the gas.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

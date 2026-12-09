@@ -13,17 +13,17 @@ parameters:
   - decrease|pressure
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Vakuumtrocknung
   - https://en.wikipedia.org/wiki/Vacuum_drying
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       die nötige Verdampfungswärme aufwendig über Kontaktflächen oder Strahlung eingebracht
       werden muss. Zudem belasten mitgerissene Dämpfe und Stäube die Vakuumpumpen und erfordern
       vorgeschaltete Kondensatoren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -67,7 +67,7 @@ text:
       The lack of air prevents heat transfer via convection, requiring the necessary heat
       of vaporization to be introduced via contact surfaces or radiation. Furthermore, entrained
       vapors and dusts stress the vacuum pumps and necessitate upstream condensers.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

@@ -10,17 +10,17 @@ parameters:
   - increase|drag
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Gesetz_von_Stokes
   - https://en.wikipedia.org/wiki/Drag_(physics)
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Die Reibungsarbeit wandelt kinetische Energie in Wärme um, was zu einer unerwünschten
       Erwärmung des Fluids führt. Zudem sinkt der Gesamtwirkungsgrad von bewegten Systemen
       durch den permanenten Energieverlust.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -69,7 +69,7 @@ text:
       The frictional work converts kinetic energy into heat, leading to unwanted warming of
       the fluid. Additionally, the overall efficiency of moving systems decreases due to continuous
       energy loss.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

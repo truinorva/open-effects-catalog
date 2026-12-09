@@ -9,16 +9,16 @@ parameters:
   - decrease|conductivity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Parylene
   - https://en.wikipedia.org/wiki/Parylene
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Stellen, die frei bleiben sollen, wie Stecker und Kontakte, müssen vor dem Beschichten
       aufwendig abgedeckt werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Areas that must stay uncoated, such as connectors and contacts, have to be masked laboriously
       before coating.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

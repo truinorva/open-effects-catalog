@@ -10,7 +10,7 @@ parameters:
 uses:
   - electro-osmotic-flow
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -18,7 +18,7 @@ sources:
   - https://en.wikipedia.org/wiki/Electroosmotic_pump
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     limits: >-
       Die Förderrate hängt stark vom pH-Wert und von der Ionenstärke der Flüssigkeit ab.
     sideEffects: An den Elektroden entstehen durch Elektrolyse Gasblasen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       Charged channel walls, e.g. of glass or silica, and a liquid of low ionic strength.
     limits: Flow rate depends strongly on the pH and ionic strength of the liquid.
     sideEffects: Electrolysis at the electrodes produces gas bubbles.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

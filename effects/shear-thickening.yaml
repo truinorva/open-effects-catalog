@@ -10,16 +10,16 @@ parameters:
   - increase|rigidity
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Dilatanz_(Fluid)
   - https://en.wikipedia.org/wiki/Dilatant
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Beim Pumpen, Mischen oder Versprühen konzentrierter Suspensionen kann die plötzliche
       Verdickung Leitungen und Düsen blockieren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       When pumping, mixing or spraying concentrated suspensions, sudden thickening can block
       pipes and nozzles.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

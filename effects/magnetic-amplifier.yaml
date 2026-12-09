@@ -9,16 +9,16 @@ parameters: []
 uses:
   - magnetic-saturation
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: niedergang
+maturity: decline
 sources:
   - https://de.wikipedia.org/wiki/Transduktor_(Elektrotechnik)
   - https://en.wikipedia.org/wiki/Magnetic_amplifier
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       deutlich länger als bei Halbleiterschaltungen.
     sideEffects: >-
       Die Kerne sind groß und schwer, und das Ummagnetisieren verursacht Verluste und Brummen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       longer than in semiconductor circuits.
     sideEffects: >-
       The cores are large and heavy, and remagnetisation causes losses and hum.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

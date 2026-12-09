@@ -12,16 +12,16 @@ uses:
   - reflection
   - refraction
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Retroreflektor
   - https://en.wikipedia.org/wiki/Retroreflector
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Bei sehr schrägem Einfall sinkt die zurückgeworfene Lichtmenge stark; Schmutz, Kratzer
       und Feuchtigkeit verringern die Wirkung.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       At very oblique incidence the amount of returned light drops sharply; dirt, scratches
       and moisture reduce the effect.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

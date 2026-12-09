@@ -9,15 +9,15 @@ parameters:
   - increase|magnetism
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Hopkinson_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Curie-Punkt.
     limits: Der Anstieg tritt nur in einem schmalen Temperaturbereich auf.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       the Curie point.
     limits: The rise occurs only in a narrow temperature range.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

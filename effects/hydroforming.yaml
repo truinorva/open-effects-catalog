@@ -11,10 +11,10 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Innenhochdruckumformen
   - https://en.wikipedia.org/wiki/Hydroforming
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Lange Prozesszeiten verringern den Ausstoß im Vergleich zum mechanischen Stanzen. Werkzeuge
       und Hydraulikpressen verursachen hohe Anschaffungskosten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Long cycle times reduce output compared to mechanical stamping. Tooling and hydraulic
       presses require high initial capital investments.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

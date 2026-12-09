@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Knoten_(Kn%C3%BCpfen)
   - https://en.wikipedia.org/wiki/Knot
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Unter hoher Last ziehen sich viele Knoten so fest zusammen, dass sie sich kaum noch
       lösen lassen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
       A knot weakens the rope considerably, often by a quarter to a half of its breaking strength;
       slippery synthetic fibres can slip out of some knots.
     sideEffects: Under high load many knots tighten so much that they are hard to undo.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

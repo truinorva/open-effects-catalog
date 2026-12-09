@@ -11,10 +11,10 @@ parameters:
   - increase|viscosity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Gel
   - https://en.wikipedia.org/wiki/Gelation
@@ -22,7 +22,7 @@ authors:
   - Tim Jacobsen
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Irreversible Erstarrung kann Rohrleitungen und Ventile dauerhaft verstopfen. Zudem neigen
       alternde Gele zu Synerese, wodurch Flüssigkeit unkontrolliert aus dem Netzwerk austritt.
-    kind: geprueft
+    kind: reviewed
     author: Tim Jacobsen
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Irreversible solidification can permanently clog pipelines and valves. In addition,
       aging gels are prone to syneresis, causing fluid to exude uncontrollably from the network.
-    kind: geprueft
+    kind: reviewed
     author: Tim Jacobsen
     model: gemini-3.6-flash
     updated: '2026-11-11'

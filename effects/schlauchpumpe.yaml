@@ -11,14 +11,14 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Schlauchpumpe
 authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -41,7 +41,7 @@ text:
       Durch die ständige mechanische Verformung altert das elastische Material rasch, was
       zu Materialermüdung, nachlassender Fördergenauigkeit und feinstem Abrieb im Transportmedium
       führt.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -62,7 +62,7 @@ text:
       Due to constant mechanical deformation, the elastic material ages rapidly, leading to
       material fatigue, decreasing dosing accuracy, and fine particulate debris within the
       pumped medium.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

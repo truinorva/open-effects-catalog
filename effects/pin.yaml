@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Stecknadel
   - https://en.wikipedia.org/wiki/Pin
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die Haltekraft ist gering, und bei Zug oder Vibration rutscht die Nadel heraus.
     sideEffects: >-
       Es bleiben kleine Löcher, und Stahlnadeln können auf feuchten Stoffen Rostflecken hinterlassen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       The holding force is low, and under tension or vibration the pin works its way out.
     sideEffects: >-
       Small holes remain, and steel pins can leave rust stains on damp fabrics.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

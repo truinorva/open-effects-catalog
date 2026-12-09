@@ -7,7 +7,7 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -16,7 +16,7 @@ sources:
   - https://en.wikipedia.org/wiki/Kalina_cycle
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Ammoniak ist giftig und greift Kupfer und Kupferlegierungen an, was hohe Anforderungen
       an Dichtheit und Werkstoffwahl stellt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Ammonia is toxic and attacks copper and copper alloys, which places high demands on
       tightness and choice of materials.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

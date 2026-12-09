@@ -10,7 +10,7 @@ parameters:
   - stabilise|orientation
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Wendeln erhöhen den Strömungswiderstand und damit die statische Windlast deutlich. Sie
       bringen zusätzliches Gewicht und können Schmutz oder Eis ansammeln.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Strakes noticeably increase drag and thus the static wind load. They add weight and
       can collect dirt or ice.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

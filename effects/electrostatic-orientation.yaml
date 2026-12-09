@@ -10,16 +10,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Dielektrophorese
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Hohe Feldstärken können elektrische Durchschläge in Gasen oder Flüssigkeiten zünden.
       Bei biologischen Objekten führen starke Wechselfelder zur thermischen Schädigung durch
       Ohmsche Erwärmung des Mediums.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       High field strengths can trigger electrical breakdown in gases or liquids. In biological
       samples, strong alternating fields induce Joule heating of the medium, causing thermal
       damage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

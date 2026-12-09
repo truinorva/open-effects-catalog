@@ -11,7 +11,7 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Abrieb erzeugt Feinanteil, den das Gas austrägt und der abgefiltert werden muss. Brennbare
       Pulver können sich elektrostatisch aufladen und bergen Staubexplosionsgefahr.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -73,7 +73,7 @@ text:
     sideEffects: >-
       Attrition creates fines that the gas carries out and that must be filtered off. Combustible
       powders can become electrostatically charged and pose a dust explosion risk.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

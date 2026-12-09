@@ -9,15 +9,15 @@ parameters: []
 uses:
   - electrolysis
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: kindheit
+maturity: infancy
 sources:
   - https://en.wikipedia.org/wiki/Electrohydrogenesis
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Membranen erschweren die Maßstabsvergrößerung.
     sideEffects: >-
       Methanbildende Mikroorganismen können einen Teil des Wasserstoffs zu Methan umsetzen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       scale-up.
     sideEffects: >-
       Methanogenic microorganisms can convert part of the hydrogen into methane.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

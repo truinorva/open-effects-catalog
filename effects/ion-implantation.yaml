@@ -10,16 +10,16 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Ionenimplantation
   - https://en.wikipedia.org/wiki/Ion_implantation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Die Ionen schädigen das Kristallgitter oder machen es amorph, sodass ausgeheilt werden
       muss.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       and only directly irradiated surfaces are treated.
     sideEffects: >-
       The ions damage the crystal lattice or make it amorphous, so it must be annealed.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,10 +11,10 @@ parameters:
   - decrease|pressure
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Vakuumpumpe
   - https://en.wikipedia.org/wiki/Cryopump
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Das Auftauen der gesammelten Substanzen bei der Regeneration setzt schlagartig große
       Gasmengen frei, was zu Überdruck führen kann. Der kontinuierliche Kühlbedarf erfordert
       erhebliche Energie für die Kältemaschinen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
       Thawing the collected substances during regeneration rapidly releases large volumes
       of gas, which can cause overpressure. The continuous cooling requirement demands substantial
       energy for the refrigeration units.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

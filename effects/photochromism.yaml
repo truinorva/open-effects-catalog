@@ -10,16 +10,16 @@ parameters:
   - decrease|translucency
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Photochromie
   - https://en.wikipedia.org/wiki/Photochromism
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       auf, und die Farbstoffe ermüden über viele Zyklen.
     sideEffects: >-
       Hinter Autoscheiben, die UV-Licht zurückhalten, tönen photochrome Brillen kaum ein.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       cold, and the dyes fatigue over many cycles.
     sideEffects: >-
       Behind car windscreens that block UV light, photochromic glasses hardly tint.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,16 +9,16 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Ettingshausen-Effekt
   - https://en.wikipedia.org/wiki/Ettingshausen_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Bismut-Antimon.
     limits: Bei Raumtemperatur ist der Effekt in den meisten Materialien sehr klein.
     sideEffects: Die Joulesche Wärme des Stroms wirkt der Kühlung entgegen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       Strong magnetic field and materials with high carrier mobility such as bismuth or bismuth–antimony.
     limits: At room temperature the effect is very small in most materials.
     sideEffects: Joule heating by the current counteracts the cooling.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

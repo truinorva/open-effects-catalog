@@ -9,10 +9,10 @@ parameters:
   - increase|brightness
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Chemilumineszenz
   - https://en.wikipedia.org/wiki/Chemiluminescence
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Verbrauchte Ausgangsstoffe beenden die Lichtabgabe dauerhaft und hinterlassen chemische
       Abfälle.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
       impurities or quenchers greatly reduce the quantum yield.
     sideEffects: >-
       Depleted reactants permanently stop the light emission and leave behind chemical waste.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

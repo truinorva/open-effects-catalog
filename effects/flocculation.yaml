@@ -11,16 +11,16 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Flockung
   - https://en.wikipedia.org/wiki/Flocculation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     limits: Überdosierung kann die Teilchen erneut stabilisieren.
     sideEffects: >-
       Rückstände von Flockungsmitteln und zusätzlicher Schlamm, der entsorgt werden muss.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       broken up.
     limits: Overdosing can restabilise the particles.
     sideEffects: Residual flocculant and additional sludge that must be disposed of.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

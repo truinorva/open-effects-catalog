@@ -9,16 +9,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Sonochemie
   - https://en.wikipedia.org/wiki/Sonochemistry
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Die Flüssigkeit erwärmt sich, und Ultraschallsonotroden erodieren mit der Zeit durch
       Kavitation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       Energy efficiency is low, and scaling up from the laboratory to large reactors is difficult.
     sideEffects: >-
       The liquid heats up, and ultrasonic horns erode over time through cavitation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

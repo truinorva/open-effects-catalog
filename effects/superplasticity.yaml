@@ -8,10 +8,10 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Superplastizit%C3%A4t
   - https://en.wikipedia.org/wiki/Superplasticity
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Lange Haltezeiten bei hohen Temperaturen begünstigen Poren- und Hohlraumbildung an den
       Korngrenzen. Zudem verschlechtern die thermische Belastung und das Ausdehnen des Gefüges
       teilweise die mechanischen Endeigenschaften.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Extended dwell times at high temperatures promote microvoid formation along grain boundaries.
       Thermal exposure and grain coarsening can also impair final mechanical properties.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

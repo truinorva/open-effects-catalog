@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Graham's_law
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Geringe Dichteunterschiede erfordern extrem viele Kaskadenstufen und riesige Filterflächen,
       was zu einem immensen Energiebedarf führt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       Small differences in density necessitate numerous cascade stages and large filter areas,
       resulting in enormous energy consumption.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

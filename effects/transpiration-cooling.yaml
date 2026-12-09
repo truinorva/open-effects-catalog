@@ -17,7 +17,7 @@ sources:
   - https://en.wikipedia.org/wiki/Transpiration_cooling
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Strömung.
     limits: Die Poren können verstopfen, und das Kühlmittel wird laufend verbraucht.
     sideEffects: Poröse Wände sind mechanisch weniger belastbar als massive.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       Porous, permeable wall material and a coolant pressure above that of the hot flow.
     limits: The pores can clog, and the coolant is consumed continuously.
     sideEffects: Porous walls are mechanically weaker than solid ones.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

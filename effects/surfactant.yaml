@@ -13,16 +13,16 @@ parameters:
 uses:
   - surface-tension
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Tensid
   - https://en.wikipedia.org/wiki/Surfactant
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Tenside können in Gewässern schäumen und Wasserorganismen schädigen; unerwünschter Schaum
       stört technische Prozesse.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       Surfactants can foam in waterways and harm aquatic organisms; unwanted foam disturbs
       technical processes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Diffusionstransistor
   - https://en.wikipedia.org/wiki/Diffused_junction_transistor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Bereits vorhandene Dotierungen diffundieren bei jedem weiteren Hochtemperaturschritt
       weiter.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       is mostly used today for very shallow, sharply bounded regions.
     sideEffects: >-
       Existing dopants diffuse further with every subsequent high-temperature step.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

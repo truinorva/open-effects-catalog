@@ -12,12 +12,12 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Magnetic_pulse_welding
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       unterliegen hoher mechanischer Belastung und Verschleiß.
     sideEffects: >-
       Der Aufprall erzeugt einen lauten Knall und hohe Kräfte auf Spule und Werkzeug.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       The geometry is largely limited to tubular or sheet parts, and the coils are subject
       to high mechanical stress and wear.
     sideEffects: The impact produces a loud bang and high forces on coil and tooling.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

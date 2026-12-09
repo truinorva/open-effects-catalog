@@ -12,15 +12,15 @@ uses:
   - phosphorescence
   - photoluminescence
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Phosphor_thermometry
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       werden.
     sideEffects: >-
       Die Beschichtung kann Wärmeübergang und Oberfläche des Bauteils geringfügig verändern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       Each phosphor covers only a limited temperature range and has to be calibrated.
     sideEffects: >-
       The coating can slightly change the heat transfer and surface of the component.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

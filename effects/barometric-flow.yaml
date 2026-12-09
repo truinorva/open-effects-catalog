@@ -9,10 +9,10 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Simon-Effekt
   - https://en.wikipedia.org/wiki/Barometric_formula
@@ -20,7 +20,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -43,7 +43,7 @@ text:
       Es besteht die Gefahr des ungewollten Leerlaufens von Behältern bei unkontrolliertem
       Start des Flusses sowie das Risiko von Rücksaugungen verunreinigter Medien in saubere
       Systeme.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       There is a risk of accidental draining of containers if the flow starts unintentionally,
       as well as the danger of back-siphoning contaminated fluids into clean systems.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

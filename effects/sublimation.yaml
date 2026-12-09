@@ -15,16 +15,16 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Sublimation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Die hohe benötigte Sublimationswärme kann zu unerwünschter Abkühlung führen. Zudem lagert
       sich das Gas an kalten Stellen unkontrolliert wieder als Feststoff ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The high sublimation heat required can lead to unwanted cooling. Additionally, the gas
       redeposits uncontrollably as a solid on cold surfaces.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

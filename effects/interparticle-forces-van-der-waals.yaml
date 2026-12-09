@@ -11,16 +11,16 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Van_der_Waals_force
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Unerwünschtes Verklumpen feiner Pulver erschwert deren Dosierung und Förderung. Staubpartikel
       haften hartnäckig an Oberflächen und kontaminieren optische oder Halbleiter-Bauteile.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Unwanted clumping of fine powders complicates their metering and conveying. Dust particles
       adhere stubbornly to surfaces, contaminating optical or semiconductor components.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

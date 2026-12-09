@@ -10,16 +10,16 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Ionenstrahl
   - https://en.wikipedia.org/wiki/Ion_beam
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Die Ionen schädigen das Kristallgitter und lagern sich teilweise im Material ein, etwa
       Gallium beim FIB.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The ions damage the crystal lattice and are partly embedded in the material, for example
       gallium in FIB.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

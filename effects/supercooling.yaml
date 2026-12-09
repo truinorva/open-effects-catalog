@@ -9,17 +9,17 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Unterk%C3%BChlung
   - https://en.wikipedia.org/wiki/Supercooling
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Schlagartige Eisbildung blockiert Ventile oder beschädigt Oberflächen. Die unkontrollierte
       Freisetzung der Kristallisationswärme kann thermische Spannungen im Material erzeugen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -61,7 +61,7 @@ text:
     sideEffects: >-
       Abrupt ice formation blocks valves or damages surfaces. The uncontrolled release of
       crystallization heat can induce thermal stress in materials.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

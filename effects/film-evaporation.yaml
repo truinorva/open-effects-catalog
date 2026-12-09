@@ -10,16 +10,16 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Fallfilmverdampfer
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Lokale Überhitzungen an trockenen Stellen der Heizwand beschädigen empfindliche Medien
       und begünstigen dort Ablagerungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Local overheating at dry spots on the heating wall damages sensitive media and promotes
       deposit formation in those areas.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

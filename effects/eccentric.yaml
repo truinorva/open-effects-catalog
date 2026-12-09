@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Exzenter
   - https://en.wikipedia.org/wiki/Eccentric_(mechanism)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Der Hub ist durch den Versatz fest vorgegeben, und bei hohen Drehzahlen entstehen große
       Unwuchtkräfte.
     sideEffects: Vibrationen und Lagerbelastung durch Unwucht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
     limits: >-
       The stroke is fixed by the offset, and large unbalance forces arise at high speeds.
     sideEffects: Vibrations and bearing loads due to unbalance.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

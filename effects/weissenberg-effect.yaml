@@ -10,10 +10,10 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Weissenberg-Effekt
   - https://en.wikipedia.org/wiki/Weissenberg_effect
@@ -22,7 +22,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       In verfahrenstechnischen Anlagen kann das emporsteigende Medium die Wellendichtungen,
       Lager oder Antriebsmotoren von Rührwerken verschmutzen und dadurch blockieren oder beschädigen.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       In chemical processing plants, the rising medium can contaminate shaft seals, bearings,
       or drive motors of agitators, leading to blockages or damage.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

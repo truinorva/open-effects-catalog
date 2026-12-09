@@ -15,17 +15,17 @@ parameters:
   - decrease|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kondensation
   - https://en.wikipedia.org/wiki/Condensation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
       Die freigesetzte Kondensationsenthalpie erhöht die Temperatur der Umgebung und erfordert
       oft eine aktive Kühlung. Zudem drohen Feuchtigkeitsschäden, Korrosion und Schimmelbildung
       an betroffenen Bauteilen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -71,7 +71,7 @@ text:
       The released enthalpy of condensation raises the ambient temperature and often necessitates
       active cooling. Additionally, moisture damage, corrosion, and mold formation can occur
       on affected components.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

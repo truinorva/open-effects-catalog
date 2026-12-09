@@ -10,15 +10,15 @@ parameters:
   - decrease|size
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Abrasion_(mechanical)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Es entstehen Wärme, Staub oder Schleifschlamm, und das Schleifmittel nutzt sich selbst
       ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       If the abrasive is not clearly harder than the surface, removal drops sharply.
     sideEffects: >-
       Heat, dust or grinding sludge are produced, and the abrasive itself wears down.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -14,17 +14,17 @@ parameters:
   - increase|mass
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Heat_exchanger
   - https://doi.org/10.1205/026387697523426
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Das Kühlmedium wird verunreinigt oder reichert sich mit Fremdstoffen an. Eine nachträgliche
       Trennung der Phasen erfordert zusätzlichen apparativen Aufwand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       The cooling medium becomes contaminated or accumulates impurities. Subsequent phase
       separation requires additional equipment.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

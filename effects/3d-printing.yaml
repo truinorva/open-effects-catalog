@@ -14,13 +14,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/3D-Druck
   - https://en.wikipedia.org/wiki/3D_printing
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Die Bauteile sind oft anisotrop, weil die Bindung zwischen den Schichten schwächer ist
       als innerhalb einer Schicht, und Eigenspannungen können Verzug verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Parts are often anisotropic because bonding between layers is weaker than within a layer,
       and residual stresses can cause warping.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

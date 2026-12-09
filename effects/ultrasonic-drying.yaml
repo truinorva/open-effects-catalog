@@ -11,16 +11,16 @@ uses:
   - ultrasound
   - acoustic-streaming
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Ultraschall
   - https://en.wikipedia.org/wiki/Ultrasound
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Luft dämpft Ultraschall stark und koppelt schlecht an feste Körper, was den industriellen
       Einsatz erschwert.
     sideEffects: Das Gut erwärmt sich durch die aufgenommene Schallenergie leicht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       Air strongly attenuates ultrasound and couples poorly to solids, which hampers industrial
       use.
     sideEffects: The material warms slightly from the absorbed sound energy.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

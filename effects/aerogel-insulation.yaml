@@ -12,17 +12,17 @@ parameters:
   - increase|porosity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Aerogel
   - https://en.wikipedia.org/wiki/Aerogel
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Beim Verarbeiten entsteht feiner Staub, der Haut und Atemwege stark austrocknet. Unbeschichtete
       Varianten verlieren bei Wasserkontakt ihre mechanische Integrität und schrumpfen irreversibel.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Handling generates fine dust that severely dehydrates skin and respiratory tracts. Uncoated
       variants lose structural integrity and shrink irreversibly upon contact with water.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

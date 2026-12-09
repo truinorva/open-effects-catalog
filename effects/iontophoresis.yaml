@@ -14,13 +14,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Iontophorese
   - https://en.wikipedia.org/wiki/Iontophoresis
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Große Moleküle gelangen kaum durch die Haut, und es lassen sich nur kleine Dosen einbringen.
     sideEffects: >-
       Hautrötung, Kribbeln und bei zu hoher Stromdichte Verbrennungen unter den Elektroden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       Large molecules hardly pass through the skin, and only small doses can be delivered.
     sideEffects: >-
       Skin reddening, tingling and, at excessive current density, burns under the electrodes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

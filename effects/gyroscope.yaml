@@ -13,16 +13,16 @@ parameters:
 uses:
   - coriolis-effect
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kreiselinstrument
   - https://en.wikipedia.org/wiki/Gyroscope
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Mechanische Kreisel driften durch Lagerreibung und Unwucht und müssen nachgeführt werden.
     sideEffects: >-
       Der Kreisel setzt jeder Schwenkbewegung Kreiselmomente entgegen, die die Lagerung belasten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       The gyroscope opposes every swivelling motion with gyroscopic torques that load the
       bearings.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -18,13 +18,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Mikropumpe
   - https://en.wikipedia.org/wiki/Micropump
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
       stark beeinträchtigen.
     sideEffects: >-
       Elektrokinetische Antriebe können das Fluid durch Elektrolyse und Joulesche Wärme verändern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -71,7 +71,7 @@ text:
       impair a diaphragm pump.
     sideEffects: >-
       Electrokinetic drives can alter the fluid through electrolysis and Joule heating.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

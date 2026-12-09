@@ -9,16 +9,16 @@ parameters:
   - increase|brightness
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Rotationsellipsoid
   - https://en.wikipedia.org/wiki/Spheroid
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     limits: >-
       Ausgedehnte Quellen werden nicht in einen Punkt, sondern in einen unscharfen Fleck abgebildet.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Source exactly at one focus, target at the other; reflective inner surface.
     limits: Extended sources are imaged not to a point but to a blurred spot.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

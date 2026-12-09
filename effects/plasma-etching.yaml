@@ -12,17 +12,17 @@ parameters:
   - decrease|size
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Plasma%C3%A4tzen
   - https://en.wikipedia.org/wiki/Plasma_etching
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       Es entstehen umweltschädliche halogenierte Abgase und aggressive Reaktionsnebenprodukte,
       die Vakuumpumpen und Kammerwände chemisch angreifen. Zudem führt der ständige Ionenbeschuss
       zu einem mechanischen Verschleiß der Masken und Elektroden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -72,7 +72,7 @@ text:
       The process generates environmentally harmful halogenated exhaust gases and aggressive
       reaction byproducts that chemically attack vacuum pumps and chamber walls. Additionally,
       the continuous ion bombardment causes mechanical wear on masks and electrodes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

@@ -9,16 +9,16 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Lotoseffekt
   - https://en.wikipedia.org/wiki/Lotus_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Die feinen Strukturen sind mechanisch empfindlich und verlieren durch Abrieb oder Ölverschmutzung
       ihre Wirkung; Öle und Tenside benetzen die Oberfläche trotzdem.
     sideEffects: Die Rauheit kann Oberflächen matt und weniger durchsichtig machen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       The fine structures are mechanically delicate and lose their effect through abrasion
       or oil contamination; oils and surfactants still wet the surface.
     sideEffects: The roughness can make surfaces matt and less transparent.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

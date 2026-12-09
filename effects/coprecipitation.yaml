@@ -9,16 +9,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Coprecipitation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       In der analytischen Chemie führt der Effekt zu verfälschten Messergebnissen durch verunreinigte
       Niederschläge mit zu hoher Masse.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       In analytical chemistry, this effect leads to distorted measurement results due to contaminated
       precipitates with excess mass.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

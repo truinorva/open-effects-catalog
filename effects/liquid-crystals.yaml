@@ -12,16 +12,16 @@ parameters:
   - measure|temperature
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Fl%C3%BCssigkristall
   - https://en.wikipedia.org/wiki/Liquid_crystal
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Polarisatoren schlucken mehr als die Hälfte des Lichts, so dass LCDs eine helle Hintergrundbeleuchtung
       brauchen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -70,7 +70,7 @@ text:
       times become long.
     sideEffects: >-
       Polarisers absorb more than half of the light, so LCDs need bright backlighting.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

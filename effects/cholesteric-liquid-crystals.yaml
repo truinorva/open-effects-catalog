@@ -12,16 +12,16 @@ parameters:
   - change|reflectivity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Cholesterische_Fl%C3%BCssigkristallanzeige
   - https://en.wikipedia.org/wiki/Cholesteric_liquid_crystal
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Der Farbumschlag ist auf einen durch die Mischung festgelegten Temperaturbereich beschränkt;
       UV-Licht und Verunreinigungen lassen die Stoffe altern.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       The colour change is limited to a temperature range fixed by the mixture; UV light and
       contamination age the materials.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

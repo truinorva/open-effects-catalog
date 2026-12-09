@@ -12,16 +12,16 @@ parameters:
   - measure|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Magnetoresistiver_Effekt
   - https://en.wikipedia.org/wiki/Magnetoresistance
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Starke Felder können die Schichten sättigen oder ummagnetisieren; der Effekt hängt von
       der Temperatur ab und muss kompensiert werden.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       Strong fields can saturate or remagnetise the layers; the effect depends on temperature
       and has to be compensated.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -8,15 +8,15 @@ parameters:
   - increase|sound
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Acoustic_metamaterial
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       halbe Wellenlänge bündeln, und an ihren Grenzflächen geht ein Teil der Energie durch
       Reflexion verloren.
     sideEffects: Das Linsenmaterial dämpft den Schall und erwärmt sich dabei.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Because of diffraction, conventional lenses cannot focus sound more tightly than about
       half a wavelength, and part of the energy is lost to reflection at their interfaces.
     sideEffects: The lens material attenuates the sound and warms up in the process.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

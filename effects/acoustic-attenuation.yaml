@@ -13,17 +13,17 @@ parameters:
   - measure|sound
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schalld%C3%A4mpfung
   - https://en.wikipedia.org/wiki/Acoustic_attenuation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die absorbierte Energie erwärmt das Dämpfungsmedium, was bei hoher Schallleistung zu
       thermischer Belastung führt. Zudem können sich poröse Dämpfstoffe mit Feuchtigkeit oder
       Schmutz zusetzen und dadurch ihre Wirkung verlieren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -69,7 +69,7 @@ text:
       The absorbed energy is converted into heat, which can cause thermal stress under high
       acoustic power. Additionally, porous damping materials can clog with moisture or dirt,
       leading to a loss of performance.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

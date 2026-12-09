@@ -8,15 +8,15 @@ parameters:
   - decrease|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Coulomb_damping
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Kleine Schwingungen unterhalb der Haftreibungsgrenze werden nicht gedämpft, und der
       Körper bleibt oft außerhalb seiner Ruhelage stehen.
     sideEffects: Verschleiß und Erwärmung der Reibflächen sowie Stick-Slip-Geräusche.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       Small vibrations below the static friction threshold are not damped, and the body often
       comes to rest away from its equilibrium position.
     sideEffects: Wear and heating of the friction surfaces, and stick-slip noise.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

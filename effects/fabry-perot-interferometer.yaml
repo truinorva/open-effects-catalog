@@ -11,16 +11,16 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Fabry-P%C3%A9rot-Interferometer
   - https://en.wikipedia.org/wiki/Fabry%E2%80%93P%C3%A9rot_interferometer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Temperaturänderungen und Erschütterungen, die den Spiegelabstand verändern, verfälschen
       das Ergebnis.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       become ambiguous.
     sideEffects: >-
       Temperature changes and vibrations that alter the mirror spacing distort the result.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

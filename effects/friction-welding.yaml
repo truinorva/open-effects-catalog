@@ -12,10 +12,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Reibschwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Friction_welding
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Entstehende Wulste aus verdrängtem Material müssen oft nachträglich abgespannt werden.
       Hohe Prozesskräfte belasten die Maschinengeometrie und erfordern massive Spannzeuge.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Formed flashes of displaced material often require subsequent machining. High process
       forces place stress on the machine geometry and necessitate massive clamping devices.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

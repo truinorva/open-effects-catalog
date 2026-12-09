@@ -9,14 +9,14 @@ parameters:
   - stabilise|charge
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources: []
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     sideEffects: >-
       In Transistoren ist der Effekt meist unerwünscht: Er begrenzt die Sperrspannung, und
       der unkontrollierte Strom kann das Bauelement überhitzen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       In transistors the effect is usually unwanted: it limits the blocking voltage, and the
       uncontrolled current can overheat the device.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

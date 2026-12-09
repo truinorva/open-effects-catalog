@@ -29,17 +29,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Adsorption
   - https://en.wikipedia.org/wiki/Adsorption
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -63,7 +63,7 @@ text:
       Die freigesetzte Adsorptionswärme kann zu einer unerwünschten Erwärmung des Systems
       führen. Zudem blockieren Verunreinigungen im Stoffstrom die aktiven Oberflächenplätze
       dauerhaft und machen eine thermische oder chemische Regeneration nötig.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -87,7 +87,7 @@ text:
       The released heat of adsorption can lead to unwanted heating of the system. Additionally,
       impurities in the material flow permanently block the active surface sites, requiring
       thermal or chemical regeneration.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

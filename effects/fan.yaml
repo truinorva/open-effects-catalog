@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Ventilator
   - https://en.wikipedia.org/wiki/Fan_(machine)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -34,7 +34,7 @@ text:
     conditions: ''
     limits: Für höhere Druckverhältnisse sind Gebläse oder Verdichter nötig.
     sideEffects: Strömungs- und Lagergeräusche; Staub lagert sich an den Schaufeln ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -49,7 +49,7 @@ text:
     conditions: ''
     limits: Blowers or compressors are needed for higher pressure ratios.
     sideEffects: Flow and bearing noise; dust builds up on the blades.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

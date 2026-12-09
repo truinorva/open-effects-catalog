@@ -9,17 +9,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Hitze
   - https://en.wikipedia.org/wiki/Superheating
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Es besteht die Gefahr von schlagartigen Verpuffungen, unkontrolliertem Herausspritzen
       heißer Medien und schweren Verbrennungen beim Anwender.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       There is a risk of sudden explosive boiling, uncontrolled splashing of hot media, and
       severe burns to the user.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

@@ -10,7 +10,7 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Beim Verdünnen kann Wärme frei werden, bei konzentrierter Schwefelsäure sogar heftig.
       Auch pH-Wert, Viskosität und Haltbarkeit der Lösung ändern sich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       Dilution can release heat, violently in the case of concentrated sulphuric acid. The
       pH, viscosity and shelf life of the solution also change.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

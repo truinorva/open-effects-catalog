@@ -8,7 +8,7 @@ parameters:
   - measure|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
 maturity: ''
@@ -16,7 +16,7 @@ sources:
   - https://en.wikipedia.org/wiki/Meyer_hardness_test
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Das Verfahren ist in der industriellen Praxis wenig verbreitet; bei sehr harten Werkstoffen
       verformt sich die Kugel selbst.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       The method is little used in industrial practice; with very hard materials the ball
       itself deforms.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

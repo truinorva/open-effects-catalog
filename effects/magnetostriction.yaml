@@ -16,10 +16,10 @@ parameters:
   - increase|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Magnetostriktion
   - https://en.wikipedia.org/wiki/Magnetostriction
@@ -27,7 +27,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
     sideEffects: >-
       Mechanische Wechselspannungen im Wechselfeld erzeugen hörbaren Luftschall wie etwa Netzbrummen
       sowie Verlustwärme durch innere Reibung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Alternating magnetic forces generate audible acoustic noise such as mains hum alongside
       thermal energy losses from internal friction.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

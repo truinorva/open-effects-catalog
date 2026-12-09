@@ -15,13 +15,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Turbulator
   - https://en.wikipedia.org/wiki/Turbulator
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Strömung nahe dem Umschlag von laminar zu turbulent; passende Lage und Höhe des Turbulators.
     limits: ''
     sideEffects: In Rohren steigt der Druckverlust.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       of the turbulator.
     limits: ''
     sideEffects: In tubes the pressure drop increases.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

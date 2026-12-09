@@ -9,16 +9,16 @@ parameters:
   - change|polarisation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Cotton-Mouton-Effekt
   - https://en.wikipedia.org/wiki/Cotton%E2%80%93Mouton_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Bei gewöhnlichen Flüssigkeiten ist der Effekt sehr klein und erfordert starke Felder
       und empfindliche Polarimetrie.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       In ordinary liquids the effect is very small and requires strong fields and sensitive
       polarimetry.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

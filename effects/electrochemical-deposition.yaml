@@ -11,10 +11,10 @@ parameters:
   - increase|mass
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Electroplating
   - https://doi.org/10.1002/adma.200305160
@@ -22,7 +22,7 @@ authors:
   - Caroline Schildt
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Es entstehen giftige, schwermetallhaltige Abwässer und Schlämme, die aufwendig entsorgt
       werden müssen. Zudem kann Wasserstoff in das Trägermaterial eindringen und zu spröden
       Brüchen führen.
-    kind: geprueft
+    kind: reviewed
     author: Caroline Schildt
     model: gemini-3.5-flash
     updated: '2026-11-23'
@@ -70,7 +70,7 @@ text:
       Toxic wastewater and sludge containing heavy metals are generated, requiring costly
       disposal. Additionally, hydrogen can penetrate the substrate material, leading to hydrogen
       embrittlement.
-    kind: geprueft
+    kind: reviewed
     author: Caroline Schildt
     model: gemini-3.5-flash
     updated: '2026-11-23'

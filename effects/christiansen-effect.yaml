@@ -9,17 +9,17 @@ parameters:
   - increase|translucency
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - >-
     https://de.wikipedia.org/wiki/Infrarotspektroskopie%23Christiansen-Effekt
   - https://en.wikipedia.org/wiki/Christiansen_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       In Infrarotspektren von Pulvern verzerrt der Effekt die Bandenformen und erzeugt scheinbare
       Durchlässigkeitsmaxima.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       In infrared spectra of powders the effect distorts band shapes and creates apparent
       transmission maxima.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

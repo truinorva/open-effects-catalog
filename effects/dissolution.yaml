@@ -12,16 +12,16 @@ parameters:
   - increase|solubility
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/L%C3%B6sungsmittel
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Entstehung giftiger oder brennbarer Dämpfe erfordert aufwendige Belüftungs- und Absauganlagen.
       Die anschließende Trennung des Gemisches erfordert hohen thermischen oder mechanischen
       Energieaufwand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Formation of toxic or flammable vapors necessitates complex ventilation and extraction
       infrastructure. Subsequent separation of the mixture consumes significant thermal or
       mechanical energy.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

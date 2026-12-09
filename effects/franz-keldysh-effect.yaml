@@ -9,16 +9,16 @@ parameters:
   - decrease|translucency
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Franz-Keldysh-Effekt
   - https://en.wikipedia.org/wiki/Franz%E2%80%93Keldysh_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Die Absorptionsänderung ist nur in einem schmalen Spektralbereich unterhalb der Bandkante
       nennenswert und erfordert hohe Feldstärken.
     sideEffects: Das absorbierte Licht erzeugt im Modulator einen Photostrom und Wärme.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       The change in absorption is significant only in a narrow spectral range below the band
       edge and requires high field strengths.
     sideEffects: The absorbed light generates a photocurrent and heat in the modulator.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

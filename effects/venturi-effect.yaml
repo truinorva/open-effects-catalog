@@ -9,17 +9,17 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Venturi-D%C3%BCse
   - https://en.wikipedia.org/wiki/Venturi_effect
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Die starke Abkühlung des beschleunigten Gases im Engpass begünstigt Vereisung, und unregelmäßige
       Querschnittsänderungen erzeugen turbulente Strömungsverluste.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -58,7 +58,7 @@ text:
     sideEffects: >-
       The severe cooling of the accelerated gas in the constriction promotes icing, and irregular
       changes in cross-section generate turbulent flow losses.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

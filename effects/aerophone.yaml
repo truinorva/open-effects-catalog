@@ -9,16 +9,16 @@ parameters:
 uses:
   - sound
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Aerophon
   - https://en.wikipedia.org/wiki/Aerophone
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Anregung.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       An air stream with sufficient pressure and an edge, reed or the lips for excitation.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,15 +10,15 @@ parameters:
 uses:
   - hydrostatic-pressure
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Gas_lift
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Der Wirkungsgrad ist gering, und die Förderhöhe hängt stark von der Eintauchtiefe ab.
     sideEffects: >-
       Die geförderte Flüssigkeit wird belüftet, und das Gas muss oben wieder abgetrennt werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Efficiency is low, and the delivery head depends strongly on the submergence depth.
     sideEffects: >-
       The conveyed liquid is aerated, and the gas has to be separated again at the top.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,16 +10,16 @@ parameters:
   - decrease|solubility
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Precipitation_(chemistry)
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Es entstehen große Mengen an feuchtem Schlamm, die entwässert und deponiert werden müssen.
       Zudem verunreinigen überschüssige Fällungsmittel oder lösliche Reaktionsnebenprodukte
       die verbleibende Flüssigkeit.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       Large quantities of wet sludge are generated, requiring dewatering and disposal. Furthermore,
       excess precipitants or soluble reaction byproducts contaminate the remaining liquid.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

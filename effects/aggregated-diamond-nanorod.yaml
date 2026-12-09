@@ -8,16 +8,16 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Aggregierte_Diamant-Nanost%C3%A4bchen
   - https://en.wikipedia.org/wiki/Aggregated_diamond_nanorod
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -35,7 +35,7 @@ text:
       Herstellung nur unter extremen Bedingungen von rund 20 Gigapascal und über 2000 °C.
     limits: Bisher nur in sehr kleinen Mengen im Labor herstellbar.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       °C.
     limits: So far it can only be made in very small quantities in the laboratory.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -14,13 +14,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: niedergang
+maturity: decline
 sources:
   - https://de.wikipedia.org/wiki/Wassertrommel_(Bergbau)
   - https://en.wikipedia.org/wiki/Trompe
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       1 bar je 10 m.
     sideEffects: >-
       Ein Teil der Luft löst sich unter Druck im Wasser und geht mit ihm verloren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       about 1 bar per 10 m.
     sideEffects: >-
       Part of the air dissolves in the water under pressure and is lost with it.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

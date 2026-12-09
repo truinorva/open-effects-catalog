@@ -11,16 +11,16 @@ parameters:
 uses:
   - absorption-of-electromagnetic-radiation
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Filter_(Optik)
   - https://en.wikipedia.org/wiki/Optical_filter
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Absorptionsfilter erwärmen sich bei hoher Strahlungsleistung und können dadurch springen
       oder ausbleichen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
       passing ranges.
     sideEffects: >-
       Absorptive filters heat up under high radiant power and may crack or fade as a result.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

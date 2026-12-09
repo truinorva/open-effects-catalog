@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Widerstandsmessger%C3%A4t
   - https://en.wikipedia.org/wiki/Ohmmeter
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Der Messstrom kann empfindliche Bauteile erwärmen, und die hohe Prüfspannung einer Isolationsmessung
       kann Elektronik beschädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       The test current can heat sensitive components, and the high test voltage of an insulation
       test can damage electronics.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

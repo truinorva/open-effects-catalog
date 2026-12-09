@@ -11,14 +11,14 @@ uses:
   - plasticity
   - viscosity
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: reife
+maturity: maturity
 sources: []
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Das Ergebnis ist ein Einpunkt-Kennwert unter einer einzigen Belastungsbedingung; das
       Fließverhalten über einen weiten Scherratenbereich erfasst erst ein Rheometer.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       The result is a single-point value under one loading condition; flow behaviour across
       a wide range of shear rates needs a rheometer.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

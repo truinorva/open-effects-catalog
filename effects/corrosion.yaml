@@ -12,10 +12,10 @@ parameters:
   - decrease|mass
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Korrosion
   - https://en.wikipedia.org/wiki/Corrosion
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       Es kommt zu einem unkontrollierten Verlust an mechanischer Festigkeit und Tragfähigkeit
       von Bauteilen. Zudem können gelöste Metallionen angrenzende Medien verunreinigen oder
       nachfolgende chemische Reaktionen blockieren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'
@@ -70,7 +70,7 @@ text:
       An uncontrolled loss of mechanical strength and load-bearing capacity of components
       occurs. In addition, dissolved metal ions can contaminate adjacent media or block subsequent
       chemical reactions.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'

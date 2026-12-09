@@ -12,16 +12,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Thermophoresis
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Die dauerhafte Aufrechterhaltung hoher Temperaturunterschiede verbraucht ständig Energie
       und führt zu unerwünschten thermischen Spannungen im Material. Zudem verendert die lokale
       Erwärmung empfindliche biologische Proben oder zersetzt chemische Verbindungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Maintaining continuous steep temperature gradients consumes energy and induces unwanted
       thermal stress in surrounding materials. Furthermore, local heating can damage sensitive
       biological samples or decompose chemical compounds.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -11,7 +11,7 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       Die Partikel sind oft zu festen Aggregaten versintert. Nanopartikel im Abgas erfordern
       wirksame Filter und Atemschutz, und brennbare Lösemittel erhöhen die Brandgefahr.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -75,7 +75,7 @@ text:
       The particles are often sintered into firm aggregates. Nanoparticles in the exhaust
       gas require effective filters and respiratory protection, and flammable solvents raise
       the fire risk.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

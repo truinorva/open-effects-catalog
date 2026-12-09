@@ -12,10 +12,10 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Elektroaktive_Polymere
   - https://en.wikipedia.org/wiki/Electroactive_polymer
@@ -23,7 +23,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -47,7 +47,7 @@ text:
       Die hohen Betriebsspannungen erfordern aufwendige elektrische Isolierungen und bergen
       das Risiko von elektrischen Durchschlägen. Bei ionischen Systemen kann das Lösungsmittel
       mit der Zeit verdampfen, was die Lebensdauer verkürzt.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       High operating voltages necessitate complex electrical insulation and increase the risk
       of dielectric breakdown. In ionic systems, solvent evaporation over time limits the
       operational lifetime.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

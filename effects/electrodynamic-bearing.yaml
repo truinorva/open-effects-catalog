@@ -9,16 +9,16 @@ parameters:
 uses:
   - electromagnetic-induction
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Magnetlager
   - https://en.wikipedia.org/wiki/Magnetic_bearing
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Im Stillstand und bei niedriger Drehzahl trägt das Lager nicht, so dass Hilfslager nötig
       sind.
     sideEffects: Wirbelströme verursachen Verluste und erwärmen den Leiter.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       The bearing provides no support at standstill or at low speed, so auxiliary bearings
       are needed.
     sideEffects: Eddy currents cause losses and heat the conductor.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,15 +10,15 @@ parameters:
   - change|colour
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Colloidal_crystal
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Fehlstellen, Risse und Korngrenzen im Kristall mindern die Farbreinheit, und großflächige
       fehlerfreie Kristalle sind schwer herzustellen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       Defects, cracks and grain boundaries in the crystal reduce colour purity, and large
       defect-free crystals are hard to make.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

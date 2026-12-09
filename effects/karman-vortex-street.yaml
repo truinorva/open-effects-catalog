@@ -12,16 +12,16 @@ parameters:
   - increase|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/K%C3%A1rm%C3%A1nsche_Wirbelstra%C3%9Fe
   - https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_vortex_street
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Trifft die Ablösefrequenz eine Eigenfrequenz des Bauteils, entstehen Resonanzschwingungen,
       die Schornsteine, Kabel oder Wärmetauscherrohre schädigen können; abhelfen lässt sich
       etwa mit wendelförmigen Störleisten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       If the shedding frequency matches a natural frequency of the structure, resonant vibrations
       can damage chimneys, cables or heat-exchanger tubes; helical strakes are one remedy.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,15 +9,15 @@ parameters:
   - decrease|friction
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Acoustic_lubrication
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       zu verringern.
     limits: ''
     sideEffects: Die Schwingungen erwärmen die Kontaktzone und verursachen Lärm.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -55,7 +55,7 @@ text:
       noticeably.
     limits: ''
     sideEffects: The vibration heats the contact zone and generates noise.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,16 +10,16 @@ parameters:
   - decrease|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Zus%C3%A4tzliche_Masse
   - https://en.wikipedia.org/wiki/Added_mass
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Für dichte Körper in Luft ist der Effekt meist vernachlässigbar; bedeutsam wird er,
       wenn die Dichte des Fluids mit der des Körpers vergleichbar ist.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
       For dense bodies in air the effect is usually negligible; it becomes important when
       the fluid density is comparable to that of the body.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

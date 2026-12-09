@@ -10,17 +10,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Elektroosmose
 authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -46,7 +46,7 @@ text:
       Die hohen elektrischen Spannungen können unerwünschte Elektrolyseprozesse an den Elektroden
       sowie eine Erwärmung der Flüssigkeit auslösen. Zudem verändert sich die Strömungsgeschwindigkeit
       stark mit dem pH-Wert und der Ionenkonzentration des Mediums.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-30'
@@ -69,7 +69,7 @@ text:
       The high electric voltages can trigger unwanted electrolysis at the electrodes and cause
       thermal heating of the fluid. Furthermore, the flow rate varies significantly with the
       pH value and the ionic concentration of the medium.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-30'

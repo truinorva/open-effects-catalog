@@ -12,16 +12,16 @@ parameters:
 uses:
   - electrophoresis
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Isoelektrische_Fokussierung
   - https://en.wikipedia.org/wiki/Isoelectric_focusing
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Moleküle mit fast gleichem isoelektrischen Punkt lassen sich nur mit sehr flachen Gradienten
       trennen.
     sideEffects: Die hohe Spannung erwärmt das Gel, das deshalb gekühlt werden muss.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       Proteins with low solubility at their isoelectric point may precipitate; molecules with
       almost identical isoelectric points can only be separated with very shallow gradients.
     sideEffects: The high voltage heats the gel, which therefore has to be cooled.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

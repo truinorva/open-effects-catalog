@@ -8,16 +8,16 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Pulsr%C3%B6hrenk%C3%BChler
   - https://en.wikipedia.org/wiki/Pulse_tube_refrigerator
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Der Kompressor braucht viel elektrische Leistung und Kühlwasser, und die Druckpulse
       verursachen leichte Vibrationen am Kaltkopf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       The compressor needs considerable electrical power and cooling water, and the pressure
       pulses cause slight vibrations at the cold head.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -12,17 +12,17 @@ parameters:
   - decrease|friction
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Wirbelschicht
   - https://en.wikipedia.org/wiki/Fluidized_bed
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die permanente Reibung der Teilchen aneinander sowie an den Fassungswänden führt zu
       starkem mechanischem Verschleiß und Staubentwicklung. Zudem erfordert das kontinuierliche
       Einblasen des Strömungsmediums viel Energie.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
       Continuous friction between particles and against container walls causes severe mechanical
       wear and dust formation. Additionally, maintaining the constant fluid flow requires
       significant energy input.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

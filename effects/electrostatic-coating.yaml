@@ -11,15 +11,15 @@ parameters:
   - increase|charge
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Electrostatic_coating
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       In tiefen Ecken und Hohlräumen wird das Feld abgeschirmt (Faraday-Käfig-Effekt), so
       dass dort weniger Beschichtung ankommt.
     sideEffects: Funkenentladungen können Lösemitteldämpfe oder Pulverstaub entzünden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       In deep corners and cavities the field is shielded (Faraday cage effect), so less coating
       reaches them.
     sideEffects: Spark discharges can ignite solvent vapours or powder dust.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

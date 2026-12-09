@@ -5,6 +5,9 @@
     python tools/import_tcg.py --dry-run       # only report what would change
 
 Writes one file per entry to effects/<id>.yaml (marked origin: triz-consulting).
+Upstream writes some ids in German (domain.id, maturity, text kind); they are
+translated to the English ids of this catalog (tools/upstream_ids.py). An id
+that file does not know stops the import.
 Entries written for this project (no origin, or another origin) are never
 touched. A re-sync overwrites local edits to imported entries; review the
 result with `git diff`.
@@ -30,6 +33,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import upstream_ids  # noqa: E402
 import yamlio  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,9 +79,12 @@ def to_entry(raw: dict[str, Any], version: str) -> dict[str, Any]:
     entry["origin"] = ORIGIN
     # Entries are written by practitioners and released by a reviewer at TRIZ
     # Consulting Group before they are published there, so they count as reviewed.
-    entry["review"] = {"status": "geprueft", "by": [REVIEWER], "date": version}
+    entry["review"] = {"status": "reviewed", "by": [REVIEWER], "date": version}
     entry["text"] = raw["text"]
-    return entry
+    try:
+        return upstream_ids.entry_from_upstream(entry)
+    except upstream_ids.UnknownUpstreamId as exc:
+        raise SystemExit(f"{raw.get('id')}: {exc}") from exc
 
 
 def main() -> int:
@@ -138,7 +145,7 @@ def main() -> int:
     gone = [p.name for p in out_dir.glob("*.yaml")
             if p.stem not in upstream_entry_ids
             and (e := yamlio.load(p) or {}).get("origin") == ORIGIN
-            and e.get("review", {}).get("status") == "geprueft"]
+            and e.get("review", {}).get("status") == "reviewed"]
     for name in gone:
         print(f"  note   {name}: imported earlier but no longer upstream - decide by hand")
 

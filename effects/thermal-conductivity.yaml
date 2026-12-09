@@ -10,17 +10,17 @@ parameters:
   - measure|heat-conduction
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmeleitf%C3%A4higkeit
   - https://en.wikipedia.org/wiki/Thermal_conductivity_and_resistivity
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Unerwünschte thermische Ausdehnung führt zu mechanischen Spannungen im Material. Starke
       Erwärmung benachbarter Bauteile kann deren Funktion beeinträchtigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Unwanted thermal expansion leads to mechanical stress within the material. Strong heating
       of adjacent components can impair their function.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

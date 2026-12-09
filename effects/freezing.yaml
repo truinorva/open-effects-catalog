@@ -10,10 +10,10 @@ parameters:
   - change|state
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Erstarren
   - https://en.wikipedia.org/wiki/Freezing
@@ -21,7 +21,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Bei wasserbasierten Medien führt die Volumenausdehnung beim Phasenübergang zu enormen
       mechanischen Spannungen, die Rohrleitungen oder Behälter zerstören können.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       In water-based media, the volume expansion during the phase transition leads to enormous
       mechanical stress, which can destroy pipelines or containers.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

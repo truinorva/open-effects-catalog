@@ -13,16 +13,16 @@ parameters:
   - increase|heat-conduction
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Kohlenstoffnanor%C3%B6hre
   - https://en.wikipedia.org/wiki/Carbon_nanotube
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Lange, starre Nanoröhren stehen im Verdacht, beim Einatmen ähnlich wie Asbestfasern
       die Lunge zu schädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Long, rigid nanotubes are suspected of harming the lungs in a similar way to asbestos
       fibres when inhaled.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

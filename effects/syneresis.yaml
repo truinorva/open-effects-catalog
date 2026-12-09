@@ -12,10 +12,10 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Syn%C3%A4rese_(Physik)
   - https://en.wikipedia.org/wiki/Syneresis_(chemistry)
@@ -23,7 +23,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Material shrinkage leads to dimensional inaccuracies in molds, while the release of
       liquid impairs the texture of food products or creates unwanted phase boundaries.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-30'

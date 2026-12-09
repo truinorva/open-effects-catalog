@@ -8,17 +8,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schallreflexion
   - https://en.wikipedia.org/wiki/Acoustic_mirror
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Unerwünschte Signalüberlagerungen führen durch Phasenverschiebungen zu Kammfiltereffekten
       und Klangverfärbungen. In geschlossenen Räumen entstehen durch Mehrfachreflexionen störende
       Echos sowie Pegelüberhöhungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
       Unwanted signal superpositions cause comb filtering and acoustic discoloration due to
       phase shifts. In enclosed spaces, multiple reflections lead to disruptive echoes and
       sound pressure level peaks.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

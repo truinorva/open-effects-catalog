@@ -10,7 +10,7 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -20,7 +20,7 @@ authors:
   - Tabitha Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -57,7 +57,7 @@ text:
     conditions: Only electrically conductive material can be heated this way.
     limits: ''
     sideEffects: ''
-    kind: geprueft
+    kind: reviewed
     author: Tabitha Adunka
     model: gemini-2.5-flash
     updated: '2026-09-14'

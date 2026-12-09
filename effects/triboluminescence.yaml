@@ -9,16 +9,16 @@ parameters:
   - increase|brightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Tribolumineszenz
   - https://en.wikipedia.org/wiki/Triboluminescence
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Einwirkung, die Oberflächen voneinander trennt.
     limits: Das Licht ist schwach und dauert nur Bruchteile einer Sekunde.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       that separates surfaces.
     limits: The light is faint and lasts only a fraction of a second.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

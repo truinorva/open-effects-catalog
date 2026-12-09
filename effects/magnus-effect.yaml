@@ -10,17 +10,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Magnus-Effekt
 authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -69,7 +69,7 @@ text:
       The rotation generates additional mechanical vibrations and requires a continuous drive
       for the rotating body. Furthermore, the aerodynamic drag in the direction of travel
       increases significantly.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-10-01'

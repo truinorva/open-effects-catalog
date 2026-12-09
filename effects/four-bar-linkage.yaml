@@ -10,16 +10,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Gelenkviereck
   - https://en.wikipedia.org/wiki/Four-bar_linkage
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     limits: >-
       In den Totlagen kann das Getriebe klemmen oder seine Bewegungsrichtung unbestimmt werden.
     sideEffects: Die ungleichförmige Bewegung erzeugt Massenkräfte und Schwingungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
     limits: >-
       At the dead-centre positions the linkage can jam or its direction of motion become undetermined.
     sideEffects: The non-uniform motion produces inertial forces and vibration.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

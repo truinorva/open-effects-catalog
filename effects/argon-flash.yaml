@@ -8,15 +8,15 @@ parameters:
   - increase|brightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Argon_flash
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Jede Lichtquelle wird beim Blitz zerstört und kann nur einmal verwendet werden.
     sideEffects: >-
       Detonation, Splitter und Druckwelle erfordern ein abgesichertes Sprenggelände.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       Explosive and an argon fill; usable only on blasting ranges and in test facilities.
     limits: Each light source is destroyed by the flash and can be used only once.
     sideEffects: Detonation, fragments and blast wave require a secured blasting area.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,16 +9,16 @@ parameters:
   - increase|translucency
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Antireflexbeschichtung
   - https://en.wikipedia.org/wiki/Anti-reflective_coating
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Die dünnen Schichten sind kratzempfindlich, und Fingerabdrücke fallen auf entspiegelten
       Flächen stärker auf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       anti-reflection needs multilayer stacks.
     sideEffects: >-
       The thin layers scratch easily, and fingerprints are more noticeable on coated surfaces.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,15 +11,15 @@ parameters:
 uses:
   - electrophoresis
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Nanopore
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Das Einzelsignal ist verrauscht, weshalb die Fehlerrate je gelesener Base höher sein
       kann als bei optischen Sequenzierverfahren.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       The single-molecule signal is noisy, so the error rate per base read can be higher than
       with optical sequencing methods.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

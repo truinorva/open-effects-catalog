@@ -5,6 +5,30 @@ changed or removed.
 
 ## Unreleased
 
+- **English ids** (breaking for anyone who reads `effects.json`,
+  `vocabulary.json` or the YAML files by program). The catalog had taken over
+  a few German ids from the TRIZ Effects Database. Everything a program reads
+  is English now; names, descriptions and labels stay bilingual (`de`, `en`).
+  Entry ids, cells, field names and the ids of actions, objects, operations
+  and parameters were English before and are unchanged.
+
+  | Where | Before | Now |
+  | --- | --- | --- |
+  | `review.status` | `geprueft`, `ungeprueft` | `reviewed`, `unreviewed` |
+  | `text.<lang>.kind` | `original`, `geprueft`, `maschinell` | `original`, `reviewed`, `machine` |
+  | `maturity` (effects) | `lehrbuch`, `nische`, `verbreitet` | `textbook`, `niche`, `widespread` |
+  | `maturity` (applications) | `kindheit`, `wachstum`, `reife`, `niedergang` | `infancy`, `growth`, `maturity`, `decline` |
+  | `domain.id` | `Physik`, `Chemie`, `Biologie`, `Geometrie`, `Rheologie`, `Verfahrenstechnik`, `Materialwissenschaft` | `physics`, `chemistry`, `biology`, `geometry`, `rheology`, `process-engineering`, `materials-science` |
+  | vocabulary: `kinds[].id` and `kind` of an action | `aendern`, `erhalten`, `messen`, `bestand` | `change`, `maintain`, `measure`, `existence` |
+  | vocabulary: `meta.hinweis` | German text | `meta.note`, English text |
+
+  `domain.de` and `domain.en` keep the names (`Physik`, `Physics`). The
+  schema allows only the new values and wants `domain.id` in lower case with
+  hyphens; the build refuses a second id for a scientific field that already
+  has one. All 1187 entries were rewritten by script; nothing else in them
+  changed. [`tools/upstream_ids.py`](tools/upstream_ids.py) holds the table,
+  and `tools/import_tcg.py` and `tools/import_tcg_curation.py` translate with
+  it, so a re-sync from the TRIZ Effects Database keeps working.
 - New [`redirects.yaml`](redirects.yaml): where an entry went that left
   `effects/`, `old-id: new-id` or `old-id: null`. `tools/build.py` checks it
   and that every id that ever had a file in `effects/` is either still there
@@ -14,7 +38,7 @@ changed or removed.
 - Took over the unreleased work from the curation page of the TRIZ Effects
   Database (state of 2026-12-04) as drafts, so that it can be reviewed here
   (`tools/import_tcg_curation.py`). Every one carries `origin: triz-consulting`
-  and `review.status: ungeprueft`; none is part of a release yet.
+  and `review.status: unreviewed`; none is part of a release yet.
   - 265 proposals with a machine text there (Gemini), mapped like the page's
     own export: cells and parameter cells checked against the vocabulary,
     domain, maturity and sources as given there.
@@ -26,7 +50,7 @@ changed or removed.
   - 10 ids lost an "e" there (`piezolectric-effect`) and are taken over under
     the spelling of their English name.
   - 41 proposals had only a name, cells and sources there; they get a new AI
-    draft (`kind: maschinell`, model `claude-opus-5-5`) with those cells and
+    draft (`kind: machine`, model `claude-opus-5-5`) with those cells and
     sources.
   - Not taken over: `magnetic-levitation` (the reviewed
     `magnetic-levitation-maglev` covers it), three proposals without text that

@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Vortex_tube
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Die hohe Ausströmgeschwindigkeit des Gases erzeugt einen erheblichen Lärmpegel. Zudem
       ist ein kontinuierlicher Nachschub an hochverdichteter Druckluft erforderlich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       The high exit velocity of the gas generates considerable noise. Additionally, a continuous
       supply of highly compressed air is required.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

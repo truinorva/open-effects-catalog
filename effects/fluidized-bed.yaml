@@ -19,17 +19,17 @@ parameters:
   - stabilise|position
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Wirbelschicht
   - https://en.wikipedia.org/wiki/Fluidized_bed
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -56,7 +56,7 @@ text:
       Die permanente Reibung der suspendierten Partikel führt zu starkem mechanischem Verschleiß
       an Behälterwänden, Leitungen und eingebauten Wärmetauschern. Zudem verlangen ausgetragene
       Feinstäube aufwendige Filteranlagen zur Gasreinigung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -81,7 +81,7 @@ text:
       Continuous friction from suspended solids causes severe mechanical erosion on vessel
       walls, piping, and internal heat exchangers. Additionally, fine dust carried out with
       the fluid stream necessitates complex gas separation equipment.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

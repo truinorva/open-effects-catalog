@@ -11,16 +11,16 @@ parameters:
 uses:
   - parallax
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Photogrammetrie
   - https://en.wikipedia.org/wiki/Photogrammetry
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     limits: >-
       Glänzende, durchsichtige oder strukturlose Flächen liefern kaum zuordenbare Punkte.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
     limits: >-
       Shiny, transparent or featureless surfaces yield hardly any matchable points.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

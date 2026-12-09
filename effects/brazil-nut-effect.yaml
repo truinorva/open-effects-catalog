@@ -10,16 +10,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Paranuss-Effekt
   - https://en.wikipedia.org/wiki/Granular_convection
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Dichte, Reibung und Behälterform können die Richtung umkehren (umgekehrter Paranuss-Effekt).
     sideEffects: >-
       Unerwünschte Entmischung von Pulvermischungen in Pharma und Lebensmitteltechnik.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       effect).
     sideEffects: >-
       Unwanted segregation of powder blends in pharmaceutical and food processing.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

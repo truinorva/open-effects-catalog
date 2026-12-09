@@ -11,15 +11,15 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Spray_nozzle
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Sehr zähe Flüssigkeiten lassen sich nur schlecht fein zerstäuben; Feststoffe können
       die Düse verstopfen.
     sideEffects: Feine Tropfen können abdriften und eingeatmet werden (Sprühnebel).
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
     limits: >-
       Highly viscous liquids are hard to atomise finely; solids can clog the nozzle.
     sideEffects: Fine droplets can drift and be inhaled (overspray).
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

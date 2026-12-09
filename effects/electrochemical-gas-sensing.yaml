@@ -10,7 +10,7 @@ parameters:
   - measure|conductivity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       Die Zelle setzt das Messgas um und verbraucht es dabei; in sehr kleinen abgeschlossenen
       Volumen kann das den Messwert senken. Austretender Elektrolyt, oft eine Säure, kann
       umliegende Bauteile angreifen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       The cell converts the target gas and thus consumes it; in very small closed volumes
       this can lower the reading. Leaking electrolyte, often an acid, can attack nearby components.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

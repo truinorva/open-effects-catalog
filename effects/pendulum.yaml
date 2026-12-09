@@ -13,16 +13,16 @@ parameters:
   - measure|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Pendel
   - https://en.wikipedia.org/wiki/Pendulum
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Reibung und Luftwiderstand dämpfen die Schwingung, sodass Uhren ständig Energie nachliefern
       müssen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Friction and air resistance damp the oscillation, so clocks must continually replenish
       energy.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

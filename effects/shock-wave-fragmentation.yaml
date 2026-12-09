@@ -12,16 +12,16 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Lithotripsie
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Unerwünschte Gewebeschäden oder Materialzerstörungen im umgebenden Medium können durch
       unkontrollierte Streuung auftreten. Zudem besteht die Gefahr, dass die Trümmerteile
       unkontrolliert weggeschleudert werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       Unwanted tissue damage or material destruction in the surrounding medium can occur due
       to uncontrolled scattering. Additionally, there is a risk of the debris being flung
       away in an uncontrolled manner.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

@@ -8,17 +8,17 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Photocatalysis
   - https://doi.org/10.1016/s0360-1323(02)00212-3
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Bei unvollständiger Umsetzung entstehen teilweise toxische Zwischenprodukte. Rekombinationen
       der gebildeten Ladungsträger vor der Oberflächenreaktion vermindern den Wirkungsgrad
       und geben Wärme ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Incomplete conversion can generate toxic intermediate products. Recombination of the
       charge carriers before the surface reaction reduces efficiency and releases heat.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

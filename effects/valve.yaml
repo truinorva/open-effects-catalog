@@ -16,13 +16,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Ventil
   - https://en.wikipedia.org/wiki/Valve
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Druckverlust auch im geöffneten Zustand; beim Drosseln von Flüssigkeiten kann Kavitation
       auftreten, und schnelles Schließen erzeugt Druckstöße.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Pressure loss even when open; throttling liquids can cause cavitation, and closing quickly
       produces pressure surges.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

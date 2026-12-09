@@ -9,16 +9,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Freie_Oberfl%C3%A4che_(Schifffahrt)
   - https://en.wikipedia.org/wiki/Free_surface_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Der Effekt hängt vor allem von der Breite der freien Oberfläche ab (mit der dritten
       Potenz), kaum von der Flüssigkeitsmenge; volle oder leere Tanks zeigen ihn nicht.
     sideEffects: Schwappende Flüssigkeit belastet Tankwände und Schotten mit Stoßkräften.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       The effect depends mainly on the width of the free surface (to the third power), hardly
       on the amount of liquid; full or empty tanks do not show it.
     sideEffects: Sloshing liquid subjects tank walls and bulkheads to impact loads.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

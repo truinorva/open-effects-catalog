@@ -10,16 +10,16 @@ parameters:
 uses:
   - capillary-action
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmerohr
   - https://en.wikipedia.org/wiki/Heat_pipe
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die übertragbare Leistung ist durch Kapillar-, Siede- und Schallgrenze beschränkt; arbeitet
       das Rohr gegen die Schwerkraft, sinkt sie deutlich.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       The transferable power is limited by capillary, boiling and sonic limits; working against
       gravity reduces it considerably.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -13,16 +13,16 @@ parameters:
 uses:
   - grain-boundary-strengthening
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmebehandlung
   - https://en.wikipedia.org/wiki/Heat_treating
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Dicke Querschnitte lassen sich nicht überall gleich schnell abkühlen, sodass der Kern
       weniger hart wird.
     sideEffects: Verzug, Maßänderungen, Härterisse sowie Randoxidation oder Entkohlung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       Thick sections cannot be cooled equally fast throughout, so the core becomes less hard.
     sideEffects: >-
       Distortion, dimensional changes, quench cracks and surface oxidation or decarburisation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

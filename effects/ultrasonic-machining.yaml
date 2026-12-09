@@ -12,17 +12,17 @@ parameters:
   - increase|vibration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Ultrasonic_machining
   - https://doi.org/10.1016/s0890-6955(97)00036-9
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       Das Schwingwerkzeug verschleißt durch die permanente Abrasivbelastung zusammen mit dem
       Werkstück. Kavitationserscheinungen in der Flüssigkeit sowie Mikrorisse in der Randzone
       können die Werkstofffestigkeit beeinträchtigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -72,7 +72,7 @@ text:
       The vibrating tool wears down alongside the workpiece due to constant abrasive exposure.
       Cavitation effects in the fluid and microcracking in the boundary layer can impair component
       strength.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

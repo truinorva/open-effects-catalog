@@ -12,17 +12,17 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Turbomolekularpumpe
   - https://en.wikipedia.org/wiki/Turbomolecular_pump
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -50,7 +50,7 @@ text:
       ständige Gehäusekühlung erfordert. Bei plötzlichem Lufteinbruch oder Lagerschäden droht
       eine katastrophale Zerstörung des rasend schnellen Schaufelrads. Rückströmendes Schmiermittel
       aus konventionellen Lagern kann den Vakuumraum kontaminieren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -76,7 +76,7 @@ text:
       active cooling of the housing. Sudden venting or bearing failure results in catastrophic
       destruction of the fast-spinning rotor blades. Oil-lubricated bearings pose a risk of
       backstreaming hydrocarbons into the vacuum chamber.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -10,15 +10,15 @@ parameters:
 uses:
   - diffusion
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Dopant
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Unerwünschte Fremdatome wirken als Störstellen und verkürzen etwa die Lebensdauer der
       Ladungsträger.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       the mobility of the charge carriers.
     sideEffects: >-
       Unwanted foreign atoms act as defects and, for example, shorten the carrier lifetime.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

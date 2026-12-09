@@ -10,15 +10,15 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Industrial_fermentation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Hohe Produktkonzentrationen, etwa an Ethanol, hemmen die Mikroorganismen selbst.
     sideEffects: >-
       Es entstehen Wärme und Kohlendioxid; Fremdkeime können Fehlgärungen verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       High product concentrations, such as of ethanol, inhibit the microorganisms themselves.
     sideEffects: >-
       Heat and carbon dioxide are released; contaminating microbes can cause spoilage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

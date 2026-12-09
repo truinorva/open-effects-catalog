@@ -10,16 +10,16 @@ parameters:
   - increase|magnetism
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Halbach-Array
   - https://en.wikipedia.org/wiki/Halbach_array
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die Montage ist aufwendig, weil sich die Magnete beim Zusammenbau stark abstoßen; die
       ideale stetige Drehung lässt sich nur stufenweise annähern.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       Assembly is laborious because the magnets repel each other strongly; the ideal continuous
       rotation can only be approximated in steps.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

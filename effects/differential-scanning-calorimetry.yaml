@@ -9,17 +9,17 @@ parameters:
   - measure|temperature
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Dynamische_Differenzkalorimetrie
   - https://en.wikipedia.org/wiki/Differential_scanning_calorimetry
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Ausgasende Zersetzungsprodukte verschmutzen die Messkammer und schädigen empfindliche
       Sensoroberflächen. Verfälschte Signalverläufe entstehen zudem durch mangelhaften thermischen
       Kontakt zwischen Tiegelboden und Messfühler.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Outgassing decomposition products contaminate the furnace interior and degrade delicate
       temperature sensors. Poor physical contact between crucible bases and sensor plates
       severely distorts baseline accuracy.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

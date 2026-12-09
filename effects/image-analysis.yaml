@@ -9,16 +9,16 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Image_analysis
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Der Einsatz tiefer neuronaler Netze erfordert erhebliche Rechenleistung und Speicherressourcen.
       Fehlklassifikationen durch unerwartete Artefakte oder Manipulationen im Eingangsdatenstrom
       können nachgelagerte Systeme fehlerhaft steuern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Deploying deep neural networks requires substantial computational power and memory resources.
       Misclassifications caused by unexpected artifacts or manipulations in the input data
       stream can lead to faulty control of downstream systems.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

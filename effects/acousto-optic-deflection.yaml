@@ -8,16 +8,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Acousto-optic_deflector
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Durch die Absorption der Ultraschallleistung entsteht Wärme im Kristall, die zu Brechungsindexgradienten
       und Verzerrungen des Lichtfeldes führt. Zudem entstehen ungewollte höhere Beugungsordnungen,
       die Intensität aus dem Hauptstrahl abziehen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
       Absorption of ultrasonic power generates heat within the crystal, leading to refractive
       index gradients and distortion of the optical field. Additionally, unwanted higher diffraction
       orders reduce the intensity of the primary beam.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

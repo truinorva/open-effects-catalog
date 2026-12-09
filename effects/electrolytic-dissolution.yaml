@@ -12,16 +12,16 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Elektropolitur
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Es entstehen umwelt- und gesundheitsschädliche Elektrolytabfälle sowie explosive Gase
       wie Wasserstoff und Sauerstoff an den Elektroden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The process generates hazardous electrolyte waste as well as explosive gases such as
       hydrogen and oxygen at the electrodes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

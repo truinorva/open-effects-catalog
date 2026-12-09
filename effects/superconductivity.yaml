@@ -11,16 +11,16 @@ parameters:
   - increase|conductivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Supraleitung
   - https://en.wikipedia.org/wiki/Superconductivity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Bricht die Supraleitung in einem Magneten plötzlich zusammen (Quench), wird die gespeicherte
       Energie schlagartig als Wärme frei.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       If superconductivity collapses suddenly in a magnet (quench), the stored energy is released
       abruptly as heat.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

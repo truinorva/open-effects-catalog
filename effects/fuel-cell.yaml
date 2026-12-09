@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Brennstoffzelle
   - https://en.wikipedia.org/wiki/Fuel_cell
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Niedertemperatur-Zellen (PEM) brauchen sehr reinen Wasserstoff und Platinkatalysatoren;
       Kohlenmonoxid vergiftet den Katalysator.
     sideEffects: Es entstehen Wasser und Abwärme, die abgeführt werden müssen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Low-temperature cells (PEM) need very pure hydrogen and platinum catalysts; carbon monoxide
       poisons the catalyst.
     sideEffects: Water and waste heat are produced and have to be removed.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

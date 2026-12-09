@@ -9,16 +9,16 @@ parameters:
   - measure|conductivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Elektrische_Impedanz-Tomografie
   - https://en.wikipedia.org/wiki/Electrical_impedance_tomography
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     limits: >-
       Geringe räumliche Auflösung im Vergleich zu CT oder MRT, dafür hohe zeitliche Auflösung.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
     limits: >-
       Low spatial resolution compared with CT or MRI, but high temporal resolution.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,16 +10,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rme%C3%A4quivalent
   - https://en.wikipedia.org/wiki/Mechanical_equivalent_of_heat
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       In Getrieben, Pumpen und Lagern ist die entstehende Wärme ein Energieverlust und kann
       Schmierstoffe oder Produkte schädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       In gearboxes, pumps and bearings the heat generated is an energy loss and can damage
       lubricants or products.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

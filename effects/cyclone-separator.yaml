@@ -11,14 +11,14 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Fliehkraftabscheider
   - https://en.wikipedia.org/wiki/Cyclonic_separation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Körner und scharfe Partikel verursachen kontinuierlichen Materialabtrag an den Innenwänden
       des Gehäuses. Hohe Strömungsgeschwindigkeiten führen zudem zu einem spürbaren Druckabfall
       im Gesamtsystem.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       Grit and sharp particles cause continuous material erosion on the inner walls of the
       housing. High flow velocities also lead to a noticeable pressure drop across the entire
       system.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

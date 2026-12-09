@@ -9,15 +9,15 @@ parameters:
 uses:
   - viscosity
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Zahn_cup
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Das Ergebnis ist nur eine Näherung und für stark strukturviskose oder thixotrope Flüssigkeiten
       ungeeignet.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       The result is only an approximation and unsuitable for strongly shear-thinning or thixotropic
       liquids.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

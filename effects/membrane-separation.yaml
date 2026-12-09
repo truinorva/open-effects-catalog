@@ -14,17 +14,17 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Membrantechnik
   - https://en.wikipedia.org/wiki/Membrane_technology
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Es bildet sich eine blockierende Deckschicht auf der Oberfläche, die den Durchfluss
       stark verringert. Die Reinigung erfordert regelmäßige Spülzyklen oder chemische Zusätze.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       A blocking cake layer forms on the surface, which greatly reduces the flow rate. Cleaning
       requires regular backwashing cycles or chemical additives.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

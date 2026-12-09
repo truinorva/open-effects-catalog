@@ -10,17 +10,17 @@ parameters:
   - stabilise|orientation
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kardanische_Aufh%C3%A4ngung
   - https://en.wikipedia.org/wiki/Gimbal
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Die Gelenkverbindungen verschleißen bei konstanter Schwingungsbelastung und erfordern
       regelmäßig Wartung oder Schmierung. Zudem erhöht der Schichtenaufbau mehrerer Kardanringe
       das Eigengewicht und den Raumbedarf des Gesamtsystems.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       The mechanical joints suffer wear under constant vibration, requiring regular maintenance
       or lubrication. Additionally, stacking multiple gimbal rings increases both overall
       weight and spatial requirements.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

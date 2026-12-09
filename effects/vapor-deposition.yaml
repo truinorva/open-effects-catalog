@@ -10,17 +10,17 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Vacuum_deposition
   - https://doi.org/10.1021/ar300203n
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       wie Pinholes und schwankenden Schichtdicken. Beim Abkühlen erzeugen unterschiedliche
       Wärmeausdehnungskoeffizienten von Substrat und Beschichtung interne Spannungen, die
       zum Abplatzen der Schicht führen können.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -70,7 +70,7 @@ text:
       Residual particles or non-uniform reactive gas distributions cause film defects like
       pinholes and thickness variations. Upon cooling, mismatching thermal expansion coefficients
       between substrate and coating generate internal stresses that can cause delamination.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

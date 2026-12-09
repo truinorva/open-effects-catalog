@@ -11,16 +11,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Optische_Pinzette
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Die stetige Absorption von Laserleistung erwärmt den manipulierten Körper und das umgebende
       Medium. Bei biologischen Strukturen kann die lokale Erhitzung zu Zellschäden führen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -61,7 +61,7 @@ text:
     sideEffects: >-
       Continuous absorption of laser power heats the manipulated body and the surrounding
       medium. For biological structures, this localized heating can cause cellular damage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

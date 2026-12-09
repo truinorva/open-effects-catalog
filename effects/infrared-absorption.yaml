@@ -8,17 +8,17 @@ parameters:
   - decrease|translucency
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Infrared_spectroscopy
   - https://doi.org/10.1364/josa.41.000302
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Die aufgenommene Strahlungsenergie wandelt sich in Wärme um und führt zur Erwärmung
       der Probe. Wichtige Kennlinien können sich bei Temperaturänderungen verschieben.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Absorbed radiation converts into thermal energy, causing the sample to heat up. Temperature
       shifts can alter characteristic absorption bands.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -15,13 +15,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Schwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Welding
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Manche Werkstoffpaarungen lassen sich nicht schmelzschweißen, weil spröde Phasen entstehen.
     sideEffects: >-
       Verzug und Eigenspannungen, veränderte Wärmeeinflusszone, Schweißrauch und UV-Strahlung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       Some material combinations cannot be fusion welded because brittle phases form.
     sideEffects: >-
       Distortion and residual stresses, altered heat-affected zone, welding fumes and UV radiation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

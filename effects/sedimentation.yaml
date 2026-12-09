@@ -14,10 +14,10 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sedimentation
   - https://en.wikipedia.org/wiki/Sedimentation
@@ -26,7 +26,7 @@ authors:
   - Eric Dirk Pryputsch
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -50,7 +50,7 @@ text:
       Kompakte Bodenabscheidungen verfestigen sich zu schwer entfernbaren Schlämmen. Verstopfte
       Rohrleitungen und ungleiche Stoffverteilungen in Suspensionen stören kontinuierliche
       Prozesse.
-    kind: geprueft
+    kind: reviewed
     author: Eric Dirk Pryputsch
     model: gemini-3.6-flash
     updated: '2026-11-11'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Compacted bottom deposits harden into sludges that are difficult to remove. Clogged
       pipes and uneven material distribution within suspensions disrupt continuous operations.
-    kind: geprueft
+    kind: reviewed
     author: Eric Dirk Pryputsch
     model: gemini-3.6-flash
     updated: '2026-11-11'

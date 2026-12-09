@@ -10,16 +10,16 @@ parameters:
   - increase|brightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Linse_(Optik)
   - https://en.wikipedia.org/wiki/Lens
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Gebündeltes Sonnenlicht kann ungewollt Brände auslösen oder Sensoren und Augen schädigen;
       ohne Entspiegelung geht an den Flächen ein Teil des Lichts durch Reflexion verloren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Concentrated sunlight can start fires unintentionally or damage sensors and eyes; without
       anti-reflection coating some light is lost by reflection at the surfaces.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

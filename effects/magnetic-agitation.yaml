@@ -11,16 +11,16 @@ parameters:
   - increase|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Magnetr%C3%BChrer
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Durch das Entkoppeln des internen Rührkörpers entsteht starker Verschleiß durch Bodenreibung.
       Die Reibung des Rührkörpers auf der Gefäßinnenwand erzeugt Partikelabrieb und zusätzliche
       Wärme im Medium.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
       Decoupling of the internal stirrer causes high wear due to bottom friction. Friction
       between the stirrer and the inner vessel wall produces particulate debris and additional
       heat in the medium.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

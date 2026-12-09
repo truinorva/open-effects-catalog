@@ -11,16 +11,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Deflagration
   - https://en.wikipedia.org/wiki/Deflagration
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Hitze, Abgase und Druckwellen, die unbeabsichtigt ausgelöst Brände und Explosionsschäden
       verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Heat, exhaust gases and pressure waves which, when triggered unintentionally, cause
       fires and explosion damage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

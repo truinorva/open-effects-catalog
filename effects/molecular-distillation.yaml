@@ -11,16 +11,16 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Molecular_distillation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       Der Betrieb im Hochvakuumbereich erfordert aufwendige Dichtungssysteme und leistungsstarke
       Diffusions- oder Turbomolekularpumpen, die den Energiebedarf und die Wartungsintervalle
       der Anlage vergrößern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -74,7 +74,7 @@ text:
       Operation in the high vacuum range requires complex sealing systems and powerful diffusion
       or turbomolecular pumps, which increase the energy consumption and maintenance intervals
       of the system.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

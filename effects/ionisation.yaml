@@ -12,16 +12,16 @@ parameters:
   - increase|charge
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Ionisation
   - https://en.wikipedia.org/wiki/Ionization
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Ionisierende Strahlung schädigt lebendes Gewebe; bei elektrischen Entladungen in Luft
       entstehen zudem Ozon und Stickoxide.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Ionising radiation damages living tissue; electrical discharges in air also produce
       ozone and nitrogen oxides.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

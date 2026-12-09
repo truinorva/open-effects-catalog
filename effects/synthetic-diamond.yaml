@@ -10,16 +10,16 @@ parameters:
   - increase|heat-conduction
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Labordiamant
   - https://en.wikipedia.org/wiki/Synthetic_diamond
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Bei der Bearbeitung von Eisenwerkstoffen reagiert Diamant bei hohen Temperaturen mit
       dem Eisen und verschleißt schnell.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       When machining ferrous materials at high temperatures, diamond reacts with the iron
       and wears quickly.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

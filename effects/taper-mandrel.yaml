@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Spanndorn
   - https://en.wikipedia.org/wiki/Mandrel
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Nur begrenzte Schnittkräfte sind übertragbar; die axiale Lage des Werkstücks hängt vom
       Bohrungsdurchmesser ab.
     sideEffects: Zu kräftiges Aufpressen kann die Bohrung aufweiten oder beschädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       Only limited cutting forces can be transmitted; the axial position of the workpiece
       depends on the bore diameter.
     sideEffects: Pressing on too hard can expand or damage the bore.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

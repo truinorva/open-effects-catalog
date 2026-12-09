@@ -10,16 +10,16 @@ parameters:
   - stabilise|size
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Gleichdick
   - https://en.wikipedia.org/wiki/Curve_of_constant_width
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Anders als beim Kreis wandert der Mittelpunkt beim Abrollen, weshalb Gleichdicke als
       Räder auf einer festen Achse ungeeignet sind.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       Unlike a circle, the centre wanders while rolling, which makes curves of constant width
       unsuitable as wheels on a fixed axle.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

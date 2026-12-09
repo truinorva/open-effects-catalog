@@ -10,15 +10,15 @@ parameters:
 uses:
   - diffusion
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Diffusion_barrier
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       der Durchgang stark an.
     sideEffects: >-
       Die zusätzliche Schicht erhöht oft den elektrischen oder thermischen Widerstand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       No barrier is perfectly tight, and at high temperatures or with cracks or pores the
       transmission rises sharply.
     sideEffects: The additional layer often increases electrical or thermal resistance.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

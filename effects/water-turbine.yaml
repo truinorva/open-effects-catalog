@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Wasserturbine
   - https://en.wikipedia.org/wiki/Water_turbine
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Fällt der Druck am Laufrad unter den Dampfdruck, entsteht Kavitation, die Leistung und
       Lebensdauer mindert.
     sideEffects: Fische können verletzt werden; Kavitation erodiert die Schaufeln.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       If the pressure at the runner falls below the vapour pressure, cavitation occurs, reducing
       output and service life.
     sideEffects: Fish can be injured; cavitation erodes the blades.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

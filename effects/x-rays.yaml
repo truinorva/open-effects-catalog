@@ -13,16 +13,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/R%C3%B6ntgenstrahlung
   - https://en.wikipedia.org/wiki/X-ray
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Dichte geben wenig Kontrast.
     sideEffects: >-
       Ionisierende Strahlung schädigt Gewebe und manche Werkstoffe; Strahlenschutz ist erforderlich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       give little contrast.
     sideEffects: >-
       Ionising radiation damages tissue and some materials; radiation protection is required.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

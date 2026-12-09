@@ -7,16 +7,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Gravity_biking
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Längere Mischvorgänge können zur Entmischung (Entmischungseffekt) führen, wenn sich
       bereits homogene Anteile aufgrund unterschiedlicher Partikelgrößen wieder trennen. Durch
       die stetige Reibung des Gemischs an den Behälterwänden entsteht Abrieb.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -61,7 +61,7 @@ text:
       Extended mixing duration can lead to segregation if already homogeneous components separate
       again due to different particle sizes. Continuous friction of the mixture against the
       container walls generates wear and abrasion.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

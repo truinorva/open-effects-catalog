@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Malteserkreuzgetriebe
   - https://en.wikipedia.org/wiki/Geneva_drive
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Die Schrittzahl pro Umdrehung ist durch die Schlitzzahl fest vorgegeben; bei hohen Drehzahlen
       werden die Ruckspitzen zu groß.
     sideEffects: Stöße beim Eintritt des Stifts verursachen Verschleiß und Geräusche.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       The number of steps per revolution is fixed by the number of slots; at high speeds the
       jerk peaks become too large.
     sideEffects: Impacts as the pin enters cause wear and noise.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

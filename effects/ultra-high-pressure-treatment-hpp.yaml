@@ -13,7 +13,7 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
     sideEffects: >-
       Bei Fleisch und Fisch denaturieren Proteine, sodass sich Farbe und Textur ändern. Das
       Wasser erwärmt sich beim Verdichten um einige Grad.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -73,7 +73,7 @@ text:
     sideEffects: >-
       In meat and fish, proteins denature, so colour and texture change. The water warms up
       by a few degrees during compression.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

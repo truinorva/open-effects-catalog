@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Verbindungselement
   - https://en.wikipedia.org/wiki/Fastener
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Schrauben können sich unter Vibration lösen, und Bohrungen schwächen die Bauteile örtlich.
     sideEffects: >-
       Wo sich unterschiedliche Metalle berühren, kann Kontaktkorrosion auftreten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
     limits: >-
       Bolts can work loose under vibration, and holes weaken the parts locally.
     sideEffects: Galvanic corrosion can occur where different metals are in contact.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

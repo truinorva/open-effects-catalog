@@ -8,15 +8,15 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: kindheit
+maturity: infancy
 sources:
   - https://en.wikipedia.org/wiki/Cryptophane
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Wegen der aufwendigen, mehrstufigen Synthese mit geringen Ausbeuten werden sie bisher
       kaum außerhalb des Labors eingesetzt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Because of their elaborate multi-step synthesis with low yields they are hardly used
       outside the laboratory so far.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

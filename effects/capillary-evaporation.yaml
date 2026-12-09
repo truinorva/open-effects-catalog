@@ -11,16 +11,16 @@ parameters:
   - increase|humidity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kapillareffekt
   - https://en.wikipedia.org/wiki/Capillary_action
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Gelöste Stoffe reichern sich an der Verdampfungsfront an und können die Poren mit Salzen
       oder Kalk zusetzen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Dissolved substances accumulate at the evaporation front and can clog the pores with
       salts or lime.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

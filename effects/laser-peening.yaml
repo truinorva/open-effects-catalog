@@ -11,15 +11,15 @@ uses:
   - laser
   - laser-ablation
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Laser_peening
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Die Opferschicht muss aufgebracht und wieder entfernt werden; ohne sie kann die Oberfläche
       anschmelzen und Zugeigenspannungen erhalten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       The sacrificial layer has to be applied and removed again; without it the surface can
       melt and acquire tensile residual stresses.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,17 +10,17 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Verbindungstechnik
   - https://en.wikipedia.org/wiki/Interlocking_interval_topology
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Wechselnde Belastungen führen an den Kontaktstellen zu Verschleiß, Oberflächenzerrüttung
       und Materialermüdung durch lokale Spannungskonzentrationen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Alternating loads cause wear, surface degradation, and material fatigue at the contact
       points due to localized stress concentrations.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

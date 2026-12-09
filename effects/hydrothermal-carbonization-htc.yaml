@@ -10,10 +10,10 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Hydrothermale_Karbonisierung
   - https://en.wikipedia.org/wiki/Hydrothermal_carbonization
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Das saure Prozesswasser enthält gelöste organische Nebenprodukte und verlangt korrosionsbeständige
       Werkstoffe sowie eine aufwendige Nachbehandlung. Bei unvollständiger Reaktion entstehen
       hochreaktive, klebrige Zwischenprodukte, die Anlagenteile verstopfen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
       The acidic process water contains dissolved organic byproducts, requiring corrosion-resistant
       materials and complex post-treatment. Incomplete reactions produce highly reactive,
       sticky intermediates that clog plant components.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

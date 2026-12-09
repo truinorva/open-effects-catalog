@@ -9,17 +9,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Doppelbrechung
   - https://en.wikipedia.org/wiki/Birefringence
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Unerwünschte Doppelbrechung in optischen Komponenten erzeugt Bildunschärfen, Verzerrungen
       oder Verfälschungen des Polarisationszustands.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Unintended birefringence in optical elements causes image blurring, distortion, or unwanted
       changes in the light's polarization state.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

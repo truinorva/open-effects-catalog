@@ -10,16 +10,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Magnetische_K%C3%BChlung
   - https://en.wikipedia.org/wiki/Magnetocaloric_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       In der Nähe der Raumtemperatur ändern selbst die besten Materialien in Feldern von 1
       bis 2 Tesla ihre Temperatur pro Magnetisierungsschritt nur um wenige Kelvin.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       Near room temperature, even the best materials in fields of 1 to 2 tesla change temperature
       by only a few kelvin per magnetisation step.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

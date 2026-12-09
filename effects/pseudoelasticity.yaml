@@ -10,15 +10,15 @@ parameters:
   - stabilise|force
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Pseudoelasticity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Die Hysterese wandelt bei jedem Zyklus Energie in Wärme um, und zyklische Belastung
       führt zu funktioneller Ermüdung des Werkstoffs.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       The hysteresis converts energy into heat in every cycle, and cyclic loading causes functional
       fatigue of the material.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

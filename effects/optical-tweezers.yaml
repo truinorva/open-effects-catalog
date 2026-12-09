@@ -12,17 +12,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Optische_Pinzette
   - https://en.wikipedia.org/wiki/Optical_tweezers
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Die hohe Strahlungsdichte im Brennpunkt führt zu thermischer Erwärmung des Partikels.
       In biologischen Proben entstehen durch die fotochemische Belastung reaktive Sauerstoffspezies,
       die Zellstrukturen schädigen können.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
       High irradiance at the focal point causes thermal heating of the particle. In biological
       samples, photochemical stress generates reactive oxygen species that can damage cellular
       structures.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

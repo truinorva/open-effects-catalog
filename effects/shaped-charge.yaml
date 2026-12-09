@@ -10,16 +10,16 @@ parameters:
 uses:
   - shock-wave
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Hohlladung
   - https://en.wikipedia.org/wiki/Shaped_charge
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Druckwelle, Splitter und Lärm erfordern Sicherheitsabstände; der Umgang unterliegt dem
       Sprengstoffrecht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Blast, fragments and noise require safety distances; handling is subject to explosives
       regulations.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

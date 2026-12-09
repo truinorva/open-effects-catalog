@@ -12,16 +12,16 @@ parameters:
   - measure|mass
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hebel_(Physik)
   - https://en.wikipedia.org/wiki/Lever
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Hebel muss die Biegebelastung ohne Bruch aufnehmen.
     sideEffects: >-
       Reibung im Drehpunkt und Durchbiegung des Hebels mindern die übertragene Kraft.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       must withstand the bending load without breaking.
     sideEffects: >-
       Friction at the pivot and bending of the lever reduce the transmitted force.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

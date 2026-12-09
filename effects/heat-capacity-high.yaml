@@ -9,17 +9,17 @@ parameters:
   - stabilise|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmekapazit%C3%A4t
   - https://en.wikipedia.org/wiki/Heat_capacity
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Das System reagiert extrem träge auf Temperaturänderungen, was schnelle Regelprozesse
       verhindert. Zudem entstehen beim Erwärmen erhebliche mechanische Spannungen im Gefüge.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Systems respond with high thermal inertia, preventing fast control loops. Heavy structural
       stresses arise within the material during heating cycles.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

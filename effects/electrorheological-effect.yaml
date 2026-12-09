@@ -9,16 +9,16 @@ parameters:
   - increase|viscosity
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Elektrorheologische_Fl%C3%BCssigkeit
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Dauerhafte Hochspannung erhöht das Risiko von elektrischen Durchschlägen in der Steuerhydraulik.
       Bei unzureichender Oberflächenmodifikation entmischen sich Partikel und Trägeröl während
       längerer Stillstandszeiten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
       Continuous high voltage increases the risk of electrical breakdown within the control
       hydraulics. Without proper surface modification, particles and carrier oil separate
       during extended periods of inactivity.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

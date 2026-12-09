@@ -11,16 +11,16 @@ parameters:
   - decrease|conductivity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Anodisieren
   - https://en.wikipedia.org/wiki/Anodizing
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       bedeckt.
     sideEffects: >-
       Die Schicht isoliert elektrisch und kann die Dauerfestigkeit des Bauteils verringern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       well.
     sideEffects: >-
       The layer insulates electrically and can reduce the fatigue strength of the part.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

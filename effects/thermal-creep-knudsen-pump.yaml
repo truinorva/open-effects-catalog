@@ -10,16 +10,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Thermal_response_test
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Die kontinuierliche Erwärmung des Zielbereichs erfordert eine dauerhafte Kühlung der
       Einlassseite, da der resultierende Wärmestrom das benötigte Temperaturgefälle abbauen
       möchte.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Continuous heating of the target zone requires constant cooling of the inlet side, as
       the resulting heat flux tends to diminish the necessary temperature gradient.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

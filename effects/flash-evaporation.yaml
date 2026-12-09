@@ -11,16 +11,16 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Flash_evaporation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Es besteht die Gefahr von Kavitationsschäden an Ventilen und Rohrleitungen durch implodierende
       Dampfblasen. Unkontrollierte Druckentlastungen können zu einer physikalischen Explosion
       führen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Cavitation damage to valves and piping can occur due to collapsing vapor bubbles. Uncontrolled
       pressure relief can lead to a boiling liquid expanding vapor explosion.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

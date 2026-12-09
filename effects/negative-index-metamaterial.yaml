@@ -9,15 +9,15 @@ parameters:
 uses:
   - negative-refraction
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://en.wikipedia.org/wiki/Negative-index_metamaterial
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       den Einsatz bei sichtbarem Licht.
     sideEffects: >-
       Starke Dispersion: Schon kleine Frequenzänderungen verändern den Brechungsindex erheblich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       visible light difficult.
     sideEffects: >-
       Strong dispersion: even small changes in frequency alter the refractive index considerably.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

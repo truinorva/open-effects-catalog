@@ -11,14 +11,14 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Magnetlager
   - https://en.wikipedia.org/wiki/Magne_Langerud
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Ausfallende Steuerungsschaltkreise erfordern mechanische Auffanglager, die bei einer
       Notabschaltung abrupten Verschleiß erfahren. Die Spulen erzeugen kontinuierlich Abwärme
       und erhöhen den Systemaufwand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -60,7 +60,7 @@ text:
       Failing control circuits require mechanical backup bearings that experience abrupt wear
       during emergency shutdowns. The coils continuously generate waste heat and increase
       overall system complexity.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

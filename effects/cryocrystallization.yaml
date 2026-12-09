@@ -11,7 +11,7 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
     sideEffects: >-
       Kristalle setzen sich an den Kühlflächen fest und behindern den Wärmeübergang. In biologischem
       Material können Eiskristalle Zellen und Gewebe schädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -76,7 +76,7 @@ text:
     sideEffects: >-
       Crystals build up on the cooling surfaces and hinder heat transfer. In biological material,
       ice crystals can damage cells and tissue.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

@@ -20,16 +20,16 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Foam
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -52,7 +52,7 @@ text:
     sideEffects: >-
       Die mechanische Festigkeit und Tragfähigkeit des Materials sinken drastisch. Zudem erschwert
       die geringe Wärmeleitfähigkeit den gezielten Wärmetransport aus dem Inneren des Mediums.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -75,7 +75,7 @@ text:
       The mechanical strength and load-bearing capacity of the material decrease drastically.
       Additionally, the low thermal conductivity hinders targeted heat transfer from within
       the medium.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

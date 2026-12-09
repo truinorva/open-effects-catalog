@@ -11,17 +11,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmeleitung
   - https://en.wikipedia.org/wiki/Thermal_conduction
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Unerwünschte thermische Ausdehnung führt zu mechanischen Spannungen und Gefügebeanspruchungen
       im Material. Angrenzende temperaturempfindliche Bauteile können durch die abgeleitete
       Wärme überhitzen und Schaden nehmen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -70,7 +70,7 @@ text:
       Unwanted thermal expansion leads to mechanical stress and structural strain within the
       material. Adjacent temperature-sensitive components can overheat and suffer damage from
       the dissipated heat.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

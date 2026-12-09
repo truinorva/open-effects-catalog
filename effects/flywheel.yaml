@@ -10,16 +10,16 @@ parameters:
   - stabilise|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Schwungrad
   - https://en.wikipedia.org/wiki/Flywheel
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Kreiselkräfte bei Lageänderungen; Lagerreibung entlädt den Speicher allmählich; Berstgefahr
       bei Überdrehzahl.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Gyroscopic forces when changing orientation; bearing friction gradually drains the stored
       energy; risk of bursting at overspeed.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

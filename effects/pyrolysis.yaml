@@ -18,17 +18,17 @@ parameters:
   - increase|porosity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Pyrolyse
   - https://en.wikipedia.org/wiki/Pyrolysis
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -52,7 +52,7 @@ text:
       Es entstehen hochviskose, korrosive Teere und komplexe Stoffgemische, die aufwendig
       kondensiert und gereinigt werden müssen. Zudem lagert sich fester Kohlenstoff an Reaktorwänden
       ab und verschlechtert den Wärmeübergang.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -75,7 +75,7 @@ text:
       Highly viscous, corrosive tars and complex mixtures are formed, requiring expensive
       condensation and purification. Additionally, solid carbon deposits on reactor walls
       and degrades heat transfer.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

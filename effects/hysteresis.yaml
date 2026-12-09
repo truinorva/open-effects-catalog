@@ -10,16 +10,16 @@ parameters:
   - increase|magnetism
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Hysterese
   - https://en.wikipedia.org/wiki/Hysteresis
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Ummagnetisierungsverluste erwärmen Transformatorkerne, und die Hysterese von Gummi verursacht
       einen großen Teil des Rollwiderstands von Reifen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       Magnetic reversal losses heat transformer cores, and the hysteresis of rubber accounts
       for a large part of tyre rolling resistance.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

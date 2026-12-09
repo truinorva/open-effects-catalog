@@ -9,16 +9,16 @@ parameters:
   - change|state
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hydrierung
   - https://en.wikipedia.org/wiki/Hydrogenation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Bei der teilweisen Hydrierung von Pflanzenölen entstehen gesundheitlich bedenkliche
       Transfettsäuren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       Partial hydrogenation of vegetable oils produces trans fatty acids, which are harmful
       to health.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

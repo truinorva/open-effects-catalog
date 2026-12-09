@@ -14,13 +14,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Druckausgleich
   - https://en.wikipedia.org/wiki/Pressurization
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Die laufende Gaszufuhr kostet Energie, Druckwechsel beanspruchen die Struktur zyklisch,
       und ein plötzlicher Druckverlust ist ein Sicherheitsrisiko.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Continuous gas supply costs energy, pressure cycles fatigue the structure, and sudden
       loss of pressure is a safety hazard.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

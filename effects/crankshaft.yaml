@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kurbelwelle
   - https://en.wikipedia.org/wiki/Crankshaft
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
     sideEffects: >-
       Ungleichförmiges Drehmoment und Schwingungen, die Ausgleichsgewichte, Schwungräder oder
       Torsionsschwingungsdämpfer erfordern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
     sideEffects: >-
       Uneven torque and vibrations that require counterweights, flywheels or torsional vibration
       dampers.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -15,10 +15,10 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hei%C3%9Fisostatisches_Pressen
   - https://en.wikipedia.org/wiki/Hot_isostatic_pressing
@@ -26,7 +26,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
       Hohe Betriebskosten durch teure Edelgase wie Argon und den enormen Energiebedarf für
       die Beheizung des Druckbehälters. Feuchtigkeitsspuren im Gasraum führen bei reaktiven
       Metallen wie Titan zu Versprödung oder Oberflächenoxidation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -73,7 +73,7 @@ text:
       High operational costs stem from expensive inert gases like argon and heavy energy consumption
       during heating. Residual moisture inside the vessel oxidizes or embrittles reactive
       metals such as titanium.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

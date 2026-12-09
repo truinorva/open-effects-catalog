@@ -11,7 +11,7 @@ uses:
   - capillary-action
   - latent-heat
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -19,7 +19,7 @@ sources:
   - https://en.wikipedia.org/wiki/Loop_heat_pipe
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Der Kapillardruck des Dochts begrenzt die transportierbare Wärmeleistung und die Förderhöhe;
       das Anfahren kann bei kleinen Leistungen unzuverlässig sein.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       The capillary pressure of the wick limits the heat load and the height against which
       fluid can be pumped; start-up can be unreliable at low power.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

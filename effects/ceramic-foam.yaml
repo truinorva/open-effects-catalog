@@ -12,16 +12,16 @@ parameters:
   - decrease|density
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Schaumkeramik
   - https://en.wikipedia.org/wiki/Ceramic_foam
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Wegen der hohen Porosität ist die mechanische Festigkeit gering, und das Material ist
       spröde und stoßempfindlich.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Because of the high porosity, mechanical strength is low, and the material is brittle
       and sensitive to impact.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

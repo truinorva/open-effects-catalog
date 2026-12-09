@@ -13,10 +13,10 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Adiabatische_Zustands%C3%A4nderung
   - https://en.wikipedia.org/wiki/Adiabatic_process
@@ -25,7 +25,7 @@ authors:
   - Tim Kunkelmann
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       Durch die starke Abkühlung kann Feuchtigkeit aus der Umgebungsluft kondensieren und
       gefrieren, was zu Eisbildung und Verstopfungen an Ventilen führt.
-    kind: geprueft
+    kind: reviewed
     author: Tim Kunkelmann
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       The severe cooling can cause moisture from the ambient air to condense and freeze, leading
       to ice formation and blockages in valves.
-    kind: geprueft
+    kind: reviewed
     author: Tim Kunkelmann
     model: gemini-3.6-flash
     updated: '2026-11-11'

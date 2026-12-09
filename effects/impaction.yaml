@@ -10,16 +10,16 @@ parameters:
   - decrease|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Impaktor
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Bereits abgeschiedene Partikel können durch die hohe Kinetik beim Aufprall von der Fangfläche
       abprallen oder wieder zersprengt werden. Durch die ständige Feststoffströmung tritt
       mechanischer Verschleiß an den Prallplatten auf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
       Already deposited particles can bounce off the collection surface or shatter upon impact
       due to high kinetic energy. Continuous particle bombardment causes mechanical wear on
       the impact plates.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

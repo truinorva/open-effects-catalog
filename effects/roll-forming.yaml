@@ -9,10 +9,10 @@ parameters:
   - decrease|surface-finish
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Profilierverfahren
   - https://en.wikipedia.org/wiki/Roll_forming
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Entlang der Biegekanten tritt Kaltverfestigung auf, die das Umformvermögen des Werkstoffs
       lokal herabsetzt. Hohen Werkzeugkosten für spezifische Rollensätze erfordern lange Einrichtzeiten
       bei Produktwechseln.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Work hardening occurs along the bend lines, locally reducing the formability of the
       material. High tooling costs for specific roll sets require extended setup times during
       product changeovers.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

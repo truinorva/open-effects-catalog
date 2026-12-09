@@ -15,17 +15,17 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Diffusion
   - https://en.wikipedia.org/wiki/Diffusion
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
       Unerwünschte Durchmischungsprozesse mindern die Reinheit von abgegrenzten Stoffschichten.
       In Bauteilen führt das Eindringen fremder Atome zu Materialermüdung, Korrosion oder
       unbeabsichtigten Gefügeveränderungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -71,7 +71,7 @@ text:
       Unwanted mixing processes reduce the purity of separated material layers. In structural
       components, the penetration of foreign atoms leads to material fatigue, corrosion, or
       unintended structural changes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

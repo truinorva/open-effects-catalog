@@ -10,16 +10,16 @@ parameters:
   - stabilise|shape
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Micro-encapsulation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Lösungsmittelrückstände im Kapselinneren erfordern zeitintensive Nachreinigungsschritte.
       Das Verdampfen setzt flüchtige organische Verbindungen frei, die aufgefangen werden
       müssen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Solvent residues inside the capsules require time-consuming downstream purification
       steps. Evaporation releases volatile organic compounds that must be captured.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

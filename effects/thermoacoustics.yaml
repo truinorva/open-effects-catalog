@@ -12,17 +12,17 @@ parameters:
   - increase|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Thermoakustik
   - https://en.wikipedia.org/wiki/Thermoacoustics
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die extremen Schallpegel im Inneren der Systeme führen zu starker Lärmbelastung der
       Umgebung, wenn keine aufwendige Schalldämmung eingesetzt wird. Zudem begrenzen viskose
       Reibungsverluste des oszillierenden Gases an den Kanalwänden den Wirkungsgrad.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -70,7 +70,7 @@ text:
       The extreme sound levels inside the systems cause severe noise pollution in the surroundings
       unless heavy acoustic insulation is applied. Additionally, viscous friction losses of
       the oscillating gas against the channel walls limit the efficiency.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

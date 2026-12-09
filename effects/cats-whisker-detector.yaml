@@ -7,15 +7,15 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: niedergang
+maturity: decline
 sources:
   - https://en.wikipedia.org/wiki/Crystal_detector
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Die Kontaktstelle muss mühsam gesucht werden und verstellt sich durch Erschütterungen;
       die Empfindlichkeit ist gering.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       The contact spot has to be searched for tediously and shifts with vibration; sensitivity
       is low.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

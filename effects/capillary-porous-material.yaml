@@ -12,16 +12,16 @@ parameters:
 uses:
   - capillary-action
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kapillareffekt
   - https://en.wikipedia.org/wiki/Capillary_action
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Feuchtigkeit wandert ungewollt in Bauteile, z. B. als aufsteigende Nässe im Mauerwerk,
       und kann dort Frost- und Salzschäden verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Moisture migrates unintentionally into components, e.g. as rising damp in masonry, where
       it can cause frost and salt damage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

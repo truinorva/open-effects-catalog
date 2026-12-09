@@ -9,16 +9,16 @@ parameters:
   - change|conductivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Relais
   - https://en.wikipedia.org/wiki/Relay
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Kontaktabbrand durch Schaltlichtbögen, Kontaktprellen, Schaltgeräusche und Induktionsspannungen
       beim Abschalten der Spule.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Contact erosion from switching arcs, contact bounce, switching noise and induced voltage
       spikes when the coil is switched off.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

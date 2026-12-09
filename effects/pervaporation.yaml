@@ -12,7 +12,7 @@ parameters:
 uses:
   - permeation
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -21,7 +21,7 @@ sources:
   - https://en.wikipedia.org/wiki/Pervaporation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Die Verdampfung entzieht dem Zulauf Wärme, sodass er zwischen den Modulen nachgeheizt
       werden muss.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
       and high temperatures.
     sideEffects: >-
       Evaporation draws heat from the feed, so it has to be reheated between modules.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -12,17 +12,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Thermoelektrizit%C3%A4t
   - https://en.wikipedia.org/wiki/Thermoelectric_effect
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die entstehende Abwärme auf der heißen Seite muss kontinuierlich abgeführt werden, um
       eine Überhitzung und den Rückfluss der Wärme zur kalten Seite zu verhindern. Dies erfordert
       oft zusätzliche Kühlkörper oder Lüfter.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -70,7 +70,7 @@ text:
       The waste heat generated on the hot side must be continuously dissipated to prevent
       overheating and the backflow of heat to the cold side. This often necessitates additional
       heatsinks or fans.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

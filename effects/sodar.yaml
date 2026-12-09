@@ -8,16 +8,16 @@ parameters:
   - measure|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/SODAR
   - https://en.wikipedia.org/wiki/Sodar
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Die Reichweite beträgt typischerweise einige hundert Meter; Regen und Umgebungslärm
       verschlechtern die Messung.
     sideEffects: Die hörbaren Schallimpulse können Anwohner stören.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
     limits: >-
       The range is typically a few hundred metres; rain and ambient noise degrade the measurement.
     sideEffects: The audible sound pulses can disturb residents.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

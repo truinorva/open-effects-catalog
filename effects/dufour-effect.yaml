@@ -8,15 +8,15 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Dufour_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Die Temperaturunterschiede betragen nur wenige Kelvin und verschwinden, sobald die Diffusion
       abgeschlossen ist, und in Flüssigkeiten ist der Effekt kaum messbar.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       The temperature differences amount to only a few kelvin and disappear once diffusion
       is complete, and in liquids the effect is barely measurable.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

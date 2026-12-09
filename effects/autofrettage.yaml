@@ -9,16 +9,16 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Autofrettage
   - https://en.wikipedia.org/wiki/Autofrettage
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       können sie teilweise wieder abbauen.
     sideEffects: >-
       Die Bohrung wird bleibend aufgeweitet und muss oft nachbearbeitet werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       temperatures can partly relax them again.
     sideEffects: >-
       The bore is permanently enlarged and often has to be machined afterwards.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

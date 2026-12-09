@@ -13,10 +13,10 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Vakuumpumpe
   - https://en.wikipedia.org/wiki/Sorption_pump
@@ -24,7 +24,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Beim Aufwärmen baut sich im Inneren rasch Druck auf, was ohne Sicherheitsventil zum
       Bersten führt. Eingeschlossene Feuchtigkeit vermindert die Aufnahmekapazität und erfordert
       regelmäßiges Ausheizen bei mehreren hundert Grad Celsius.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       Pressure builds up rapidly inside during warmup, which can cause bursting without a
       safety valve. Trapped moisture reduces the adsorption capacity and requires regular
       baking at several hundred degrees Celsius.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

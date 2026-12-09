@@ -9,17 +9,17 @@ parameters:
   - measure|translucency
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Terahertz-Spektroskopie
   - https://en.wikipedia.org/wiki/Terahertz_spectroscopy
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Reflexion weitgehend.
     sideEffects: >-
       Interferenzen an Grenzflächen können das Messergebnis durch Stehwellen verfälschen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -58,7 +58,7 @@ text:
       Liquid water and metals largely block the signal due to strong absorption or total reflection.
     sideEffects: >-
       Interference fringes at interfaces can distort measurement results due to standing waves.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

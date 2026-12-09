@@ -10,16 +10,16 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Thermal_expansion
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Volumenänderungen in geschlossenen Systemen erzeugen hohe mechanische Spannungen oder
       unerwünschte Druckspitzen. Temperaturschwankungen verändern die Gasdichte, was Massenstrommessungen
       ohne Kompensation verfälscht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
       Volume changes in closed systems generate high mechanical stress or unwanted pressure
       peaks. Temperature fluctuations alter the gas density, which distorts mass flow measurements
       if uncompensated.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

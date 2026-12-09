@@ -15,17 +15,17 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Gefriertrocknung
   - https://en.wikipedia.org/wiki/Freeze_drying
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Der hohe Energiebedarf für Vakuum und Kühlung verteuert das Verfahren. Zudem können
       Proteine ohne schützende Hilfsstoffe ihre räumliche Struktur verlieren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       The high energy consumption for vacuum and cooling increases process costs. Additionally,
       proteins can lose their spatial structure without protective excipients.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

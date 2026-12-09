@@ -9,17 +9,17 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Statischer_Mischer
   - https://en.wikipedia.org/wiki/Static_mixer
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Der Druckverlust entlang der Mischerstrecke erfordert eine höhere Pumpenleistung. Das
       verbleibende Totvolumen führt bei Produktwechseln zu Verunreinigungen oder Verlusten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Pressure loss along the mixer section demands increased pumping power. The remaining
       dead volume leads to contamination or material loss during product changes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

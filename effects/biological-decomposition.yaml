@@ -10,16 +10,16 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Biotische_Zersetzung
   - https://en.wikipedia.org/wiki/Decomposition
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Geruch, Wärmeentwicklung im Kompost, Freisetzung von Treibhausgasen wie Methan und Kohlendioxid
       sowie Fäulnis an Holz und Lebensmitteln.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Odour, heat build-up in compost, release of greenhouse gases such as methane and carbon
       dioxide, and rotting of wood and food.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

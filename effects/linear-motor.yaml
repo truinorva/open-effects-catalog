@@ -10,7 +10,7 @@ parameters:
 uses:
   - lorentz-force
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -19,7 +19,7 @@ sources:
   - https://en.wikipedia.org/wiki/Linear_motor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Starke Magnetkräfte ziehen Eisenspäne an und belasten die Führungen; Wärme entsteht
       direkt am Maschinentisch.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Strong magnetic forces attract iron chips and load the guides; heat is generated directly
       at the machine table.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

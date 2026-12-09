@@ -9,16 +9,16 @@ parameters:
   - measure|viscosity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Scherstr%C3%B6mung
   - https://en.wikipedia.org/wiki/Couette_flow
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Dreht der Innenzylinder schnell, schlägt die Strömung in Taylor-Wirbel und schließlich
       in Turbulenz um.
     sideEffects: Die Scherung erwärmt das Fluid durch innere Reibung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       When the inner cylinder rotates fast, the flow changes into Taylor vortices and eventually
       turbulence.
     sideEffects: Shearing heats the fluid through internal friction.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

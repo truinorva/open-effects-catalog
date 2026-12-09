@@ -11,15 +11,15 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://en.wikipedia.org/wiki/Impact_(mechanics)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Die Kraftspitze ist schwer genau vorherzusagen, weil sie stark von der Nachgiebigkeit
       der Stoßpartner abhängt.
     sideEffects: Stöße erzeugen Lärm, Erschütterungen und Materialermüdung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       The peak force is hard to predict accurately because it depends strongly on the compliance
       of the colliding bodies.
     sideEffects: Impacts generate noise, vibration and material fatigue.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

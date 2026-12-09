@@ -10,17 +10,17 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kaltverschwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Cold_welding
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Festsitzende Gewinde sowie blockierende Mechaniken bei Satelliten durch ungewollte Haftung
       im Vakuum. Zerstörte Oberflächen beim Trennen festgefressener Bauteile.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Seized threads and jammed satellite mechanisms due to unintended adhesion in a vacuum.
       Damaged surfaces when forcing stuck components apart.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

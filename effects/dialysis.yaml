@@ -10,16 +10,16 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Dialyse
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Austausch der Filterelemente erfordert. Zudem besteht beim Kontakt mit biologischen
       Medien die Gefahr von unerwünschten Abwehrreaktionen oder Gerinnungsprozessen an den
       Grenzflächen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -64,7 +64,7 @@ text:
       The membranes can clog, which blocks the flow and requires regular replacement of the
       filter elements. Additionally, contact with biological media poses a risk of unwanted
       immune responses or coagulation processes at the interfaces.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

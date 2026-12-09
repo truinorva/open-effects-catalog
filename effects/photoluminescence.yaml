@@ -11,16 +11,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Photolumineszenz-Spektroskopie
   - https://en.wikipedia.org/wiki/Photoluminescence
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Ein Teil der Energie geht wegen der Stokes-Verschiebung als Wärme verloren, was die
       Leuchtstoffe in leistungsstarken LEDs erwärmt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Part of the energy is lost as heat because of the Stokes shift, which warms the phosphors
       in high-power LEDs.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,16 +9,16 @@ parameters:
   - decrease|vibration
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Viskoelastizit%C3%A4t
   - https://en.wikipedia.org/wiki/Viscoelasticity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Kriechen lässt Vorspannungen in Kunststoffverbindungen nachlassen; Dämpfungsverluste
       erwärmen Reifen und erhöhen den Rollwiderstand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       Creep relaxes preload in plastic joints; damping losses heat tyres and increase rolling
       resistance.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

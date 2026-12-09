@@ -8,17 +8,17 @@ parameters:
   - measure|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Thermoelektrizit%C3%A4t
   - https://en.wikipedia.org/wiki/Thermoelectric_effect
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Wärmeleitung innerhalb des Materials gleicht den für den Effekt nötigen Temperaturunterschied
       stetig aus und verringert die Ausbeute. Fließt durch einen angeschlossenen Verbraucher
       Strom, erzeugt dieser durch den Innenwiderstand zusätzliche Verlustwärme.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
       Thermal conduction within the material continuously balances the required temperature
       gradient, reducing efficiency. When an external circuit draws current, the internal
       resistance generates additional resistive heating losses.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -14,16 +14,16 @@ parameters:
   - measure|conductivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Wirbelstrom
   - https://en.wikipedia.org/wiki/Eddy_current
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -50,7 +50,7 @@ text:
     sideEffects: >-
       Erwärmung und Verluste in Transformatorkernen und Motoren, die man mit geblechten Kernen
       verringert.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -75,7 +75,7 @@ text:
       and at high frequencies the currents are confined to a thin surface layer.
     sideEffects: >-
       Heating and losses in transformer cores and motors, which are reduced by laminated cores.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

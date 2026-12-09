@@ -13,16 +13,16 @@ uses:
   - deposition-phase-transition
   - plasma
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Physikalische_Gasphasenabscheidung
   - https://en.wikipedia.org/wiki/Physical_vapor_deposition
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       kaum gleichmäßig beschichtet.
     sideEffects: >-
       Hohe Eigenspannungen in den Schichten können zu Rissen oder Abplatzungen führen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       coated evenly.
     sideEffects: >-
       High residual stresses in the coatings can lead to cracking or delamination.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -8,17 +8,17 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/R%C3%B6ntgenbeugung
   - https://en.wikipedia.org/wiki/X-ray_diffraction
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Die hochenergetische Strahlung kann organische oder biologische Proben während der Messung
       strukturell schädigen. Der Betrieb erfordert aufwendige Abschirmungen zum Schutz vor
       ionisierender Strahlung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       High-energy radiation can induce structural damage in organic or biological samples
       during exposure. Operating the equipment requires extensive shielding to protect against
       ionizing radiation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

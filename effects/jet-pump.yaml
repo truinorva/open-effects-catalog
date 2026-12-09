@@ -16,13 +16,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Injektor-Pumpe
   - https://en.wikipedia.org/wiki/Injector
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       begrenzt.
     sideEffects: >-
       Treib- und Fördermedium vermischen sich zwangsläufig, außerdem entstehen Geräusche.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       Efficiency is low because much energy is lost in mixing, and the vacuum attainable with
       a water jet pump is limited by the vapour pressure of water.
     sideEffects: Motive and pumped media inevitably mix, and the pump is noisy.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

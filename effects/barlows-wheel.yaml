@@ -8,7 +8,7 @@ parameters: []
 uses:
   - magnetic-field
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -17,7 +17,7 @@ sources:
   - https://en.wikipedia.org/wiki/Barlow%27s_wheel
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Die Leistung ist sehr gering, und das giftige Quecksilber schließt heute einen praktischen
       Einsatz aus.
     sideEffects: Quecksilberdämpfe sind gesundheitsschädlich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
     limits: >-
       Power output is very low, and the toxic mercury rules out practical use today.
     sideEffects: Mercury vapour is harmful to health.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

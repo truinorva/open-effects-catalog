@@ -10,16 +10,16 @@ parameters:
 uses:
   - centrifugal-force
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Spritzlackieren
   - https://en.wikipedia.org/wiki/Spray_painting
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Die Hochspannung der elektrostatischen Aufladung erfordert bei lösemittelhaltigen Lacken
       besonderen Explosions- und Personenschutz.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The high voltage used for electrostatic charging calls for special explosion and personnel
       protection with solvent-borne paints.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

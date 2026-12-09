@@ -13,15 +13,15 @@ parameters:
 uses:
   - absorption-of-electromagnetic-radiation
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Absorption_spectroscopy
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Bei hohen Konzentrationen weicht das Signal vom linearen Zusammenhang ab, und überlappende
       Banden mehrerer Stoffe erschweren die Zuordnung.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       At high concentrations the signal departs from linearity, and overlapping bands of several
       substances make assignment difficult.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

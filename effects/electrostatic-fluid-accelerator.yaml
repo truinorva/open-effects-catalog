@@ -10,15 +10,15 @@ parameters:
 uses:
   - electrohydrodynamic-ehd-flow
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://en.wikipedia.org/wiki/Electrohydrodynamics
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -35,7 +35,7 @@ text:
     limits: >-
       Geringer Druckaufbau und Wirkungsgrad im Vergleich zu mechanischen Lüftern.
     sideEffects: Ozonbildung; Staub lagert sich an den Elektroden ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -50,7 +50,7 @@ text:
     conditions: High voltage of several kilovolts; ionisable gas.
     limits: Low pressure rise and efficiency compared with mechanical fans.
     sideEffects: Ozone formation; dust builds up on the electrodes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -12,16 +12,16 @@ parameters:
   - measure|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Akustische_Oberfl%C3%A4chenwelle
   - https://en.wikipedia.org/wiki/Surface_acoustic_wave
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die Feinheit der Elektrodenstrukturen begrenzt die erreichbare Frequenz auf einige Gigahertz.
     sideEffects: >-
       Wegen ihrer Temperaturempfindlichkeit müssen Filter temperaturkompensiert werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       The fineness of the electrode structures limits the achievable frequency to a few gigahertz.
     sideEffects: >-
       Because of their temperature sensitivity, filters have to be temperature-compensated.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,16 +11,16 @@ parameters:
   - measure|purity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity
   - https://en.wikipedia.org/wiki/Electrical_conductor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       der Energie in Wärme umsetzt.
     sideEffects: >-
       Stromwärme (Joulesche Wärme), bei Ionenleitern außerdem Elektrolyse an den Elektroden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       the energy into heat.
     sideEffects: >-
       Joule heating; with ionic conductors also electrolysis at the electrodes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

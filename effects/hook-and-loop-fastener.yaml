@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Klettverschluss
   - https://en.wikipedia.org/wiki/Velcro
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Fusseln und Haare setzen die Häkchen zu, und die Haltekraft nimmt mit der Zahl der Öffnungen
       ab.
     sideEffects: Die Häkchen verfangen sich in Textilien, und das Öffnen ist laut.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       Lint and hair clog the hooks, and the holding force decreases with the number of opening
       cycles.
     sideEffects: The hooks snag on fabrics, and opening is noisy.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

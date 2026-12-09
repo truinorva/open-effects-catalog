@@ -19,10 +19,10 @@ parameters:
   - measure|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Piezoelektrizit%C3%A4t
   - https://en.wikipedia.org/wiki/Piezoelectricity
@@ -30,7 +30,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -54,7 +54,7 @@ text:
       Piezokeramiken zeigen eine ausgeprägte Hysterese sowie zeitverzögertes Kriechen bei
       der Positionierung. Höhere Ansteuerspannungen oder dauerhafte Schwingungsanregungen
       führen zu Eigenerwärmung des Bauteils.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -78,7 +78,7 @@ text:
       Piezoelectric ceramics exhibit significant hysteresis and positioning creep over time.
       Operating at high voltages or continuous oscillation frequencies generates internal
       heat buildup within the component.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

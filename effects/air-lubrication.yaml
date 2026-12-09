@@ -9,16 +9,16 @@ parameters:
   - decrease|friction
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Luftschmierung_f%C3%BCr_Schiffe
   - https://en.wikipedia.org/wiki/Mitsubishi_Air_Lubrication_System
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     sideEffects: >-
       Luftblasen, die in den Propeller gelangen, können dessen Wirkungsgrad mindern und Vibrationen
       verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       air escapes sideways more easily.
     sideEffects: >-
       Air bubbles drawn into the propeller can reduce its efficiency and cause vibration.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

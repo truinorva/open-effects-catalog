@@ -11,17 +11,17 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Spr%C3%BChtrocknung
   - https://en.wikipedia.org/wiki/Spray_drying
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Die feine Verteilung brennbarer Stäube im heißen Gasstrom erzeugt ein hohes Risiko für
       Staubexplosionen. Zudem entstehen oft sehr feine, schlecht fließende Pulver, die aufwendig
       agglomeriert oder über Zyklone abgeschieden werden müssen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       The fine dispersion of flammable dusts in the hot gas stream creates a high risk of
       dust explosions. Additionally, the process often produces very fine, poorly flowing
       powders that require complex agglomeration or separation via cyclones.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

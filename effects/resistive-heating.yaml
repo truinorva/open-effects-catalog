@@ -9,10 +9,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Heizwiderstand
   - https://en.wikipedia.org/wiki/Joule_heating
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Unerwünschter Energieverlust in Übertragungsleitungen und Transformatoren sowie Entstehung
       von elektrischem Rauschen (Johnson-Nyquist-Rauschen). Überhitzung kann zu Materialoxidation,
       Drahtbruch oder Brandschäden führen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Unwanted energy losses in transmission lines and transformers, alongside the generation
       of thermal Johnson-Nyquist noise. Overheating causes material oxidation, wire breakage,
       or fire hazards.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

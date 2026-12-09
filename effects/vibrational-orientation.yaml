@@ -9,7 +9,7 @@ parameters:
   - change|orientation
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Die Vibration erzeugt Lärm und kann empfindliche Oberflächen verkratzen oder Beschichtungen
       abreiben. Schwingungen übertragen sich leicht auf benachbarte Maschinen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Vibration causes noise and can scratch delicate surfaces or wear off coatings. Vibrations
       easily spread to neighbouring machines.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

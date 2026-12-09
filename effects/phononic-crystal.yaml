@@ -11,15 +11,15 @@ parameters:
   - decrease|vibration
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: kindheit
+maturity: infancy
 sources:
   - https://en.wikipedia.org/wiki/Acoustic_metamaterial
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die Sperrwirkung ist auf bestimmte Frequenzbänder begrenzt, und für tiefe Frequenzen
       werden die Strukturen sehr groß.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       The blocking effect is confined to certain frequency bands, and for low frequencies
       the structures become very large.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

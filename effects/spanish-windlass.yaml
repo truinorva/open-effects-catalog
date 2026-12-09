@@ -13,11 +13,11 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources: []
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     sideEffects: >-
       Wird der Knebel losgelassen, dreht er sich schlagartig zurück und kann Verletzungen
       verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
     limits: >-
       As the twist increases, the load on the rope rises steeply until the rope breaks.
     sideEffects: If the stick is released it spins back violently and can cause injuries.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

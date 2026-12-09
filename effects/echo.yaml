@@ -11,16 +11,16 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Echo
   - https://en.wikipedia.org/wiki/Echo
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Objekte lassen sich oft nicht erfassen, weil der Sender noch nachschwingt (Totzone).
     sideEffects: >-
       Störende Echos und Nachhall in Räumen verschlechtern die Sprachverständlichkeit.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       often cannot be detected because the transmitter is still ringing (dead zone).
     sideEffects: >-
       Disturbing echoes and reverberation in rooms impair speech intelligibility.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

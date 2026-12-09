@@ -11,16 +11,16 @@ parameters:
   - increase|reflectivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Reflexion_(Physik)
   - https://en.wikipedia.org/wiki/Reflection_(physics)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Unerwünschte Reflexionen erzeugen Blendung, Geisterbilder in Optiken, Echos und stehende
       Wellen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       visible light, glass at normal incidence only about 4 % per surface.
     sideEffects: >-
       Unwanted reflections cause glare, ghost images in optics, echoes and standing waves.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

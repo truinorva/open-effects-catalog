@@ -10,8 +10,12 @@ locks and review remarks.
 
 Released entries come in through tools/import_tcg.py and are left alone here.
 Everything else that is still open there (Vorschlag, in Arbeit, zur Pruefung,
-zurueck) becomes a draft: `review.status: ungeprueft`, `origin: triz-consulting`.
+zurueck) becomes a draft: `review.status: unreviewed`, `origin: triz-consulting`.
 Discarded candidates (verworfen) are skipped.
+
+The curation page writes its field names and some ids in German. The field
+names are mapped below; the ids (domain, maturity, how a text came about) are
+translated to the English ids of this catalog by tools/upstream_ids.py.
 
 The mapping follows the page's own export (`datenstandGeben` in
 curate/index.html), so a draft looks like an entry released there:
@@ -19,17 +23,18 @@ curate/index.html), so a draft looks like an entry released there:
     zelle + weitere      -> home, functions (cells unknown to vocabulary/vocabulary.yaml are dropped)
     parameter            -> parameters (same check, plus the direction rule)
     benutztEffekte       -> uses (applications only, ids that exist after the import)
-    domaene              -> domain {id, de, en}
-    reife                -> maturity
+    domaene              -> domain {id, de, en} (id in English)
+    reife                -> maturity (in English)
     quellen              -> sources
-    fassungen            -> text.<lang> (only versions with a description)
+    fassungen            -> text.<lang> (only versions with a description; art -> kind, in English)
     verfasser            -> authors and text.<lang>.author
 
-A machine text (art: maschinell) keeps its model and names no author; a text
-a person wrote or read (original, geprueft) names that person.
+A machine text (art: maschinell, here kind: machine) keeps its model and names
+no author; a text a person wrote or read (original, geprueft; here original,
+reviewed) names that person.
 
 An existing file is replaced only if it is an AI draft of this repository
-(no origin, no authors, every text kind: maschinell). A reviewed entry or one
+(no origin, no authors, every text kind: machine). A reviewed entry or one
 a person wrote is never touched. Candidates without any text are listed and
 not written, unless --texts gives a machine draft for them:
 
@@ -38,7 +43,7 @@ not written, unless --texts gives a machine draft for them:
     drafts.json: {"<id>": {"de": {"name", "description", "example", "conditions",
                                   "limits", "sideEffects"}, "en": {...}}}
 
-Such a text is written as kind: maschinell with --model and --date; the cells,
+Such a text is written as kind: machine with --model and --date; the cells,
 parameters, domain and sources still come from the curation page.
 """
 
@@ -54,6 +59,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import upstream_ids  # noqa: E402
 import yamlio  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -159,8 +165,8 @@ def parameter_ok(cell: str, ids: dict[str, Any]) -> bool:
 def is_ai_draft(entry: dict[str, Any]) -> bool:
     texts = (entry.get("text") or {}).values()
     return (entry.get("origin") is None and not entry.get("authors")
-            and entry.get("review", {}).get("status") == "ungeprueft"
-            and all(t.get("kind") == "maschinell" for t in texts))
+            and entry.get("review", {}).get("status") == "unreviewed"
+            and all(t.get("kind") == "machine" for t in texts))
 
 
 def to_entry(k: dict[str, Any], versions: list[dict[str, Any]], domains: dict[str, Any],
@@ -174,7 +180,7 @@ def to_entry(k: dict[str, Any], versions: list[dict[str, Any]], domains: dict[st
             warn.append(f"{k['id']}: {f['sprache']} version is out of date with the original, left out")
             continue
         t = {field: (f.get(src) or "").strip() for field, src in TEXT_FIELDS}
-        t["kind"] = f.get("art") or ""
+        t["kind"] = upstream_ids.translate(upstream_ids.TEXT_KIND, f.get("art") or "", "text kind (art)")
         t["author"] = "" if f.get("art") == "maschinell" else (f.get("verfasser") or "")
         t["model"] = f.get("modell") or ""
         t["updated"] = f.get("geaendert") or ""
@@ -203,6 +209,7 @@ def to_entry(k: dict[str, Any], versions: list[dict[str, Any]], domains: dict[st
     dom = domains.get(k.get("domaene") or "")
     domain = ({"id": dom["id"], "de": dom.get("de") or dom["id"], "en": dom.get("en") or dom["id"]}
               if dom else {"id": k.get("domaene") or "", "de": k.get("domaene") or "", "en": k.get("domaene") or ""})
+    domain["id"] = upstream_ids.translate(upstream_ids.DOMAIN_ID, domain["id"], "domain id (domaene)")
     application = k.get("art") == "Anwendung"
     return {
         "id": k["id"],
@@ -212,11 +219,11 @@ def to_entry(k: dict[str, Any], versions: list[dict[str, Any]], domains: dict[st
         "parameters": sorted(parameters),
         "uses": split_list(k.get("benutztEffekte")) if application else [],
         "domain": domain,
-        "maturity": k.get("reife") or "",
+        "maturity": upstream_ids.translate(upstream_ids.MATURITY, k.get("reife") or "", "maturity (reife)"),
         "sources": split_sources(k.get("quellen")),
         "authors": authors,
         "origin": ORIGIN,
-        "review": {"status": "ungeprueft", "by": [], "date": ""},
+        "review": {"status": "unreviewed", "by": [], "date": ""},
         "text": text,
     }
 

@@ -11,10 +11,10 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://www.spektrum.de/lexikon/chemie/zerstaeuben/10094
   - https://de.wikipedia.org/wiki/Zerst%C3%A4uben
@@ -28,7 +28,7 @@ authors:
   - Finn-Ole Jensen
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -65,7 +65,7 @@ text:
       besteht zudem eine akute Brand- und Explosionsgefahr, da feine Nebel-Luft-Gemische aufgrund
       ihrer großen Oberfläche selbst unterhalb des regulären Flammpunkts der Flüssigkeit durch
       Funken oder heiße Oberflächen entzündet werden können.
-    kind: geprueft
+    kind: reviewed
     author: Finn-Ole Jensen
     model: gemini-3.5-flash
     updated: '2026-12-02'
@@ -102,7 +102,7 @@ text:
       or solvents, there is also an acute risk of fire and explosion, as fine mist-air mixtures
       can be ignited by sparks or hot surfaces even below the liquid's regular flash point
       due to their large surface area.
-    kind: geprueft
+    kind: reviewed
     author: Finn-Ole Jensen
     model: gemini-3.6-flash
     updated: '2026-12-02'

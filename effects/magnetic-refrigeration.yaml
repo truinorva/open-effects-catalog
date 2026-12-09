@@ -11,7 +11,7 @@ parameters:
 uses:
   - magnetocaloric-effect
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -20,7 +20,7 @@ sources:
   - https://en.wikipedia.org/wiki/Magnetocaloric_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Die starken Magnetfelder müssen abgeschirmt werden, damit sie Geräte oder Datenträger
       in der Umgebung nicht stören.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -73,7 +73,7 @@ text:
     sideEffects: >-
       The strong magnetic fields have to be shielded so that they do not disturb nearby devices
       or data carriers.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

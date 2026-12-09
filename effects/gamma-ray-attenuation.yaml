@@ -8,7 +8,7 @@ parameters:
   - measure|density
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Radioaktive Quellen erfordern Genehmigung, Abschirmung und Strahlenschutz. Die Quelle
       zerfällt mit der Zeit, sodass Messgeräte nachkalibriert und Quellen ersetzt werden müssen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       Radioactive sources require licensing, shielding and radiation protection. The source
       decays over time, so gauges must be recalibrated and sources replaced.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

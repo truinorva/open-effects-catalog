@@ -17,7 +17,7 @@ sources:
   - https://en.wikipedia.org/wiki/Windlass
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
     limits: >-
       Eine große Übersetzung bedeutet viel Seil und viele Kurbelumdrehungen für geringe Hubhöhen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       A large mechanical advantage means a lot of rope and many turns of the crank for small
       lifting heights.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

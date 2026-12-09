@@ -8,16 +8,16 @@ parameters:
   - decrease|strength
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Bauschingereffekt
   - https://en.wikipedia.org/wiki/Bauschinger_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
     sideEffects: >-
       Bauteile, die erst in eine Richtung umgeformt und dann umgekehrt belastet werden, können
       früher fließen, als der Werkstoffkennwert erwarten lässt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
     sideEffects: >-
       Parts that are first formed in one direction and then loaded the opposite way can yield
       earlier than the material data suggest.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

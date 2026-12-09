@@ -12,16 +12,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Glimmentladung
   - https://en.wikipedia.org/wiki/Glow_discharge
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Die Kathode wird durch Zerstäubung abgetragen, und das abgestäubte Material schlägt
       sich auf den Wänden nieder.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       If the current rises too far, the glow discharge turns into an arc discharge.
     sideEffects: >-
       The cathode is eroded by sputtering, and the sputtered material deposits on the walls.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

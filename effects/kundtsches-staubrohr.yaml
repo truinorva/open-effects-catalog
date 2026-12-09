@@ -11,14 +11,14 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kundtsches_Staubrohr
 authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Das verwendete Pulver verschmutzt die Rohrinnenwand und muss regelmäßig ausgetauscht
       oder getrocknet werden.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       The powder used contaminates the inner wall of the tube and requires regular replacement
       or drying.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

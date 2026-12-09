@@ -11,16 +11,16 @@ parameters:
   - increase|tightness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kaschierung_(Fertigungstechnik)
   - https://en.wikipedia.org/wiki/Lamination
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Fest verbundene Mehrschichtverbunde aus unterschiedlichen Werkstoffen lassen sich schlecht
       sortenrein recyceln.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Firmly bonded multilayer composites of different materials are hard to recycle by material
       type.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

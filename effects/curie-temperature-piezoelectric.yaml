@@ -10,16 +10,16 @@ parameters:
   - stabilise|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Curie-Temperatur
   - https://en.wikipedia.org/wiki/Curie_temperature
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       sie als Faustregel höchstens bis etwa zur halben Curie-Temperatur betreibt.
     sideEffects: >-
       Überhitzung beim Löten oder im Betrieb kann Piezobauteile dauerhaft unbrauchbar machen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       thumb it is operated up to about half the Curie temperature at most.
     sideEffects: >-
       Overheating during soldering or operation can permanently ruin piezo components.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

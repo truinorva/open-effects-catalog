@@ -10,17 +10,17 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/High-shear_mixer
 authors:
   - Finn-Ole Jensen
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Der hohe Energieeintrag erwärmt das Mischgut stark, was Kühlmaßnahmen erforderlich macht.
       Die mechanische Reibung im engen Scherspalt führt zu Verschleiß an Rotor und Stator.
-    kind: geprueft
+    kind: reviewed
     author: Finn-Ole Jensen
     model: gemini-3.6-flash
     updated: '2026-11-11'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The high energy input causes significant heating of the mixture, requiring active cooling.
       Mechanical friction inside the tight shearing gap leads to wear on the rotor and stator.
-    kind: geprueft
+    kind: reviewed
     author: Finn-Ole Jensen
     model: gemini-3.6-flash
     updated: '2026-11-11'

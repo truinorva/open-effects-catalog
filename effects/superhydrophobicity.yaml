@@ -9,17 +9,17 @@ parameters:
   - decrease|surface-area
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hydrophobie
   - https://en.wikipedia.org/wiki/Ultrahydrophobicity
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Die raue Mikrostruktur begünstigt das Festsetzen von feinstem, trockenem Staub in den
       Vertiefungen, wenn kein Wasser zum Abspülen vorhanden ist. Zudem erschwert die Beschichtung
       das nachträgliche Verkleben oder Lackieren der Bauteile.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -69,7 +69,7 @@ text:
       The rough microstructure encourages the accumulation of ultra-fine, dry dust in the
       cavities when no water is present to wash it away. Additionally, the coating makes subsequent
       gluing or painting of the components difficult.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

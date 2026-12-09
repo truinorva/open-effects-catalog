@@ -10,7 +10,7 @@ parameters: []
 uses:
   - viscosity
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -19,7 +19,7 @@ sources:
   - https://en.wikipedia.org/wiki/Tesla_turbine
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Der Wirkungsgrad großer Tesla-Turbinen blieb bislang hinter dem herkömmlicher Schaufelturbinen
       zurück.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       The efficiency of large Tesla turbines has so far fallen short of that of conventional
       bladed turbines.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

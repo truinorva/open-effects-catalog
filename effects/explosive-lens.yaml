@@ -11,7 +11,7 @@ parameters:
 uses:
   - explosion
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -20,7 +20,7 @@ sources:
   - https://en.wikipedia.org/wiki/Explosive_lens
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Präzise geformte Sprengstoffkörper gleichmäßiger Dichte und genau zeitgleiche Zündung.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       Precisely shaped explosive charges of uniform density and exactly simultaneous initiation.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

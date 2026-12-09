@@ -10,7 +10,7 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       An der Düse können Koronaentladungen auftreten, die Ozon bilden und den Sprühvorgang
       stören. Brennbare Lösemitteldämpfe in der Nähe der Hochspannung sind eine Zündgefahr.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Corona discharges can occur at the nozzle, forming ozone and disturbing the spray. Flammable
       solvent vapours near the high voltage pose an ignition risk.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

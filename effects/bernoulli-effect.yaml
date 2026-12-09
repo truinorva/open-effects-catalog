@@ -9,17 +9,17 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Bernoulli-Gleichung
   - https://en.wikipedia.org/wiki/Bernoulli's_principle
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Bei sehr hohen Geschwindigkeiten in Flüssigkeiten droht Kavitation durch das Unterschreiten
       des Dampfdrucks. Zudem können unerwünschte Saugkräfte zu mechanischen Schwingungen oder
       zum Instabilwerden von Bauteilen führen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -66,7 +66,7 @@ text:
       At very high velocities in liquids, cavitation can occur if the pressure drops below
       the vapor pressure. Furthermore, unwanted suction forces can lead to mechanical vibrations
       or structural instability.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

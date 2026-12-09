@@ -10,15 +10,15 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Carbonitriding
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       einem Millimeter.
     sideEffects: >-
       Ein zu hoher Stickstoffgehalt führt zu Restaustenit und Porosität in der Randschicht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       millimetre.
     sideEffects: >-
       Too high a nitrogen content leads to retained austenite and porosity in the case.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

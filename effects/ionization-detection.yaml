@@ -10,17 +10,17 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Z%C3%A4hlrohr
   - https://en.wikipedia.org/wiki/Flame_ionization_detector
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Hohe Anodenspannungen erfordern eine präzise Spannungsstabilisierung und Isolierung.
       In Flammenionisationsdetektoren führt der Messvorgang zur vollständigen Zerstörung der
       analysierten Stoffprobe.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       High anode voltages necessitate precise voltage stabilization and insulation. In flame
       ionization detectors, the measurement process results in the complete destruction of
       the analyzed sample.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

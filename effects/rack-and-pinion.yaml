@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Zahnstange
   - https://en.wikipedia.org/wiki/Rack_and_pinion
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Das Zahnflankenspiel begrenzt die Positioniergenauigkeit bei Richtungswechsel, und für
       lange Wege müssen mehrere Zahnstangen exakt aneinandergesetzt werden.
     sideEffects: Verschleiß, Geräusche und zunehmendes Spiel an den Zahnflanken.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       Backlash between the teeth limits positioning accuracy on reversal, and for long travel
       several racks must be joined exactly.
     sideEffects: Wear, noise and increasing backlash at the tooth flanks.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

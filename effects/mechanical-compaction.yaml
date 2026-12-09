@@ -12,16 +12,16 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Powder_metallurgy
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Ungleichmäßige Druckverteilung führt zu Dichteunterschieden und Spannungsrissen im Bauteil.
       Hohe Wandreibung erzeugt starken Verschleiß an den Presswerkzeugen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Uneven pressure distribution causes density variations and stress fractures within the
       component. High wall friction leads to severe wear on the pressing tools.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

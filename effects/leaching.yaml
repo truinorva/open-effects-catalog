@@ -11,7 +11,7 @@ parameters:
   - increase|solubility
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Gelöste Schwermetalle und Laugungschemikalien können ins Grundwasser gelangen. Ungewollte
       Auslaugung schwächt zudem Beton und Mauerwerk und setzt Schadstoffe aus Deponien frei.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Dissolved heavy metals and leaching chemicals can reach groundwater. Unwanted leaching
       also weakens concrete and masonry and releases pollutants from landfills.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

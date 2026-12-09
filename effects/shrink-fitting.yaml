@@ -11,16 +11,16 @@ parameters:
   - increase|friction
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Shrink-fitting
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Beim Fügen entstehen Gefügeveränderungen durch Hitze oder Spannungsrisse durch ungleichmäßige
       Abkühlung. Ein zerstörungsfreies Lösen der Verbindung ist oft nur unter hohem Energieaufwand
       oder gar nicht möglich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Joining causes microstructural changes from heat or stress cracks from uneven cooling.
       Non-destructive disassembly of the joint is often energy-intensive or impossible.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

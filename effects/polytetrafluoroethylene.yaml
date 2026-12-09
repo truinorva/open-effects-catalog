@@ -11,16 +11,16 @@ parameters:
   - decrease|conductivity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Polytetrafluorethylen
   - https://en.wikipedia.org/wiki/Polytetrafluoroethylene
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Bei Überhitzung über etwa 350 °C entstehen giftige Zersetzungsprodukte (Polymerdampffieber);
       Herstellung und Entsorgung sind wegen fluorierter Hilfsstoffe aus der Gruppe der PFAS
       umstritten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -72,7 +72,7 @@ text:
       Overheated above about 350 °C it releases toxic decomposition products (polymer fume
       fever); its production and disposal are controversial because of fluorinated processing
       aids from the PFAS group.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

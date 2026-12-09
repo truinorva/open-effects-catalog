@@ -8,17 +8,17 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Partikelz%C3%A4hler
   - https://en.wikipedia.org/wiki/Laser_diffraction_analysis
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Verrutschte Aggregationszustände oder unvollständige Dispergierung führen zu systematischen
       Messfehlern. Extrem hohe Partikeldichten verursachen Mehrfachstreuung, was die Auswertealgorithmen
       verfälscht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -66,7 +66,7 @@ text:
       Shifted aggregation states or incomplete dispersion lead to systematic measurement errors.
       Extremely high particle densities cause multiple scattering, which distorts the evaluation
       algorithms.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -19,7 +19,7 @@ sources:
   - https://en.wikipedia.org/wiki/Sonomicrometry
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Die Schallgeschwindigkeit im Gewebe muss bekannt sein und wird als konstant angenommen;
       das Verfahren ist invasiv.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       The speed of sound in the tissue must be known and is assumed constant; the method is
       invasive.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

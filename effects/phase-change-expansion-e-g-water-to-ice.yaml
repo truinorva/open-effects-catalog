@@ -13,16 +13,16 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Dichteanomalie
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die auftretenden Expansionskräfte können Rohrleitungen, Behälter oder Gehäuse zerstören.
       Beim unkontrollierten Gefrieren von Flüssigkeiten in geschlossenen Systemen kommt es
       zu schweren strukturellen Schäden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       The resulting expansion forces can destroy pipelines, containers, or housings. Uncontrolled
       freezing of liquids in closed systems leads to severe structural damage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

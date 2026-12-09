@@ -8,16 +8,16 @@ parameters:
   - measure|mass
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Quartz_crystal_microbalance
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Rauhigkeitseffekte und unwillkürliche Flüssigkeitseinschlüsse verfälschen das eigentliche
       Messergebnis der Masse. Temperaturänderungen erzeugen thermomechanische Spannungen,
       die die Eigenfrequenz überlagern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
       Surface roughness effects and involuntary liquid entrapment distort the actual mass
       measurement result. Temperature fluctuations induce thermomechanical stresses that overlay
       the natural frequency.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

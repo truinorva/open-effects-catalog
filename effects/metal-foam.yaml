@@ -11,16 +11,16 @@ parameters:
   - increase|porosity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Metallschaum
   - https://en.wikipedia.org/wiki/Metal_foam
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Schwankende Porengrößen führen zu streuenden Eigenschaften; auf Zug und bei Ermüdung
       sind Metallschäume deutlich schwächer als massives Metall.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       Varying pore sizes lead to scattered properties; in tension and fatigue, metal foams
       are much weaker than solid metal.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

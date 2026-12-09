@@ -15,16 +15,16 @@ uses:
   - peristalsis
   - venturi-effect
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Pumpe
   - https://en.wikipedia.org/wiki/Pump
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       m hoch heben, in der Praxis deutlich weniger.
     sideEffects: >-
       Kavitation, Druckpulsationen, Lärm und Verschleiß; Wellendichtungen können undicht werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
       On the suction side liquids can be lifted at most about 10 m because atmospheric pressure
       is limited, in practice considerably less.
     sideEffects: Cavitation, pressure pulsation, noise and wear; shaft seals can leak.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

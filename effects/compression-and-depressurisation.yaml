@@ -15,16 +15,16 @@ parameters:
   - increase|density
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Druckkraft
   - https://en.wikipedia.org/wiki/Compression_(physics)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
     sideEffects: >-
       Schnelles Verdichten erwärmt Gase, schnelles Entspannen kühlt sie ab; plötzliche Druckentlastung
       kann Behälter, Bauteile und Lebewesen schädigen (z. B. Dekompressionskrankheit).
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       Rapid compression heats gases and rapid expansion cools them; sudden depressurisation
       can damage containers, components and living beings (e.g. decompression sickness).
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

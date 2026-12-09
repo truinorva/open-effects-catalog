@@ -13,15 +13,15 @@ parameters:
 uses:
   - physisorption
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Nanoporous_materials
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Manche Gerüste, etwa einige MOF, sind feuchte- oder hitzeempfindlich und verlieren dabei
       ihre Porenstruktur.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Some frameworks, such as certain MOFs, are sensitive to moisture or heat and lose their
       pore structure.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

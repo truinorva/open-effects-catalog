@@ -12,16 +12,16 @@ parameters:
   - measure|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Magnetischer_Widerstand
   - https://en.wikipedia.org/wiki/Magnetic_reluctance
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Kraft möglich sind; ist das Eisen gesättigt, steigt sie nicht weiter.
     sideEffects: >-
       Wechselnde Reluktanz führt in Motoren zu Rastmomenten, Geräuschen und Vibrationen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
       The force drops sharply as the air gap widens, so long strokes are possible only with
       small force; once the iron saturates, the force does not increase further.
     sideEffects: Varying reluctance causes cogging torque, noise and vibration in motors.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

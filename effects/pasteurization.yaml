@@ -11,17 +11,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Pasteurisierung
   - https://en.wikipedia.org/wiki/Pasteurization
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Die behandelten Medien sind nicht steril und erfordern eine lückenlose Kühlkette zur
       Lagerung. Nach dem Öffnen der Verpackung besteht die Gefahr einer erneuten Kontamination
       mit Keimen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       The treated media are not sterile and require an uninterrupted cold chain for storage.
       Once the packaging is opened, there is a risk of recontamination with germs.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

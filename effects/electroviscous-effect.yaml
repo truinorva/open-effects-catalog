@@ -8,15 +8,15 @@ parameters:
   - increase|viscosity
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Electroviscous_effects
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
     limits: >-
       Bei hoher Salzkonzentration wird die Doppelschicht so dünn, dass der Effekt verschwindet.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
     limits: >-
       At high salt concentration the double layer becomes so thin that the effect disappears.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

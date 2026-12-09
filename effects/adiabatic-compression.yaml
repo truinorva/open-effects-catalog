@@ -12,10 +12,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Adiabatische_Zustands%C3%A4nderung
   - https://en.wikipedia.org/wiki/Adiabatic_process
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Die starke Erwärmung führt zu thermischer Belastung der Bauteile, Schmiermitteldegradation
       und ungewollter Selbstzündung von Gasgemischen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       The intense heating leads to thermal stress on components, lubricant degradation, and
       accidental self-ignition of gas mixtures.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'

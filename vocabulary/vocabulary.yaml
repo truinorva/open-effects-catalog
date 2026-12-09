@@ -4,36 +4,38 @@
 # change it by pull request; tools/import_tcg.py no longer overwrites it.
 # Ids are stable: cells in effects/*.yaml refer to them. Labels, hints and synonyms
 # may be reworded at any time.
+# All ids are English. The four kinds had German ids upstream (aendern, erhalten, messen,
+# bestand) and were renamed once, on 2026-12-09; no cell refers to a kind
+# (tools/upstream_ids.py has the table).
 meta:
-  title: TRIZ Effects Database — Vokabular
+  title: TRIZ Effects Database — Vocabulary
   version: 2.1.1
-  updated: '2026-09-15'
+  updated: '2026-12-09'
   maintained: open-effects-catalog repository (since 2026-11-20)
-  hinweis: >-
-    Hergeleitet aus der Funktionsanalyse-Regel: Ein Verb kommt hinein, wenn es einen Parameter
-    des Objekts aendert oder erhaelt; Messen ist der Sonderfall, Bestand (etwas entsteht oder
-    verschwindet) die vierte Art. Die ids sind stabil und werden nie geaendert - an ihnen
-    haengen die Zellzuordnungen. Labels, Erklaerungen und Synonyme duerfen jederzeit umformuliert
-    werden. Einmalig aus der TRIZ Effects Database (Version 2.1.1) übernommen; seit 2026-11-20
-    wird das Vokabular hier im Repository gepflegt, Änderungen per Pull Request. Zweiter Teil:
-    die Parametersicht (Operation x Parameter, OHNE Objektspalte). Sie ist eine unabhaengige
-    zweite Zuordnung auf denselben Effekten, keine Ableitung aus den Handlungen. Welche Sicht
-    eine Zelle meint, entscheidet die zweite Haelfte - Objekt- und Parameterkennungen duerfen
-    sich niemals ueberschneiden.
+  note: >-
+    Derived from the rule of function analysis: a verb belongs here if it changes or
+    maintains a parameter of the object; measuring is the special case, existence (something
+    comes into being or ceases to exist) the fourth kind. Ids are stable: the cell
+    allocations hang on them. Labels, hints and synonyms may be reworded at any time. Taken
+    over once from the TRIZ Effects Database (version 2.1.1); maintained in this repository
+    since 2026-11-20, changes by pull request. Second part: the parameter view (operation x
+    parameter, WITHOUT an object column). It is an independent second allocation of the
+    same effects, not derived from the actions. Which view a cell means is decided by its
+    second half - object ids and parameter ids must never overlap.
 kinds:
-  - id: aendern
+  - id: change
     label:
       de: ändern
       en: change
-  - id: erhalten
+  - id: maintain
     label:
       de: erhalten
       en: maintain
-  - id: messen
+  - id: measure
     label:
       de: messen
       en: measure
-  - id: bestand
+  - id: existence
     label:
       de: Bestand
       en: existence
@@ -105,7 +107,7 @@ domains:
         label:
           de: bewegen
           en: Move
-        kind: aendern
+        kind: change
         hint:
           de: Den Ort des Objekts ändern — irgendwohin, in irgendeine Richtung.
           en: Change where the object is — anywhere, in any direction.
@@ -117,7 +119,7 @@ domains:
         label:
           de: drehen
           en: Rotate
-        kind: aendern
+        kind: change
         hint:
           de: Das Objekt um eine Achse bewegen.
           en: Move the object about an axis.
@@ -128,7 +130,7 @@ domains:
         label:
           de: ausrichten
           en: Orient
-        kind: aendern
+        kind: change
         hint:
           de: Die Lage des Objekts im Raum festlegen, ohne es fortzubewegen.
           en: Set the object's attitude in space without moving it away.
@@ -139,7 +141,7 @@ domains:
         label:
           de: schwingen lassen
           en: Vibrate
-        kind: aendern
+        kind: change
         hint:
           de: Das Objekt periodisch bewegen — hin und her, auf und ab.
           en: Move the object periodically — back and forth, up and down.
@@ -151,7 +153,7 @@ domains:
         label:
           de: stoppen
           en: Stop
-        kind: aendern
+        kind: change
         hint:
           de: >-
             Die Geschwindigkeit des Objekts verringern, bis hin zum Stillstand. „Helm stoppt
@@ -169,7 +171,7 @@ domains:
         label:
           de: halten
           en: Hold
-        kind: erhalten
+        kind: maintain
         hint:
           de: >-
             Den Ort oder die Lage des Objekts bewahren, auch gegen eine Kraft, die sie ändern
@@ -192,7 +194,7 @@ domains:
         label:
           de: verformen
           en: Deform
-        kind: aendern
+        kind: change
         hint:
           de: >-
             Die Gestalt oder die Oberfläche des Objekts ändern, ohne es zu zerteilen.
@@ -207,7 +209,7 @@ domains:
         label:
           de: ausdehnen
           en: Expand
-        kind: aendern
+        kind: change
         hint:
           de: Das Volumen des Objekts vergrößern.
           en: Increase the object's volume.
@@ -218,7 +220,7 @@ domains:
         label:
           de: verdichten
           en: Compress
-        kind: aendern
+        kind: change
         hint:
           de: Das Volumen des Objekts verkleinern, seine Dichte erhöhen.
           en: Reduce the object's volume, raise its density.
@@ -229,7 +231,7 @@ domains:
         label:
           de: stabilisieren
           en: Stabilise
-        kind: erhalten
+        kind: maintain
         hint:
           de: >-
             Die Form oder die Verteilung des Objekts gegen Störungen bewahren — versteifen,
@@ -251,7 +253,7 @@ domains:
         label:
           de: verbinden
           en: Join
-        kind: aendern
+        kind: change
         hint:
           de: Zwei Dinge aneinander bringen, so dass sie zusammenhalten.
           en: Bring two things together so that they hold together.
@@ -265,7 +267,7 @@ domains:
         label:
           de: trennen
           en: Separate
-        kind: aendern
+        kind: change
         hint:
           de: >-
             Ein Gemisch in seine Bestandteile zerlegen. Abgrenzung zu „entfernen“: Beim Trennen
@@ -284,7 +286,7 @@ domains:
         label:
           de: zerlegen
           en: Break up
-        kind: aendern
+        kind: change
         hint:
           de: Ein Objekt in Teile zerlegen — grob oder bis ins Feine.
           en: Break one object into parts — coarse or down to fine.
@@ -303,7 +305,7 @@ domains:
         label:
           de: mischen
           en: Mix
-        kind: aendern
+        kind: change
         hint:
           de: Zwei Stoffe gleichmäßig ineinander verteilen.
           en: Distribute two substances evenly in one another.
@@ -315,7 +317,7 @@ domains:
         label:
           de: aufnehmen
           en: Absorb
-        kind: aendern
+        kind: change
         hint:
           de: Einen Stoff in das Objekt hinein oder an es heran holen und dort halten.
           en: Take a substance into or onto the object and keep it there.
@@ -327,7 +329,7 @@ domains:
         label:
           de: entfernen
           en: Remove
-        kind: aendern
+        kind: change
         hint:
           de: >-
             Einen Stoff aus dem Objekt oder von ihm herunter holen; danach ist er weg. Abgrenzung
@@ -346,7 +348,7 @@ domains:
         label:
           de: aufkonzentrieren
           en: Concentrate
-        kind: aendern
+        kind: change
         hint:
           de: Den Anteil eines Stoffes im Gemisch erhöhen.
           en: Raise the share of one substance in a mixture.
@@ -357,7 +359,7 @@ domains:
         label:
           de: verdünnen
           en: Dilute
-        kind: aendern
+        kind: change
         hint:
           de: Den Anteil eines Stoffes im Gemisch senken.
           en: Lower the share of one substance in a mixture.
@@ -368,7 +370,7 @@ domains:
         label:
           de: erzeugen
           en: Produce
-        kind: bestand
+        kind: existence
         hint:
           de: >-
             Etwas hervorbringen, das vorher nicht da war. Ändert keinen Parameter eines vorhandenen
@@ -384,7 +386,7 @@ domains:
         label:
           de: zerstören
           en: Destroy
-        kind: bestand
+        kind: existence
         hint:
           de: Etwas zum Verschwinden bringen — als Stoff, nicht nur als Form.
           en: Make something cease to exist — as a substance, not only as a shape.
@@ -398,7 +400,7 @@ domains:
         label:
           de: konservieren
           en: Preserve
-        kind: erhalten
+        kind: maintain
         hint:
           de: >-
             Die Zusammensetzung des Objekts bewahren — gegen Zersetzung, Korrosion, Befall.
@@ -417,7 +419,7 @@ domains:
         label:
           de: erwärmen
           en: Heat
-        kind: aendern
+        kind: change
         hint:
           de: Die Temperatur des Objekts erhöhen.
           en: Raise the object's temperature.
@@ -428,7 +430,7 @@ domains:
         label:
           de: kühlen
           en: Cool
-        kind: aendern
+        kind: change
         hint:
           de: Die Temperatur des Objekts senken.
           en: Lower the object's temperature.
@@ -439,7 +441,7 @@ domains:
         label:
           de: Temperatur halten
           en: Keep temperature
-        kind: erhalten
+        kind: maintain
         hint:
           de: Die Temperatur des Objekts bewahren, obwohl Wärme fließen würde.
           en: Keep the object's temperature although heat would flow.
@@ -450,7 +452,7 @@ domains:
         label:
           de: Phase ändern
           en: Change phase
-        kind: aendern
+        kind: change
         hint:
           de: >-
             Den Aggregatzustand des Objekts wechseln. Die Richtung ergibt sich meist schon
@@ -473,7 +475,7 @@ domains:
         label:
           de: erkennen
           en: Detect
-        kind: messen
+        kind: measure
         hint:
           de: >-
             Feststellen, ob etwas da ist oder ob ein Zustand eingetreten ist — ja oder nein.
@@ -486,7 +488,7 @@ domains:
         label:
           de: messen
           en: Measure
-        kind: messen
+        kind: measure
         hint:
           de: Den Wert eines Parameters bestimmen — wie viel.
           en: Determine the value of a parameter — how much.

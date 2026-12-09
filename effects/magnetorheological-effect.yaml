@@ -10,17 +10,17 @@ parameters:
   - change|orientation
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Magnetorheological_fluid
   - https://doi.org/10.1016/s0142-9418(02)00175-7
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Die dichten Metallpartikel setzen sich im Ruhezustand ab und verstopfen Strömungskanäle.
       Die Abrasion der Partikel verschleißt Dichtungen und mechatronische Komponenten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Dense metal particles settle during inactivity and clog flow channels. Continuous particle
       abrasion degrades seals and mechatronic components.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

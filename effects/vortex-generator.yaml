@@ -15,12 +15,12 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Vortex_generator
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Anordnung vor dem Ablösegebiet; Höhe etwa in der Größenordnung der Grenzschichtdicke.
     limits: ''
     sideEffects: Bei anliegender Strömung erhöhen sie den Widerstand leicht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       layer thickness.
     limits: ''
     sideEffects: With attached flow they slightly increase drag.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

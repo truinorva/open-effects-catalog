@@ -8,17 +8,17 @@ parameters:
   - measure|purity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/R%C3%B6ntgenfluoreszenz
   - https://en.wikipedia.org/wiki/X-ray_fluorescence
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Der Betrieb erfordert Schutzmaßnahmen gegen die freiwerdende ionisierende Strahlung.
       Bei Messungen an Luft schwächen Gasatome die Strahlung ab, weshalb Vakuum oder Heliumspülungen
       nötig werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Operation requires shielding against hazardous ionizing radiation. Atmospheric gases
       attenuate the low-energy fluorescence photons, demanding vacuum chambers or helium purge
       environments.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

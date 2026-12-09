@@ -9,16 +9,16 @@ parameters:
 uses:
   - lorentz-force
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Lorentzkraft-Anemometrie
   - https://en.wikipedia.org/wiki/Lorentz_force_velocimetry
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       sehr empfindlicher Kraftmessung erfassbar; das Messsignal hängt von der Leitfähigkeit
       des Fluids ab.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       only be detected with very sensitive force measurement; the reading depends on the conductivity
       of the fluid.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,16 +11,16 @@ parameters:
   - increase|magnetism
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Superparamagnetismus
   - https://en.wikipedia.org/wiki/Superparamagnetism
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       In magnetischen Datenspeichern begrenzt der Effekt die Verkleinerung der Bits, weil
       die gespeicherte Magnetisierung thermisch instabil wird.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       In magnetic data storage the effect limits how small bits can be made, because the stored
       magnetisation becomes thermally unstable.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

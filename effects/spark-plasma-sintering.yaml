@@ -12,16 +12,16 @@ parameters:
 uses:
   - sintering
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Spark_Plasma_Sintering
   - https://en.wikipedia.org/wiki/Spark_plasma_sintering
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Aus der Graphitform kann Kohlenstoff in die Probe eindiffundieren; bei großen Teilen
       entstehen Temperaturgradienten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Carbon from the graphite die can diffuse into the sample; large parts develop temperature
       gradients.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

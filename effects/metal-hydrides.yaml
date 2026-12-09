@@ -10,16 +10,16 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hydride
   - https://en.wikipedia.org/wiki/Hydride
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Die freigesetzte Wärme muss abgeführt werden, und die Volumenänderung beim Beladen zerlegt
       das Metall nach und nach zu feinem Pulver.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       The heat released has to be removed, and the volume change during loading gradually
       breaks the metal down into fine powder.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

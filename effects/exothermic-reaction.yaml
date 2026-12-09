@@ -10,10 +10,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Exotherme_Reaktion
   - https://en.wikipedia.org/wiki/Exothermic_reaction
@@ -21,7 +21,7 @@ authors:
   - Walid Sayd
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Unkontrollierte Temperaturanstiege können zu einer thermischen Explosion, dem Schmelzen
       von Reaktionsgefäßen oder unerwünschten thermischen Zersetzungsprozessen führen.
-    kind: geprueft
+    kind: reviewed
     author: Walid Sayd
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Uncontrolled temperature increases can lead to a thermal explosion, the melting of reaction
       vessels, or undesired thermal decomposition processes.
-    kind: geprueft
+    kind: reviewed
     author: Walid Sayd
     model: gemini-3.5-flash
     updated: '2026-11-11'

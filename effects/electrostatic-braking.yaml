@@ -10,7 +10,7 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Die hohe Spannung kann die Isolierschicht durchschlagen oder Überschläge auslösen. Restladungen
       lassen Teile nach dem Abschalten weiter haften, und die Flächen ziehen Staub an.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       The high voltage can break down the insulating layer or cause flashovers. Residual charge
       keeps parts stuck after switch-off, and the surfaces attract dust.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

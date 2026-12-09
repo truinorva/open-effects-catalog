@@ -12,7 +12,7 @@ parameters:
 uses:
   - electret
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
 maturity: ''
@@ -20,7 +20,7 @@ sources:
   - https://en.wikipedia.org/wiki/Electromechanical_film
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die eingeprägte Ladung baut sich bei erhöhter Temperatur ab, was den Einsatzbereich
       begrenzt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
     limits: >-
       The embedded charge decays at elevated temperature, which limits the operating range.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

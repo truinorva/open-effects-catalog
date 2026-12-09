@@ -14,16 +14,16 @@ parameters:
 uses:
   - physisorption
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Molekularsieb
   - https://en.wikipedia.org/wiki/Molecular_sieve
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       Bei der Adsorption wird Wärme frei, die das Bett merklich erwärmen kann, und Abrieb
       kann nachgeschaltete Anlagen verschmutzen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       Adsorption releases heat that can noticeably warm the bed, and attrition dust can contaminate
       downstream equipment.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

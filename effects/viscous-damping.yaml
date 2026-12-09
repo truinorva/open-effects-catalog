@@ -9,15 +9,15 @@ parameters:
   - decrease|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Damping
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die Dämpferkraft hängt von der Temperatur ab, weil sich die Viskosität ändert, und bei
       hohen Geschwindigkeiten wird die Strömung turbulent und die Kraft nichtlinear.
     sideEffects: Erwärmung des Dämpfungsmediums und mögliche Undichtigkeiten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       The damping force depends on temperature because the viscosity changes, and at high
       velocities the flow becomes turbulent and the force non-linear.
     sideEffects: Heating of the damping medium and possible leaks.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

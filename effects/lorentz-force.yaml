@@ -14,17 +14,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Lorentzkraft
   - https://en.wikipedia.org/wiki/Lorentz_force
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
       Die Ablenkung geladener Teilchen führt bei hohen Geschwindigkeiten zu Synchrotronstrahlung,
       was einen unerwünschten Energieverlust verursacht. In Leitern erzeugt die Bewegung unter
       Stromeinfluss Joulesche Stromwärme.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -73,7 +73,7 @@ text:
       The deflection of charged particles at high velocities leads to synchrotron radiation,
       causing an unwanted loss of energy. In conductors, the movement under current flow generates
       Joule heating.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

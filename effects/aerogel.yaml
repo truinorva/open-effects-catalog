@@ -12,16 +12,16 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Aerogel
   - https://en.wikipedia.org/wiki/Aerogel
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Bei der Verarbeitung von Aerogelmatten entsteht feiner Staub, der Haut und Atemwege
       reizt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       expensive.
     sideEffects: >-
       Working with aerogel blankets releases fine dust that irritates skin and airways.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

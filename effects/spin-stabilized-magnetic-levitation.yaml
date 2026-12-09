@@ -7,15 +7,15 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Spin-stabilized_magnetic_levitation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -33,7 +33,7 @@ text:
     limits: >-
       Luftreibung bremst den Kreisel, so dass er ohne Antrieb nach wenigen Minuten herunterfällt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -49,7 +49,7 @@ text:
     conditions: Spin speed within a certain window and precisely tuned mass of the top.
     limits: Air drag slows the top, so without a drive it falls after a few minutes.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Szintillation_(Strahlungsphysik)
   - https://en.wikipedia.org/wiki/Scintillation_(physics)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Natriumiodid sind hygroskopisch und müssen dicht gekapselt werden.
     sideEffects: >-
       Strahlenschäden und Nachleuchten können die Lichtausbeute mit der Zeit verringern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       Energy resolution is poorer than with semiconductor detectors; some crystals such as
       sodium iodide are hygroscopic and must be hermetically sealed.
     sideEffects: Radiation damage and afterglow can reduce the light yield over time.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

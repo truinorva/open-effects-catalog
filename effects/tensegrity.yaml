@@ -19,7 +19,7 @@ sources:
   - https://en.wikipedia.org/wiki/Tensegrity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Unter Last können große Verformungen auftreten; erschlafft ein Seil, verliert die Struktur
       ihre Stabilität.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       Large deformations can occur under load; if a cable goes slack, the structure loses
       its stability.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

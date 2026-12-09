@@ -9,17 +9,17 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Piezoresistiver_Effekt
   - https://en.wikipedia.org/wiki/Piezoresistive_effect
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Die Messsignale weisen eine ausgeprägte Temperaturabhängigkeit auf, was eine zusätzliche
       thermische Kompensation erfordert.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Measurement signals exhibit strong temperature sensitivity, requiring additional thermal
       compensation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

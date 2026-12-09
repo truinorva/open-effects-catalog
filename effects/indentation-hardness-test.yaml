@@ -8,10 +8,10 @@ parameters:
   - measure|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - >-
     https://de.wikipedia.org/wiki/H%C3%A4rte%23H%C3%A4rtepr%C3%BCfung_nach_Brinell
@@ -24,7 +24,7 @@ sources:
   - https://en.wikipedia.org/wiki/Vickers_hardness_test
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Brinell eignet sich nicht für sehr harte Werkstoffe, weil sich die Kugel verformt; Mikrohärtewerte
       hängen bei kleinen Prüfkräften von der Prüflast ab.
     sideEffects: Der Eindruck bleibt als kleine Beschädigung auf dem Bauteil zurück.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       Brinell is unsuitable for very hard materials because the ball deforms; microhardness
       values depend on the test load at small forces.
     sideEffects: The impression remains on the part as a small damage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

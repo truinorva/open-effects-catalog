@@ -9,17 +9,17 @@ parameters:
   - decrease|concentration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Gravity_separation
   - https://doi.org/10.1080/1478647031000104293
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Lange Verweilzeiten machen große Behältervolumina nötig. Verunreinigungen können agglomerieren
       oder den Boden blockieren, was regelmäßige Reinigung erfordert.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Extended retention times necessitate large vessel volumes. Accumulated impurities can
       agglomerate or block the bottom outlet, requiring periodic cleaning.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

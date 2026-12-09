@@ -8,16 +8,16 @@ parameters:
   - decrease|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Stockbridge-Schwingungstilger
   - https://en.wikipedia.org/wiki/Stockbridge_damper
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Wirksam vor allem gegen windinduzierte Schwingungen kleiner Amplitude bei höheren Frequenzen;
       gegen großamplitudiges Seiltanzen (Galloping) hilft er kaum.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       Effective mainly against small-amplitude, higher-frequency wind-induced vibrations;
       it does little against large-amplitude galloping.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

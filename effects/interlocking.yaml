@@ -12,17 +12,17 @@ parameters:
   - stabilise|position
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Verbindungstechnik
   - https://en.wikipedia.org/wiki/Interlocking
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       An den Kontaktstellen treten lokale Spannungsspitzen auf, die zu Materialermüdung, plastischer
       Verformung oder Kerbwirkung führen können. Bei wechselnden Lasten begünstigt das konstruktive
       Spiel zudem Verschleiß durch Reibung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -70,7 +70,7 @@ text:
       Local stress concentrations occur at the contact points, which can lead to material
       fatigue, plastic deformation, or notch effects. Under alternating loads, the design
       clearance also promotes wear due to friction.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
