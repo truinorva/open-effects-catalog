@@ -5,6 +5,14 @@ changed or removed.
 
 ## Unreleased
 
+## 2026.12.2 (2026-12-09)
+
+61 reviewed entries (58 effects and 3 applications); 1126 drafts stay in the
+repository and are not part of it. No entry changed: `effects.json` is the
+same as in 2026.12.1 apart from the version (fingerprint `5b2216be2414990e`).
+This release brings the tools for further takeovers from the TRIZ Effects
+Database.
+
 - `tools/import_tcg_curation.py` can run again. The curation page stays in use
   until its last takeover (planned for the end of January 2027), and a later
   run brings the drafts of 2026-12-04 up to date. No entry changes with this:
