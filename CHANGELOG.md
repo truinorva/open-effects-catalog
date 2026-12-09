@@ -5,6 +5,17 @@ changed or removed.
 
 ## Unreleased
 
+## 2026.12.1 (2026-12-09)
+
+61 reviewed entries (58 effects and 3 applications); 1126 drafts stay in the
+repository and are not part of it.
+
+- **Added:** `atomization` (Zerstäubung). It was released on the curation page
+  of the TRIZ Effects Database on 2026-12-04 and is not yet in its
+  `effects.json`; texts, cells and sources were here already as a draft and
+  are unchanged. Now `review.status: reviewed` by TRIZ Consulting Group, like
+  every entry released there. The other 60 released entries match the
+  curation page field by field.
 - **English ids** (breaking for anyone who reads `effects.json`,
   `vocabulary.json` or the YAML files by program). The catalog had taken over
   a few German ids from the TRIZ Effects Database. Everything a program reads
@@ -59,7 +70,7 @@ changed or removed.
     `phase-change-material-pcm-thermal-storage`) and two discarded candidates.
     `abrasion`, `peltier-effect` and `reflection` had no text there; the AI
     drafts here stay.
-  - The catalog now has 1187 entries: 60 reviewed, 1127 drafts.
+  - The catalog had 1187 entries then: 60 reviewed, 1127 drafts.
 - `tools/import_tcg.py` no longer reports drafts with `origin: triz-consulting`
   as "no longer upstream"; only reviewed entries can go missing there.
 
