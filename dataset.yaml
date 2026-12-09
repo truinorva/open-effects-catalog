@@ -35,5 +35,6 @@ origins:
       Converted from effects.json and functions.json into one YAML file per
       entry and one vocabulary file; wording and cell allocations unchanged
       at import. Unreleased drafts from its curation page (state of
-      2026-12-04) were taken over as unreviewed entries. Later changes are
+      2026-12-04) were taken over as unreviewed entries; atomization, released
+      there on 2026-12-04, is reviewed since 2026-12-09. Later changes are
       recorded in the git history.

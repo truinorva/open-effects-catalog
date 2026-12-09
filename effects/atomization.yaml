@@ -28,9 +28,10 @@ authors:
   - Finn-Ole Jensen
 origin: triz-consulting
 review:
-  status: unreviewed
-  by: []
-  date: ''
+  status: reviewed
+  by:
+    - TRIZ Consulting Group
+  date: '2026-12-04'
 text:
   de:
     name: Zerstäubung

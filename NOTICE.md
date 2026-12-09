@@ -52,6 +52,8 @@ Further drafts come from the curation page of the TRIZ Effects Database
 texts of the contributors named below. They carry `origin: triz-consulting`
 and `review.status: unreviewed` and are reviewed in this repository. As in
 the page's own export, cells the vocabulary does not allow were dropped.
+One of them, `atomization`, was released there on 2026-12-04 and counts as
+reviewed here since.
 
 They were converted into one YAML file per entry and one vocabulary file;
 wording and cell allocations were not changed at import. Ids that the TRIZ
