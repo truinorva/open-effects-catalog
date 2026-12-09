@@ -9,15 +9,15 @@ parameters:
   - decrease|concentration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Sparging_(chemistry)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Ein Rest des gelösten Stoffes bleibt immer zurück, und schwer flüchtige Stoffe lassen
       sich kaum austreiben.
     sideEffects: Das Spülgas trägt auch Lösungsmitteldampf aus und kann Schaum bilden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       Some of the dissolved substance always remains, and low-volatility substances can hardly
       be driven out.
     sideEffects: The sparge gas also carries off solvent vapour and can cause foaming.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

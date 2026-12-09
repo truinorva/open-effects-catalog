@@ -9,16 +9,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Clausius-Rankine-Kreisprozess
   - https://en.wikipedia.org/wiki/Rankine_cycle
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Ein großer Teil der Wärme muss am Kondensator über Kühltürme oder Gewässer abgegeben
       werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       A large part of the heat must be rejected at the condenser via cooling towers or bodies
       of water.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

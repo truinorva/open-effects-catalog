@@ -15,13 +15,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Diesel-Kreisprozess
   - https://en.wikipedia.org/wiki/Diesel_cycle
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       und reale Motoren weichen durch Wärmeverluste und endliche Verbrennungsgeschwindigkeit
       vom Idealprozess ab.
     sideEffects: Stickoxid- und Rußemissionen sowie Verbrennungsgeräusch (Nageln).
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       real engines deviate from the ideal cycle through heat losses and finite combustion
       speed.
     sideEffects: Nitrogen oxide and soot emissions, and combustion noise (diesel knock).
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

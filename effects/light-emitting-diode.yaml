@@ -10,16 +10,16 @@ parameters:
 uses:
   - luminescence
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Leuchtdiode
   - https://en.wikipedia.org/wiki/Light-emitting_diode
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Hohe Blauanteile können blenden, und gepulst gedimmte LEDs flimmern unter Umständen
       sichtbar.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       High proportions of blue light can cause glare, and LEDs dimmed by pulsing may flicker
       visibly.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

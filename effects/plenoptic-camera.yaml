@@ -11,16 +11,16 @@ parameters:
 uses:
   - refraction
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Plenoptische_Kamera
   - https://en.wikipedia.org/wiki/Light_field_camera
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die Richtungsinformation geht auf Kosten der räumlichen Auflösung des Endbildes, und
       die Tiefenauflösung nimmt mit der Entfernung ab.
     sideEffects: Große Datenmengen und hoher Rechenaufwand für die Bildrekonstruktion.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       The directional information is gained at the cost of spatial resolution of the final
       image, and depth resolution decreases with distance.
     sideEffects: Large amounts of data and heavy computation for image reconstruction.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

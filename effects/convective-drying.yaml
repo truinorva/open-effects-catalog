@@ -11,10 +11,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - Wärmeübertragung
   - 'Wikipedia: Konvektive Trocknung'
@@ -22,7 +22,7 @@ authors:
   - Obaidullah Sharifi
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -69,7 +69,7 @@ text:
       and inefficient.
     sideEffects: >-
       Risk of thermal damage in temperature-sensitive products or relatively high energy requirement.
-    kind: geprueft
+    kind: reviewed
     author: Obaidullah Sharifi
     model: gemini-3.6-flash
     updated: '2026-11-11'

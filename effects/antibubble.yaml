@@ -7,16 +7,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Antibl%C3%A4schen
   - https://en.wikipedia.org/wiki/Antibubble
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -35,7 +35,7 @@ text:
       Antiblasen sind kurzlebig und zerfallen meist nach Sekunden bis Minuten, wenn der Gasfilm
       abfließt und reißt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -55,7 +55,7 @@ text:
       Antibubbles are short-lived and usually collapse within seconds to minutes as the gas
       film drains and breaks.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

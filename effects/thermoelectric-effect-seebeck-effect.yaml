@@ -10,17 +10,17 @@ parameters:
   - measure|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Thermoelektrizit%C3%A4t
   - https://en.wikipedia.org/wiki/Thermoelectric_effect
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Unerwünschte Parasitärspannungen an Verbindungsstellen unterschiedlicher Metalle verfälschen
       empfindliche Messungen. Wärme fließt durch Eigenleitung des Materials kontinuierlich
       vom heißen zum kalten Bereich ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
       Unwanted parasitic voltages at junctions of different metals distort sensitive measurements.
       Heat continuously flows from the hot to the cold region due to thermal conduction within
       the material.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

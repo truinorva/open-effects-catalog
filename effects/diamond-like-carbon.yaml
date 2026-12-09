@@ -9,15 +9,15 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Diamond-like_carbon
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Hohe Eigenspannungen begrenzen die Schichtdicke, und oberhalb einiger hundert Grad Celsius
       wandelt sich die Schicht in Grafit um und verliert ihre Eigenschaften.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       High internal stresses limit the layer thickness, and above a few hundred degrees Celsius
       the layer converts to graphite and loses its properties.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

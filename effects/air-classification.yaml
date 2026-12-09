@@ -10,10 +10,10 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Air_classifier
   - https://doi.org/10.1002/jsfa.2740350510
@@ -21,7 +21,7 @@ authors:
   - Eric Dirk Pryputsch
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -47,7 +47,7 @@ text:
       Feine Stäube belasten die Prozessabluft und erfordern nachgeschaltete Filteranlagen
       oder Zyklone. Hohe Feststoffgeschwindigkeiten verursachen abrassiven Verschleiß an den
       Kammerwandungen.
-    kind: geprueft
+    kind: reviewed
     author: Eric Dirk Pryputsch
     model: gemini-3.6-flash
     updated: '2026-11-11'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       Fine dust contaminates the exhaust air, requiring downstream filter systems or cyclones.
       High particle velocities induce abrasive wear on the chamber walls.
-    kind: geprueft
+    kind: reviewed
     author: Eric Dirk Pryputsch
     model: gemini-3.6-flash
     updated: '2026-11-11'

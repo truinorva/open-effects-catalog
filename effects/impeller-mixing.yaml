@@ -10,10 +10,10 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/R%C3%BChrkessel
   - https://doi.org/10.1016/j.cherd.2018.06.005
@@ -21,7 +21,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -41,7 +41,7 @@ text:
       Es können unerwünschte Trombenbildungen und hohe Scherkräfte auftreten, die empfindliche
       Substanzen beschädigen, zudem führt der mechanische Eintrag zu erheblichem Verschleiß
       an Wellendichtungen.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       Undesired vortex formation and high shear forces can occur, which may damage sensitive
       substances, and the mechanical input leads to significant wear on shaft seals.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

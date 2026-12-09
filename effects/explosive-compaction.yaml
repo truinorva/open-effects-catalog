@@ -13,7 +13,7 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
       Durch die Entlastungswellen nach dem Stoß entstehen leicht Risse, besonders in spröden
       Werkstoffen. In zylindrischen Proben kann die Mitte überhitzen oder aufreißen, wo die
       Wellen zusammenlaufen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -74,7 +74,7 @@ text:
     sideEffects: >-
       Release waves after the shock easily cause cracks, especially in brittle materials.
       In cylindrical samples the centre can overheat or tear open where the waves converge.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

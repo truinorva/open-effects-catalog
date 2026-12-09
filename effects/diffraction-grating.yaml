@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Optisches_Gitter
   - https://en.wikipedia.org/wiki/Diffraction_grating
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die Energie verteilt sich auf mehrere Beugungsordnungen, die sich überlappen können,
       und das Auflösungsvermögen ist durch die Zahl der beleuchteten Linien begrenzt.
     sideEffects: Streulicht und Geisterlinien durch Fertigungsfehler.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       The energy is distributed over several diffraction orders, which can overlap, and the
       resolving power is limited by the number of illuminated lines.
     sideEffects: Stray light and ghost lines caused by manufacturing errors.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

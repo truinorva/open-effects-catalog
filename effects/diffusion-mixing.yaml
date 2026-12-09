@@ -11,7 +11,7 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Gewollt getrennte Schichten vermischen sich mit der Zeit ebenfalls. Kleine Gasmoleküle
       wie Wasserstoff oder Helium wandern durch Dichtungen und Kunststoffwände und gehen verloren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       Layers meant to stay separate also mix over time. Small gas molecules such as hydrogen
       or helium pass through seals and plastic walls and are lost.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

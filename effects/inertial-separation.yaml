@@ -12,7 +12,7 @@ parameters:
   - decrease|concentration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -50,7 +50,7 @@ text:
       Der Druckverlust erhöht den Energiebedarf des Gebläses. Harter Staub verschleißt die
       Prallflächen, und schon abgeschiedene Partikel können abprallen und wieder mitgerissen
       werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -75,7 +75,7 @@ text:
     sideEffects: >-
       The pressure drop raises the fan's energy demand. Hard dust wears the impact surfaces,
       and particles already caught can bounce off and be carried away again.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

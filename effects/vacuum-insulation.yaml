@@ -12,10 +12,10 @@ parameters:
   - stabilise|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Vakuumd%C3%A4mmplatte
   - https://en.wikipedia.org/wiki/Vacuum_flask
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Mechanische Beschädigungen der Außenhülle führen zu einem schlagartigen Druckanstieg
       im Innenraum und heben die Isolationswirkung vollkommen auf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Mechanical damage to the outer enclosure causes a sudden pressure rise inside the cavity,
       completely destroying the insulating capability.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

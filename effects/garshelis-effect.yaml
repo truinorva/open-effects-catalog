@@ -8,15 +8,15 @@ parameters:
   - measure|force
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Garshelis_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
     limits: >-
       Das Signal ist klein und temperaturabhängig; äußere Magnetfelder stören die Messung.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       The signal is small and temperature-dependent; external magnetic fields disturb the
       measurement.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

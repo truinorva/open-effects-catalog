@@ -9,16 +9,16 @@ parameters:
   - measure|orientation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Wasserwaage
   - https://en.wikipedia.org/wiki/Spirit_level
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Die Genauigkeit hängt von der Krümmung des Röhrchens ab; feine Libellen reagieren auch
       auf Temperaturunterschiede und Erschütterungen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Accuracy depends on the curvature of the vial; sensitive vials also react to temperature
       differences and vibration.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

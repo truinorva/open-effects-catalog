@@ -11,16 +11,16 @@ parameters:
   - stabilise|pressure
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Pulsationsd%C3%A4mpfer
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Verschleißende Membranen führen zu Verunreinigungen des Mediums oder zum Verlust des
       Gaspolsters. Falsch eingestellter Vordruck hebt die Dämpfungswirkung auf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       Wearing membranes lead to contamination of the medium or loss of the gas cushion. Incorrectly
       set pre-charge pressure cancels out the damping effect.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

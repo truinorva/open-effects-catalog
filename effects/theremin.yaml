@@ -9,7 +9,7 @@ parameters:
   - measure|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -18,7 +18,7 @@ sources:
   - https://en.wikipedia.org/wiki/Theremin
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Andere Personen oder Gegenstände in der Nähe verändern die Kapazität und verstimmen
       das Instrument.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
     limits: >-
       Other people or objects nearby change the capacitance and detune the instrument.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

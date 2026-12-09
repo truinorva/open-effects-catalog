@@ -13,10 +13,10 @@ parameters:
   - change|polarisation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Dielektrikum
   - https://de.wikipedia.org/wiki/Permittivit%C3%A4t
@@ -24,7 +24,7 @@ sources:
   - https://en.wikipedia.org/wiki/Permittivity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Oberhalb der Durchschlagfeldstärke wird das Dielektrikum leitend und zerstört, und die
       Permittivität hängt von Frequenz und Temperatur ab.
     sideEffects: Dielektrische Verluste erwärmen das Material in Wechselfeldern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       Above the breakdown field strength the dielectric becomes conductive and is destroyed,
       and the permittivity depends on frequency and temperature.
     sideEffects: Dielectric losses heat the material in alternating fields.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

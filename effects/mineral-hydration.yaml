@@ -13,15 +13,15 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://en.wikipedia.org/wiki/Mineral_hydration
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Die Volumenzunahme kann Gestein und Bauwerke anheben oder zerreißen, etwa bei quellendem
       Anhydrit.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       The volume increase can lift or crack rock and structures, for example with swelling
       anhydrite.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

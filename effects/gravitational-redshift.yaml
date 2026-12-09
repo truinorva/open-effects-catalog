@@ -9,15 +9,15 @@ parameters:
   - measure|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Gravitational_redshift
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Auf der Erde beträgt die relative Frequenzänderung nur etwa 10⁻¹⁶ pro Meter Höhenunterschied,
       sodass extrem stabile Uhren nötig sind.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       On Earth the relative frequency shift is only about 10⁻¹⁶ per metre of height difference,
       so extremely stable clocks are needed.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

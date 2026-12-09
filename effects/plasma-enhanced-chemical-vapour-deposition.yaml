@@ -12,17 +12,17 @@ parameters:
 uses:
   - plasma
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - >-
     https://de.wikipedia.org/wiki/Plasmaunterst%C3%BCtzte_chemische_Gasphasenabscheidung
   - https://en.wikipedia.org/wiki/Plasma-enhanced_chemical_vapor_deposition
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Precursor-Gase wie Silan sind giftig oder selbstentzündlich, und Ionenbeschuss kann
       empfindliche Oberflächen schädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       Precursor gases such as silane are toxic or pyrophoric, and ion bombardment can damage
       sensitive surfaces.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

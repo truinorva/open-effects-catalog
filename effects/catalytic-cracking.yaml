@@ -8,10 +8,10 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Cracken
   - https://en.wikipedia.org/wiki/Kraken
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Während der Reaktion bildet sich Petrolkoks auf den Katalysatorkörnern, weshalb der
       Feststoff kontinuierlich abgezogen, in einem Regenerator durch Abbrennen gereinigt und
       im Kreis geführt werden muss.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -61,7 +61,7 @@ text:
     sideEffects: >-
       Petroleum coke forms on the catalyst grains during the reaction, requiring continuous
       removal of the solid material to a regenerator for burnout and recirculation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

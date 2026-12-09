@@ -9,16 +9,16 @@ parameters:
   - increase|tightness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Glaskohlenstoff
   - https://en.wikipedia.org/wiki/Glassy_carbon
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Das Material ist spröde und schwer zu bearbeiten; an Luft oxidiert es oberhalb von etwa
       500 °C.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       The material is brittle and difficult to machine; in air it oxidises above roughly 500
       °C.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

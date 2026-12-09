@@ -14,13 +14,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Schneckengetriebe
   - https://en.wikipedia.org/wiki/Worm_drive
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Wegen der Gleitreibung ist der Wirkungsgrad niedrig, bei selbsthemmenden Getrieben unter
       50 %.
     sideEffects: Erwärmung und Verschleiß an den Zahnflanken.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
     limits: >-
       Because of sliding friction, efficiency is low, below 50 % for self-locking drives.
     sideEffects: Heating and wear on the tooth flanks.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

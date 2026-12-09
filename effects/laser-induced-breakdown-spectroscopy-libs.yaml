@@ -10,10 +10,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Laserinduzierte_Plasmaspektroskopie
   - https://en.wikipedia.org/wiki/Laser-induced_breakdown_spectroscopy
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Der fokussierte Laserstrahl hinterlässt mikroskopische Einbrennspuren auf der Objektoberfläche.
       Bei Messungen in komplexen Optiken oder Schutzgasen entstehenudem störende Plasmazündungen
       in der Umgebungsatmosphäre.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -71,7 +71,7 @@ text:
       The focused laser beam leaves microscopic burn marks on the object surface. Additionally,
       unwanted plasma ignition can occur in the surrounding atmosphere during measurements
       in complex optics or protective gases.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

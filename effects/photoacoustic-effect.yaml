@@ -12,16 +12,16 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Photoakustischer_Effekt
   - https://en.wikipedia.org/wiki/Photoacoustic_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       Energiereiche Pulse können Kavitationsblasen bilden und angrenzendes Material oder Gewebe
       schädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -71,7 +71,7 @@ text:
       In sensing, the acoustic signals are weak and sensitive to ambient noise and vibration.
     sideEffects: >-
       High-energy pulses can create cavitation bubbles and damage adjacent material or tissue.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

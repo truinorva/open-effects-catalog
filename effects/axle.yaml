@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Achse_(Maschinenelement)
   - https://en.wikipedia.org/wiki/Axle
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -35,7 +35,7 @@ text:
       Unter wechselnder Biegung, vor allem bei umlaufenden Achsen, droht Ermüdungsbruch an
       Querschnittsübergängen und Kerben.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       Under alternating bending, especially with rotating axles, fatigue fracture threatens
       at changes of cross-section and notches.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

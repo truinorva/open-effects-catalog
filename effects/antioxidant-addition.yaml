@@ -10,17 +10,17 @@ parameters:
   - stabilise|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Antioxidans
   - https://doi.org/10.1021/ef049682s
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Verbrauchte Zusatzstoffe bilden oft schwer lösliche Ablagerungen oder verfärben das
       Zielprodukt. In biologischen Systemen und Lebensmitteln können toxische Abspaltprodukte
       entstehen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Spent additives frequently form poorly soluble deposits or cause discoloration of the
       target product. Toxic breakdown products can develop in biological systems and food.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

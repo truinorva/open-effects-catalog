@@ -9,16 +9,16 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/G%C3%A4rung
   - https://en.wikipedia.org/wiki/Anaerobic_digestion
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       auf Überlastung und Hemmstoffe.
     sideEffects: >-
       Es entsteht auch Schwefelwasserstoff, und entweichendes Methan ist ein starkes Treibhausgas.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       overloading and inhibitors.
     sideEffects: >-
       Hydrogen sulphide is formed as well, and escaping methane is a potent greenhouse gas.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

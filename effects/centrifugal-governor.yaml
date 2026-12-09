@@ -14,13 +14,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: niedergang
+maturity: decline
 sources:
   - https://de.wikipedia.org/wiki/Fliehkraftregler
   - https://en.wikipedia.org/wiki/Centrifugal_governor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Ein reiner Fliehkraftregler hält die Drehzahl nur mit einer lastabhängigen bleibenden
       Abweichung (Proportionalregler) und neigt ohne Dämpfung zum Pendeln.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       A pure centrifugal governor holds speed only with a load-dependent steady-state offset
       (proportional control) and tends to hunt without damping.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

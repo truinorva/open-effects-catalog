@@ -12,17 +12,17 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Dekantieren
   - https://en.wikipedia.org/wiki/Decantation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Es verbleibt meist ein Rest der leichten Phase beim Sediment, oder ein Teil des Bodensatzes
       wird beim Abgießen wieder aufgewirbelt und verunreinigt das Dekantat.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       A residue of the light phase usually remains with the sediment, or part of the sediment
       is resuspended during pouring, contaminating the decantate.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

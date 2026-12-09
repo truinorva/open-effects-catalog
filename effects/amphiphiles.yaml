@@ -11,15 +11,15 @@ parameters:
   - increase|solubility
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://en.wikipedia.org/wiki/Amphiphile
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       in hartem Wasser aus.
     sideEffects: >-
       Ungewollte Schaumbildung und Gewässerbelastung, wenn die Stoffe schlecht abbaubar sind.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       in hard water.
     sideEffects: >-
       Unwanted foaming and water pollution if the substances biodegrade poorly.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

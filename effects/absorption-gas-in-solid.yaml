@@ -11,7 +11,7 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       Die Aufnahme setzt meist Wärme frei. Der Feststoff kann aufquellen, spröde werden oder
       zu feinem Pulver zerfallen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -75,7 +75,7 @@ text:
     sideEffects: >-
       Uptake usually releases heat. The solid may swell, become brittle or crumble into fine
       powder.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

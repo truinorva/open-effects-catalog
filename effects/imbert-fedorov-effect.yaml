@@ -8,16 +8,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Imbert-Fedorov-Effekt
   - https://en.wikipedia.org/wiki/Imbert%E2%80%93Fedorov_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
     limits: >-
       Die Verschiebung ist kleiner als die Wellenlänge und nur mit Verstärkungstechniken nachweisbar.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
     limits: >-
       The shift is smaller than the wavelength and detectable only with amplification techniques.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

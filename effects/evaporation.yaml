@@ -13,17 +13,17 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Verdampfen
   - https://en.wikipedia.org/wiki/Evaporation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Durch den Entzug der Verdampfungsenthalpie kühlt das System stark ab, was zu unerwünschtem
       Frost führen kann. Zudem bleiben gelöste Feststoffe zurück und bilden Krusten oder Ablagerungen
       auf den Oberflächen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       The extraction of the enthalpy of vaporization causes severe cooling of the system,
       which can lead to unwanted freezing. Additionally, dissolved solids remain behind and
       form crusts or deposits on the surfaces.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

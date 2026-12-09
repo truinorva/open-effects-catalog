@@ -8,17 +8,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Wellenleiter
   - https://en.wikipedia.org/wiki/Waveguide
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Hohe Feldstärken an Engen im Innenraum können elektrische Überschläge auslösen und das
       Material schädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       High field strengths at internal narrow points can trigger electrical arcing and damage
       the material.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

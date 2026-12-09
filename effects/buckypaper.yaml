@@ -12,16 +12,16 @@ parameters:
   - decrease|mass
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Buckypapier
   - https://en.wikipedia.org/wiki/Buckypaper
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       die Verbindungen zwischen den Röhren schwach sind.
     sideEffects: >-
       Freigesetzte Nanoröhren stehen im Verdacht, beim Einatmen gesundheitsschädlich zu sein.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Conductivity and strength remain far below those of individual nanotubes because the
       junctions between the tubes are weak.
     sideEffects: Released nanotubes are suspected of being harmful when inhaled.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

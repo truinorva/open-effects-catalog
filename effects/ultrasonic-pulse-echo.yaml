@@ -8,16 +8,16 @@ parameters:
   - measure|shape
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Ultraschallpr%C3%BCfung
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Zur Übertragung des Schalls auf das Bauteil ist der ständige Einsatz flüssiger Koppelmittel
       erforderlich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -61,7 +61,7 @@ text:
     sideEffects: >-
       Continuous application of liquid coupling agents is required to transmit the sound into
       the component.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

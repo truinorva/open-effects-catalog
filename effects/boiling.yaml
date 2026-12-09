@@ -13,17 +13,17 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Siedepunkt
   - https://en.wikipedia.org/wiki/Boiling
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
       Die Entstehung von Dampfblasen erzeugt Druckschwankungen und akustische Schwingungen,
       die zu Materialermüdung führen können. Zudem sinkt beim Übergang in die Filmverdampfung
       die Wärmeübertragung drastisch ab, was lokale Überhitzungen verursacht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -72,7 +72,7 @@ text:
       The formation of vapor bubbles induces pressure fluctuations and acoustic vibrations,
       potentially causing material fatigue. Additionally, transitioning into film boiling
       severely reduces heat transfer, leading to localized overheating.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

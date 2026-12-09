@@ -18,10 +18,10 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/K%C3%A4ltemaschine
   - https://en.wikipedia.org/wiki/Evaporative_cooler
@@ -29,7 +29,7 @@ authors:
   - Tim Kunkelmann
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -51,7 +51,7 @@ text:
       Der kontinuierliche Eintrag von Feuchtigkeit in geschlossene Räume kann zu Schimmelbildung
       führen. Zudem begünstigt das stehende, warme Wasser in den Anlagen das Wachstum von
       Krankheitserregern wie Legionellen.
-    kind: geprueft
+    kind: reviewed
     author: Tim Kunkelmann
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -74,7 +74,7 @@ text:
       The continuous introduction of moisture into enclosed spaces can lead to mold growth.
       Furthermore, the standing warm water in the systems promotes the growth of pathogens
       such as legionella.
-    kind: geprueft
+    kind: reviewed
     author: Tim Kunkelmann
     model: gemini-3.5-flash
     updated: '2026-11-11'

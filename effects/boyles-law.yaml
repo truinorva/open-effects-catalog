@@ -12,17 +12,17 @@ parameters:
   - measure|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - >-
     https://de.wikipedia.org/wiki/Thermische_Zustandsgleichung_idealer_Gase%23Gesetz_von_Boyle-Mariotte
   - https://en.wikipedia.org/wiki/Boyle%27s_law
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Schnelles Verdichten erwärmt das Gas, schnelles Entspannen kühlt es ab; ohne Wärmeausgleich
       gilt das Gesetz dann nicht mehr.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Rapid compression heats a gas and rapid expansion cools it; without heat exchange the
       law then no longer holds.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

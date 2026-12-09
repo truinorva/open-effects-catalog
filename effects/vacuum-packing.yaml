@@ -13,17 +13,17 @@ parameters:
   - decrease|humidity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Vakuumverpackung
   - https://en.wikipedia.org/wiki/Vacuum_packing
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Unter Luftabschluss können sich gefährliche anaerobe Keime wie Clostridium botulinum
       ungehindert vermehren. Zudem diffundieren flüchtige Aromastoffe im Laufe der Zeit durch
       ungeeignete Kunststoffe nach außen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -69,7 +69,7 @@ text:
       In the absence of oxygen, hazardous anaerobic pathogens such as Clostridium botulinum
       can proliferate. Additionally, volatile aroma compounds may diffuse through unsuitable
       plastic barriers over time.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

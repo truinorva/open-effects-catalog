@@ -9,17 +9,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Levitation_(Technik)
   - https://en.wikipedia.org/wiki/Acoustic_radiation_pressure
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Hohe Ultraschallintensitäten erwärmen das Trägermedium sowie die bewegten Objekte und
       können in Flüssigkeiten störende Kavitation auslösen. Nebenwellen und Raumreflexionen
       erzeugen oft unerwünschte Nebenkräfte, die eine exakte Ausrichtung erschweren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
       Elevated acoustic intensities heat the surrounding medium and target objects, potentially
       triggering unwanted cavitation in liquids. Parasitic acoustic reflections and side lobes
       frequently induce spurious forces that complicate precise positioning.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

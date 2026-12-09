@@ -11,16 +11,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Wirbelstrombremse
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Die umgewandelte Bewegungsenergie führt zu starker Erwärmung des Leitermaterials und
       angrenzender Bauteile.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       The converted kinetic energy leads to intense heating of the conductive material and
       adjacent components.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -9,17 +9,17 @@ parameters:
   - increase|reflectivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Abschirmung_(Strahlung)
   - https://en.wikipedia.org/wiki/Radiation_protection
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Beim Abbremsen geladener Teilchen sowie bei Wechselwirkungen mit Photonen hoher Energie
       entsteht sekundäre Brems- oder Gammastrahlung, während Neutronenbeschuss zu Materialaktivierung
       und versprödenden Spallationsreaktionen führt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Deceleration of charged particles and high-energy photon interactions generate secondary
       bremsstrahlung or gamma radiation, whereas neutron bombardment induces material activation
       and embrittling spallation reactions.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

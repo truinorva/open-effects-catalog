@@ -11,16 +11,16 @@ parameters:
   - measure|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Doppler-Effekt
   - https://en.wikipedia.org/wiki/Doppler_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       keine Frequenzverschiebung.
     sideEffects: >-
       Frequenzverschiebungen stören Funkverbindungen zu schnell bewegten Empfängern wie Satelliten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       tiny relativistic effects.
     sideEffects: >-
       Frequency shifts disturb radio links to fast-moving receivers such as satellites.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

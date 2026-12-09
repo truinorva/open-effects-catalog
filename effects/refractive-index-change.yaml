@@ -10,16 +10,16 @@ parameters:
   - measure|refraction
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Brechungsindex
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Unerwünschte thermische Linseneffekte verzerren das Strahlprofil bei hoher Leistungsdichte.
       Zudem führt die wellenlängenabhängige Dispersion zu chromatischen Abbildungsfehlern
       und Signalverzerrungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Unwanted thermal lensing distorts the beam profile at high power densities. Furthermore,
       wavelength-dependent dispersion causes chromatic aberrations and signal distortions.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

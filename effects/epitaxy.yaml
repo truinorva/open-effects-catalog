@@ -9,16 +9,16 @@ parameters:
   - change|orientation
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Epitaxie
   - https://en.wikipedia.org/wiki/Epitaxy
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     limits: >-
       Bei großer Gitterfehlanpassung entstehen ab einer kritischen Schichtdicke Versetzungen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
     limits: >-
       With large lattice mismatch, dislocations form beyond a critical layer thickness.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

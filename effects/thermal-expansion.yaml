@@ -13,10 +13,10 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmeausdehnung
   - https://en.wikipedia.org/wiki/Thermal_expansion
@@ -24,7 +24,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       Mechanische Blockaden oder Rissbildung entstehen, sobald angrenzende Bauteile am Ausdehnen
       gehindert werden. Temperaturwechsel bewirken zudem maßliche Abweichungen in Präzisionsmaschinen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -72,7 +72,7 @@ text:
       Mechanical jamming or structural cracking occurs when adjacent components are prevented
       from expanding. Temperature fluctuations also induce dimensional deviations in precision
       machinery.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

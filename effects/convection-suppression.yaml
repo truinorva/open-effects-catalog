@@ -9,10 +9,10 @@ parameters:
   - stabilise|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Konvektion
   - >-
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Fehlende Durchmischung erzeugt starke punktuelle Überhitzungen oder Konzentrationsgefälle
       im Material. Zudem erfordern feste Barrieren oder Hochviskositätzusätze mehr Bauraum
       und erhöhen das Gesamtgewicht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
       The absence of fluid mixing creates severe localized overheating or concentration gradients
       within the material. Additionally, solid barriers or high-viscosity additives require
       more space and increase overall weight.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

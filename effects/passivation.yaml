@@ -9,16 +9,16 @@ parameters:
   - increase|tightness
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Passivierung
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Künstliche Passivierungsbäder erzeugen giftige Abwässer oder erfordern energieintensive
       Vakuumsysteme. Die gebildeten Schutzschichten verändern zudem die elektrische Leitfähigkeit
       der Bauteiloberfläche.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -66,7 +66,7 @@ text:
       Artificial passivation baths generate toxic wastewater or require energy-intensive vacuum
       systems. The formed protective layers also alter the electrical conductivity of the
       component surface.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

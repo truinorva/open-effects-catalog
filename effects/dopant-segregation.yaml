@@ -10,16 +10,16 @@ parameters:
   - decrease|homogeneity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Seigerung
   - https://en.wikipedia.org/wiki/Segregation_(materials_science)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Ungleichmäßige Dotierung entlang gezogener Kristalle und Entmischungen in Gussstücken,
       die die Festigkeit mindern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       hardly be removed this way.
     sideEffects: >-
       Uneven doping along pulled crystals and segregation in castings that reduces their strength.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

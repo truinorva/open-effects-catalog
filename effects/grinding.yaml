@@ -10,10 +10,10 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Mahlen
   - https://en.wikipedia.org/wiki/Grind_(disambiguation)
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Ein Großteil der aufgewendeten Energie wandelt sich in Wärme um, was thermohsensitive
       Stoffe schädigen kann. Hoher Verschleiß an Mahlkörpern führt zu Verunreinigungen im
       Endprodukt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       A large portion of the applied energy converts into heat, which can damage heat-sensitive
       substances. High wear on the grinding media causes contamination in the final product.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

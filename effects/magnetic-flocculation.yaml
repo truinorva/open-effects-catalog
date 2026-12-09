@@ -9,17 +9,17 @@ parameters:
   - increase|density
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Flockung
   - https://doi.org/10.1016/0301-7516(81)90023-5
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Das zusetzte Magnetpulver muss in einem zusätzlichen Prozessschritt von den abgetrennten
       Stoffen isoliert und zurückgewonnen werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       The added magnetic powder requires an extra processing step to be isolated and recovered
       from the separated substances.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -16,13 +16,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kryotechnik
   - https://en.wikipedia.org/wiki/Cryogenics
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Werkstoffe verspröden, verdampfende Kryoflüssigkeiten können den Sauerstoff verdrängen
       (Erstickungsgefahr), und es drohen Kälteverbrennungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Materials become brittle, evaporating cryogenic liquids can displace oxygen (risk of
       suffocation), and cold burns can occur.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,17 +9,17 @@ parameters:
   - increase|viscosity
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Rheopexie
   - https://en.wikipedia.org/wiki/Rheopecty
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die zeitverzögerte Verflüssigung nach der Belastung kann zu Blockaden in Rohrleitungen
       oder Ventilen führen. Der mechanische Widerstand während der Scherung erhöht den Energiebedarf
       von Pumpen und Rührwerken.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       The delayed liquefaction after stress can cause blockages in pipes or valves. The mechanical
       resistance during shearing increases the energy consumption of pumps and agitators.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

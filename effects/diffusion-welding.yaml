@@ -11,10 +11,10 @@ parameters:
   - increase|tightness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Diffusion_bonding
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Lange Haltezeiten bei hohen Temperaturen begünstigen kornvergrößernde Gefügeveränderungen.
       Bei unterschiedlichen Ausdehnungskoeffizienten verbleiben Spannungen in der Fügezone.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Long holding times at high temperatures encourage grain-coarsening structural changes.
       Differing thermal expansion coefficients leave residual stresses in the joining zone.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

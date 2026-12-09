@@ -9,15 +9,15 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Drag_reducing_agent
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Hohe Scherung in Pumpen zerreißt die Polymerketten und hebt die Wirkung auf; in laminarer
       Strömung wirkt der Zusatz nicht.
     sideEffects: Das Polymer bleibt im geförderten Produkt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -55,7 +55,7 @@ text:
       High shear in pumps breaks the polymer chains and cancels the effect; in laminar flow
       the additive has no effect.
     sideEffects: The polymer remains in the transported product.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

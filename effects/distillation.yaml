@@ -14,17 +14,17 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Destillation
   - https://en.wikipedia.org/wiki/Distillation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
       Der Phasenübergang erfordert erhebliche thermische Energie, was zu einem sehr hohen
       Energiebedarf führt. Bei thermisch empfindlichen Stoffen droht zudem ein chemischer
       Abbau im Sumpf der Anlage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -72,7 +72,7 @@ text:
       The phase transition requires significant thermal energy, leading to very high energy
       consumption. Thermally sensitive substances also risk chemical degradation in the bottom
       of the distillation column.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

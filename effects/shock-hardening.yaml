@@ -10,7 +10,7 @@ parameters:
 uses:
   - shock-wave
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
 maturity: ''
@@ -18,7 +18,7 @@ sources:
   - https://en.wikipedia.org/wiki/Shock_hardening
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
     limits: ''
     sideEffects: >-
       Arbeiten mit Sprengstoff erfordern besondere Genehmigungen und Sicherheitsmaßnahmen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -52,7 +52,7 @@ text:
       Metals that work-harden strongly, such as austenitic manganese (Hadfield) steel.
     limits: ''
     sideEffects: Working with explosives requires special permits and safety measures.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

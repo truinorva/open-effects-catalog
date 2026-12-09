@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Hydraulischer_Widder
   - https://en.wikipedia.org/wiki/Hydraulic_ram
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     sideEffects: >-
       Das schlagende Ventil verursacht ein ständiges Klopfgeräusch, und das Triebwasser fließt
       ungenutzt ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       The slamming valve causes a constant knocking noise, and the drive water drains away
       unused.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

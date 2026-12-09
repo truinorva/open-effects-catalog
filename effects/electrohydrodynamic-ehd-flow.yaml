@@ -17,17 +17,17 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Electrohydrodynamics
 authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       The high electrical voltages generate ozone and lead to material wear due to electrochemical
       reactions at the electrodes.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-30'

@@ -10,10 +10,10 @@ parameters:
   - stabilise|temperature
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Multilayer_Insulation
   - https://en.wikipedia.org/wiki/Multi-layer_insulation
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Eingeschlossene Gasreste können beim Übergang ins Vakuum zu strukturellen Schäden durch
       Ausdehnung führen. Elektrostatische Aufladungen der metallischen Schichten erfordern
       eine zusätzliche elektrische Erdung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
       Trapped gas residues can cause structural damage due to expansion during the transition
       to a vacuum. Electrostatic charging of the metallic layers requires additional electrical
       grounding.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

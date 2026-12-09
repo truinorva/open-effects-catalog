@@ -17,10 +17,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Plasmaschneider
   - https://en.wikipedia.org/wiki/Plasma_torch
@@ -28,7 +28,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -51,7 +51,7 @@ text:
     sideEffects: >-
       Starke UV-Strahlung und erhebliche Lärmentwicklung belasten die Arbeitsumgebung. Elektroden
       und Düsen unterliegen durch die extremen Temperaturen starkem Abbrand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -73,7 +73,7 @@ text:
     sideEffects: >-
       Intense ultraviolet radiation and extreme noise levels affect the surrounding work area.
       High thermal stress causes severe erosion of electrodes and nozzles over time.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

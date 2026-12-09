@@ -10,16 +10,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Elektrokalorischer_Effekt
   - https://en.wikipedia.org/wiki/Electrocaloric_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Die Temperaturänderung je Zyklus beträgt meist nur wenige Kelvin; hohe Felder erfordern
       dünne Schichten mit hoher Durchschlagfestigkeit.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       The temperature change per cycle is usually only a few kelvin; high fields require thin
       layers with high dielectric strength.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

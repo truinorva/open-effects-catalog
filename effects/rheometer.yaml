@@ -11,16 +11,16 @@ parameters:
 uses:
   - viscosity
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Scherrheometer
   - https://en.wikipedia.org/wiki/Rheometer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Wandgleiten, Austrocknen am Rand und Strömungsinstabilitäten bei hohen Scherraten können
       die Messung verfälschen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       Wall slip, drying at the edge and flow instabilities at high shear rates can distort
       the measurement.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

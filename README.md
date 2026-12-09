@@ -62,6 +62,11 @@ once from the TRIZ Effects Database (version 2.1.1) and is maintained in this
 repository by its maintainers. Its ids are stable; labels, hints and synonyms
 may be reworded at any time.
 
+**Ids are English, texts are bilingual.** Everything a program reads (entry
+ids, cells, the kinds of actions, scientific fields, maturity, review status)
+is an English id in lower case. The names and descriptions of the effects
+and every label of the vocabulary are given in German and English.
+
 ```text
 effects/                one YAML file per effect or application
 vocabulary/             actions, objects, operations, parameters (maintained here)
@@ -72,6 +77,7 @@ tools/build.py          validate everything and bundle dist/effects.json
 tools/new_effect.py     create an empty entry to fill in
 tools/import_tcg.py     re-sync entries from the TRIZ Effects Database (not the vocabulary)
 tools/import_tcg_curation.py  take over unreleased drafts from its curation page
+tools/upstream_ids.py   the German ids of that database and their English ids here
 NOTICE.md               licences, attribution, contributors
 ```
 
@@ -88,15 +94,15 @@ functions:                   # every action|object cell it can fulfil
 parameters:                  # every operation|parameter cell
   - change|position
 uses: []                     # applications: ids of the effects they rely on
-domain: {id: Physik, de: Physik, en: Physics}
-maturity: ''                 # lehrbuch | nische | verbreitet (applications: kindheit … niedergang)
+domain: {id: physics, de: Physik, en: Physics}
+maturity: ''                 # textbook | niche | widespread (applications: infancy | growth | maturity | decline)
 sources:
   - https://de.wikipedia.org/wiki/Levitation_(Technik)#Akustische_Levitation
 authors:
   - Robert Adunka
 origin: triz-consulting      # only for entries taken over from another collection
-review:                      # only geprueft entries are released
-  status: geprueft           # geprueft | ungeprueft
+review:                      # only reviewed entries are released
+  status: reviewed           # reviewed | unreviewed
   by: [TRIZ Consulting Group]
   date: '2026-11-11'
 text:
@@ -105,17 +111,21 @@ text:
     description: >-
       Eine Probe wie Styroporkügelchen oder Wassertropfen …
     example: Ultraschallluftlager
-    kind: original           # original | geprueft | maschinell
+    kind: original           # original | reviewed | machine
     updated: '2026-09-16'
   en:
     name: Acoustic levitation
     …
 ```
 
-The field names follow the
+The structure and the field names follow the
 [TRIZ Effects Database](https://www.triz-consulting.de/EffectsDatabase/) of
-TRIZ Consulting Group, so a release `effects.json` and `vocabulary.json` can be
-read by its web viewer without conversion.
+TRIZ Consulting Group (`effects.json`, and `functions.json` for the
+vocabulary). That database writes a few ids in German (`Physik`, `lehrbuch`,
+`geprueft`, `maschinell`, `aendern`); here they are English since 2026-12-09.
+[`tools/upstream_ids.py`](tools/upstream_ids.py) holds the table, and the
+import tools translate with it. A tool built for the TRIZ Effects Database
+reads a release of this catalog once it knows these ids.
 
 ## Using a release
 

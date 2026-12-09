@@ -9,10 +9,10 @@ parameters:
   - decrease|surface-area
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Oberfl%C3%A4chenspannung
   - https://en.wikipedia.org/wiki/Surface_tension
@@ -20,7 +20,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Die Minimierung der Kontaktfläche erschwert das gleichmäßige Befeuchten von feinen Strukturen
       und kann unerwünschte Blasenbildung in Rohrleitungen begünstigen.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -61,7 +61,7 @@ text:
     sideEffects: >-
       The minimization of the contact area complicates the uniform wetting of fine structures
       and can promote unwanted bubble formation in pipelines.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

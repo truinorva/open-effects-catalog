@@ -10,16 +10,16 @@ parameters:
   - measure|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schallemission
   - https://en.wikipedia.org/wiki/Acoustic_emission
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Ruhende Fehler bleiben stumm, und meist entstehen erst wieder Signale, wenn die frühere
       Höchstlast überschritten wird (Kaiser-Effekt).
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       Dormant flaws stay silent, and signals usually reappear only once the previous maximum
       load is exceeded (Kaiser effect).
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -16,17 +16,17 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Konvektion
   - https://en.wikipedia.org/wiki/Convection
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
       Erzwungene Strömungen verursachen Strömungsgeräusche und benötigen zusätzliche Antriebsenergie.
       Ungleichmäßige Temperaturverteilungen im Fluid können lokale Spannungen im umschließenden
       Material erzeugen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Forced flows cause flow noise and require additional driving energy. Uneven temperature
       distributions in the fluid can generate local stresses in the enclosing material.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

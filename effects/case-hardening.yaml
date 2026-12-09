@@ -9,16 +9,16 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Einsatzh%C3%A4rten
   - https://en.wikipedia.org/wiki/Case-hardening
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       kostet.
     sideEffects: >-
       Maß- und Formänderungen durch das Abschrecken sowie Restaustenit in der Randschicht.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       case.
     sideEffects: >-
       Dimensional and shape changes from quenching, and retained austenite in the case.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

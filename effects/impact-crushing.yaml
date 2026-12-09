@@ -10,16 +10,16 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Rotorm%C3%BChle
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Starker Verschleiß an den Prallwerkzeugen erfordert regelmäßigen Austausch. Die Umwandlung
       von Bewegungsenergie erzeugt Wärme und Lärm.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       Severe wear on the impact tools requires regular replacement. The conversion of kinetic
       energy generates heat and noise.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -12,15 +12,15 @@ parameters:
   - increase|conductivity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Nanocomposite
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Nanopartikel, die bei Bearbeitung, Abrieb oder Entsorgung freigesetzt werden, werfen
       Fragen zu Gesundheit und Umwelt auf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       Nanoparticles released during machining, abrasion or disposal raise health and environmental
       questions.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

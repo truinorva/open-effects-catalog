@@ -13,17 +13,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schmelzpunkt
   - https://en.wikipedia.org/wiki/Melting
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die Phasenumwandlung erfordert erhebliche Energiemengen in Form von Schmelzenthalpie.
       Flüssige Schmelzen neigen zu unkontrolliertem Fließen und können chemisch aggressive
       Reaktionen mit Behälterwandungen eingehen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       The phase transition demands substantial amounts of energy in the form of latent heat
       of fusion. Liquid melts tend to flow uncontrollably and can undergo chemically aggressive
       reactions with container walls.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

@@ -8,17 +8,17 @@ parameters:
   - change|orientation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Elektroporation
   - https://en.wikipedia.org/wiki/Electrorotation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Starke elektrische Felder führen zu lokaler Erwärmung der Flüssigkeit, was Konvektionsströmungen
       auslöst und Messergebnisse verfälscht. Zu hohe Spannung verändert zudem die Permeabilität
       von Zellmembranen oder zerstört das Untersuchungsobjekt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -61,7 +61,7 @@ text:
       Strong electric fields cause local heating of the liquid, triggering convection currents
       that distort measurement results. Excessively high voltage also alters cell membrane
       permeability or destroys the specimen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

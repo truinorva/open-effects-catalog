@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Haken_(Ger%C3%A4t)
   - https://en.wikipedia.org/wiki/Hook
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Ohne Sicherung kann die Last aushängen, wenn sie entlastet oder seitlich bewegt wird;
       deshalb haben Lasthaken Sicherungsfallen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       Without a safety catch the load can come off when it is unloaded or moved sideways;
       this is why load hooks have safety latches.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

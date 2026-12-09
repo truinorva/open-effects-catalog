@@ -9,16 +9,16 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Ausscheidungsh%C3%A4rtung
   - https://en.wikipedia.org/wiki/Precipitation_hardening
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Die Duktilität nimmt ab, und manche ausgehärteten Legierungen werden anfälliger für
       Spannungsrisskorrosion.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Ductility decreases, and some aged alloys become more susceptible to stress corrosion
       cracking.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

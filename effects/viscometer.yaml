@@ -10,16 +10,16 @@ parameters:
 uses:
   - viscosity
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Viskosimeter
   - https://en.wikipedia.org/wiki/Viscometer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       nur einen Wert bei unbestimmter Schergeschwindigkeit; dafür braucht man Rotationsviskosimeter
       mit definierter Scherung.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       a single value at an undefined shear rate; rotational viscometers with defined shear
       are needed instead.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

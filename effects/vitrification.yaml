@@ -12,16 +12,16 @@ parameters:
   - decrease|porosity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Vitrifizierung
   - https://en.wikipedia.org/wiki/Vitrification
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Das Einschmelzen erfordert viel Energie; bei der Kryokonservierung können die Schutzstoffe
       für Zellen giftig sein.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Melting requires a lot of energy; in cryopreservation the protective agents can be toxic
       to cells.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

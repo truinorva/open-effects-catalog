@@ -10,16 +10,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Pellistor
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Der kontinuierliche Heizbetrieb führt zu hoher Leistungsaufnahme und thermischer Alterung
       des Trägermaterials. Bei extrem hohen Gaskonzentrationen besteht das Risiko einer ungewollten
       Entzündung der Umgebungsatmosphäre.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
       Continuous heating causes high power consumption and thermal aging of the substrate
       material. Extremely high gas concentrations pose a risk of unintentionally igniting
       the surrounding atmosphere.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

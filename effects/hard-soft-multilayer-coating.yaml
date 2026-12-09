@@ -9,7 +9,7 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
 maturity: ''
@@ -17,7 +17,7 @@ sources:
   - https://en.wikipedia.org/wiki/Coating
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Ein Abscheideverfahren mit genauer Kontrolle der Lagendicke, meist PVD oder CVD.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       A deposition process with precise control of layer thickness, usually PVD or CVD.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

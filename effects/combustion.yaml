@@ -12,10 +12,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Combustion
   - https://doi.org/10.1016/j.pecs.2004.02.003
@@ -23,7 +23,7 @@ authors:
   - Felix Voss
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-25'
@@ -48,7 +48,7 @@ text:
       Unvollständige Reaktionen erzeugen toxisches Kohlenmonoxid und Ruß. Hohe Verbrennungstemperaturen
       führen an der Luft zur Bildung von Stickoxiden sowie zu starker thermischer Belastung
       der Bauteile.
-    kind: geprueft
+    kind: reviewed
     author: Felix Voss
     model: gemini-3.6-flash
     updated: '2026-11-22'
@@ -71,7 +71,7 @@ text:
       Incomplete reactions produce toxic carbon monoxide and soot. High combustion temperatures
       in atmospheric air cause the formation of nitrogen oxides and subject components to
       severe thermal stress.
-    kind: geprueft
+    kind: reviewed
     author: Felix Voss
     model: gemini-3.6-flash
     updated: '2026-11-22'

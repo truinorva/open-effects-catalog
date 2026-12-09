@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Abscherstift
   - https://en.wikipedia.org/wiki/Shear_pin
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Nach dem Auslösen muss das Teil ersetzt werden; Ermüdung kann es auch unterhalb der
       Grenzlast brechen lassen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       After it has failed, the part must be replaced; fatigue can make it break even below
       the limit load.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

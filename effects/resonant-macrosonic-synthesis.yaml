@@ -12,14 +12,14 @@ parameters:
 uses:
   - resonance
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources: []
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       der den Resonator genau in Resonanz anregt.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       the resonator exactly at resonance.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

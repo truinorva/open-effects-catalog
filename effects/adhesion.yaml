@@ -18,17 +18,17 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Adh%C3%A4sion
   - https://en.wikipedia.org/wiki/Adhesion
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -51,7 +51,7 @@ text:
       Unerwünschtes Anhaften von Bauteilen erfordert mechanische Abstreifer oder spezielle
       Trennmittel. Beim Lösen der Verbindung können Oberflächenbeschädigungen durch Materialausrisse
       entstehen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -73,7 +73,7 @@ text:
     sideEffects: >-
       Unwanted sticking of components requires mechanical scrapers or special release agents.
       Detaching the bond can cause surface damage due to material tearing.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

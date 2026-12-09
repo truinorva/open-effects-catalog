@@ -13,16 +13,16 @@ parameters:
   - increase|heat-capacity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Phasen%C3%BCbergang
   - https://en.wikipedia.org/wiki/Phase_transition
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       Volumensprünge beim Erstarren oder Verdampfen können Behälter sprengen oder Lunker im
       Gussteil verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -73,7 +73,7 @@ text:
     sideEffects: >-
       Volume jumps on solidification or evaporation can burst containers or cause shrinkage
       cavities in castings.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

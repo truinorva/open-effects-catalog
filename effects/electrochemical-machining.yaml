@@ -12,17 +12,17 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Electrochemical_machining
   - https://doi.org/10.1016/j.cja.2019.09.016
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Die salzhaltigen oder sauren Elektrolyte verursachen starke Korrosion an den Maschinenkomponenten.
       Zudem entstehen umweltbelastende Metallhydroxidschlämme, die aufwendig entsorgt werden
       müssen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'
@@ -67,7 +67,7 @@ text:
       The saline or acidic electrolytes cause severe corrosion on the machine components.
       Additionally, environmentally hazardous metal hydroxide sludges are generated, requiring
       costly disposal.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'

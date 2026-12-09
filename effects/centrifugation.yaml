@@ -12,17 +12,17 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Zentrifuge
   - https://en.wikipedia.org/wiki/Centrifugation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Es entstehen starke Vibrationen bei ungleichmäßiger Beladung sowie hohe Lärmemissionen.
       Die Reibung an der Luft erwärmt das Trenngut, was oft eine zusätzliche Kühlung oder
       den Betrieb im Vakuum erfordert.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       Strong vibrations occur in the event of uneven loading, alongside high noise emissions.
       Friction with the air heats the separated material, often requiring additional cooling
       or operation in a vacuum.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

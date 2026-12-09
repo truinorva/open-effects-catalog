@@ -11,14 +11,14 @@ parameters:
   - decrease|humidity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: kindheit
+maturity: infancy
 sources: []
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Zur Regeneration müssen die adsorbierten Gase durch Erwärmen oder Druckabsenkung wieder
       ausgetrieben werden, was Energie kostet.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       For regeneration, the adsorbed gases have to be driven off again by heating or lowering
       the pressure, which costs energy.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

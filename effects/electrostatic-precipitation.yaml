@@ -15,17 +15,17 @@ parameters:
   - increase|mass
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Electrostatic_precipitator
   - https://doi.org/10.1109/94.879357
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Die Gasentladung erzeugt unerwünschtes Ozon sowie Stickoxide. Zudem besteht bei brennbaren
       Stäuben oder Dämpfen die Gefahr von Funkenüberschlägen und Explosionen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       The electrical discharge generates unwanted ozone and nitrogen oxides. Flammable dusts
       or vapors also pose a risk of electrical arcing and explosions.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

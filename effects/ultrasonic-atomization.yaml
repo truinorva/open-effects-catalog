@@ -10,16 +10,16 @@ parameters:
   - decrease|size
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Ultrasonic_atomization
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Die Kavitation führt zu starkem Materialabtrag an der schwingenden Oberfläche. Zudem
       droht bei heißen Medien eine Überhitzung der temperaturempfindlichen piezoelektrischen
       Wandler.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Cavitation causes severe material erosion on the vibrating surface. Additionally, hot
       media pose a risk of overheating the temperature-sensitive piezoelectric transducers.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

@@ -13,10 +13,10 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sog_(Saugwirkung)
   - https://en.wikipedia.org/wiki/Suction
@@ -24,7 +24,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       In Flüssigkeiten droht Kavitation, die Bauteile durch implodierende Dampfblasen beschädigt.
       Zudem können flexible Leitungen unter dem äußeren Druck kollabieren.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-29'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       Cavitation threatens in liquids, damaging components through imploding vapor bubbles.
       Additionally, flexible hoses can collapse under the external pressure.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-29'

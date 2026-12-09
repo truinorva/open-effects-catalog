@@ -9,15 +9,15 @@ parameters:
   - stabilise|position
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Surface_of_constant_width
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
     sideEffects: >-
       Eine Zweipunkt-Durchmessermessung kann einen solchen Körper nicht von einer Kugel unterscheiden;
       Formfehler mit ungerader Zahl von Erhebungen bleiben so unentdeckt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
     sideEffects: >-
       A two-point diameter measurement cannot distinguish such a body from a sphere, so form
       errors with an odd number of lobes go undetected.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

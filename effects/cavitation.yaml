@@ -17,10 +17,10 @@ parameters:
   - increase|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kavitation
   - https://en.wikipedia.org/wiki/Cavitation
@@ -28,7 +28,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -52,7 +52,7 @@ text:
     sideEffects: >-
       Es entstehen starker Materialverschleiß durch Oberflächenermüdung, laute Strömungsgeräusche,
       Vibrationen sowie ein sinkender Wirkungsgrad von Strömungsmaschinen.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -75,7 +75,7 @@ text:
     sideEffects: >-
       It causes severe material wear due to surface fatigue, loud flow noise, vibrations,
       and a reduction in the efficiency of fluid machinery.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.6-flash
     updated: '2026-11-11'

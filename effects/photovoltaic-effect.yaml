@@ -10,16 +10,16 @@ parameters:
   - measure|brightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Photovoltaischer_Effekt
   - https://en.wikipedia.org/wiki/Photovoltaic_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Nicht umgewandelte Energie erwärmt die Zelle, und mit steigender Temperatur sinkt ihr
       Wirkungsgrad.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Energy that is not converted heats the cell, and its efficiency drops as temperature
       rises.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

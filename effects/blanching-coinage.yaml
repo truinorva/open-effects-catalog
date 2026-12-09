@@ -10,7 +10,7 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -18,7 +18,7 @@ sources:
   - https://en.wikipedia.org/wiki/Blanching_(coinage)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die silberreiche Schicht ist sehr dünn und nutzt sich im Umlauf ab, sodass das kupferreichere
       Metall darunter wieder zum Vorschein kommt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       The silver-rich layer is very thin and wears off in circulation, so the copper-richer
       metal underneath shows through again.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

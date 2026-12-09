@@ -12,17 +12,17 @@ parameters:
   - stabilise|state
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Emulsion
   - https://en.wikipedia.org/wiki/Emulsion
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Die Zugabe von Tensiden kann chemische Verunreinigungen verursachen oder unerwünschte
       Reaktionen in biologischen Systemen hervorrufen. Durch das Zusammenfließen der Tröpfchen
       altert das Gemisch und entmischt sich im Laufe der Zeit selbstständig.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       The addition of surfactants can cause chemical contamination or trigger unwanted reactions
       in biological systems. Due to the coalescence of the droplets, the mixture ages and
       separates spontaneously over time.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

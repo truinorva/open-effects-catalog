@@ -13,16 +13,16 @@ parameters:
 uses:
   - piston-compression
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Verdichter
   - https://en.wikipedia.org/wiki/Compressor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Bei Strömungsverdichtern begrenzt die Pumpgrenze den nutzbaren Betriebsbereich.
     sideEffects: >-
       Erwärmung des Gases, Lärm und bei ölgeschmierten Maschinen Ölnebel in der Druckluft.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Heating of the gas, noise and, in oil-lubricated machines, oil mist in the compressed
       air.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

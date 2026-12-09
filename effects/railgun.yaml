@@ -8,16 +8,16 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Railgun
   - https://en.wikipedia.org/wiki/Railgun
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       stark; Energiespeicher und Stromversorgung sind groß und schwer.
     sideEffects: >-
       Starke Wärmeentwicklung, Mündungsblitz durch Lichtbögen und elektromagnetische Störungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
       storage and power supply are large and heavy.
     sideEffects: >-
       Strong heat generation, muzzle flash from arcing and electromagnetic interference.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

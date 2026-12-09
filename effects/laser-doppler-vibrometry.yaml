@@ -10,16 +10,16 @@ parameters:
 uses:
   - laser
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Vibrometer
   - https://en.wikipedia.org/wiki/Laser_Doppler_vibrometer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Gemessen wird nur die Bewegungskomponente in Strahlrichtung; sehr raue oder dunkle Oberflächen
       liefern schwache Signale.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       Only the motion component along the beam is measured; very rough or dark surfaces give
       weak signals.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,15 +9,15 @@ parameters:
   - increase|friction
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: kindheit
+maturity: infancy
 sources:
   - https://en.wikipedia.org/wiki/Synthetic_setae
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     limits: >-
       Staub, starke Rauheit und Verschleiß der feinen Faserspitzen mindern die Haftung deutlich.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
     limits: >-
       Dust, high roughness and wear of the fine fibre tips reduce adhesion considerably.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

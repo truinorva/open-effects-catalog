@@ -9,7 +9,7 @@ parameters:
   - stabilise|pressure
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
 maturity: ''
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Mehrschichtfolien aus verschiedenen Werkstoffen lassen sich schlecht recyceln. Metallisierte
       Folien sind undurchsichtig und stören beim Erwärmen in der Mikrowelle.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Multilayer films made of different materials are hard to recycle. Metallised films are
       opaque and interfere with heating in a microwave oven.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

@@ -11,16 +11,16 @@ parameters:
   - increase|magnetism
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Ferromagnetismus
   - https://en.wikipedia.org/wiki/Ferromagnetism
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Das Ummagnetisieren im Wechselfeld verursacht Hystereseverluste und Erwärmung; Magnetostriktion
       erzeugt Brummen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Remagnetisation in alternating fields causes hysteresis losses and heating; magnetostriction
       produces hum.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,16 +10,16 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Pascalsches_Gesetz
   - https://en.wikipedia.org/wiki/Pascal%27s_law
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       oder Luft im System mindern die Wirkung.
     sideEffects: >-
       Hohe Drücke belasten Dichtungen und Leitungen, und unter Druck austretendes Öl ist gefährlich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       or air in the system reduce the effect.
     sideEffects: >-
       High pressures stress seals and lines, and oil escaping under pressure is dangerous.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

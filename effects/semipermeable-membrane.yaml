@@ -10,16 +10,16 @@ parameters:
 uses:
   - osmosis
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Semipermeabilit%C3%A4t
   - https://en.wikipedia.org/wiki/Semipermeable_membrane
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Ablagerungen und Bewuchs (Fouling) verstopfen die Oberfläche, und manche Membranen vertragen
       weder Chlor noch extreme pH-Werte.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Deposits and biological growth (fouling) clog the surface, and some membranes tolerate
       neither chlorine nor extreme pH.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

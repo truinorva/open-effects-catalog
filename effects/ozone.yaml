@@ -12,16 +12,16 @@ parameters:
 uses:
   - redox-reaction
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Ozon
   - https://en.wikipedia.org/wiki/Ozone
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Ozon reizt schon in geringer Konzentration die Atemwege, greift Gummi und manche Kunststoffe
       an und kann in bromidhaltigem Wasser Bromat bilden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Even at low concentrations ozone irritates the airways, attacks rubber and some plastics,
       and can form bromate in bromide-containing water.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

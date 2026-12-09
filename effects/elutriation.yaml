@@ -10,10 +10,10 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schl%C3%A4mmen
   - https://en.wikipedia.org/wiki/Elutriation
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Das Fluid verdünnt die getrennten Feststoffe stark und erfordert nachgelagerte Entwässerungs-
       oder Trocknungsschritte. Feststoffpartikel können durch Abrasion die Anlagenkanäle verschleißen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -61,7 +61,7 @@ text:
     sideEffects: >-
       The fluid heavily dilutes the separated solids, requiring downstream dewatering or drying
       procedures. Solid particles can cause abrasive wear in processing channels.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

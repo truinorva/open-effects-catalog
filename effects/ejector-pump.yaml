@@ -13,17 +13,17 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Injector
   - https://doi.org/10.1007/s10556-005-0063-0
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Die Durchmischung von Treib- und Saugfluid erfordert bei Trennwunsch einen hohen Aufwand.
       Die Umwandlung von Geschwindigkeits- in Druckenergie erzeugt hohe Schallpegel.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       Mixing the motive and suction fluids necessitates complex separation processes if the
       components must be recovered pure. Converting velocity energy back into static pressure
       generates high noise levels.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -10,17 +10,17 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kaltverschwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Plastic_welding
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Freigesetzte Lösungsmitteldämpfe erfordern Schutzmaßnahmen am Arbeitsplatz und ausreichende
       Belüftung. Der Trocknungsschwund der aufgeweichten Zone kann Eigenspannungen oder Verzug
       im Werkstück hervorrufen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Released solvent vapors demand workplace safety measures and proper ventilation. Shrinkage
       during drying of the softened zone can induce residual stresses or warping in the component.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

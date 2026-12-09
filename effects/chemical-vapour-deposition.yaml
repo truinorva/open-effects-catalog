@@ -16,10 +16,10 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Chemische_Gasphasenabscheidung
   - https://en.wikipedia.org/wiki/Chemical_vapor_deposition
@@ -27,7 +27,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -50,7 +50,7 @@ text:
     sideEffects: >-
       Aus den gasförmigen Edukten entstehen teils korrosive oder giftige Abgase. Unbeabsichtigte
       Reaktionen direkt im Gasraum führen zur Bildung unerwünschter Partikel.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Process exhaust often contains corrosive or toxic gaseous by-products. Unintended chemical
       reactions within the gas phase can generate unwanted particles.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

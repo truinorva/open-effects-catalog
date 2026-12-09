@@ -10,7 +10,7 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -19,7 +19,7 @@ sources:
   - https://en.wikipedia.org/wiki/Membrane_technology
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die Membranflüssigkeit kann allmählich in die wässrigen Phasen ausgewaschen werden,
       was die Langzeitstabilität begrenzt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       The membrane liquid can gradually be washed out into the aqueous phases, which limits
       long-term stability.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

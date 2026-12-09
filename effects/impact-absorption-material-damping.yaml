@@ -10,16 +10,16 @@ parameters:
   - decrease|speed
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Impact_attenuator
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Die umgewandelte Bewegungsenergie führt zur Erwärmung der Bauteile. Einmalig verformte
       Strukturen müssen nach dem Kontakt vollständig ausgetauscht werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       The converted kinetic energy leads to component heating. Permanently deformed structures
       require complete replacement after contact.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

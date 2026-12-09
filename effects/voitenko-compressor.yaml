@@ -11,7 +11,7 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -19,7 +19,7 @@ sources:
   - https://en.wikipedia.org/wiki/Voitenko_compressor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -35,7 +35,7 @@ text:
     conditions: Sprengstoff und ein dafür zugelassenes Versuchsgelände.
     limits: Die Anordnung wird bei jedem Versuch zerstört.
     sideEffects: Druckwelle und Splitter erfordern umfangreiche Schutzmaßnahmen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -50,7 +50,7 @@ text:
     conditions: High explosives and a test site approved for them.
     limits: The setup is destroyed in every shot.
     sideEffects: Blast and fragments require extensive safety measures.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

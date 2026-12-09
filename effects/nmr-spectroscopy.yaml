@@ -8,10 +8,10 @@ parameters:
   - measure|magnetism
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kernspinresonanzspektroskopie
   - https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance_spectroscopy
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Der Betrieb erfordert eine dauerhafte Kühlung supraleitender Magnete mit flüssigem Helium
       und Stickstoff. Das starke Magnetfeld schränkt den Betrieb elektronischer Geräte im
       Raum ein.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Operation demands continuous cooling of superconducting magnets using liquid helium
       and nitrogen. High magnetic fields restrict the usage of electronic equipment inside
       the room.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

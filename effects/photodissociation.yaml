@@ -10,16 +10,16 @@ parameters:
   - decrease|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Photolyse
   - https://en.wikipedia.org/wiki/Photodissociation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Lichtempfindliche Stoffe wie manche Arzneimittel, Farbstoffe und Lebensmittelinhaltsstoffe
       zersetzen sich, wenn sie nicht vor Licht geschützt werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Light-sensitive substances such as some drugs, dyes and food components decompose unless
       protected from light.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

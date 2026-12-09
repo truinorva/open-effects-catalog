@@ -8,6 +8,8 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import import_tcg_curation as itc  # noqa: E402
+import pytest  # noqa: E402
+import upstream_ids  # noqa: E402
 
 IDS = itc.load_vocabulary()
 DOMAINS = {"Physik": {"id": "Physik", "de": "Physik", "en": "Physics"}}
@@ -38,12 +40,14 @@ def test_machine_draft_maps_like_the_curation_export() -> None:
     assert entry["home"] == "move|liquid"
     assert entry["functions"] == ["heat|liquid", "move|liquid"]
     assert entry["parameters"] == ["change|position", "increase|temperature"]
-    assert entry["domain"] == {"id": "Physik", "de": "Physik", "en": "Physics"}
+    # The curation page writes these ids in German; the catalog's are English
+    assert entry["domain"] == {"id": "physics", "de": "Physik", "en": "Physics"}
+    assert entry["maturity"] == "widespread"
     assert entry["sources"] == ["https://en.wikipedia.org/wiki/A", "https://de.wikipedia.org/wiki/B"]
     assert entry["origin"] == "triz-consulting"
-    assert entry["review"] == {"status": "ungeprueft", "by": [], "date": ""}
+    assert entry["review"] == {"status": "unreviewed", "by": [], "date": ""}
     assert list(entry["text"]) == ["de", "en"]
-    assert entry["text"]["de"]["kind"] == "maschinell"
+    assert entry["text"]["de"]["kind"] == "machine"
     assert entry["text"]["de"]["model"] == "gemini-3.6-flash"
     # A machine text names no author, so the entry has none either.
     assert entry["authors"] == [] and entry["text"]["de"]["author"] == ""
@@ -56,6 +60,15 @@ def test_a_person_who_read_or_wrote_the_text_is_named() -> None:
     assert entry is not None
     assert entry["authors"] == ["Ada Example"]
     assert entry["text"]["en"]["author"] == "Ada Example"
+    assert entry["text"]["de"]["kind"] == "original" and entry["text"]["en"]["kind"] == "reviewed"
+
+
+def test_an_id_without_an_english_id_stops_the_import() -> None:
+    optics = {"Optik": {"id": "Optik", "de": "Optik", "en": "Optics"}}
+    with pytest.raises(upstream_ids.UnknownUpstreamId, match="domain id"):
+        itc.to_entry(candidate(domaene="Optik"), [version("en")], optics, IDS, [])
+    with pytest.raises(upstream_ids.UnknownUpstreamId, match="maturity"):
+        itc.to_entry(candidate(reife="ausgereift"), [version("en")], DOMAINS, IDS, [])
 
 
 def test_unknown_cells_and_wrong_directions_are_dropped_with_a_warning() -> None:
@@ -84,10 +97,10 @@ def test_an_outdated_translation_is_left_out() -> None:
 
 
 def test_only_ai_drafts_of_this_repository_may_be_replaced() -> None:
-    draft = {"authors": [], "review": {"status": "ungeprueft"},
-             "text": {"de": {"kind": "maschinell"}, "en": {"kind": "maschinell"}}}
+    draft = {"authors": [], "review": {"status": "unreviewed"},
+             "text": {"de": {"kind": "machine"}, "en": {"kind": "machine"}}}
     assert itc.is_ai_draft(draft)
     assert not itc.is_ai_draft({**draft, "origin": "triz-consulting"})
     assert not itc.is_ai_draft({**draft, "authors": ["Ada Example"]})
-    assert not itc.is_ai_draft({**draft, "review": {"status": "geprueft"}})
+    assert not itc.is_ai_draft({**draft, "review": {"status": "reviewed"}})
     assert not itc.is_ai_draft({**draft, "text": {"de": {"kind": "original"}}})

@@ -16,13 +16,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Coulter-Z%C3%A4hler
   - https://en.wikipedia.org/wiki/Coulter_counter
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Passieren zwei Teilchen gleichzeitig die Öffnung, werden sie als ein großes gezählt,
       und sehr große Teilchen verstopfen die Öffnung.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       If two particles pass the aperture at the same time they are counted as one large particle,
       and very large particles block the aperture.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

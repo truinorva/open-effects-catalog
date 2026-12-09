@@ -18,10 +18,10 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - >-
     https://www.ksb.com/de-global/kreiselpumpenlexikon/artikel/drallstroemung-1076376
@@ -29,7 +29,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -51,7 +51,7 @@ text:
       Der Strömungswiderstand steigt deutlich an, was einen höheren Druckverlust im System
       verursacht und stärkere Pumpen oder Gebläse erfordert. Zudem können asymmetrische Wirbel
       zu Vibrationen und erhöhtem Verschleiß an den Rohrwandungen führen.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -73,7 +73,7 @@ text:
       The flow resistance increases significantly, causing a higher pressure drop in the system
       and requiring stronger pumps or blowers. Additionally, asymmetric vortices can lead
       to vibrations and increased wear on the pipe walls.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

@@ -8,17 +8,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Brechung_(Physik)
   - https://en.wikipedia.org/wiki/Refraction
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Wellenspezifische Geschwindigkeitsunterschiede bewirken Farbabweichungen. Grenzflächen
       erzeugen unerwünschte Reflexionsverluste.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Wavelength-dependent speed variations induce chromatic aberrations. Interfaces cause
       unwanted reflection losses.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

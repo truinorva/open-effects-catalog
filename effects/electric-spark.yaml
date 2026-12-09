@@ -12,16 +12,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Funke_(Entladung)
   - https://en.wikipedia.org/wiki/Electric_spark
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Elektromagnetische Störungen, Elektrodenverschleiß und Zündgefahr in explosionsfähiger
       Atmosphäre.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     limits: ''
     sideEffects: >-
       Electromagnetic interference, electrode wear and ignition hazard in explosive atmospheres.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

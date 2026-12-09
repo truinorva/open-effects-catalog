@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Organische_Leuchtdiode
   - https://en.wikipedia.org/wiki/OLED
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Blaue Emitter altern schneller als rote und grüne, und die Leuchtdichte nimmt mit der
       Betriebsdauer ab.
     sideEffects: Lange gezeigte, unbewegte Bildinhalte können sich einbrennen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       Blue emitters age faster than red and green ones, and luminance decreases with operating
       time.
     sideEffects: Static image content shown for long periods can burn in.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

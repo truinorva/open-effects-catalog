@@ -10,17 +10,17 @@ parameters:
   - increase|viscosity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Emulsion
   - https://en.wikipedia.org/wiki/Emulsion
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Während des Umschlagpunkts steigt die Viskosität extrem an, was den Durchmischungsaufwand
       und den Energiebedarf des Rührwerks stark erhöht. Unvollständige Umwandlungen führen
       zu unerwünschten Mehrfach-Emulsionen mit schwankenden Produkteigenschaften.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       The viscosity spikes sharply at the inversion point, substantially increasing the stirring
       effort and power demand. Incomplete transitions result in unwanted multiple emulsions
       with inconsistent product properties.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

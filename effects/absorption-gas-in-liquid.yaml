@@ -21,7 +21,7 @@ parameters:
   - increase|solubility
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -31,7 +31,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -56,7 +56,7 @@ text:
       Die Flüssigkeit kann sauer und korrosiv werden, etwa durch gelöstes CO₂ oder SO₂. Sinkt
       der Druck, perlt gelöstes Gas plötzlich aus und verursacht Schaum oder Gasblasen in
       Pumpen und Leitungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -82,7 +82,7 @@ text:
       The liquid can become acidic and corrosive, for example from dissolved CO₂ or SO₂. When
       the pressure drops, dissolved gas suddenly comes out of solution and causes foam or
       gas bubbles in pumps and pipes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

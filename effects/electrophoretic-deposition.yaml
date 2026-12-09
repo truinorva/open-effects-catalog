@@ -10,16 +10,16 @@ parameters: []
 uses:
   - electrophoresis
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Elektrophoretische_Abscheidung
   - https://en.wikipedia.org/wiki/Electrophoretic_deposition
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       In wässrigen Bädern entstehen an den Elektroden Gasblasen, die Poren verursachen können;
       die Schicht muss meist noch eingebrannt oder gesintert werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       In aqueous baths, gas bubbles form at the electrodes and can cause pores; the layer
       usually still has to be baked or sintered.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

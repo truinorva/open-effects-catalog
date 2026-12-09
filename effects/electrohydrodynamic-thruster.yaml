@@ -10,16 +10,16 @@ parameters:
 uses:
   - electrohydrodynamic-ehd-flow
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Lifter_(Flugger%C3%A4t)
   - https://en.wikipedia.org/wiki/Ion-propelled_aircraft
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
     limits: >-
       Schub je Leistung und je Fläche sind gering; im Vakuum funktioniert der Antrieb nicht.
     sideEffects: Ozonbildung durch die Koronaentladung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
     limits: >-
       Thrust per unit power and per unit area is low; the drive does not work in a vacuum.
     sideEffects: Ozone formation by the corona discharge.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

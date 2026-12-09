@@ -8,16 +8,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Thermal_conductivity_detector
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Das Messgas erwärmt sich beim Passieren des Sensors leicht. Ist die Wärmeleitfähigkeit
       von Zielgas und Trägergas sehr ähnlich, sinkt das Ausgangssignal ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -61,7 +61,7 @@ text:
     sideEffects: >-
       The sample gas experiences minor heating while passing through the sensor. Signal output
       drops if the thermal conductivities of the target gas and carrier gas are nearly identical.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -12,10 +12,10 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Wasserstrahlschneiden
   - https://en.wikipedia.org/wiki/Water_jet_cutter
@@ -23,7 +23,7 @@ authors:
   - Jonathan Pfarherr
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-25'
@@ -48,7 +48,7 @@ text:
       Abrasivmittel, Wasser und Abtragpartikel fallen als Schlamm an, der entsorgt oder aufbereitet
       werden muss. Das Mischrohr verschleißt durch den Partikelkontakt stark. Der Prozess
       ist laut, und Abrasivkörner können sich in der Schnittfläche einbetten.
-    kind: geprueft
+    kind: reviewed
     author: Jonathan Pfarherr
     model: gemini-3.6-flash
     updated: '2026-11-13'
@@ -71,7 +71,7 @@ text:
       Abrasive, water and removed particles accumulate as slurry that must be disposed of
       or reprocessed. The mixing tube wears heavily due to particle contact. The process is
       loud, and abrasive grains can become embedded in the cut surface.
-    kind: geprueft
+    kind: reviewed
     author: Jonathan Pfarherr
     model: gemini-3.6-flash
     updated: '2026-11-13'

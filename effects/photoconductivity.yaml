@@ -10,15 +10,15 @@ parameters:
   - measure|brightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://en.wikipedia.org/wiki/Photoconductivity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Cadmiumsulfid-Fotowiderstände enthalten giftiges Cadmium; ihre Verwendung ist in der
       EU durch die RoHS-Richtlinie eingeschränkt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Cadmium sulphide photoresistors contain toxic cadmium; their use is restricted in the
       EU by the RoHS directive.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

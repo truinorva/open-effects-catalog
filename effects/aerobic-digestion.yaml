@@ -11,15 +11,15 @@ parameters:
 uses:
   - aeration
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Aerobic_digestion
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Der Abbau setzt Wärme frei; in gut gedämmten Reaktoren erreicht der Schlamm dadurch
       Temperaturen, bei denen Krankheitserreger absterben.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Decomposition releases heat; in well-insulated reactors the sludge thereby reaches temperatures
       at which pathogens die.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

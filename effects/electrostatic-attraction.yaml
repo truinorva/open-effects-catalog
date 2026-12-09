@@ -10,10 +10,10 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Elektrostatik
   - https://en.wikipedia.org/wiki/Coulomb's_law
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Ungewollte Staubanziehung verschmutzt Oberflächen dauerhaft. Funkenbildung erzeugt eine
       akute Brand- und Explosionsgefahr in staubigen oder gasbelasteten Umgebungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Unwanted dust attraction permanently contaminates surfaces. Spark formation creates
       an acute risk of fire and explosion in dusty or gas-laden environments.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'

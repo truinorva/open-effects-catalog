@@ -8,16 +8,16 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Gau%C3%9Fgewehr
   - https://en.wikipedia.org/wiki/Coilgun
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       die Geschossposition abgestimmte Zeitsteuerung.
     limits: Der Wirkungsgrad einfacher Aufbauten liegt oft nur bei wenigen Prozent.
     sideEffects: Starke Erwärmung der Spulen und hohe Spannungen in der Schaltung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       to the projectile position.
     limits: The efficiency of simple setups is often only a few per cent.
     sideEffects: Strong heating of the coils and high voltages in the circuit.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

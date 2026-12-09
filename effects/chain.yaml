@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kette
   - https://en.wikipedia.org/wiki/Chain
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Verschleiß in den Gelenken längt die Kette, sodass sie nicht mehr richtig in die Kettenräder
       greift; bei hohen Geschwindigkeiten verursacht der Polygoneffekt Schwingungen.
     sideEffects: Geräusche und Schmierbedarf an den Gelenken.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       Joint wear elongates the chain so that it no longer meshes properly with the sprockets;
       at high speeds the polygon effect causes vibrations.
     sideEffects: Noise and the need to lubricate the joints.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,16 +9,16 @@ parameters: []
 uses:
   - absorption-of-electromagnetic-radiation
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/K%C3%BCnstliche_Photosynthese
   - https://en.wikipedia.org/wiki/Artificial_photosynthesis
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Bei der Wasserspaltung entsteht ein explosives Gemisch, wenn Wasserstoff und Sauerstoff
       nicht getrennt abgeführt werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Water splitting produces an explosive mixture if hydrogen and oxygen are not removed
       separately.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

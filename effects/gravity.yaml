@@ -12,16 +12,16 @@ parameters:
   - measure|mass
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Gravitation
   - https://en.wikipedia.org/wiki/Gravity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       die Beschleunigung mit etwa 9,81 m/s² fest vorgegeben, eine stärkere Wirkung erfordert
       Zentrifugen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       It is very weak compared with electric and magnetic forces; on Earth the acceleration
       is fixed at about 9.81 m/s², and a stronger effect requires centrifuges.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

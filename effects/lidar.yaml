@@ -13,16 +13,16 @@ parameters:
 uses:
   - laser
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Lidar
   - https://en.wikipedia.org/wiki/Lidar
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Leistungsstarke Systeme müssen so ausgelegt werden, dass sie die Augensicherheit nicht
       gefährden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       Fog, rain, snow and dust attenuate and scatter the beam and shorten the range; reflective
       or very dark surfaces give weak echoes.
     sideEffects: High-power systems must be designed so as not to endanger eye safety.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,15 +11,15 @@ parameters:
 uses:
   - vacuum
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Vacuum_metallurgy
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     limits: Aufwendige und teure Anlagen.
     sideEffects: >-
       Legierungselemente mit hohem Dampfdruck wie Mangan verdampfen teilweise mit.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
     sideEffects: >-
       Alloying elements with high vapour pressure, such as manganese, partly evaporate as
       well.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

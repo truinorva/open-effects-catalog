@@ -10,10 +10,10 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Magnetumformung
   - https://en.wikipedia.org/wiki/Electromagnetic_forming
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Extrem hohe mechanische Wechselbelastungen führen zu raschem Verschleiß und eventuellem
       Bersten der Feldspulen. Die abrupten Entladevorgänge erzeugen starke elektromagnetische
       Störimpulse sowie erhebliche Lärmemissionen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -70,7 +70,7 @@ text:
       Extremely high mechanical stress cycles lead to rapid wear and potential bursting of
       the field coils. The abrupt discharge processes generate strong electromagnetic interference
       pulses and significant noise.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

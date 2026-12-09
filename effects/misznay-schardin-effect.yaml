@@ -9,15 +9,15 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Misnay%E2%80%93Schardin_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Ein so erzeugtes Projektil durchschlägt weniger Material als der Stachel einer Hohlladung,
       wirkt dafür aber noch über deutlich größere Abstände.
     sideEffects: Druckwelle und Splitter der Detonation gefährden die Umgebung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       remains effective over considerably larger distances.
     sideEffects: >-
       The blast wave and fragments of the detonation endanger the surroundings.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

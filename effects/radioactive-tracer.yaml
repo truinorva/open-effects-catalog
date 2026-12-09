@@ -13,16 +13,16 @@ parameters:
 uses:
   - radioactive-decay
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Tracer_(Nuklearmedizin)
   - https://en.wikipedia.org/wiki/Radioactive_tracer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Strahlenbelastung für Patienten, Personal und Umwelt sowie radioaktiv kontaminierte
       Abfälle.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Radiation exposure of patients, staff and the environment, and radioactively contaminated
       waste.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,10 +11,10 @@ parameters:
   - increase|viscosity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Polymerisation
   - https://en.wikipedia.org/wiki/Polymerization
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Stark exotherme Reaktionsverläufe führen ohne ausreichende Kühlung zu unkontrollierter
       Wärmeentwicklung oder Explosionen. Die Abtrennung von Lösungsmitteln oder Restmonomeren
       erfordert aufwendige Nachbearbeitungsschritte.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
       Highly exothermic reaction pathways lead to uncontrolled heat buildup or explosions
       without adequate cooling. The separation of solvents or residual monomers requires extensive
       post-processing steps.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

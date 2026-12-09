@@ -8,16 +8,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schallbrechung
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Fehlausrichtungen von akustischen Fokuszonen entstehen, wenn unbekannte Temperaturgradienten
       im Ausbreitungsraum das Schallsignal unvorhersehbar ablenken.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Misalignment of acoustic focal zones occurs when unknown temperature gradients along
       the propagation path deflect the sound signal unpredictably.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -11,16 +11,16 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Graphen
   - https://en.wikipedia.org/wiki/Graphene
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Großflächiges, fehlerfreies Graphen ist teuer herzustellen; ohne Bandlücke eignet es
       sich nicht direkt als Schaltmaterial für Transistoren.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Large-area, defect-free graphene is expensive to make; lacking a band gap, it is not
       directly suitable as a switching material for transistors.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

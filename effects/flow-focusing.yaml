@@ -11,16 +11,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Flow_focusing
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Hohe Pumpleistungen und präzise Drucksteuerungen sind erforderlich, um Verunreinigungen
       der Auslassöffnung durch Verstopfen oder Abreißen der Strömung zu vermeiden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       High pumping capacities and precise pressure controls are required to prevent clogging
       of the exit orifice or disruption of the flow regime.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

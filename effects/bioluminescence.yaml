@@ -11,16 +11,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Biolumineszenz
   - https://en.wikipedia.org/wiki/Bioluminescence
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     limits: >-
       Die Lichtstärke ist gering und reicht für Beleuchtungszwecke praktisch nicht aus.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
     limits: >-
       The light intensity is low and practically insufficient for illumination.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

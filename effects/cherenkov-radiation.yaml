@@ -9,10 +9,10 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Tscherenkow-Strahlung
   - https://en.wikipedia.org/wiki/Cherenkov_radiation
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Die freiwerdende Strahlung erzeugt bei optischen Nachweissystemen ein störendes Untergrundsignal.
       Zudem verursacht die kontinuierliche Energieabgabe eine Alterung des durchstrahlten
       Trägermaterials.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
       The emitted radiation generates unwanted background noise in optical detection systems.
       Furthermore, the continuous release of energy causes degradation of the irradiated host
       material.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

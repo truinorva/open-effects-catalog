@@ -7,7 +7,7 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
 maturity: ''
@@ -16,7 +16,7 @@ sources:
   - https://en.wikipedia.org/wiki/Fullerene
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Herstellung und Reinigung sind teuer; in organischen Solarzellen werden Fullerene zunehmend
       durch andere Akzeptoren ersetzt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Production and purification are expensive; in organic solar cells fullerenes are increasingly
       being replaced by other acceptors.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

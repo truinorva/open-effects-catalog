@@ -14,13 +14,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Beh%C3%A4lter
   - https://en.wikipedia.org/wiki/Container
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Stoffe aus der Behälterwand können in den Inhalt übergehen, und eingeschlossene Gase
       können bei Erwärmung gefährlichen Überdruck aufbauen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Substances from the container wall can migrate into the contents, and enclosed gases
       can build up dangerous overpressure when heated.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

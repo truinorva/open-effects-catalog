@@ -11,16 +11,16 @@ parameters:
 uses:
   - centrifugal-force
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Rotationsbeschichtung
   - https://en.wikipedia.org/wiki/Spin_coating
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Nur für flache Substrate begrenzter Größe geeignet; am Rand bildet sich oft ein dickerer
       Wulst.
     sideEffects: Der größte Teil der Lösung wird abgeschleudert und geht verloren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Suitable only for flat substrates of limited size; a thicker bead often forms at the
       edge.
     sideEffects: Most of the solution is flung off and lost.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

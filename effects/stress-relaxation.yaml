@@ -9,16 +9,16 @@ parameters:
   - decrease|pressure
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Spannungsrelaxation
   - https://en.wikipedia.org/wiki/Stress_relaxation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Vorgespannte Verbindungen verlieren an Klemmkraft: Schrauben lockern sich, Dichtungen
       und O-Ringe dichten schlechter.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
     limits: ''
     sideEffects: >-
       Preloaded joints lose clamping force: bolts loosen, gaskets and O-rings seal less well.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

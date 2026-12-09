@@ -10,16 +10,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Festelektrolyt
   - https://en.wikipedia.org/wiki/Fast-ion_conductor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Bei Raumtemperatur ist die Leitfähigkeit vieler Festelektrolyte zu gering; die Grenzflächen
       zu den Elektroden erhöhen den Widerstand.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
       At room temperature, the conductivity of many solid electrolytes is too low; the interfaces
       with the electrodes add resistance.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

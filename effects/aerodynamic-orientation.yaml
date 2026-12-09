@@ -9,16 +9,16 @@ parameters:
   - change|orientation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Str%C3%B6mungswiderstand
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Es können anhaltende Pendelbewegungen oder Flattern auftreten, die zu Materialermüdung
       führen. Zudem steigt der mechanische Platzbedarf durch den benötigten Schwenkbereich
       des Körpers.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -66,7 +66,7 @@ text:
       Persistent oscillations or fluttering can occur, leading to material fatigue. Additionally,
       the mechanical space requirement increases due to the necessary swivel range of the
       body.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

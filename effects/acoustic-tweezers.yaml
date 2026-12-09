@@ -13,15 +13,15 @@ uses:
   - acoustic-radiation-pressure
   - acoustic-streaming
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: wachstum
+maturity: growth
 sources:
   - https://en.wikipedia.org/wiki/Acoustic_tweezers
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       im Nanometerbereich lassen sich nur schwer festhalten.
     sideEffects: >-
       Bei zu hoher Leistung erwärmt sich die Probe, was empfindliche Zellen schädigen kann.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       Positioning precision is limited by the wavelength, and very small objects in the nanometre
       range are hard to hold.
     sideEffects: Too much power heats the sample, which can damage sensitive cells.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -12,17 +12,17 @@ parameters:
   - measure|quantity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kapazitiver_Sensor
   - https://en.wikipedia.org/wiki/Capacitive_sensing
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
       Die Schaltung reagiert empfindlich auf elektromagnetische Störfelder aus der Umgebung,
       was aufwendige Abschirmungen erfordert. Zudem können parasitäre Kapazitäten der Zuleitungen
       das Messergebnis verfälschen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -74,7 +74,7 @@ text:
       The circuitry is highly sensitive to electromagnetic interference from the environment,
       requiring complex shielding. Furthermore, parasitic capacitances in the supply lines
       can distort the measurement results.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

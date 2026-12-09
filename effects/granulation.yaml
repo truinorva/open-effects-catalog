@@ -11,17 +11,17 @@ parameters:
   - increase|size
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Granulation
   - https://doi.org/10.1016/j.ces.2005.02.028
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Feuchtgranulate erfordern energieintensive Trocknungsschritte. Bei Trockengranulaten
       entsteht feiner Abrieb, der erneut verarbeitet werden muss.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Wet granules require energy-intensive drying steps. Dry granules generate fine dust
       abrasion that requires reprocessing.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

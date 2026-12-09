@@ -12,16 +12,16 @@ parameters:
 uses:
   - exothermic-reaction
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kompost
   - https://en.wikipedia.org/wiki/Compost
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Holzige, ligninreiche Bestandteile werden nur langsam abgebaut; der Vorgang dauert Wochen
       bis Monate.
     sideEffects: Bei Sauerstoffmangel entstehen Gerüche sowie Methan und Lachgas.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
     limits: >-
       Woody, lignin-rich material breaks down only slowly; the process takes weeks to months.
     sideEffects: Lack of oxygen produces odours as well as methane and nitrous oxide.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

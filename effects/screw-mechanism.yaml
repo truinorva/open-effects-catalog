@@ -13,16 +13,16 @@ parameters:
 uses:
   - friction
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Gewinde
   - https://en.wikipedia.org/wiki/Screw_mechanism
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Reibung erzeugt Wärme und Verschleiß, Umkehrspiel begrenzt die Positioniergenauigkeit,
       und Schraubverbindungen können sich unter Vibration lösen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Friction generates heat and wear, backlash limits positioning accuracy, and screwed
       joints can loosen under vibration.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

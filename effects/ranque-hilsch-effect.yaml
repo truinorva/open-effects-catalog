@@ -11,16 +11,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Wirbelrohr
   - https://en.wikipedia.org/wiki/Vortex_tube
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Der energetische Wirkungsgrad ist im Vergleich zu Kältemaschinen niedrig; die erreichbare
       Temperaturabsenkung hängt stark vom Eingangsdruck und vom Kaltluftanteil ab.
     sideEffects: Hoher Druckluftverbrauch und laute Strömungsgeräusche.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       Energy efficiency is low compared with refrigeration machines; the achievable temperature
       drop depends strongly on inlet pressure and cold fraction.
     sideEffects: High compressed-air consumption and loud flow noise.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

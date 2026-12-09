@@ -9,17 +9,17 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hochfrequenz-Chirurgie
   - https://en.wikipedia.org/wiki/Electrocoagulation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Auf den Elektrodenoberflächen bilden sich passivierende Deckschichten, die den Stromfluss
       hemmen und eine kontinuierliche Umpolung erfordern. Zudem verbrauchen sich die Anoden
       durch das stetige Auflösen des Metalls.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       Passivating layers form on the electrode surfaces, inhibiting current flow and requiring
       continuous polarity reversal. Additionally, the anodes are consumed due to the ongoing
       dissolution of the metal.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

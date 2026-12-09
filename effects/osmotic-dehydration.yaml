@@ -14,16 +14,16 @@ parameters:
   - increase|density
 uses: []
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Osmotic_dehydration
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Eigene Inhaltsstoffe wie Vitamine, Mineralien und Aromen waschen sich aus den Zellen
       in die Lösung aus. Zudem verändert der unkontrollierte Einstrom des Osmosemittels den
       Geschmack des Endprodukts.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -67,7 +67,7 @@ text:
       Endogenous substances such as vitamins, minerals, and flavors leach from the cells into
       the solution. Additionally, the uncontrolled influx of the osmotic agent alters the
       taste of the final product.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

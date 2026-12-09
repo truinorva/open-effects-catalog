@@ -10,16 +10,16 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Chemischer_Transport
   - https://en.wikipedia.org/wiki/Chemical_transport_reaction
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       bis Wochen dauern.
     sideEffects: >-
       Transportmittel wie Halogene oder Kohlenmonoxid sind korrosiv bzw. giftig.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       Transport rates are usually low, so deposition and crystal growth take hours to weeks.
     sideEffects: >-
       Transport agents such as halogens or carbon monoxide are corrosive or toxic.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

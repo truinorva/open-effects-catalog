@@ -10,10 +10,10 @@ parameters:
   - increase|vibration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Siebmaschine
 authors:
@@ -21,7 +21,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -50,7 +50,7 @@ text:
       ab und muss in Intervallen erneuert werden, dabei weiten sich die Maschen und der Trennschnitt
       wandert. Reibung am Schüttgut erzeugt Abrieb und Staub, den eine Absaugung erfassen
       muss.
-    kind: geprueft
+    kind: reviewed
     author: Till Wersig
     model: gemini-3.6-flash
     updated: '2026-11-11'
@@ -79,7 +79,7 @@ text:
       The screen media wears out and must be replaced periodically, during which the mesh
       expands and the cut point shifts. Friction on the bulk material generates abrasion and
       dust, which must be captured by an extraction system.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.6-flash
     updated: '2026-11-11'

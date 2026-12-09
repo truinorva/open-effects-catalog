@@ -9,16 +9,16 @@ parameters:
 uses:
   - sedimentation
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Dichte
   - https://en.wikipedia.org/wiki/Density
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Verluste und Aufbereitung des Trennmediums, wobei manche Schwerflüssigkeiten giftig
       sind.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       end up in the wrong fraction depending on their average density.
     sideEffects: >-
       Losses and recovery of the separating medium, and some heavy liquids are toxic.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

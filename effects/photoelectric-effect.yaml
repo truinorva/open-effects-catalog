@@ -15,10 +15,10 @@ parameters:
   - measure|quantity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Photoelektrischer_Effekt
   - https://en.wikipedia.org/wiki/Photoelectric_effect
@@ -26,7 +26,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -50,7 +50,7 @@ text:
       Ausgelöste Ladungsträger erzeugen auf isolierenden Oberflächen elektrostatische Aufladungen,
       die nachfolgende Emissionen hemmen. Hochfrequente Strahlung führt zu einer thermischen
       Belastung des Bestrahlungsguts.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -73,7 +73,7 @@ text:
       Liberated charge carriers generate electrostatic charges on insulating surfaces, which
       inhibit subsequent emissions. High-frequency radiation causes thermal stress in the
       irradiated material.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

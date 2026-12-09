@@ -12,10 +12,10 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Druckwechsel-Adsorption
   - https://en.wikipedia.org/wiki/Pressure_swing_adsorption
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Der schlagartige Druckwechsel erzeugt mechanische Belastungen sowie Lärmemissionen an
       den Auslassventilen. Das Umschalten führt zu Schwankungen im Produktgasstrom.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Abrupt pressure changes generate mechanical stress and noise emissions at the exhaust
       valves. Cyclic switching causes fluctuations in the product gas flow.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

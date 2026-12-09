@@ -9,7 +9,7 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Zu langes Mischen kann ein frei fließendes Gemisch wieder entmischen. Trockene Pulver
       laden sich elektrostatisch auf und stauben beim Öffnen des Behälters.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Mixing too long can segregate a free-flowing mixture again. Dry powders become electrostatically
       charged and give off dust when the vessel is opened.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

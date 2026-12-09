@@ -10,16 +10,16 @@ parameters:
   - increase|heat-conduction
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Rayleigh-B%C3%A9nard-Konvektion
   - https://en.wikipedia.org/wiki/Rayleigh%E2%80%93B%C3%A9nard_convection
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       durch Leitung transportiert; in Schwerelosigkeit fehlt der Auftrieb.
     sideEffects: >-
       Bei sehr hohen Rayleigh-Zahlen wird die Strömung turbulent und unregelmäßig.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       Below the critical Rayleigh number the layer stays at rest and heat is transported by
       conduction only; in weightlessness there is no buoyancy.
     sideEffects: At very high Rayleigh numbers the flow becomes turbulent and irregular.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

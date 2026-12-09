@@ -13,7 +13,7 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       In geschlossenen Behältern steigt der Druck und kann sie zum Bersten bringen. Das Gas
       kann brennbar oder giftig sein, und manche dieser Reaktionen setzen viel Wärme frei.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       In closed containers the pressure rises and can burst them. The gas may be flammable
       or toxic, and some of these reactions release a lot of heat.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

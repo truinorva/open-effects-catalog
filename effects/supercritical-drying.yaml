@@ -12,16 +12,16 @@ uses:
   - supercritical-fluid
   - surface-tension
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/%C3%9Cberkritische_Trocknung
   - https://en.wikipedia.org/wiki/Supercritical_drying
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Das Verfahren arbeitet chargenweise mit Hochdruckanlagen; Wasser in der Probe muss vorher
       gegen ein mit CO2 mischbares Lösungsmittel ausgetauscht werden.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       The process runs in batches with high-pressure equipment; water in the sample must first
       be exchanged for a solvent miscible with CO2.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

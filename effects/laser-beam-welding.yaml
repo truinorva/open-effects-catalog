@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Laserschwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Laser_beam_welding
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Schnelle Abkühlung kann härtbare Stähle aufhärten und rissig machen; reflektierte Strahlung
       erfordert eine abgeschirmte Arbeitszelle.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Rapid cooling can harden and crack hardenable steels; reflected radiation requires a
       shielded work cell.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

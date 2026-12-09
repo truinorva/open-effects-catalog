@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Badeschwamm
   - https://en.wikipedia.org/wiki/Sponge_(tool)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Ist das Porenvolumen gefüllt, nimmt der Schwamm nichts mehr auf; nicht benetzende Flüssigkeiten
       werden kaum aufgesogen.
     sideEffects: Feuchte Schwämme sind ein guter Nährboden für Bakterien.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Once the pore volume is full, the sponge takes up nothing more; non-wetting liquids
       are hardly absorbed.
     sideEffects: Damp sponges are a good breeding ground for bacteria.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

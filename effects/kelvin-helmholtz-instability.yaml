@@ -11,16 +11,16 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Kelvin-Helmholtz-Instabilit%C3%A4t
   - https://en.wikipedia.org/wiki/Kelvin%E2%80%93Helmholtz_instability
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       In der Atmosphäre verursacht die Instabilität Turbulenz in wolkenfreier Luft, die den
       Flugverkehr stört.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       with too little shear the interface stays smooth.
     sideEffects: >-
       In the atmosphere the instability causes clear-air turbulence, which disturbs air traffic.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

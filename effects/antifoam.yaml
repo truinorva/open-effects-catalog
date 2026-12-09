@@ -10,16 +10,16 @@ parameters:
 uses:
   - surface-tension
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Entsch%C3%A4umer
   - https://en.wikipedia.org/wiki/Defoamer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Silikonhaltige Entschäumer können beim späteren Lackieren oder Beschichten Benetzungsstörungen
       und Krater verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       Silicone-based defoamers can cause wetting defects and craters in later painting or
       coating.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

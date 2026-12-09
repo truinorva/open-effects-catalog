@@ -12,16 +12,16 @@ parameters:
 uses:
   - adsorption
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Aktivkohle
   - https://en.wikipedia.org/wiki/Activated_carbon
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       In feuchter Aktivkohle können Bakterien wachsen, und gesättigte Kohle kann gebundene
       Stoffe bei veränderten Bedingungen wieder abgeben.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Bacteria can grow in moist activated carbon, and saturated carbon can release bound
       substances again when conditions change.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

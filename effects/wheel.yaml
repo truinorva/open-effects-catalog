@@ -12,13 +12,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Rad
   - https://en.wikipedia.org/wiki/Wheel
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Auf weichem Boden, in Sand oder an Stufen steigt der Rollwiderstand stark an oder das
       Rad bleibt stecken.
     sideEffects: Reifenabrieb und Rollgeräusche.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       On soft ground, in sand or at steps, rolling resistance rises sharply or the wheel gets
       stuck.
     sideEffects: Tyre wear and rolling noise.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,16 +11,16 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Auxetisches_Material
   - https://en.wikipedia.org/wiki/Auxetics
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Beim Biegen wölben sich auxetische Platten kuppelförmig statt sattelförmig, und unter
       einer eindrückenden Last verdichtet sich das Material dort und widersteht stärker.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       When bent, auxetic plates curve into a dome rather than a saddle, and under an indenting
       load the material densifies locally and resists more strongly.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -12,16 +12,16 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sch%C3%BCttelmaschine_(Labor)
   - https://en.wikipedia.org/wiki/Shaker_(laboratory)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Schüttgut aus unterschiedlich großen Teilchen kann sich beim Schütteln auch entmischen,
       etwa durch den Paranuss-Effekt; empfindliche Zellen und Eiweiße können durch Scherung
       und Schaumbildung geschädigt werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Bulk solids of mixed particle sizes can also segregate when shaken, for example through
       the Brazil nut effect; sensitive cells and proteins can be damaged by shear and foaming.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

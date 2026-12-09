@@ -9,16 +9,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Catalytic_oxidation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Unerwünschte Nebenreaktionen führen zur vollständigen Verbrennung der Edukte zu Kohlendioxid
       und Wasser anstelle des Zielprodukts. Die freigesetzte Reaktionswärme erfordert eine
       kontinuierliche Kühlung, um ein thermisches Durchgehen zu verhindern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
       Unwanted side reactions lead to complete combustion of the reactants into carbon dioxide
       and water instead of the desired product. The released heat of reaction necessitates
       continuous cooling to prevent thermal runaway.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

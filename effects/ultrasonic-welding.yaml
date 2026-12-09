@@ -12,17 +12,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Ultrasonic_welding
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Die Einkopplung starker Schwingungen kann empfindliche interne Bauteile beschädigen
       oder zu Rissbildung in spröden Materialien führen. Zudem entsteht hochfrequenter Lärm,
       der Lärmschutzmaßnahmen erfordert.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Intense mechanical vibrations can damage sensitive internal components or cause cracking
       in brittle substrates. Acoustic emissions may also necessitate soundproofing enclosures.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

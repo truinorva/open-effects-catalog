@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Selektives_Lasersintern
   - https://en.wikipedia.org/wiki/Selective_laser_sintering
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Nicht verschmolzenes Pulver altert durch die Wärme und lässt sich nur teilweise wiederverwenden;
       feine Pulver erfordern Staub- und Explosionsschutz.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Unfused powder ages from the heat and can only partly be reused; fine powders require
       dust and explosion protection.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

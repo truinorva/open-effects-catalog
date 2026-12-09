@@ -12,17 +12,17 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sieben
   - https://en.wikipedia.org/wiki/Sieve
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Mechanischer Abrieb an der Siebfläche verändert mit der Zeit die effektive Maschenweite.
       Schwingungseintrag erfordert konstruktiven Aufwand zur Schalldämpfung und Lagerentlastung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Mechanical wear on the screening surface alters the effective mesh size over time. Vibrational
       inputs demand structural measures for noise reduction and bearing protection.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

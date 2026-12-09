@@ -9,16 +9,16 @@ parameters: []
 uses:
   - adiabatic-heating-and-cooling
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Atkinson-Kreisprozess
   - https://en.wikipedia.org/wiki/Atkinson_cycle
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Das geringe Drehmoment bei niedriger Drehzahl muss oft durch einen Elektromotor oder
       Aufladung ausgeglichen werden.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       The low torque at low engine speed often has to be compensated by an electric motor
       or supercharging.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

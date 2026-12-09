@@ -9,16 +9,16 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/LOCOS-Prozess
   - https://en.wikipedia.org/wiki/LOCOS
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Am Maskenrand entstehen mechanische Spannungen, die Kristalldefekte im Silizium verursachen
       können.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       feature sizes LOCOS was therefore largely replaced by shallow trench isolation (STI).
     sideEffects: >-
       Mechanical stress at the mask edge can cause crystal defects in the silicon.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

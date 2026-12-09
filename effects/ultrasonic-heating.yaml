@@ -11,16 +11,16 @@ parameters:
   - increase|vibration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sonochemie
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Die mechanischen Schockwellen erodieren angrenzende Bauteiloberflächen und zerstören
       empfindliche Gefüge. Zudem entsteht hochfrequenter Lärm, der Gehörschäden verursachen
       kann.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The mechanical shock waves erode adjacent component surfaces and destroy sensitive structures.
       Additionally, high-frequency noise is generated, which can cause hearing damage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

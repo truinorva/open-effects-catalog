@@ -9,17 +9,17 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Bandfische
   - https://en.wikipedia.org/wiki/Ribbon_of_Leningrad_Victory
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die Reibung zwischen Wandung und Wendel führt zu Abrieb im Mischgut sowie zu Erwärmung
       des Produkts. Die Reinigung des Behälters und der Wendeln erfordert bei Produktwechseln
       hohen Aufwand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
       Friction between the vessel wall and the ribbons causes product contamination through
       wear and thermal heating of the material. Cleaning the vessel and ribbons requires significant
       effort during product changes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

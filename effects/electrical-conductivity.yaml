@@ -10,10 +10,10 @@ parameters:
   - measure|conductivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Elektrische_Leitf%C3%A4higkeit
   - https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity
@@ -21,7 +21,7 @@ authors:
   - Maximilian Kreppel
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Spannungsabfall, Wärmedehnung, Alterung der Isolierung und im Extremfall Brände. An
       Verbindungen verschiedener Metalle (z. B. Cu/Al) entsteht Kontaktkorrosion. Schleifkontakte
       verschleißen und bilden Funken.
-    kind: geprueft
+    kind: reviewed
     author: Maximilian Kreppel
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -71,7 +71,7 @@ text:
       voltage drops, thermal expansion, insulation aging, and in extreme cases, fires. Contact
       corrosion occurs at connections between different metals (e.g., Cu/Al). Sliding contacts
       wear out and generate sparks.
-    kind: geprueft
+    kind: reviewed
     author: Maximilian Kreppel
     model: gemini-3.6-flash
     updated: '2026-11-11'

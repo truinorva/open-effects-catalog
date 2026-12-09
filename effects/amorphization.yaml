@@ -12,10 +12,10 @@ parameters:
   - change|state
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Amortisation
   - https://en.wikipedia.org/wiki/Amortization_calculator
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
       Wärmeeinwirkung oder Alterung zur ungewollten Kristallisation. Bei amorphen Metallen
       führt das Fehlen von Versetzungen häufig zu einer verringerten Duktilität und sprödem
       Bruchverhalten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -74,7 +74,7 @@ text:
       The material remains in a thermodynamically metastable state, making it prone to unwanted
       crystallization under heat exposure or aging. Amorphous metals frequently exhibit reduced
       ductility and brittle failure owing to the absence of dislocations.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

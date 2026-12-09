@@ -10,16 +10,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Absorption_(electromagnetic_radiation)
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die Absorption führt zu einer starken Erwärmung des Materials, was thermische Spannungen,
       Verformungen oder Zerstörung verursachen kann. Zudem können photochemische Reaktionen
       das absorbierende Medium dauerhaft verändern oder beschädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
       Absorption leads to strong heating of the material, which can cause thermal stress,
       deformation, or destruction. Furthermore, photochemical reactions can permanently alter
       or damage the absorbing medium.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

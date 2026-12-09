@@ -10,7 +10,7 @@ parameters:
   - stabilise|concentration
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
 maturity: ''
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       Mehrschichtige Verbunde aus verschiedenen Kunststoffen und Metall lassen sich schlecht
       recyceln. Metallschichten machen Verpackungen undurchsichtig und für die Mikrowelle
       ungeeignet.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Multilayer composites of different plastics and metal are hard to recycle. Metal layers
       make packaging opaque and unsuitable for microwave ovens.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

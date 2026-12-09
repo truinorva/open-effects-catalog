@@ -11,16 +11,16 @@ parameters:
   - decrease|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Ionenaustauscher
   - https://en.wikipedia.org/wiki/Ion_exchange
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Harz verblocken oder schädigen.
     sideEffects: >-
       Bei der Regeneration fällt salz-, säure- oder laugenhaltiges Abwasser an.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
       Capacity is limited, and organic matter, oil or oxidising agents can foul or damage
       the resin.
     sideEffects: Regeneration produces wastewater containing salt, acid or alkali.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

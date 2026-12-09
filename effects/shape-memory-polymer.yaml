@@ -10,16 +10,16 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Formged%C3%A4chtnispolymer
   - https://en.wikipedia.org/wiki/Shape-memory_polymer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die Rückstellkräfte sind deutlich kleiner als bei Formgedächtnislegierungen, und die
       Zahl der Zyklen ist begrenzt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       The recovery forces are much smaller than those of shape memory alloys, and the number
       of cycles is limited.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

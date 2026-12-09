@@ -8,7 +8,7 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -18,7 +18,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       In Hochleistungslasern und Bearbeitungsoptiken verschiebt sich der Fokus ungewollt,
       und die Strahlqualität sinkt. Thermische Spannungen können Doppelbrechung erzeugen oder
       Kristalle zerspringen lassen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       In high-power lasers and processing optics, the focus shifts unintentionally and beam
       quality drops. Thermal stresses can cause birefringence or crack crystals.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

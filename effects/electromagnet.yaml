@@ -13,16 +13,16 @@ parameters:
 uses:
   - ferromagnetism
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Elektromagnet
   - https://en.wikipedia.org/wiki/Electromagnet
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Der Wicklungswiderstand erzeugt Wärme; beim Abschalten induziert die Spule eine hohe
       Spannungsspitze.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       With an iron core, magnetic saturation limits the field to about 2 tesla.
     sideEffects: >-
       Winding resistance produces heat; on switch-off, the coil induces a high voltage spike.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

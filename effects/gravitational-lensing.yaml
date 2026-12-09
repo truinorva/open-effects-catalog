@@ -8,17 +8,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Gravitationslinseneffekt
   - https://en.wikipedia.org/wiki/Gravitational_lens
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       die mathematisch aufwendig aus den Rohdaten herausgerechnet werden müssen. Eigene physikalische
       Merkmale der ablenkenden Masse überdecken zudem oft die schwachen Signale des im Hintergrund
       befindlichen Objekts.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -70,7 +70,7 @@ text:
       require complex mathematical reconstruction from the raw data. Additionally, intrinsic
       physical features of the foreground mass often obscure the faint signals from the background
       object.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

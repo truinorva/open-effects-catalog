@@ -50,11 +50,13 @@ version.
 Further drafts come from the curation page of the TRIZ Effects Database
 (state of 2026-12-04), where they were not yet released: machine texts and
 texts of the contributors named below. They carry `origin: triz-consulting`
-and `review.status: ungeprueft` and are reviewed in this repository. As in
+and `review.status: unreviewed` and are reviewed in this repository. As in
 the page's own export, cells the vocabulary does not allow were dropped.
 
 They were converted into one YAML file per entry and one vocabulary file;
-wording and cell allocations were not changed at import. The vocabulary was
+wording and cell allocations were not changed at import. Ids that the TRIZ
+Effects Database writes in German (scientific field, maturity, review status,
+kind of a text, kind of an action) are English here since 2026-12-09. The vocabulary was
 taken over once and has been maintained in this repository since 2026-11-20. Entries taken over
 this way carry `origin: triz-consulting`. All later changes are recorded in
 the git history.

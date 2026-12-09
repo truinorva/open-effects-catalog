@@ -11,16 +11,16 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Joule_heating
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Unerwünschte thermische Verluste in Stromnetzen erfordern eine Transformation auf Hochspannung,
       um den Stromfluss zu senken. Zudem entsteht in den Widerständen ein thermisches Rauschen,
       das empfindliche elektronische Signale stört.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -70,7 +70,7 @@ text:
       Unwanted thermal losses in power grids require transformation to high voltage to reduce
       the current flow. Furthermore, thermal noise is generated in the resistors, which interferes
       with sensitive electronic signals.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

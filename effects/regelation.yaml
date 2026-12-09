@@ -9,16 +9,16 @@ parameters:
   - change|state
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Regelation
   - https://en.wikipedia.org/wiki/Regelation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Temperaturen bleibt der Effekt aus, und das Gleiten von Schlittschuhen lässt sich damit
       nicht erklären.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       The melting point depression is very small, about 0.0075 K per bar; at clearly lower
       temperatures the effect fails, and it cannot explain how ice skates glide.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

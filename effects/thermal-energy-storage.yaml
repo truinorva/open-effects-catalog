@@ -15,13 +15,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmespeicher
   - https://en.wikipedia.org/wiki/Thermal_energy_storage
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Sensible und latente Speicher verlieren über ihre Oberfläche ständig Wärme, so dass
       Langzeitspeicherung große, gut gedämmte Volumen erfordert.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       Sensible and latent stores constantly lose heat through their surface, so long-term
       storage requires large, well-insulated volumes.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

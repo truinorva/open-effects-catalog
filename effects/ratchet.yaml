@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Sperrklinke
   - https://en.wikipedia.org/wiki/Ratchet_(device)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Die Sperrstellungen sind durch die Zahnteilung vorgegeben, sodass zwischen zwei Zähnen
       etwas Rücklauf möglich ist; zum Lösen muss die Klinke ausgehoben werden.
     sideEffects: Klickgeräusche und Verschleiß an Klinke und Zähnen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       The locking positions are set by the tooth pitch, so some backlash is possible between
       two teeth; to release, the pawl must be lifted.
     sideEffects: Clicking noise and wear on pawl and teeth.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

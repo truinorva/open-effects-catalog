@@ -8,10 +8,10 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Korrosionsschutz
   - https://en.wikipedia.org/wiki/Cathodic_protection
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Umfangreiche Wasserstoffentwicklung bei zu hoher negativer Spannung führt zur Versprödung
       von hochfesten Stählen. Durch den veränderten pH-Wert an der Bauteiloberfläche lagern
       sich Zudem kalkhaltige Beläge ab oder das marine Bewuchsverhalten verstärkt sich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
       Excessive hydrogen evolution caused by overly negative polarization leads to hydrogen
       embrittlement in high-strength steels. Additionally, localized pH changes at the component
       surface cause calcareous deposit formation or increased marine biofouling.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -8,16 +8,16 @@ parameters:
   - decrease|friction
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Supraschmierf%C3%A4higkeit
   - https://en.wikipedia.org/wiki/Superlubricity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Bisher vor allem im Mikro- und Nanomaßstab nachgewiesen; Verunreinigungen, Kanten und
       Gitterfehler heben den Effekt auf.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       So far demonstrated mainly at micro- and nanoscale; contamination, edges and lattice
       defects cancel the effect.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

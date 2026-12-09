@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Induktivit%C3%A4t_(Bauelement)
   - https://en.wikipedia.org/wiki/Inductor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     sideEffects: >-
       Abschaltspannungsspitzen können Schalter zerstören, und Streufelder stören benachbarte
       Schaltungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       Switch-off voltage spikes can destroy switches, and stray fields interfere with neighbouring
       circuits.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

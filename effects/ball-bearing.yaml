@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kugellager
   - https://en.wikipedia.org/wiki/Ball_bearing
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Größe, und ihre Lebensdauer ist durch Ermüdung der Laufflächen begrenzt.
     sideEffects: >-
       Verschmutzte oder beschädigte Laufbahnen erzeugen Geräusche und Vibrationen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Because of the point contacts, ball bearings carry less than roller bearings of the
       same size, and their life is limited by fatigue of the raceways.
     sideEffects: Contaminated or damaged raceways cause noise and vibration.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

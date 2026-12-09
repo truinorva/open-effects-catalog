@@ -9,16 +9,16 @@ parameters:
   - change|orientation
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Str%C3%B6mungsmechanik
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Es entstehen anisotrope Materialeigenschaften im Endprodukt, die quer zur Strömungsrichtung
       zu verringerter Festigkeit führen. Hohe Scherraten können empfindliche biologische Zellen
       oder lange Molekülketten beschädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -63,7 +63,7 @@ text:
       Anisotropic material properties occur in the final product, leading to reduced strength
       transverse to the flow direction. High shear rates can damage sensitive biological cells
       or long molecular chains.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

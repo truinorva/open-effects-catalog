@@ -16,16 +16,16 @@ parameters:
   - increase|viscosity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Cohesion_(chemistry)
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
       Unerwünschte Tropfenbildung verhindert die gleichmäßige Benetzung von Bauteilen bei
       Beschichtungsprozessen. Starke Kohäsionskräfte erschweren das Zerstäuben oder Feindosieren
       von Flüssigkeiten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Unwanted droplet formation prevents uniform wetting of components during coating processes.
       High cohesive forces complicate the atomization or precise dispensing of liquids.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

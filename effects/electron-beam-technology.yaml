@@ -13,15 +13,15 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Electron-beam_technology
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Hochvakuum im Strahlerzeuger, für Schweißen und Schmelzen meist auch in der Arbeitskammer.
     limits: An Luft wird der Strahl schnell gestreut und abgebremst.
     sideEffects: Beim Auftreffen entsteht Röntgenstrahlung, die abgeschirmt werden muss.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       melting.
     limits: In air, the beam is quickly scattered and slowed down.
     sideEffects: X-rays are produced on impact and must be shielded.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

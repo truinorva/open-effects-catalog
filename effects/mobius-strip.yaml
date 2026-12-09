@@ -9,16 +9,16 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/M%C3%B6biusband
   - https://en.wikipedia.org/wiki/M%C3%B6bius_strip
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Beschichtung, lassen sich so nicht nutzen.
     sideEffects: >-
       Die Verdrillung erzeugt zusätzliche Spannungen im Band und kann den Geradeauslauf erschweren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       be used this way.
     sideEffects: >-
       The twist puts additional stress into the belt and can make it harder to track straight.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

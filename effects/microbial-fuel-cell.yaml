@@ -10,16 +10,16 @@ parameters:
   - decrease|concentration
 uses: []
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Mikrobielle_Brennstoffzelle
   - https://en.wikipedia.org/wiki/Microbial_fuel_cell
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Elektrodenfläche, und die Zellspannung liegt unter einem Volt.
     sideEffects: >-
       Ablagerungen und unerwünschter Bewuchs verschmutzen Kathode und Membran mit der Zeit.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       Power densities are low, typically milliwatts to a few watts per square metre of electrode,
       and the cell voltage is below one volt.
     sideEffects: Deposits and unwanted growth gradually foul the cathode and membrane.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

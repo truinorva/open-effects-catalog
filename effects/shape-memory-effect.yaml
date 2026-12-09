@@ -10,17 +10,17 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Shape-memory_alloy
   - https://doi.org/10.1016/0749-6419(86)90016-1
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die ausgeprägte thermische Hysterese verzögert das Ansprechverhalten beim Abkühlen und
       führt zu Energieverlusten im Zyklus. Erhöhte mechanische Wechselbeanspruchung verursacht
       Versetzungsansammlungen, die das Formerinnerungsvermögen schrittweise degradieren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -71,7 +71,7 @@ text:
       Pronounced thermal hysteresis delays response during cooling and dissipates energy throughout
       the cycle. High cyclic mechanical loading generates dislocation buildup that progressively
       degrades shape recovery performance.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

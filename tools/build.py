@@ -13,11 +13,12 @@ dist/ receives:
     vocabulary.json  actions, objects, operations and parameters
     NOTICE.md, LICENSE
 
-Only entries with review.status geprueft are released; drafts stay in the
+Only entries with review.status reviewed are released; drafts stay in the
 repository until a person has reviewed them.
 
-effects.json and vocabulary.json keep the structure of the TRIZ Effects Database
-(effects.json / functions.json), so a release can be dropped into its web viewer.
+effects.json and vocabulary.json keep the structure and field names of the TRIZ
+Effects Database (effects.json / functions.json). All ids and values are English
+here; where that database uses German ones, tools/upstream_ids.py has the table.
 """
 
 from __future__ import annotations
@@ -118,19 +119,19 @@ def check_entry(entry: dict[str, Any], path: Path, ids: dict[str, set[str]],
         for field, value in text.items():
             if "TODO" in value:
                 rep.error(where, f"text.{lang}.{field} still contains TODO")
-        if text.get("kind") == "maschinell" and not text.get("model"):
+        if text.get("kind") == "machine" and not text.get("model"):
             rep.warn(where, f"text.{lang}: machine text without 'model'")
     texts = entry.get("text", {})
     if not entry.get("authors"):
-        if not all(t.get("kind") == "maschinell" and t.get("model") for t in texts.values()):
-            rep.error(where, "no authors: allowed only for a machine draft (every text kind: maschinell, with model)")
+        if not all(t.get("kind") == "machine" and t.get("model") for t in texts.values()):
+            rep.error(where, "no authors: allowed only for a machine draft (every text kind: machine, with model)")
     review = entry.get("review", {})
-    if review.get("status") == "geprueft":
+    if review.get("status") == "reviewed":
         if not review.get("by") or not review.get("date"):
-            rep.error(where, "review.status geprueft needs review.by and review.date")
-        unread = [lang for lang, t in texts.items() if t.get("kind") == "maschinell"]
+            rep.error(where, "review.status reviewed needs review.by and review.date")
+        unread = [lang for lang, t in texts.items() if t.get("kind") == "machine"]
         if unread:
-            rep.error(where, f"reviewed, but text {unread} is still kind: maschinell - set geprueft once read")
+            rep.error(where, f"reviewed, but text {unread} is still kind: machine - set reviewed once read")
 
 
 def norm_name(name: str) -> str:
@@ -158,6 +159,31 @@ def check_duplicates(entries: list[dict[str, Any]], files: dict[str, str], rep: 
             other = by_source.setdefault(key, entry["id"])
             if other != entry["id"] and "wikipedia.org" in key:
                 rep.warn(where, f"shares the source {src} with {other!r} - check it is not a duplicate")
+
+
+def check_domains(entries: list[dict[str, Any]], files: dict[str, str], rep: Report) -> None:
+    """A scientific field has one id and one name per language, the same in every entry."""
+    by_id: dict[str, tuple[tuple[str, str], str]] = {}
+    by_name: dict[tuple[str, str], str] = {}
+    for entry in entries:
+        domain = entry["domain"]
+        where = f"effects/{files[entry['id'].lower()]}"
+        if not domain["id"]:
+            if domain["de"] or domain["en"]:
+                rep.error(where, "domain has a name but no id")
+            continue
+        names = (domain["de"], domain["en"])
+        if not all(names):
+            rep.error(where, f"domain {domain['id']!r} needs its name in de and en")
+            continue
+        known, first = by_id.setdefault(domain["id"], (names, entry["id"]))
+        if known != names:
+            rep.error(where, f"domain {domain['id']!r} is called {names} here, but {known} in {first!r}")
+            continue
+        for lang, name in zip(("de", "en"), names):
+            other = by_name.setdefault((lang, norm_name(name)), domain["id"])
+            if other != domain["id"]:
+                rep.error(where, f"domain {domain['id']!r} has the same {lang} name as domain {other!r} - use one id")
 
 
 def load_entries(schema: dict[str, Any], ids: dict[str, set[str]], origins: dict[str, Any],
@@ -196,6 +222,7 @@ def load_entries(schema: dict[str, Any], ids: dict[str, set[str]], origins: dict
             if used not in known:
                 rep.error(f"effects/{seen[entry['id'].lower()]}", f"uses unknown entry {used!r}")
     check_duplicates(entries, seen, rep)
+    check_domains(entries, seen, rep)
     names = sorted({a for e in entries for a in e["authors"]}
                    | {t["author"] for e in entries for t in e["text"].values() if t.get("author")}
                    | {r for e in entries for r in e["review"]["by"]})
@@ -266,7 +293,7 @@ def check_redirects(id_pattern: str, rep: Report) -> dict[str, str | None]:
 
 def released(entries: list[dict[str, Any]], rep: Report) -> list[dict[str, Any]]:
     """Only reviewed entries go into a release; they may not point to drafts."""
-    keep = [e for e in entries if e["review"]["status"] == "geprueft"]
+    keep = [e for e in entries if e["review"]["status"] == "reviewed"]
     ids = {e["id"] for e in keep}
     for entry in keep:
         for used in entry["uses"]:

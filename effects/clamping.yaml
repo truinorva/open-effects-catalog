@@ -9,17 +9,17 @@ parameters:
   - stabilise|position
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Klemmen
   - https://en.wikipedia.org/wiki/Wheel_clamp
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     sideEffects: >-
       Die Kontaktflächen verschleißen durch Mikrobewegungen und Reibkorrosion. Bei Überlastung
       kommt es zu plastischen Verformungen an den Fügepartnern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -57,7 +57,7 @@ text:
     sideEffects: >-
       The contact surfaces wear out due to micro-movements and fretting corrosion. Overloading
       leads to plastic deformation of the mating parts.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

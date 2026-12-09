@@ -11,17 +11,17 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hydrolyse
   - https://en.wikipedia.org/wiki/Hydrolysis
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Unerwünschte Zersetzung von Kunststoffen wie Nylon oder Polyester führt zu Materialversagen
       durch Spannungsrisskorrosion.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       Unwanted degradation of polymers like nylon or polyester leads to material failure through
       environmental stress cracking.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

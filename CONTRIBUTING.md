@@ -54,7 +54,7 @@ the old name.
    (in the EU by the database right), even where single facts are not.
    Decide the cells for an entry yourself, from what the effect does.
 3. **AI may draft, a person reviews.** An AI may find candidates, draft
-   entries and translate. Machine-written text is marked `kind: maschinell`
+   entries and translate. Machine-written text is marked `kind: machine`
    with the model in `model`; a pure machine draft has an empty `authors`
    list, so no person's name stands over text nobody has read. **Nothing goes
    into a release before a person has reviewed it** (see below).
@@ -214,17 +214,17 @@ review.
 ### Reviewing an entry
 
 Every entry has a review flag. `tools/build.py` puts only entries with
-`review.status: geprueft` into a release; drafts stay in the repository.
+`review.status: reviewed` into a release; drafts stay in the repository.
 
 ```yaml
 review:
-  status: geprueft          # geprueft | ungeprueft
+  status: reviewed          # reviewed | unreviewed
   by:
     - Your Name             # also listed in NOTICE.md
   date: '2026-11-19'
 ```
 
-Before an entry is set to `geprueft`, check:
+Before an entry is set to `reviewed`, check:
 
 - **Facts:** every statement holds up against the sources; add a source if
   one is missing.
@@ -233,19 +233,34 @@ Before an entry is set to `geprueft`, check:
 - **Cells:** each function cell is justified by what the effect does to that
   object; `home` is one of them; parameter cells fit.
 - **Languages:** read every language version and set its `kind` from
-  `maschinell` to `geprueft` (the build refuses a reviewed entry with unread
+  `machine` to `reviewed` (the build refuses a reviewed entry with unread
   machine text).
 
 Reviewers in the portal go through the same checklist before they approve.
-The approval sets `review.status: geprueft` with the reviewer's name and the
-date, and turns every `kind: maschinell` into `geprueft`.
+The approval sets `review.status: reviewed` with the reviewer's name and the
+date, and turns every `kind: machine` into `reviewed`.
 
 Entries imported from the TRIZ Effects Database count as reviewed: TRIZ
 Consulting Group releases every entry through a reviewer before publishing it.
 The drafts taken over from its curation page on 2026-12-04
 (`tools/import_tcg_curation.py`) were not released there; they carry
-`origin: triz-consulting` with `review.status: ungeprueft` and are reviewed
+`origin: triz-consulting` with `review.status: unreviewed` and are reviewed
 like every other draft.
+
+### Ids are English
+
+Everything a program reads is an English id: lower case, words joined by
+hyphens (`acoustic-levitation`, `process-engineering`, `unreviewed`). That
+holds for entry ids, cells, the vocabulary, `domain.id`, `maturity`,
+`review.status` and `text.<lang>.kind`. German belongs in the texts
+(`text.de`) and in the `de` labels, nowhere else. The schema allows only the
+English values, and the build refuses a second id for a scientific field
+that already has one.
+
+The TRIZ Effects Database writes some of these ids in German.
+[`tools/upstream_ids.py`](tools/upstream_ids.py) holds the table; both import
+tools translate with it and stop at an id the table does not know. Add the
+English id there first.
 
 ### Changing the vocabulary
 
@@ -255,7 +270,8 @@ Database (version 2.1.1) and has been maintained here since 2026-11-20.
 vocabulary differs.
 
 - Labels, hints and synonyms may be reworded at any time.
-- Ids never change: every cell in `effects/` refers to them.
+- Ids never change: every cell in `effects/` refers to them. (The four kinds
+  of actions got English ids once, on 2026-12-09; no cell refers to a kind.)
 - A new action, object, operation or parameter is added by pull request.
   Explain which effects need it. Suggestions come from the portal (in the
   message to the reviewers) or from an issue. Object and parameter ids must

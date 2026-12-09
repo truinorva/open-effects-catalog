@@ -9,10 +9,10 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Pneumatische_F%C3%B6rderung
   - https://en.wikipedia.org/wiki/Pneumatic_tube
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Kollisionen an Rohrwandungen und Krümmern verursachen Abrieb am System sowie Bruch des
       Transportguts. Es entsteht Lärm durch die Gasströmung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Collisions with pipe walls and bends cause abrasion on the system and degradation of
       the conveyed material. Gas flow generates noise.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

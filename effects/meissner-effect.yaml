@@ -9,16 +9,16 @@ parameters:
   - change|magnetism
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Mei%C3%9Fner-Ochsenfeld-Effekt
   - https://en.wikipedia.org/wiki/Meissner_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       in Form von Flussschläuchen ein; oberhalb des oberen kritischen Feldes bricht die Supraleitung
       zusammen.
     sideEffects: Die Kühlung, meist mit flüssigem Stickstoff oder Helium, ist aufwendig.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       In type II superconductors, the field penetrates as flux tubes above a lower critical
       field; above the upper critical field superconductivity breaks down.
     sideEffects: Cooling, usually with liquid nitrogen or helium, is costly.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

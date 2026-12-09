@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Kamm
   - https://en.wikipedia.org/wiki/Comb
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -34,7 +34,7 @@ text:
     conditions: ''
     limits: ''
     sideEffects: Zu starkes Ziehen kann Fasern brechen und Haare ausreißen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -51,7 +51,7 @@ text:
     conditions: ''
     limits: ''
     sideEffects: Pulling too hard can break fibres and tear out hair.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

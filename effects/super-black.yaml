@@ -8,7 +8,7 @@ parameters:
   - decrease|reflectivity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
 maturity: ''
@@ -16,7 +16,7 @@ sources:
   - https://en.wikipedia.org/wiki/Super_black
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Die empfindlichen Strukturen werden durch Berührung, Abrieb oder Verschmutzung leicht
       zerstört und verlieren dann ihre Wirkung.
     sideEffects: Die aufgenommene Strahlung erwärmt die Oberfläche.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -55,7 +55,7 @@ text:
       The delicate structures are easily destroyed by touch, abrasion or contamination and
       then lose their effect.
     sideEffects: The absorbed radiation heats the surface.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

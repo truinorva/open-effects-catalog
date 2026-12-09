@@ -9,16 +9,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Infrared_spectroscopy
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Starke Überlappungen von Absorptionsbanden bei komplexen Gemischen erschweren die Auswertung
       ohne mathematische Entflechtungsverfahren. Schwankungen der Probenpräparation oder Temperatur
       verfälschen die Spektren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
       Severe overlap of absorption bands in complex mixtures hinders evaluation without mathematical
       deconvolution methods. Fluctuations in sample preparation or temperature distort the
       spectra.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

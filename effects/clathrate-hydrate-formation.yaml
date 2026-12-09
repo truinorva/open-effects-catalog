@@ -28,7 +28,7 @@ parameters:
   - stabilise|state
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -38,7 +38,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Hydrate verstopfen Gas- und Ölleitungen sowie Ventile. Zerfallen sie unkontrolliert,
       wird schlagartig viel Gas frei, und Methan ist ein starkes Treibhausgas.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -90,7 +90,7 @@ text:
     sideEffects: >-
       Hydrates plug gas and oil pipelines as well as valves. If they decompose uncontrolled,
       a lot of gas is released suddenly, and methane is a strong greenhouse gas.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

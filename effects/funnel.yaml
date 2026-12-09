@@ -9,16 +9,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Trichter
   - https://en.wikipedia.org/wiki/Funnel
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
     sideEffects: >-
       Sitzt der Trichter dicht im Gefäßhals, staut sich die verdrängte Luft, und der Flüssigkeitsstrom
       stockt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
     sideEffects: >-
       If the funnel seals the neck of the container, displaced air is trapped and the liquid
       flow falters.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

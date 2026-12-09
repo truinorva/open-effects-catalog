@@ -12,17 +12,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Wet_oxidation
 authors:
   - Felix Voss
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-25'
@@ -46,7 +46,7 @@ text:
       Der Reaktionsaustrag enthält kurzkettige organische Säuren und erfordert eine biologische
       Nachreinigung. Aggressive Medien und hohe Drücke führen zu starkem Verschleiß und Korrosion
       an Reaktoren und Ventilen.
-    kind: geprueft
+    kind: reviewed
     author: Felix Voss
     model: gemini-3.5-flash
     updated: '2026-11-22'
@@ -69,7 +69,7 @@ text:
       The effluent contains short-chain organic acids and requires biological post-treatment.
       Aggressive media and high pressures cause severe wear and corrosion on reactors and
       valves.
-    kind: geprueft
+    kind: reviewed
     author: Felix Voss
     model: gemini-3.5-flash
     updated: '2026-11-22'

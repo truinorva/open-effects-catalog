@@ -14,17 +14,17 @@ parameters:
   - increase|tightness
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/L%C3%B6ten
   - https://en.wikipedia.org/wiki/Soldering
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -50,7 +50,7 @@ text:
       Die Kombination unterschiedlicher Metalle begünstigt elektrochemische Korrosion bei
       Kontakt mit Feuchtigkeit. Flussmittelrückstände können die Bauteile chemisch angreifen
       und müssen oft aufwendig abgewaschen werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -74,7 +74,7 @@ text:
       The combination of different metals promotes electrochemical corrosion upon contact
       with moisture. Flux residues can chemically attack the components and often require
       costly cleaning.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

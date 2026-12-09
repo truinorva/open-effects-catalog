@@ -18,10 +18,10 @@ parameters:
   - decrease|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Laserablation
   - https://en.wikipedia.org/wiki/Laser_ablation
@@ -30,7 +30,7 @@ authors:
   - Jonathan Pfarherr
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-25'
@@ -58,7 +58,7 @@ text:
       Das abgetragene Material kondensiert teilweise als feiner Staub oder Schmelzgrat auf
       benachbarten Flächen. Bei Nanosekundenpulsen entsteht eine thermische Randzone, die
       das umliegende Gefüge durch Wärmeleitung schädigt.
-    kind: geprueft
+    kind: reviewed
     author: Jonathan Pfarherr
     model: gemini-3.5-flash
     updated: '2026-11-13'
@@ -84,7 +84,7 @@ text:
       The removed material partially condenses as fine dust or melt burrs on adjacent surfaces.
       With nanosecond pulses, a heat-affected zone forms, which damages the surrounding structure
       through heat conduction.
-    kind: geprueft
+    kind: reviewed
     author: Jonathan Pfarherr
     model: gemini-3.6-flash
     updated: '2026-11-13'

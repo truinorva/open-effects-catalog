@@ -19,7 +19,7 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -29,7 +29,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -54,7 +54,7 @@ text:
     sideEffects: >-
       Bei zu schneller Abkühlung bildet sich ein feiner Nebel, der mit dem Gas entweicht.
       Verdampfender Stickstoff kann in geschlossenen Räumen den Sauerstoff verdrängen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -79,7 +79,7 @@ text:
     sideEffects: >-
       If cooling is too fast, a fine mist forms and escapes with the gas. Evaporating nitrogen
       can displace oxygen in enclosed rooms.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

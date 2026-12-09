@@ -10,17 +10,17 @@ parameters:
   - decrease|heat-conduction
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/W%C3%A4rmed%C3%A4mmschicht
   - https://en.wikipedia.org/wiki/Thermal_barrier_coating
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Sprödes Materialverhalten erschwert die Montage und macht Bauteile anfällig für mechanische
       Beschädigungen. Zudem bildet sich an der Grenzfläche ein Oxidationssaum, der die Verbindung
       schwächt.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Brittle material behavior complicates assembly and leaves components vulnerable to mechanical
       damage. Additionally, an oxidation layer forms at the interface, weakening the bond.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

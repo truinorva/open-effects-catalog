@@ -8,16 +8,16 @@ parameters:
   - increase|brightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Elektrolumineszenz
   - https://en.wikipedia.org/wiki/Electroluminescence
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Ein Teil der elektrischen Energie wird in Wärme umgesetzt, und die Effizienz sinkt bei
       hoher Temperatur.
     sideEffects: Organische Leuchtstoffe altern und verlieren mit der Zeit an Helligkeit.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
     limits: >-
       Part of the electrical energy is converted into heat, and efficiency drops at high temperature.
     sideEffects: Organic emitters age and lose brightness over time.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,17 +10,17 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Membranpumpe
   - https://en.wikipedia.org/wiki/Diaphragm_compressor
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Wechselnde Biegebelastungen führen zu Rissen in der Wandung und schlagartigem Druckabfall.
       Pulsierende Druckverläufe erzeugen Verwirbelungen im Auslassstrom.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Alternating bending loads lead to cracks in the wall and sudden loss of pressure. Pulsating
       pressure profiles create turbulence in the outlet stream.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

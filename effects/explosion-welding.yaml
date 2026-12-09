@@ -8,16 +8,16 @@ parameters: []
 uses:
   - explosion
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Sprengschwei%C3%9Fen
   - https://en.wikipedia.org/wiki/Explosion_welding
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
     limits: >-
       Nur für einfache, meist ebene oder zylindrische Geometrien; spröde Werkstoffe reißen.
     sideEffects: Lärm und Erschütterungen, daher Arbeiten im Freien oder in Bunkern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -55,7 +55,7 @@ text:
     limits: >-
       Only for simple, mostly flat or cylindrical geometries; brittle materials crack.
     sideEffects: Noise and vibration, so the work is done outdoors or in bunkers.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

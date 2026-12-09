@@ -9,15 +9,15 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Darwin_drift
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Die einfache Beziehung gilt nur für ideale, reibungsfreie Strömung, und wie viel schwimmende
       Tiere auf diese Weise tatsächlich zur Durchmischung des Ozeans beitragen, ist umstritten.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
       The simple relation holds only for ideal inviscid flow, and how much swimming animals
       actually contribute to ocean mixing in this way is disputed.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

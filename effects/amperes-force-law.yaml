@@ -9,16 +9,16 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Amp%C3%A8resches_Kraftgesetz
   - https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_force_law
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Kurzschlussströme können Leiter und Wicklungen durch diese Kräfte verformen oder aus
       ihren Halterungen reißen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
     sideEffects: >-
       Short-circuit currents can use these forces to deform conductors and windings or tear
       them out of their supports.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

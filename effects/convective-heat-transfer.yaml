@@ -10,10 +10,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Konvektion
   - https://en.wikipedia.org/wiki/Convection_(heat_transfer)
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Aktive Systeme erzeugen durch Pumpen oder Gebläse mechanische Schwingungen und Strömungsgeräusche.
       Zudem führt der ständige Stofftransport an den Grenzflächen zu Materialabtrag durch
       Erosion oder zu Ablagerungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'
@@ -67,7 +67,7 @@ text:
       Active systems generate mechanical vibrations and flow noise due to pumps or blowers.
       Additionally, the continuous mass transport at the interfaces leads to material removal
       through erosion or to fouling.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'

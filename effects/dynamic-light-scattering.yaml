@@ -8,17 +8,17 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Dynamische_Lichtstreuung
   - https://en.wikipedia.org/wiki/Dynamic_light_scattering
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Hochkonzentrierte Proben erfordern extrem starke Verdünnungen, was das ursprüngliche
       Aggregationsverhalten oder die Systemstruktur verändern kann.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       Highly concentrated suspensions necessitate extensive sample dilution, which can alter
       the original aggregation state or structural integrity of the system.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

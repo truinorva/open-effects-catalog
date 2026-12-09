@@ -12,7 +12,7 @@ parameters:
   - increase|tightness
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
       Unterschiedliche Wärmeausdehnung von Hülle und Bauteil erzeugt Spannungen, die Lötstellen
       oder Bonddrähte reißen lassen können. Gekapselte Teile lassen sich kaum reparieren oder
       recyceln.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -73,7 +73,7 @@ text:
     sideEffects: >-
       Different thermal expansion of shell and component creates stresses that can crack solder
       joints or bond wires. Encapsulated parts can hardly be repaired or recycled.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

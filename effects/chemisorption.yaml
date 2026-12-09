@@ -20,10 +20,10 @@ parameters:
   - stabilise|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Chemisorption
   - https://en.wikipedia.org/wiki/Chemisorption
@@ -31,7 +31,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -55,7 +55,7 @@ text:
       Starke chemische Bindungen erschweren die schadfreie Rückgewinnung der Ausgangsstoffe
       und erfordern hohe Zersetzungstemperaturen. Fremdstoffe mit zu hoher Bindungsaffinität
       blockieren die Reaktionsplätze dauerhaft und inaktivieren die Oberfläche.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -79,7 +79,7 @@ text:
       Strong chemical bonds complicate the damage-free recovery of the original substances
       and demand elevated decomposition temperatures. Contaminants possessing excessive binding
       affinity permanently occupy the reaction sites and deactivate the surface.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

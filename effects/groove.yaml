@@ -9,15 +9,15 @@ parameters:
   - increase|friction
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Groove_(engineering)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -34,7 +34,7 @@ text:
     conditions: ''
     limits: Nuten schwächen den Querschnitt und wirken als Kerben.
     sideEffects: Durch die Kerbwirkung können am Nutgrund Ermüdungsrisse entstehen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -51,7 +51,7 @@ text:
     limits: Grooves weaken the cross-section and act as notches.
     sideEffects: >-
       Due to the notch effect, fatigue cracks can start at the bottom of grooves.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

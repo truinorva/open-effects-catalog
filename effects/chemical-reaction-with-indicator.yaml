@@ -12,7 +12,7 @@ parameters:
   - measure|quantity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
 maturity: ''
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Der Indikator verunreinigt die Probe und wird meist verbraucht. Andere Stoffe können
       ihn ebenfalls umschlagen lassen und so einen falschen Befund erzeugen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       The indicator contaminates the sample and is usually used up. Other substances can also
       trigger the change and so give a false result.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

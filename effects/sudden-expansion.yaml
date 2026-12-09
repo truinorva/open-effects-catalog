@@ -9,7 +9,7 @@ parameters:
   - decrease|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Der bleibende Druckverlust erhöht den Energiebedarf von Gebläsen und Verdichtern. Die
       Wirbel erzeugen Geräusche und Druckschwankungen, und in den Totzonen können sich Ablagerungen
       bilden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       The permanent pressure loss raises the energy demand of fans and compressors. The eddies
       create noise and pressure fluctuations, and deposits can form in the dead zones.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

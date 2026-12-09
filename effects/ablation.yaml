@@ -11,15 +11,15 @@ parameters:
   - decrease|mass
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Ablation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Das abgetragene Material schlägt sich als Dampf oder Partikel in der Umgebung nieder,
       und am Rand kann eine wärmebeeinflusste Zone entstehen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
     sideEffects: >-
       The removed material settles as vapour or particles in the surroundings, and a heat-affected
       zone can form at the edge.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -8,16 +8,16 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Plateau-Rayleigh-Instabilit%C3%A4t
   - https://en.wikipedia.org/wiki/Plateau%E2%80%93Rayleigh_instability
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Hohe Viskosität verlangsamt den Zerfall, und Viskoelastizität kann ihn zu Perlschnur-Strukturen
       verzögern.
     sideEffects: Zwischen den Haupttropfen entstehen oft kleinere Satellitentropfen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       High viscosity slows the break-up, and viscoelasticity can delay it into beads-on-a-string
       structures.
     sideEffects: Smaller satellite droplets often form between the main drops.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

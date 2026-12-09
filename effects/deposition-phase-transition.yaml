@@ -13,10 +13,10 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Resublimieren
   - https://en.wikipedia.org/wiki/Deposition_(phase_transition)
@@ -24,7 +24,7 @@ authors:
   - Philipp Mahncke
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -47,7 +47,7 @@ text:
       Freigesetzte Erstarrungswärme erhöht die Lokaltemperatur und kann den Abscheidungsprozess
       verlangsamen. Aufgewachsene Feststoffschichten bilden thermische Isolationsschichten
       oder verstopfen Strömungsquerschnitte.
-    kind: geprueft
+    kind: reviewed
     author: Philipp Mahncke
     model: gemini-3.6-flash
     updated: '2026-11-11'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Released heat of solidification increases the local temperature and can slow down the
       deposition process. Grown solid layers form thermal insulation layers or clog flow cross-sections.
-    kind: geprueft
+    kind: reviewed
     author: Philipp Mahncke
     model: gemini-3.6-flash
     updated: '2026-11-11'

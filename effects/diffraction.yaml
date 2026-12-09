@@ -8,16 +8,16 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Diffraction
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       In optischen Systemen begrenzt das Auftreten von Beugungssäumen das physikalisch erreichbare
       Auflösungsvermögen von Mikroskopen und Teleskopen. Belichtungsverfahren in der Halbleiterfertigung
       leiden unter Unschärfen an Maskenkanten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
       In optical systems, the formation of diffraction rings restricts the ultimate resolving
       power of microscopes and telescopes. Lithography processes in semiconductor manufacturing
       suffer from blurring at mask edges.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

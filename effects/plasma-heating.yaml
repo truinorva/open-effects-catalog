@@ -9,7 +9,7 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -19,7 +19,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Das Plasma sendet starke UV-Strahlung aus und erzeugt in Luft Ozon und Stickoxide. Elektroden
       und Wände tragen sich ab, und es entstehen elektromagnetische Störungen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       The plasma emits strong UV radiation and produces ozone and nitrogen oxides in air.
       Electrodes and walls erode, and electromagnetic interference arises.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

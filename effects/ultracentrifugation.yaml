@@ -11,17 +11,17 @@ parameters:
   - increase|density
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Ultrazentrifuge
   - https://en.wikipedia.org/wiki/Ultracentrifuge
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Mechanische Überlastung des Rotors kann zum zersplitternden Gehäusebruch führen. Das
       erforderliche Hochvakuum sowie die ständige Rotorkühlung erhöhen den technischen Wartungsaufwand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Mechanical overload of the rotor can trigger catastrophic structural disruption of the
       housing. Maintaining the necessary high vacuum together with continuous rotor cooling
       demands significant technical upkeep.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

@@ -10,15 +10,15 @@ parameters:
   - decrease|humidity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://en.wikipedia.org/wiki/Desiccation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Schwinden, Rissbildung und Verziehen von Holz, Ton und Beton sowie Absterben von Pflanzen
       und Geweben.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Shrinkage, cracking and warping of wood, clay and concrete, and death of plants and
       tissues.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

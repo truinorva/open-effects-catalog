@@ -8,7 +8,7 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
 maturity: ''
@@ -17,7 +17,7 @@ sources:
   - https://en.wikipedia.org/wiki/Quadruplanar_inversor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -34,7 +34,7 @@ text:
     conditions: Genau gefertigte Gliedlängen und spielarme Gelenke.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -51,7 +51,7 @@ text:
     conditions: Precisely made link lengths and joints with little play.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -10,17 +10,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Exotherme_Reaktion
   - https://en.wikipedia.org/wiki/Chemical_reaction
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Freigesetzte thermische Energie führt ohne gezielte Kühlung zu hoher Wärmeentwicklung,
       was Beschädigungen am Reaktor oder ein thermisches Durchgehen auslösen kann.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       The released thermal energy causes high heat accumulation without targeted cooling,
       which can lead to reactor damage or thermal runaway.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

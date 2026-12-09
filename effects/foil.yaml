@@ -13,15 +13,15 @@ parameters:
 uses:
   - bernoulli-effect
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Foil_(fluid_mechanics)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Bei zu großem Anstellwinkel löst die Strömung ab und der Auftrieb bricht ein; an Hydrofoils
       kann Kavitation auftreten.
     sideEffects: Induzierter Widerstand und Randwirbel an den Flügelenden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
       At too high an angle of attack the flow separates and lift collapses; cavitation can
       occur on hydrofoils.
     sideEffects: Induced drag and tip vortices at the wing ends.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

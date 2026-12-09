@@ -12,16 +12,16 @@ parameters:
 uses:
   - surface-tension
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Quecksilberporosimetrie
   - https://en.wikipedia.org/wiki/Porosimetry
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Der Umgang mit giftigem Quecksilber erfordert Schutzmaßnahmen, und die Probe ist danach
       kontaminiert.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       for ink-bottle pores, and the high pressure can deform delicate samples.
     sideEffects: >-
       Handling toxic mercury requires safety measures, and the sample is contaminated afterwards.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

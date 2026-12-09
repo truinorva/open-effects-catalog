@@ -9,16 +9,16 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Casimir-Effekt
   - https://en.wikipedia.org/wiki/Casimir_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       von elektrostatischen Kräften überdeckt.
     sideEffects: >-
       Bewegliche Strukturen in MEMS können dadurch aneinanderkleben und ausfallen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -61,7 +61,7 @@ text:
       Even at micrometre distances the force is extremely small and easily masked by electrostatic
       forces.
     sideEffects: Movable structures in MEMS can stick together and fail.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

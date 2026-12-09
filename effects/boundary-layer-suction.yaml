@@ -12,7 +12,7 @@ uses:
   - boundary-layer
   - suction
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -20,7 +20,7 @@ sources:
   - https://en.wikipedia.org/wiki/Boundary_layer_suction
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Die eingesparte Widerstandsleistung muss größer sein als die Leistung für das Absaugen;
       feine Perforationen können durch Schmutz oder Eis verstopfen.
     sideEffects: Zusätzliches Gewicht und höhere Komplexität durch Leitungen und Pumpen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       The drag power saved must exceed the power needed for suction; fine perforations can
       clog with dirt or ice.
     sideEffects: Extra weight and complexity from ducts and pumps.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

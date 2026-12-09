@@ -13,16 +13,16 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Zeolithgruppe
   - https://en.wikipedia.org/wiki/Zeolite
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       werden.
     sideEffects: >-
       Die beim Adsorbieren frei werdende Wärme kann Schüttungen stark erwärmen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     limits: >-
       Capacity is limited; afterwards the zeolite must be regenerated, which takes energy.
     sideEffects: The heat released during adsorption can heat packed beds considerably.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

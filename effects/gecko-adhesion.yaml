@@ -10,15 +10,15 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Gecko
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Staub, Nässe und starke Rauheit mindern die Haftung; künstliche Strukturen reinigen
       sich schlechter als die natürlichen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       Dust, wetness and high roughness reduce adhesion; artificial structures clean themselves
       less well than natural ones.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

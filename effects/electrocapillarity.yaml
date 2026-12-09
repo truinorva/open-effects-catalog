@@ -11,15 +11,15 @@ parameters:
   - measure|charge
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Electrocapillarity
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     limits: >-
       Bei zu hoher Spannung setzen elektrochemische Reaktionen (Elektrolyse) ein.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       current flowing in the potential range used.
     limits: At excessive voltage, electrochemical reactions (electrolysis) set in.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

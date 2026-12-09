@@ -10,15 +10,15 @@ parameters:
   - decrease|volume
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Rigid_origami
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       dicke Platten stoßen in den Falten aneinander, wenn ihre Dicke nicht eigens ausgeglichen
       wird.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       Many paper folds are not rigidly foldable because they require bending of the panels;
       thick panels collide at the creases unless their thickness is specially accommodated.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

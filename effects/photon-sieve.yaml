@@ -7,16 +7,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://de.wikipedia.org/wiki/Photonensieb
   - https://en.wikipedia.org/wiki/Photon_sieve
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Nur ein kleiner Teil des Lichts gelangt in den Brennpunkt, und die Brennweite ändert
       sich stark mit der Wellenlänge.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Only a small fraction of the light reaches the focus, and the focal length changes strongly
       with wavelength.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -16,10 +16,10 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Magnetr%C3%BChrer
   - https://en.wikipedia.org/wiki/Plate_tectonics
@@ -28,7 +28,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -54,7 +54,7 @@ text:
       Es kann zu mechanischem Abrieb am Behälterboden durch den rotierenden Rührkörper kommen.
       Zudem besteht die Gefahr des Entkoppels (Schlagen des Rührstabs), was zu unvollständiger
       Durchmischung und Lärm führt.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -78,7 +78,7 @@ text:
       Mechanical abrasion can occur at the bottom of the vessel due to the rotating stirring
       element. Additionally, there is a risk of decoupling (spinning out of control), which
       leads to incomplete mixing and noise.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

@@ -13,17 +13,17 @@ parameters:
   - increase|reflectivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Radiative_cooling
 authors:
   - Obaidullah Sharifi
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -48,7 +48,7 @@ text:
       Auf waagerechten Außenflächen bildet sich durch die starke Abkühlung unerwünschtes Kondenswasser
       oder Frost, was die optischen Eigenschaften der Kühler beeinträchtigt. Zudem verschmutzen
       die hochreflektierenden Oberflächen im Freien schnell, wodurch die Kühlleistung nachlässt.
-    kind: geprueft
+    kind: reviewed
     author: Obaidullah Sharifi
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -72,7 +72,7 @@ text:
       Severe cooling causes unwanted condensation or frost to form on horizontal outdoor surfaces,
       which degrades the optical properties of the coolers. Additionally, the highly reflective
       surfaces contaminate quickly outdoors, reducing the cooling performance.
-    kind: geprueft
+    kind: reviewed
     author: Obaidullah Sharifi
     model: gemini-3.5-flash
     updated: '2026-11-11'

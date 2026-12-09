@@ -13,10 +13,10 @@ parameters:
   - stabilise|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Van-der-Waals-Kr%C3%A4fte
   - https://en.wikipedia.org/wiki/Van_der_Waals_force
@@ -24,7 +24,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Unerwünschte Agglomeration von Feinstpulvern erschwert deren Verarbeitung. An mikromechanischen
       Bauteilen tritt häufig unbeabsichtigtes Anhaften beweglicher Elemente auf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Unwanted agglomeration of fine powders complicates material processing. Micromechanical
       systems frequently suffer from unintentional stiction of moving elements.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

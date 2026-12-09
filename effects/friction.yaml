@@ -12,10 +12,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Reibung
   - https://en.wikipedia.org/wiki/Friction
@@ -23,7 +23,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Es entstehen unerwünschte Wärme und Materialabrieb an den Oberflächen. Dies führt zu
       Energieverlusten im System und verkürzt die Lebensdauer der Bauteile.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Unwanted heat and material abrasion occur on the surfaces. This leads to energy losses
       within the system and shortens the lifespan of the components.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

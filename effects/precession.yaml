@@ -11,16 +11,16 @@ parameters:
   - measure|orientation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Pr%C3%A4zession
   - https://en.wikipedia.org/wiki/Precession
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Eine überlagerte Nutation lässt die Achse zusätzlich nicken, und Kreiselmomente belasten
       die Lager.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       into toppling.
     sideEffects: >-
       Superimposed nutation makes the axis nod as well, and gyroscopic moments load the bearings.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

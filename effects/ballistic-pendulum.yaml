@@ -9,16 +9,16 @@ parameters:
   - measure|speed
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: niedergang
+maturity: decline
 sources:
   - https://de.wikipedia.org/wiki/Ballistisches_Pendel
   - https://en.wikipedia.org/wiki/Ballistic_pendulum
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     limits: >-
       Das Verfahren ist umständlich und ungenauer als elektronische Lichtschranken oder Radarmessgeräte.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
     limits: >-
       The method is cumbersome and less accurate than electronic light gates or radar chronographs.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,16 +11,16 @@ parameters:
   - increase|force
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Klebstoff
   - https://en.wikipedia.org/wiki/Adhesive
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Klebungen lassen sich oft nur schwer wieder lösen, was Reparatur und Recycling erschwert,
       und manche Klebstoffe geben Lösemittel ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Bonded joints are often hard to take apart, which complicates repair and recycling,
       and some adhesives release solvents.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

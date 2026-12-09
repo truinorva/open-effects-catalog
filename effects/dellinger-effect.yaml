@@ -9,16 +9,16 @@ parameters:
   - decrease|translucency
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/M%C3%B6gel-Dellinger-Effekt
   - https://en.wikipedia.org/wiki/Sudden_ionospheric_disturbance
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Eine starke Sonneneruption, wobei nur die der Sonne zugewandte Tagseite betroffen ist.
     limits: ''
     sideEffects: Störungen von Flug-, See- und Amateurfunk im Kurzwellenbereich.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -56,7 +56,7 @@ text:
     limits: ''
     sideEffects: >-
       Disruption of aeronautical, maritime and amateur radio in the shortwave band.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

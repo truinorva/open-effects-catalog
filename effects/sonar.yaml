@@ -10,16 +10,16 @@ parameters:
 uses:
   - speed-of-sound
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Sonar
   - https://en.wikipedia.org/wiki/Sonar
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Temperatur- und Salzgehaltsschichten krümmen die Schallausbreitung und erzeugen Schattenzonen;
       die Auflösung ist durch die Wellenlänge begrenzt.
     sideEffects: Starke Schallimpulse können Meeressäuger stören und schädigen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Layers of differing temperature and salinity bend the sound paths and create shadow
       zones; resolution is limited by the wavelength.
     sideEffects: Powerful sound pulses can disturb and harm marine mammals.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

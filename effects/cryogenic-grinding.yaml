@@ -18,10 +18,10 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Kaltvermahlung
   - https://en.wikipedia.org/wiki/Cryogenic_grinding
@@ -30,7 +30,7 @@ authors:
   - Jonathan Pfarherr
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-25'
@@ -56,7 +56,7 @@ text:
       den Verschleiß der bewegten Teile erhöht. Der laufende Verbrauch an flüssigem Stickstoff
       erhöht die Betriebskosten. Austretender Stickstoff kann in geschlossenen Räumen zu Erstickungsgefahr
       führen.
-    kind: geprueft
+    kind: reviewed
     author: Jonathan Pfarherr
     model: gemini-3.6-flash
     updated: '2026-11-13'
@@ -80,7 +80,7 @@ text:
       Equipment materials become brittle and lubricants fail at low temperatures, which increases
       wear on moving parts. The continuous consumption of liquid nitrogen raises operating
       costs. Escaping nitrogen can create a risk of asphyxiation in enclosed spaces.
-    kind: geprueft
+    kind: reviewed
     author: Jonathan Pfarherr
     model: gemini-3.6-flash
     updated: '2026-11-13'

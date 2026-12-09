@@ -15,16 +15,16 @@ parameters:
   - increase|strength
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sintern
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Das verpresste Bauteil erfordert oft eine mechanische Nachbearbeitung zur Einhaltung
       enger Maßtoleranzen. Reste von Druckflüssigkeit können die Pulverchargen kontaminieren,
       wenn die Ummantelung beschädigt wird.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       The compacted component frequently demands post-process machining to meet tight dimensional
       tolerances. Leakage of pressing fluid risks contaminating powder batches if the flexible
       enclosure ruptures.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

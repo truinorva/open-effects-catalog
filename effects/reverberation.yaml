@@ -10,16 +10,16 @@ parameters:
   - measure|sound
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Nachhall
   - https://en.wikipedia.org/wiki/Reverberation
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       in stark bedämpften Räumen ist die Formel nach Eyring genauer.
     sideEffects: >-
       Zu langer Nachhall verschlechtert die Sprachverständlichkeit und erhöht den Lärmpegel.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       in highly damped rooms Eyring's formula is more accurate.
     sideEffects: >-
       Excessive reverberation reduces speech intelligibility and raises the noise level.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

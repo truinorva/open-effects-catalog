@@ -10,16 +10,16 @@ parameters:
   - change|orientation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Galvanometer
   - https://en.wikipedia.org/wiki/Galvanometer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Das bewegte System hat Trägheit, sodass schnelle Stromänderungen nur begrenzt verfolgt
       werden; die Lagerung ist stoßempfindlich.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       The moving system has inertia, so rapid current changes can only be followed to a limited
       extent; the bearings are sensitive to shock.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

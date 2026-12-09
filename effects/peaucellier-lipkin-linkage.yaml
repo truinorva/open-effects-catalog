@@ -8,7 +8,7 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
 maturity: ''
@@ -17,7 +17,7 @@ sources:
   - https://en.wikipedia.org/wiki/Peaucellier%E2%80%93Lipkin_linkage
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Gelenkspiel und Fertigungstoleranzen führen zu Abweichungen von der idealen Geraden,
       und der Mechanismus braucht viele Glieder und Bauraum.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Joint play and manufacturing tolerances cause deviations from the ideal straight line,
       and the mechanism needs many links and space.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,16 +9,16 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Lichtbogenverdampfen
   - https://en.wikipedia.org/wiki/Cathodic_arc_deposition
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Aus den Brennflecken werden auch Mikrotröpfchen geschleudert, die die Schicht aufrauen;
       sie lassen sich nur mit Filtern zurückhalten, was die Beschichtungsrate senkt.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       The cathode spots also eject microdroplets that roughen the coating; they can only be
       held back with filters, which lowers the deposition rate.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

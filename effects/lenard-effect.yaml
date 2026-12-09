@@ -8,16 +8,16 @@ parameters:
   - increase|charge
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Philipp_Lenard
   - https://en.wikipedia.org/wiki/Philipp_Lenard
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Die getrennten Ladungsmengen sind klein, und gelöste Salze verändern die Stärke des
       Effekts deutlich.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       The separated charges are small, and dissolved salts change the strength of the effect
       considerably.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -13,17 +13,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Plasmaveraschung
 authors:
   - Felix Voss
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-25'
@@ -48,7 +48,7 @@ text:
       Durch den chemischen Angriff der Radikale werden Kammerauskleidungen und Dichtungen
       sukzessive abgetragen. Die notwendigen Vakuumpumpen müssen gegen aggressive und korrosive
       Abgase geschützt werden.
-    kind: geprueft
+    kind: reviewed
     author: Felix Voss
     model: gemini-3.6-flash
     updated: '2026-11-22'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Chemical attack by radicals gradually erodes chamber linings and seals. The required
       vacuum pumps must be protected against aggressive and corrosive exhaust gases.
-    kind: geprueft
+    kind: reviewed
     author: Felix Voss
     model: gemini-3.6-flash
     updated: '2026-11-22'

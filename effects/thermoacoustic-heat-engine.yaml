@@ -12,15 +12,15 @@ parameters:
 uses:
   - thermoacoustics
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: kindheit
+maturity: infancy
 sources:
   - https://en.wikipedia.org/wiki/Thermoacoustic_heat_engine
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     limits: >-
       Leistungsdichte und Wirkungsgrad liegen bisher unter denen etablierter Wärmekraftmaschinen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
     limits: >-
       Power density and efficiency are so far below those of established heat engines.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

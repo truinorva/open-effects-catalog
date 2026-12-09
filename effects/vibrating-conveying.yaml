@@ -11,7 +11,7 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
 maturity: ''
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Lärm und Schwingungen übertragen sich auf das Gestell und das Gebäude. Rinne und Gut
       verschleißen durch Abrieb, und Gemische können sich nach Größe und Dichte entmischen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       Noise and vibration pass into the frame and the building. Trough and material wear through
       abrasion, and mixtures may segregate by size and density.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

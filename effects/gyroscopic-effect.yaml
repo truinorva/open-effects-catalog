@@ -9,17 +9,17 @@ parameters:
   - stabilise|orientation
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Gyroskopischer_Effekt
   - https://en.wikipedia.org/wiki/Gyroscope
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Die permanente Lagerreibung erzeugt kontinuierlichen Verschleiß und Wärme. Bei erzwungenen
       Orientierungsänderungen treten hohe dynamische Lagerkräfte auf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -59,7 +59,7 @@ text:
     sideEffects: >-
       Permanent bearing friction causes continuous wear and heat generation. Forced changes
       in orientation create high dynamic loads on the bearings.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

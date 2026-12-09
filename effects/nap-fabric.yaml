@@ -15,12 +15,12 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Nap_(fabric)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     limits: >-
       Der Faserflor drückt sich mit der Zeit platt und verliert dann Dämmwirkung und Richtungseffekt.
     sideEffects: Geraute Stoffe neigen zu Knötchenbildung (Pilling) und verlieren Fasern.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
     limits: >-
       Over time the nap is flattened and loses its insulation and directional effect.
     sideEffects: Napped fabrics tend to pill and shed fibres.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -8,16 +8,16 @@ parameters:
   - measure|hardness
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Janka-H%C3%A4rte-Test
   - https://en.wikipedia.org/wiki/Janka_hardness_test
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Das Verfahren ist auf Holz und ähnlich weiche Werkstoffe zugeschnitten, und spröde Proben
       können beim Eindrücken reißen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -59,7 +59,7 @@ text:
       The method is tailored to wood and similarly soft materials, and brittle samples may
       split during indentation.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

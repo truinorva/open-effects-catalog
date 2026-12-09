@@ -12,17 +12,17 @@ parameters:
   - measure|pressure
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Neutronenstreuung
   - https://en.wikipedia.org/wiki/Neutron_scattering
   - https://en.wikipedia.org/wiki/Neutron_diffraction
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Neutronenquellen sind groß und teuer, und selbst dort ist der Neutronenfluss gering,
       sodass Messungen lange dauern und oft große Proben brauchen.
     sideEffects: Die Probe kann durch Neutroneneinfang radioaktiv aktiviert werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       Neutron sources are large and expensive, and even there the neutron flux is low, so
       measurements take long and often need large samples.
     sideEffects: The sample can become radioactive through neutron capture.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

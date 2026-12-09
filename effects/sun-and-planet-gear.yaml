@@ -11,13 +11,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: niedergang
+maturity: decline
 sources:
   - https://de.wikipedia.org/wiki/R%C3%A4derkoppelgetriebe
   - https://en.wikipedia.org/wiki/Sun_and_planet_gear
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -35,7 +35,7 @@ text:
       Ein Lenker oder Ring hält das Planetenrad auf seiner Kreisbahn um das Sonnenrad.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -53,7 +53,7 @@ text:
       A link or ring keeps the planet gear on its circular path around the sun gear.
     limits: ''
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

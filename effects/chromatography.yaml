@@ -13,17 +13,17 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Chromatographie
   - https://en.wikipedia.org/wiki/Chromatography
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       Sehr feine Pulver als stationäre Phase erzeugen einen hohen Strömungswiderstand, der
       extrem hohe Betriebsdrücke und robuste Pumpen erforderlich macht. Die Verdünnung der
       getrennten Substanzen im Lösungsmittel verlangt nachfolgende Aufkonzentrierungsschritte.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -72,7 +72,7 @@ text:
       Very fine powders used as the stationary phase generate high flow resistance, requiring
       extremely high operating pressures and robust pumps. The dilution of the separated substances
       in the solvent necessitates subsequent concentration steps.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

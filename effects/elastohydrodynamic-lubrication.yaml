@@ -10,16 +10,16 @@ parameters:
   - stabilise|tightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Lubrication
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Die starke Scherung des hochviskosen Schmierstoffs im Spalt erzeugt Wärme, die abgeführt
       werden muss. Zudem können zyklische Druckbelastungen im Festkörper auf Dauer zu Materialermüdung
       und Grübchenbildung führen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -67,7 +67,7 @@ text:
       The intense shearing of the highly viscous lubricant in the gap generates heat that
       must be dissipated. Additionally, cyclic pressure loads in the solid can lead to material
       fatigue and pitting over time.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

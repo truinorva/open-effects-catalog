@@ -9,16 +9,16 @@ parameters:
   - stabilise|purity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Konservierungsmittel
   - https://en.wikipedia.org/wiki/Preservative
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Einige Stoffe können Allergien oder Unverträglichkeiten auslösen, und aus Nitrit können
       krebserregende Nitrosamine entstehen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Some substances can cause allergies or intolerances, and nitrite can form carcinogenic
       nitrosamines.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

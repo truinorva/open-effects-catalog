@@ -36,11 +36,11 @@ def make_entry(**overrides: Any) -> dict[str, Any]:
         "functions": ["move|liquid"],
         "parameters": ["change|position"],
         "uses": [],
-        "domain": {"id": "Physik", "de": "Physik", "en": "Physics"},
+        "domain": {"id": "physics", "de": "Physik", "en": "Physics"},
         "maturity": "",
         "sources": ["https://en.wikipedia.org/wiki/Test_effect"],
         "authors": [AUTHOR],
-        "review": {"status": "ungeprueft", "by": [], "date": ""},
+        "review": {"status": "unreviewed", "by": [], "date": ""},
         "text": {
             "en": {
                 "name": "Test effect",
@@ -58,10 +58,10 @@ def make_entry(**overrides: Any) -> dict[str, Any]:
 
 def machine_text(name: str = "Test effect") -> dict[str, Any]:
     return {"en": {"name": name, "description": "Something moves a liquid.",
-                   "kind": "maschinell", "author": "", "model": "claude-opus-5-5", "updated": "2026-11-30"}}
+                   "kind": "machine", "author": "", "model": "claude-opus-5-5", "updated": "2026-11-30"}}
 
 
-REVIEWED = {"status": "geprueft", "by": ["Bea Reviewer"], "date": "2026-11-30"}
+REVIEWED = {"status": "reviewed", "by": ["Bea Reviewer"], "date": "2026-11-30"}
 
 
 @pytest.fixture(scope="module")
@@ -169,14 +169,48 @@ def test_machine_text_without_model_is_not_a_draft(ids, origins):
 
 
 def test_review_needs_reviewer_and_date(ids, origins):
-    rep = check(make_entry(review={"status": "geprueft", "by": [], "date": ""}), ids, origins)
+    rep = check(make_entry(review={"status": "reviewed", "by": [], "date": ""}), ids, origins)
     assert has(rep.errors, "needs review.by and review.date")
     assert check(make_entry(review=REVIEWED), ids, origins).errors == []
 
 
 def test_reviewed_entry_may_not_keep_unread_machine_text(ids, origins):
     rep = check(make_entry(authors=[AUTHOR], review=REVIEWED, text=machine_text()), ids, origins)
-    assert has(rep.errors, "still kind: maschinell")
+    assert has(rep.errors, "still kind: machine")
+
+
+# --- scientific fields ----------------------------------------------------
+
+
+def domains(*entries: dict[str, Any]) -> build.Report:
+    rep = build.Report()
+    files = {e["id"].lower(): f"{e['id']}.yaml" for e in entries}
+    build.check_domains(list(entries), files, rep)
+    return rep
+
+
+def in_domain(entry_id: str, domain_id: str, de: str, en: str) -> dict[str, Any]:
+    return make_entry(id=entry_id, domain={"id": domain_id, "de": de, "en": en})
+
+
+def test_a_domain_has_the_same_names_in_every_entry():
+    assert domains(in_domain("a", "physics", "Physik", "Physics"),
+                   in_domain("b", "physics", "Physik", "Physics"),
+                   in_domain("c", "chemistry", "Chemie", "Chemistry"),
+                   in_domain("d", "", "", "")).errors == []
+    rep = domains(in_domain("a", "physics", "Physik", "Physics"), in_domain("b", "physics", "Physik", "Physical science"))
+    assert has(rep.errors, "effects/b.yaml: domain 'physics' is called")
+
+
+def test_a_domain_has_one_id():
+    # The German id the TRIZ Effects Database uses would be a second id for the same field
+    rep = domains(in_domain("a", "physics", "Physik", "Physics"), in_domain("b", "physik", "Physik", "Physics"))
+    assert has(rep.errors, "domain 'physik' has the same de name as domain 'physics'")
+
+
+def test_a_domain_needs_its_id_and_both_names():
+    assert has(domains(in_domain("a", "", "Physik", "Physics")).errors, "domain has a name but no id")
+    assert has(domains(in_domain("a", "physics", "Physik", "")).errors, "needs its name in de and en")
 
 
 # --- duplicates -----------------------------------------------------------

@@ -10,17 +10,17 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Fl%C3%BCssig-Fl%C3%BCssig-Extraktion
   - https://en.wikipedia.org/wiki/Liquid%E2%80%93liquid_extraction
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Es bilden sich schwer trennbare Emulsionen, die zusätzliche Trennhilfen erfordern. Zudem
       fallen große Mengen an verunreinigten Lösungsmitteln an, die aufbereitet werden müssen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Stable emulsions can form that require additional separation aids. Furthermore, large
       volumes of contaminated solvents are generated, requiring subsequent purification.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

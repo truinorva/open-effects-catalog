@@ -11,16 +11,16 @@ parameters:
   - increase|hardness
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Photopolymer
   - https://en.wikipedia.org/wiki/Photopolymer
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Das Harz schrumpft beim Aushärten, und nicht ausgehärtete Monomere können Haut und Atemwege
       sensibilisieren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -66,7 +66,7 @@ text:
       oxygen inhibits radical curing at the surface.
     sideEffects: >-
       The resin shrinks during curing, and uncured monomers can sensitise skin and airways.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -17,17 +17,17 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Magnetic_separation
   - https://doi.org/10.1016/s0006-3495(78)85482-4
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
     sideEffects: >-
       Anhaftende Partikel können Abrieb an mechanischen Anlagenteilen verursachen. Die angesammelten
       Fremdstoffe erfordern eine regelmäßige Abreinigung der Magnete.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -69,7 +69,7 @@ text:
     sideEffects: >-
       Adhering particles can cause abrasive wear on mechanical system components. Accumulated
       foreign matter requires periodic cleaning of the magnets.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

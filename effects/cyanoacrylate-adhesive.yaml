@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Cyanacrylate
   - https://en.wikipedia.org/wiki/Cyanoacrylate
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Haut und Augenlider verkleben sofort, die Dämpfe reizen Augen und Atemwege, und die
       Polymerisation setzt Wärme frei – auf Baumwolle so viel, dass Verbrennungen möglich
       sind.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
     sideEffects: >-
       Skin and eyelids stick together instantly, the vapours irritate eyes and airways, and
       the polymerisation releases heat – on cotton enough to cause burns.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

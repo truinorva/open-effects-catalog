@@ -13,13 +13,13 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Windenergie
   - https://en.wikipedia.org/wiki/Wind_power
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die Erzeugung schwankt mit dem Wetter und braucht Speicher oder Ausgleich im Netz.
     sideEffects: >-
       Geräusche, Schattenwurf, Gefahr für Vögel und Fledermäuse, Eingriff ins Landschaftsbild.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
     limits: >-
       Output fluctuates with the weather and requires storage or balancing in the grid.
     sideEffects: Noise, shadow flicker, risk to birds and bats, impact on the landscape.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

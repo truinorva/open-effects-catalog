@@ -10,16 +10,16 @@ parameters:
 uses:
   - precession
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Zug_(Waffe)
   - https://en.wikipedia.org/wiki/Rifling
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Reibung und Verformung des Geschosses kosten Energie und verschleißen den Lauf; das
       Geschoss trägt charakteristische Zugspuren, die forensisch ausgewertet werden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Friction and deformation of the projectile cost energy and wear the barrel; the projectile
       carries characteristic rifling marks that are evaluated forensically.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

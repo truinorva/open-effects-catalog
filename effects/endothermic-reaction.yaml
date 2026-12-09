@@ -9,10 +9,10 @@ parameters:
   - decrease|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Endotherme_Reaktion
   - https://en.wikipedia.org/wiki/Endothermic_process
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
     sideEffects: >-
       Die Abkühlung des umgebenden Mediums kann zu unerwünschter Kondensation, Minderung der
       Reaktionsgeschwindigkeit oder zum Einfrieren des Reaktors führen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       Cooling of the surrounding medium can lead to unwanted condensation, reduced reaction
       rates, or freezing of the reactor.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

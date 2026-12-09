@@ -11,16 +11,16 @@ parameters:
   - stabilise|shape
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Bindemittel
   - https://en.wikipedia.org/wiki/Binder_(material)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Organische Bindemittel können beim Aushärten Lösemittel oder andere flüchtige Stoffe
       abgeben.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
       or by the strength of the binder itself.
     sideEffects: >-
       Organic binders can release solvents or other volatile compounds while curing.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -11,16 +11,16 @@ parameters:
   - measure|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Relative_Dichte
   - https://en.wikipedia.org/wiki/Relative_density
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Luftblasen und anhaftende Luft verfälschen das Ergebnis; geschlossene Poren erreicht
       auch Helium nicht, sodass nur die Skelettdichte bestimmt wird.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       Air bubbles and adhering air distort the result; closed pores are not reached even by
       helium, so only the skeletal density is measured.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

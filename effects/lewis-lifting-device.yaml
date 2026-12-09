@@ -17,7 +17,7 @@ sources:
   - https://en.wikipedia.org/wiki/Lewis_(lifting_appliance)
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
     sideEffects: >-
       Am fertigen Bauwerk bleibt das Wolfsloch sichtbar, sofern es nicht verdeckt oder verfüllt
       wird.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -64,7 +64,7 @@ text:
       stones can break out.
     sideEffects: >-
       The lewis hole remains visible on the finished building unless it is covered or filled.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

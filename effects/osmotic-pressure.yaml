@@ -13,17 +13,17 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Osmose
   - https://en.wikipedia.org/wiki/Osmotic_pressure
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
       Die Membranen verstopfen im Betrieb, was den Durchfluss stark verringert und eine regelmäßige
       chemische Reinigung erfordert. Zudem beschädigen zu hohe Drücke die empfindlichen Trennschichten
       mechanisch.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -69,7 +69,7 @@ text:
       The membranes clog during operation, which greatly reduces the flow rate and requires
       regular chemical cleaning. In addition, excessively high pressures mechanically damage
       the sensitive separation layers.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

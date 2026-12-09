@@ -14,10 +14,10 @@ parameters:
   - increase|volume
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Joule-Thomson-Effekt
   - https://en.wikipedia.org/wiki/Joule%E2%80%93Thomson_effect
@@ -25,7 +25,7 @@ authors:
   - Tim Kunkelmann
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -50,7 +50,7 @@ text:
       Unerwünschte Vereisung von Ventilen und Rohrleitungen durch die starke Abkühlung. Bei
       hydraulischen Systemen führt die Drosselung zu einer unerwünschten Erwärmung des Öls
       und damit zu Energieverlusten.
-    kind: geprueft
+    kind: reviewed
     author: Tim Kunkelmann
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -74,7 +74,7 @@ text:
       Unwanted icing of valves and pipelines caused by the severe temperature drop. In hydraulic
       systems, the throttling action leads to undesirable heating of the oil and associated
       energy losses.
-    kind: geprueft
+    kind: reviewed
     author: Tim Kunkelmann
     model: gemini-3.5-flash
     updated: '2026-11-11'

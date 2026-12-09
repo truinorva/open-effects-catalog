@@ -12,10 +12,10 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sto%C3%9Fwelle
   - https://en.wikipedia.org/wiki/Shock_wave
@@ -23,7 +23,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
     sideEffects: >-
       Ruptur von Gewebe oder Bauteilen durch die schlagartige Druckbelastung. Starker Druckverlust
       im Nachlauf sowie extreme Lärm- und Wärmeentwicklung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       Rupture of tissue or structural components caused by the sudden pressure load. Significant
       total pressure loss downstream, accompanied by severe noise and heat generation.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

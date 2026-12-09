@@ -10,16 +10,16 @@ parameters: []
 uses:
   - deposition-phase-transition
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Laserstrahlverdampfen
   - https://en.wikipedia.org/wiki/Pulsed_laser_deposition
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Aus dem Target geschleuderte Tröpfchen und Partikel (Splashing) können sich als Defekte
       in die Schicht einbauen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Droplets and particles ejected from the target (splashing) can be incorporated as defects
       in the film.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

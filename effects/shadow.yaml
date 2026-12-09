@@ -12,16 +12,16 @@ parameters:
   - measure|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Schatten
   - https://en.wikipedia.org/wiki/Shadow
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Unerwünschte Verschattung mindert den Ertrag von Solaranlagen und die Ausleuchtung von
       Arbeitsplätzen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -67,7 +67,7 @@ text:
       Light is diffracted at edges, so very small structures no longer cast a sharp shadow.
     sideEffects: >-
       Unwanted shading reduces the yield of solar panels and the lighting of workplaces.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

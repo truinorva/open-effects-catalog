@@ -16,17 +16,17 @@ parameters:
   - stabilise|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Hydrodynamic_trapping
   - https://doi.org/10.1103/physrevlett.114.258104
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -49,7 +49,7 @@ text:
     sideEffects: >-
       Starke Scherkräfte an den Staupunkten können empfindliche Zellstrukturen schädigen oder
       verformen. Die kontinuierliche Fluidzufuhr erfordert eine präzise Druckregelung im Gesamtsystem.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -73,7 +73,7 @@ text:
       High shear stress at the stagnation points can damage or deform delicate cellular structures.
       Maintaining a constant fluid supply requires precise pressure regulation across the
       entire system.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

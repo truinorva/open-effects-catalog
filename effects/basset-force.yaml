@@ -8,15 +8,15 @@ parameters:
   - increase|drag
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://en.wikipedia.org/wiki/Basset_force
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Bei stationärer Bewegung verschwindet die Kraft, und wenn die Dichte des Teilchens die
       des Fluids weit übersteigt, ist sie meist vernachlässigbar.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       In steady motion the force vanishes, and when the particle density far exceeds that
       of the fluid it is usually negligible.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

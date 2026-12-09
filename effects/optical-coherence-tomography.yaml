@@ -8,17 +8,17 @@ parameters:
   - measure|surface-finish
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Optische_Koh%C3%A4renztomographie
   - https://en.wikipedia.org/wiki/Optical_coherence_tomography
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Extrem hohe Datenmengen bei dreidimensionalen Scans erfordern erhebliche Rechenkapazität
       zur Echtzeitdarstellung. Spezielle, breitbandige Lichtquellen verteuern den Messaufbau.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -63,7 +63,7 @@ text:
       Extremely large data volumes from three-dimensional scans require substantial computing
       power for real-time visualization. Specialized broadband light sources increase system
       costs.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

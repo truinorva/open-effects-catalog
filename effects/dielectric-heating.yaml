@@ -10,17 +10,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Dielektrische_Erw%C3%A4rmung
   - https://en.wikipedia.org/wiki/Dielectric_heating
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Es besteht die Gefahr von ungleichmäßiger Erwärmung und lokalen Überhitzungen durch
       ungleiche Feuchtigkeitsverteilung. Zudem erfordern die Anlagen sehr hohe elektrische
       Spannungen und verursachen hohe Anschaffungskosten.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       There is a risk of uneven heating and localized hotspots due to non-uniform moisture
       distribution. Additionally, the systems require very high electrical voltages and involve
       high acquisition costs.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

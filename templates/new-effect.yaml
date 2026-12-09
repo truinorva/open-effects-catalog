@@ -15,7 +15,7 @@
 #
 # Rules: write in your own words (sources are for looking things up), take
 # nothing from other effect databases, and choose the cells yourself.
-# Ids for cells: vocabulary/vocabulary.yaml
+# Ids for cells: vocabulary/vocabulary.yaml. Every id is English; German belongs in text.de.
 
 id: your-effect-id                # = file name without .yaml; never changes once merged
 kind: effect                      # effect (phenomenon) | application (device, process, material)
@@ -24,18 +24,18 @@ functions:                        # every action|object cell it can fulfil
   - move|liquid                   #   objects: solid, particles, liquid, gas, field
 parameters: []                    # operation|parameter cells, e.g. - decrease|friction
 uses: []                          # applications only: ids of the effects they rely on
-domain:                           # Physik/Physics, Chemie/Chemistry, Biologie/Biology,
-  id: Physik                      # Verfahrenstechnik/Process engineering, Rheologie/Rheology,
-  de: Physik                      # Materialwissenschaft/Materials science, Geometrie/Geometry
-  en: Physics
-maturity: ''                      # effects: lehrbuch | nische | verbreitet
-                                  # applications: kindheit | wachstum | reife | niedergang
+domain:                           # id (de/en): physics (Physik/Physics), chemistry (Chemie/Chemistry),
+  id: physics                     # biology (Biologie/Biology), process-engineering (Verfahrenstechnik/
+  de: Physik                      # Process engineering), rheology (Rheologie/Rheology), materials-science
+  en: Physics                     # (Materialwissenschaft/Materials science), geometry (Geometrie/Geometry)
+maturity: ''                      # effects: textbook | niche | widespread
+                                  # applications: infancy | growth | maturity | decline
 sources:                          # where readers can check the facts (URL or literature)
   - https://en.wikipedia.org/wiki/YOUR_ARTICLE
 authors:
   - Your Name                     # must also appear in NOTICE.md
-review:                           # a second person reviews and sets status: geprueft
-  status: ungeprueft
+review:                           # a second person reviews and sets status: reviewed
+  status: unreviewed
   by: []
   date: ''
 text:                             # one language is enough; delete the block you do not write
@@ -47,7 +47,7 @@ text:                             # one language is enough; delete the block you
     conditions: ''                # was nötig ist, damit der Effekt auftritt
     limits: ''                    # wo er an Grenzen stößt
     sideEffects: ''               # unerwünschte Begleiterscheinungen
-    kind: original                # original = selbst geschrieben; maschinell = KI-Text (+ model)
+    kind: original                # original = selbst geschrieben; machine = KI-Text (+ model)
     author: Your Name
     model: ''
     updated: 'YYYY-MM-DD'

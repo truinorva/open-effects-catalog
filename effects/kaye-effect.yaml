@@ -8,16 +8,16 @@ parameters:
   - decrease|viscosity
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Kaye-Effekt
   - https://en.wikipedia.org/wiki/Kaye_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Eine stark scherverdünnende Flüssigkeit, ein dünner Strahl und eine ausreichende Fallhöhe.
     limits: Der springende Strahl ist instabil und bricht nach kurzer Zeit zusammen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       A strongly shear-thinning liquid, a thin stream and a sufficient fall height.
     limits: The leaping stream is unstable and collapses after a short time.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

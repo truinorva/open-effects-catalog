@@ -9,16 +9,16 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Cappuccino-Effekt
   - https://en.wikipedia.org/wiki/Hot_chocolate_effect
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Fein verteilte Gasblasen in einer Flüssigkeit; schon ein geringer Gasanteil genügt.
     limits: Der Effekt verschwindet, sobald die Blasen aufgestiegen sind.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -57,7 +57,7 @@ text:
       Finely dispersed gas bubbles in a liquid; even a small gas fraction is enough.
     limits: The effect disappears once the bubbles have risen out.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

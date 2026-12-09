@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Homodyne_Detektion
   - https://en.wikipedia.org/wiki/Homodyne_detection
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Phasendrift zwischen Signal und Referenz verfälscht das Ergebnis; Gleichspannungsoffsets
       und niederfrequentes Rauschen fallen direkt ins Messband.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -55,7 +55,7 @@ text:
       Phase drift between signal and reference falsifies the result; DC offsets and low-frequency
       noise fall directly into the measurement band.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

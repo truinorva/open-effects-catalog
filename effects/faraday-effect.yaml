@@ -9,17 +9,17 @@ parameters:
   - change|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Faraday-Effekt
   - https://en.wikipedia.org/wiki/Faraday_effect
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Starke Magnetfelder erfordern leistungsstarke Elektromagnete oder Spulen, die zusätzliche
       Wärme erzeugen. Optische Absorptionsverluste im durchstrahlten Material können die Signalintensität
       abschwächen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
     sideEffects: >-
       Generating strong magnetic fields requires powerful electromagnets or coils that produce
       thermal losses. Optical absorption within the transmitting material reduces signal intensity.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

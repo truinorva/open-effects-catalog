@@ -10,15 +10,15 @@ parameters:
   - measure|conductivity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Electrical_resistivity_tomography
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -38,7 +38,7 @@ text:
       Die Auflösung nimmt mit der Tiefe ab, und verschiedene Untergrundmodelle können dieselben
       Messwerte erklären.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Resolution decreases with depth, and different subsurface models can explain the same
       data.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

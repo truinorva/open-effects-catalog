@@ -10,16 +10,16 @@ parameters:
   - increase|viscosity
 uses: []
 domain:
-  id: Rheologie
+  id: rheology
   de: Rheologie
   en: Rheology
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Magnetorheologische_Fl%C3%BCssigkeit
   - https://en.wikipedia.org/wiki/Magnetorheological_fluid
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Die abrasiven Partikel verschleißen Dichtungen, und die Flüssigkeit kann mit der Zeit
       eindicken.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
       The achievable yield stress is limited by the saturation magnetisation of the particles
       to about 50 to 100 kilopascals; without agitation the heavy particles gradually settle.
     sideEffects: The abrasive particles wear seals, and the fluid can thicken over time.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

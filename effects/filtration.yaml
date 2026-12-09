@@ -15,17 +15,17 @@ parameters:
   - increase|purity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Filtrierung
   - https://en.wikipedia.org/wiki/Filtration
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -48,7 +48,7 @@ text:
       Abgelagerte Feststoffe verstopfen die Poren und bilden einen Filterkuchen, was den Strömungswiderstand
       erhöht und den Durchfluss mindert. Der notwendige Druckaufbau führt zu erhöhtem Energiebedarf
       und mechanischem Verschleiß der Anlage.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -70,7 +70,7 @@ text:
       Deposited solids clog the pores and form a filter cake, which increases flow resistance
       and reduces throughput. The required pressure buildup leads to increased energy consumption
       and mechanical wear on the equipment.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

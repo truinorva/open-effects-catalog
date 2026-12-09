@@ -10,16 +10,16 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Coulter_counter
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       leitend sein müssen.
     sideEffects: >-
       Verstopfungen der Engstelle durch Agglomerate führen zum Ausfall der Messung.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -60,7 +60,7 @@ text:
       whereas the particles to be measured must be insulating or significantly less conductive.
     sideEffects: >-
       Clogging of the constriction by agglomerates leads to measurement failure.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

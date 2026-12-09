@@ -10,16 +10,16 @@ parameters:
 uses:
   - reaction-force
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Raketentriebwerk
   - https://en.wikipedia.org/wiki/Rocket_engine
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
     sideEffects: >-
       Sehr starker Lärm, hohe Temperaturen und Abgase; je nach Treibstoff entstehen giftige
       oder klimawirksame Emissionen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -68,7 +68,7 @@ text:
     sideEffects: >-
       Very loud noise, high temperatures and exhaust gases; depending on the propellant, toxic
       or climate-relevant emissions.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

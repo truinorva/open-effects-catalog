@@ -9,16 +9,16 @@ parameters:
   - decrease|size
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Pantograf
   - https://en.wikipedia.org/wiki/Pantograph
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Gelenkspiel und Durchbiegung der Stäbe werden mit dem Maßstab übertragen und begrenzen
       die Genauigkeit.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
     limits: >-
       Joint play and bending of the bars are transferred along with the scale and limit accuracy.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

@@ -9,15 +9,15 @@ parameters:
   - measure|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Chemiresistor
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
     sideEffects: >-
       Der Heizer verbraucht vergleichsweise viel Energie, und Stoffe wie Silikondämpfe können
       die Oberfläche dauerhaft vergiften.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       The heater consumes comparatively much energy, and substances such as silicone vapours
       can permanently poison the surface.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

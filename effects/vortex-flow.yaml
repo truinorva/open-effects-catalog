@@ -23,10 +23,10 @@ parameters:
   - increase|speed
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Wirbel_(Str%C3%B6mungslehre)
   - https://en.wikipedia.org/wiki/Vortex
@@ -34,7 +34,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -60,7 +60,7 @@ text:
       Es entstehen starke Druckverluste im Leitungssystem sowie erhebliche Schallemissionen
       und mechanische Vibrationen an den Rohrwänden. Lokaler Unterdruck im Wirbelkern kann
       bei Flüssigkeiten zu schädigender Kavitation führen.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-30'
@@ -84,7 +84,7 @@ text:
       Significant pressure losses occur in the piping system, along with substantial noise
       emissions and mechanical vibrations on the pipe walls. Local underpressure in the vortex
       core can lead to damaging cavitation in liquids.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-30'

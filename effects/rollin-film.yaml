@@ -7,16 +7,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Rollin-Film
   - https://en.wikipedia.org/wiki/Rollin_film
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -34,7 +34,7 @@ text:
     sideEffects: >-
       In Kryostaten kriecht der Film in wärmere Bereiche, verdampft dort und erhöht Wärmelast
       und Heliumverbrauch.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -51,7 +51,7 @@ text:
     sideEffects: >-
       In cryostats the film creeps into warmer regions, evaporates there and increases heat
       load and helium consumption.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

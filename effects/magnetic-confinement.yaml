@@ -11,16 +11,16 @@ parameters:
   - stabilise|position
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://en.wikipedia.org/wiki/Magnetic_confinement_fusion
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Es entstehen Instabilitäten im Plasma, die zu plötzlichen Ausbrüchen von Teilchen und
       Wärme auf die Reaktorwände führen. Zudem erfordert der Aufbau extrem leistungsstarke,
       meist supraleitende Magnetsysteme mit hohem Kühlaufwand.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
       Instabilities arise in the plasma, leading to sudden bursts of particles and heat onto
       the reactor walls. Additionally, the setup requires extremely powerful, mostly superconducting
       magnet systems with high cooling demands.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

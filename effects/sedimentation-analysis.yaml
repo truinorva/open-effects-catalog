@@ -9,16 +9,16 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Sedimentationsanalyse
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Agglomerierende Pulver verfälschen das Messergebnis und machen den Einsatz chemischer
       Dispergiermittel erforderlich. Das Auflösen löslicher Substanzen in der Messflüssigkeit
       führt zu falschen Partikelgrößen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -64,7 +64,7 @@ text:
       Agglomerating powders distort measurement results and necessitate the use of chemical
       dispersing agents. The dissolution of soluble substances within the measuring liquid
       leads to incorrect particle sizes.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

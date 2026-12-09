@@ -12,10 +12,10 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Hydrostatischer_Druck
   - https://en.wikipedia.org/wiki/Hydrostatic_pressure
@@ -23,7 +23,7 @@ authors:
   - Robert Adunka
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -45,7 +45,7 @@ text:
     sideEffects: >-
       Hohe Druckbelastungen erfordern massive Wandstärken bei Behältern und können bei beweglichen
       Dichtungen zu erhöhter Reibung und schnellem Verschleiß führen.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -65,7 +65,7 @@ text:
     sideEffects: >-
       High pressure loads necessitate massive wall thicknesses for containment vessels and
       can lead to increased friction and rapid wear in moving seals.
-    kind: geprueft
+    kind: reviewed
     author: Robert Adunka
     model: gemini-3.5-flash
     updated: '2026-09-26'

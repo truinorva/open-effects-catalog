@@ -11,17 +11,17 @@ parameters:
   - increase|pressure
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Magnetic_damping
   - https://doi.org/10.1086/158926
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Die induzierten Wirbelströme erwärmen das Medium durch Ohmsche Verluste stark. Stark
       schwankende Magnetfelder können elektromagnetische Störungen in benachbarten Elektronikkomponenten
       verursachen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -66,7 +66,7 @@ text:
       The induced eddy currents cause substantial heating of the medium due to Ohmic losses.
       Strongly fluctuating magnetic fields can induce electromagnetic interference in nearby
       electronic components.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

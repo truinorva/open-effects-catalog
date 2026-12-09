@@ -11,15 +11,15 @@ parameters:
   - measure|porosity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://en.wikipedia.org/wiki/Capillary_pressure
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
     sideEffects: >-
       Beim Trocknen poröser Körper erzeugt der Kapillardruck hohe Spannungen, die feine Strukturen
       zusammenziehen oder reißen lassen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -62,7 +62,7 @@ text:
     sideEffects: >-
       When porous bodies dry, capillary pressure creates high stresses that pull fine structures
       together or crack them.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

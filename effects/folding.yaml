@@ -12,16 +12,16 @@ parameters:
   - change|shape
 uses: []
 domain:
-  id: Geometrie
+  id: geometry
   de: Geometrie
   en: Geometry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Origami
   - https://en.wikipedia.org/wiki/Origami
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       Dicke Materialien lassen sich nicht ohne Weiteres scharf falten; die Faltlinien sind
       Schwachstellen, die bei häufigem Falten ermüden.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Thick materials cannot simply be folded sharply; fold lines are weak points that fatigue
       with repeated folding.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

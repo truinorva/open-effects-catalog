@@ -11,16 +11,16 @@ parameters:
   - increase|rigidity
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Granular_material
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -43,7 +43,7 @@ text:
       Wiederholtes Verklemen führt zu abrasivem Verschleiß der Partikel und des Hüllmaterials.
       Durch das Verdichten und Entspannen entstehen Hohlräume, die die Kraftübertragung ungleichmäßig
       machen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
       Repeated jamming causes abrasive wear on both particles and enclosing membrane. The
       consolidation and relaxation cycles form internal voids that lead to non-uniform force
       distribution.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

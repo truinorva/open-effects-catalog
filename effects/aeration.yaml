@@ -10,15 +10,15 @@ parameters:
 uses:
   - sparging
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: reife
+maturity: maturity
 sources:
   - https://en.wikipedia.org/wiki/Aeration
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -41,7 +41,7 @@ text:
       die mit steigender Temperatur sinkt.
     sideEffects: >-
       Belüftung kostet viel Energie, kann Schaum bilden und flüchtige Stoffe in die Luft freisetzen.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
     sideEffects: >-
       Aeration consumes a lot of energy, can cause foaming and releases volatile substances
       into the air.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

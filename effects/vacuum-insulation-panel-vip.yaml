@@ -8,16 +8,16 @@ parameters:
   - decrease|heat-conduction
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Vakuumd%C3%A4mmplatte
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Entlang der metallisierten Folienschichten an den Plattenrändern entstehen thermische
       Brücken, die zu lokalen Wärmeverlusten führen. Zudem lassen sich die vorgefertigten
       Paneele nachträglich weder zuschneiden noch anbohren.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       Thermal bridges form along the metallized foil layers at the panel edges, causing localized
       heat losses. In addition, the prefabricated panels cannot be cut to size or drilled
       after production.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

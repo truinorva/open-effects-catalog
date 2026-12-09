@@ -8,16 +8,16 @@ parameters:
   - measure|polarisation
 uses: []
 domain:
-  id: Biologie
+  id: biology
   de: Biologie
   en: Biology
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Haidinger-B%C3%BCschel
   - https://en.wikipedia.org/wiki/Haidinger%27s_brush
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -40,7 +40,7 @@ text:
       Das Muster verblasst nach wenigen Sekunden, wenn sich die Polarisation nicht ändert,
       und nicht jeder nimmt es wahr.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -63,7 +63,7 @@ text:
       The pattern fades after a few seconds unless the polarisation changes, and not everyone
       perceives it.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

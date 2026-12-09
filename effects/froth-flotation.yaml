@@ -17,17 +17,17 @@ parameters:
   - increase|surface-area
 uses: []
 domain:
-  id: Verfahrenstechnik
+  id: process-engineering
   de: Verfahrenstechnik
   en: Process engineering
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Flotation
   - https://en.wikipedia.org/wiki/Froth_flotation
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -50,7 +50,7 @@ text:
       Es entstehen große Mengen an kontaminiertem Schlamm und Abwasser, die aufwendig deponiert
       oder nachbehandelt werden müssen. Zudem verbleiben chemische Hilfsstoffe wie Sammler
       und Schäumer im Kreislauf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -73,7 +73,7 @@ text:
       Large quantities of contaminated sludge and wastewater are generated, requiring costly
       disposal or post-treatment. Furthermore, chemical additives such as collectors and frothers
       remain in the water cycle.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

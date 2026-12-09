@@ -10,7 +10,7 @@ parameters:
   - increase|homogeneity
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
 maturity: ''
@@ -20,7 +20,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -47,7 +47,7 @@ text:
       Ungleichmäßige Ladung bewirkt oft das Gegenteil, also Entmischung oder Anhaftungen an
       Behälterwänden. Aufgeladene Pulverwolken können Funken auslösen und Staubexplosionen
       zünden.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'
@@ -72,7 +72,7 @@ text:
     sideEffects: >-
       Uneven charging often has the opposite result, namely segregation or build-up on container
       walls. Charged powder clouds can cause sparks and ignite dust explosions.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-12-04'

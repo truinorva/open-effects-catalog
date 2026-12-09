@@ -8,16 +8,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: wachstum
+maturity: growth
 sources:
   - https://de.wikipedia.org/wiki/Redox-Flow-Batterie
   - https://en.wikipedia.org/wiki/Flow_battery
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
     sideEffects: >-
       Die Pumpen verbrauchen einen Teil der Energie; manche Elektrolyte sind korrosiv oder
       giftig.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -58,7 +58,7 @@ text:
       Low energy density compared with lithium-ion batteries, so mainly for stationary storage.
     sideEffects: >-
       The pumps consume part of the energy; some electrolytes are corrosive or toxic.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

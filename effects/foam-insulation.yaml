@@ -10,17 +10,17 @@ parameters:
   - increase|porosity
 uses: []
 domain:
-  id: Materialwissenschaft
+  id: materials-science
   de: Materialwissenschaft
   en: Materials science
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Schaumstoff
   - https://en.wikipedia.org/wiki/Building_insulation_material
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Ausgasende Treibmittel oder brennbare Zersetzungsprodukte im Brandfall erfordern zusätzlichen
       Brandschutz. Zudem nimmt das Festigkeit-zu-Volumen-Verhältnis im Vergleich zum Vollmaterial
       ab.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       Outgassing blowing agents or flammable decomposition products during fires necessitate
       additional fire protection measures. Furthermore, the strength-to-volume ratio decreases
       compared to solid materials.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

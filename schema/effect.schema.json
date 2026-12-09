@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/truinorva/open-effects-catalog/schema/effect.schema.json",
   "title": "Open Effects Catalog: one entry",
-  "description": "One effect or application, stored as effects/<id>.yaml. The field names follow the TRIZ Effects Database by TRIZ Consulting Group so that a release stays drop-in compatible with its effects.json. Cross-references (cells, uses, authors) are checked by tools/build.py, not by this schema.",
+  "description": "One effect or application, stored as effects/<id>.yaml. The field names follow the TRIZ Effects Database by TRIZ Consulting Group; all ids and values are English (tools/upstream_ids.py maps its German ones). Cross-references (cells, uses, authors) are checked by tools/build.py, not by this schema.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -51,19 +51,19 @@
       "uniqueItems": true
     },
     "domain": {
-      "description": "Scientific field. Empty strings are allowed (applications usually have none).",
+      "description": "Scientific field: an English id (physics, process-engineering) and its name in German and English. Empty strings are allowed (applications usually have none).",
       "type": "object",
       "additionalProperties": false,
       "required": ["id", "de", "en"],
       "properties": {
-        "id": { "type": "string" },
+        "id": { "anyOf": [{ "$ref": "#/$defs/id" }, { "const": "" }] },
         "de": { "type": "string" },
         "en": { "type": "string" }
       }
     },
     "maturity": {
-      "description": "Effects: lehrbuch | nische | verbreitet. Applications (S-curve): kindheit | wachstum | reife | niedergang. Empty = not assessed.",
-      "enum": ["", "lehrbuch", "nische", "verbreitet", "kindheit", "wachstum", "reife", "niedergang"]
+      "description": "Effects: textbook | niche | widespread. Applications (S-curve): infancy | growth | maturity | decline. Empty = not assessed.",
+      "enum": ["", "textbook", "niche", "widespread", "infancy", "growth", "maturity", "decline"]
     },
     "sources": {
       "description": "Where the facts can be looked up (URL or literature reference). Sources are for looking up, never for copying wording.",
@@ -72,18 +72,18 @@
       "uniqueItems": true
     },
     "authors": {
-      "description": "People who wrote the entry. Empty only for a machine draft (every text kind: maschinell, with model). Kept as data; downstream attribution happens centrally via NOTICE.md.",
+      "description": "People who wrote the entry. Empty only for a machine draft (every text kind: machine, with model). Kept as data; downstream attribution happens centrally via NOTICE.md.",
       "type": "array",
       "items": { "type": "string", "minLength": 1 },
       "uniqueItems": true
     },
     "review": {
-      "description": "Human review. Only entries with status geprueft go into a release. A reviewer has checked the facts against the sources, that the wording is not copied, and the cells.",
+      "description": "Human review. Only entries with status reviewed go into a release. A reviewer has checked the facts against the sources, that the wording is not copied, and the cells.",
       "type": "object",
       "additionalProperties": false,
       "required": ["status", "by", "date"],
       "properties": {
-        "status": { "enum": ["geprueft", "ungeprueft"] },
+        "status": { "enum": ["reviewed", "unreviewed"] },
         "by": {
           "description": "Who reviewed the entry (people, or the publishing organisation for imported collections).",
           "type": "array",
@@ -132,8 +132,8 @@
         "limits": { "type": "string" },
         "sideEffects": { "type": "string" },
         "kind": {
-          "description": "original = written in this language; geprueft = translation read by a person; maschinell = machine translation nobody has read yet.",
-          "enum": ["original", "geprueft", "maschinell"]
+          "description": "original = written in this language by a person; reviewed = machine text or translation a person has read; machine = machine text nobody has read yet.",
+          "enum": ["original", "reviewed", "machine"]
         },
         "author": { "type": "string" },
         "model": {

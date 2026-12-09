@@ -11,10 +11,10 @@ parameters:
   - decrease|quantity
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Elektrolyse
   - https://en.wikipedia.org/wiki/Electrolysis
@@ -22,7 +22,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Kinetische Hemmungen an den Oberflächen erfordern zusätzliche Energie in Form einer
       Überspannung, was den energetischen Wirkungsgrad senkt. Parasitäre Nebenreaktionen verringern
       die Stromausbeute und verunreinigen die Zielprodukte.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -68,7 +68,7 @@ text:
       Kinetic hindrances at the surfaces demand additional potential in the form of overpotential,
       which degrades overall energy efficiency. Parasitic side reactions lower current efficiency
       and contaminate the desired reaction products.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

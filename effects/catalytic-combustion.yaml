@@ -9,17 +9,17 @@ parameters:
   - increase|temperature
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Catalytic_combustion
   - https://doi.org/10.1016/j.apcatb.2010.05.027
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Durch unvollständigen Umsatz bei schwankenden Betriebsbedingungen können Kohlenmonoxid
       oder unverbrannte Kohlenwasserstoffe entweichen. Die Alterung des Katalysatormaterials
       verlangt regelmäßige Überwachung und Austausch.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -65,7 +65,7 @@ text:
       Incomplete conversion under fluctuating operating conditions can lead to the escape
       of carbon monoxide or unburned hydrocarbons. Degradation of the catalyst material requires
       regular monitoring and replacement.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

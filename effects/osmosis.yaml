@@ -15,10 +15,10 @@ parameters:
   - increase|concentration
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Osmose
   - https://en.wikipedia.org/wiki/Osmosis
@@ -26,7 +26,7 @@ authors:
   - Adrian Fischer
 origin: triz-consulting
 review:
-  status: geprueft
+  status: reviewed
   by:
     - TRIZ Consulting Group
   date: '2026-11-11'
@@ -49,7 +49,7 @@ text:
     sideEffects: >-
       Die Poren der Trennschicht verstopfen durch Ablagerungen und biologischen Bewuchs. Der
       hohe mechanische Druck belastet die Bauteile und führt zu Materialermüdung.
-    kind: geprueft
+    kind: reviewed
     author: Adrian Fischer
     model: gemini-3.5-flash
     updated: '2026-11-11'
@@ -71,7 +71,7 @@ text:
     sideEffects: >-
       The pores of the membrane clog due to scaling and biofouling. The high mechanical pressure
       stresses the components and leads to material fatigue.
-    kind: geprueft
+    kind: reviewed
     author: Adrian Fischer
     model: gemini-3.5-flash
     updated: '2026-11-11'

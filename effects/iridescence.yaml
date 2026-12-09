@@ -11,16 +11,16 @@ parameters:
   - measure|size
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: lehrbuch
+maturity: textbook
 sources:
   - https://de.wikipedia.org/wiki/Irisieren
   - https://en.wikipedia.org/wiki/Iridescence
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -42,7 +42,7 @@ text:
       Ist die Schicht deutlich dicker als wenige Mikrometer oder die Struktur unregelmäßig,
       mitteln sich die Farben aus und der Effekt verschwindet.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -65,7 +65,7 @@ text:
       If the layer is much thicker than a few micrometres or the structure is irregular, the
       colours average out and the effect disappears.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

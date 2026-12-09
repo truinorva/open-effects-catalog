@@ -7,16 +7,16 @@ functions:
 parameters: []
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: nische
+maturity: niche
 sources:
   - https://de.wikipedia.org/wiki/Zweiter_Schall
   - https://en.wikipedia.org/wiki/Second_sound
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -36,7 +36,7 @@ text:
       Ausgeprägt tritt der Effekt nur in Suprafluiden bei tiefsten Temperaturen auf; in einigen
       sehr reinen Kristallen wurde er ebenfalls bei tiefen Temperaturen beobachtet.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -55,7 +55,7 @@ text:
       The effect is pronounced only in superfluids at extremely low temperatures; it has also
       been observed at low temperatures in some very pure crystals.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

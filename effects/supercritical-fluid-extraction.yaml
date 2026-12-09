@@ -11,16 +11,16 @@ parameters:
   - decrease|concentration
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Supercritical_fluid_extraction
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Die starke Abkühlung bei der Entspannung des Fluids kann zum Einfrieren von Restwasser
       führen und Ventile verstopfen. Zudem quellen Elastomerdichtungen durch eindringendes
       Kohlendioxid auf und zerstören sich beim Druckabfall selbst.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'
@@ -68,7 +68,7 @@ text:
       The severe cooling during fluid expansion can freeze residual water and clog valves.
       Furthermore, elastomer seals swell due to penetrating carbon dioxide and rupture during
       depressurization.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-26'

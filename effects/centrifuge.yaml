@@ -13,7 +13,7 @@ domain:
   id: ''
   de: ''
   en: ''
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Centrifuge_Accommodations_Module
   - https://en.wikipedia.org/wiki/Centrifuge
@@ -21,7 +21,7 @@ sources:
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -45,7 +45,7 @@ text:
       Die hohe Rotationsgeschwindigkeit verursacht starke Vibrationen bei Unwucht, erhebliche
       Lärmbelastung sowie mechanischen Verschleiß an den Lagern. Durch Luftreibung an der
       Trommel entsteht Wärme, die empfindliche Proben ohne zusätzliche Kühlung schädigen kann.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'
@@ -69,7 +69,7 @@ text:
       The high rotational speed causes severe vibrations in case of imbalance, significant
       noise, and mechanical wear on the bearings. Air friction on the rotor generates heat,
       which can damage sensitive samples without additional cooling.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.5-flash
     updated: '2026-09-29'

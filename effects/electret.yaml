@@ -10,16 +10,16 @@ parameters:
   - stabilise|charge
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: reife
+maturity: maturity
 sources:
   - https://de.wikipedia.org/wiki/Elektret
   - https://en.wikipedia.org/wiki/Electret
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -37,7 +37,7 @@ text:
       Material mit sehr hohem elektrischem Widerstand, z. B. Fluorpolymere oder Polypropylen.
     limits: Hohe Temperatur und Feuchte beschleunigen den Ladungsverlust.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -54,7 +54,7 @@ text:
       Material with very high electrical resistance, e.g. fluoropolymers or polypropylene.
     limits: High temperature and humidity accelerate the loss of charge.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

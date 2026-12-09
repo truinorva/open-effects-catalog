@@ -11,16 +11,16 @@ parameters:
   - increase|solubility
 uses: []
 domain:
-  id: Chemie
+  id: chemistry
   de: Chemie
   en: Chemistry
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Mikroemulsion
   - https://en.wikipedia.org/wiki/Microemulsion
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -46,7 +46,7 @@ text:
     sideEffects: >-
       Der hohe Tensidanteil kann Haut und Schleimhäute reizen und erschwert die spätere Trennung
       von Öl und Wasser.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -70,7 +70,7 @@ text:
     sideEffects: >-
       The high surfactant content can irritate skin and mucous membranes and makes later separation
       of oil and water harder.
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'

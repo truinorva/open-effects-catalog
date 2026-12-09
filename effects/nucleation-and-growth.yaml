@@ -10,17 +10,17 @@ parameters:
   - decrease|solubility
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://en.wikipedia.org/wiki/Nucleation
   - https://doi.org/10.1038/nmat3558
 authors: []
 origin: triz-consulting
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -44,7 +44,7 @@ text:
       Unkontrolliertes Breitenwachstum erzeugt unerwünschte Korngrößenverteilungen oder Gefügefehler
       im Material. Spontane Keimbildung an Reaktorwänden führt zu Verkrustungen und blockiert
       den Wärmeverlauf.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'
@@ -67,7 +67,7 @@ text:
       Uncontrolled growth leads to undesirable grain size distributions or structural defects
       within the material. Spontaneous nucleation on reactor walls causes scaling and obstructs
       heat transfer.
-    kind: maschinell
+    kind: machine
     author: ''
     model: gemini-3.6-flash
     updated: '2026-11-10'

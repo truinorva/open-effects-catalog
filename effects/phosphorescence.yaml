@@ -8,16 +8,16 @@ parameters:
   - increase|brightness
 uses: []
 domain:
-  id: Physik
+  id: physics
   de: Physik
   en: Physics
-maturity: verbreitet
+maturity: widespread
 sources:
   - https://de.wikipedia.org/wiki/Phosphoreszenz
   - https://en.wikipedia.org/wiki/Phosphorescence
 authors: []
 review:
-  status: ungeprueft
+  status: unreviewed
   by: []
   date: ''
 text:
@@ -39,7 +39,7 @@ text:
       Die Helligkeit nimmt nach der Anregung stetig ab, und Sauerstoff oder Wärme können die
       Phosphoreszenz vieler Moleküle löschen.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
@@ -60,7 +60,7 @@ text:
       Brightness decreases steadily after excitation, and oxygen or heat can quench the phosphorescence
       of many molecules.
     sideEffects: ''
-    kind: maschinell
+    kind: machine
     author: ''
     model: claude-opus-5-5
     updated: '2026-11-19'
