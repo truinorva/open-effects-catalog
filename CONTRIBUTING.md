@@ -247,6 +247,15 @@ The drafts taken over from its curation page on 2026-12-04
 `origin: triz-consulting` with `review.status: unreviewed` and are reviewed
 like every other draft.
 
+The curation page stays in use until its last takeover. A later run of
+`tools/import_tcg_curation.py` on a new copy of the page's state updates
+those drafts and writes what was released there since as reviewed entries. It
+never overwrites a draft that changed here since the last takeover and never
+touches an entry reviewed here; what needs a decision is listed (see the
+tool's description). Start with `--dry-run`, and pass the commit of the last
+takeover as `--since` once there has been another one. New names in
+`authors` go into `NOTICE.md`; the build asks for them.
+
 ### Ids are English
 
 Everything a program reads is an English id: lower case, words joined by

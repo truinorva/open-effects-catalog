@@ -64,3 +64,7 @@ def dump_plain(data: Any, path: Path, header: str = "") -> None:
 def load(path: Path) -> Any:
     with path.open(encoding="utf-8") as fh:
         return yaml.safe_load(fh)
+
+
+def loads(text: str) -> Any:
+    return yaml.safe_load(text)
