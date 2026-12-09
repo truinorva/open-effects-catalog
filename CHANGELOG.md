@@ -5,6 +5,30 @@ changed or removed.
 
 ## Unreleased
 
+- `tools/import_tcg_curation.py` can run again. The curation page stays in use
+  until its last takeover (planned for the end of January 2027), and a later
+  run brings the drafts of 2026-12-04 up to date. No entry changes with this:
+  a run on the page's state of 2026-12-09 writes nothing.
+  - A draft that changed on the curation page is updated, as long as its file
+    here is still the one the last takeover wrote (`--since`, read from git).
+    A draft that changed here stays; one that changed on both sides is listed
+    and not written.
+  - A candidate that still has no text there keeps the AI draft written for
+    it here; its cells, parameters, domain and sources follow the page.
+  - A candidate released there that is not reviewed here becomes a reviewed
+    entry, as `tools/import_tcg.py` writes it from the published
+    `effects.json`, with the day of its release there as review date. That
+    file is exported there by hand, so the takeover does not wait for it
+    (`atomization` in 2026.12.1 was done by hand this way).
+  - Candidates discarded there that are still a draft here, and drafts here
+    that are no longer on the page, are listed for a decision. Nothing is
+    removed.
+- `tools/import_tcg.py` follows the ids of the takeover: an entry released
+  under an id that was corrected or merged here (`piezolectric-effect`) is
+  written under the id it has here instead of a second time. An entry that
+  did not change upstream keeps its review date; a re-sync used to set the
+  date of 54 unchanged entries to the current data version.
+
 ## 2026.12.1 (2026-12-09)
 
 61 reviewed entries (58 effects and 3 applications); 1126 drafts stay in the

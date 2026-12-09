@@ -10,7 +10,13 @@ translated to the English ids of this catalog (tools/upstream_ids.py). An id
 that file does not know stops the import.
 Entries written for this project (no origin, or another origin) are never
 touched. A re-sync overwrites local edits to imported entries; review the
-result with `git diff`.
+result with `git diff`. An entry that did not change upstream keeps its review
+date, so a re-sync touches only what changed.
+
+Ids follow the takeover from the curation page (tools/import_tcg_curation.py):
+an entry that was taken over under another id there (ID_FIXES, SAME_AS) is
+written under that id here, and one that was decided against (SKIP) is not
+imported.
 
 The vocabulary is NOT imported. It was taken over once (version 2.1.1) and has
 been maintained in this repository since 2026-11-20 (vocabulary/vocabulary.yaml).
@@ -33,6 +39,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import import_tcg_curation as curation  # noqa: E402
 import upstream_ids  # noqa: E402
 import yamlio  # noqa: E402
 
@@ -71,11 +78,18 @@ def unknown_cells(entry: dict[str, Any], ids: dict[str, set[str]]) -> list[str]:
     return bad
 
 
+def local_id(upstream_id: str) -> str:
+    """The id an upstream entry has here; the takeover from the curation page renamed some."""
+    return curation.SAME_AS.get(upstream_id) or curation.ID_FIXES.get(upstream_id, upstream_id)
+
+
 def to_entry(raw: dict[str, Any], version: str) -> dict[str, Any]:
     unknown = set(raw) - set(ENTRY_KEYS) - {"text"}
     if unknown:
         raise SystemExit(f"{raw.get('id')}: unknown upstream fields {sorted(unknown)} - extend the schema first")
     entry = {key: raw[key] for key in ENTRY_KEYS}
+    entry["id"] = local_id(raw["id"])
+    entry["uses"] = list(dict.fromkeys(local_id(use) for use in raw["uses"]))
     entry["origin"] = ORIGIN
     # Entries are written by practitioners and released by a reviewer at TRIZ
     # Consulting Group before they are published there, so they count as reviewed.
@@ -85,6 +99,12 @@ def to_entry(raw: dict[str, Any], version: str) -> dict[str, Any]:
         return upstream_ids.entry_from_upstream(entry)
     except upstream_ids.UnknownUpstreamId as exc:
         raise SystemExit(f"{raw.get('id')}: {exc}") from exc
+
+
+def same_but_review(entry: dict[str, Any], current: dict[str, Any]) -> bool:
+    """A reviewed entry here that upstream did not change: it keeps the review it has."""
+    return (current.get("review", {}).get("status") == "reviewed"
+            and all(entry[key] == current.get(key) for key in entry if key != "review"))
 
 
 def main() -> int:
@@ -104,17 +124,24 @@ def main() -> int:
     out_dir.mkdir(exist_ok=True)
     created = updated = unchanged = skipped = 0
     for raw in effects["effects"]:
+        if raw["id"] in curation.SKIP:
+            print(f"  skip {raw['id']}: {curation.SKIP[raw['id']]}")
+            skipped += 1
+            continue
         entry = to_entry(raw, meta.get("version", ""))
         path = out_dir / f"{entry['id']}.yaml"
         for cell in unknown_cells(entry, local_ids):
             print(f"  warn   {path.name}: cell {cell!r} is not in vocabulary/vocabulary.yaml - add it there or adjust the entry")
-        new_text = yamlio.SCHEMA_HEADER + yamlio.dumps(entry)
         if path.exists():
             current = yamlio.load(path) or {}
             if current.get("origin") != ORIGIN:
                 print(f"  skip {path.name}: written for this project, not imported")
                 skipped += 1
                 continue
+            if same_but_review(entry, current):
+                entry["review"] = current["review"]
+        new_text = yamlio.SCHEMA_HEADER + yamlio.dumps(entry)
+        if path.exists():
             if path.read_text(encoding="utf-8") == new_text:
                 unchanged += 1
                 continue
@@ -141,7 +168,7 @@ def main() -> int:
 
     # Drafts taken over from the curation page (tools/import_tcg_curation.py) are
     # not released upstream yet, so only reviewed entries can have gone missing.
-    upstream_entry_ids = {raw["id"] for raw in effects["effects"]}
+    upstream_entry_ids = {local_id(raw["id"]) for raw in effects["effects"]}
     gone = [p.name for p in out_dir.glob("*.yaml")
             if p.stem not in upstream_entry_ids
             and (e := yamlio.load(p) or {}).get("origin") == ORIGIN
